@@ -10,7 +10,7 @@ COMP=$( [ "$(jq -r ".style // empty" "$C")" = horror ] && echo FaktaSeram || ech
 npx remotion render src/index.ts $COMP "out/$ID.mp4" --props="public/$ID/props.json" --codec=h264 --crf=20 --audio-bitrate=256k && ffmpeg -loglevel error -y -i "out/$ID.mp4" -c:v libx264 -crf 27 -preset slow -c:a copy -movflags +faststart "out/$ID.small.mp4" && mv "out/$ID.small.mp4" "out/$ID.mp4"
 node scripts/thumbnail.js "$C" "out/$ID.jpg"
 if [[ "${2:-}" != "--no-upload" ]]; then
-  ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg")
+  ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --props "../public/$ID/props.json")
   PUB=$(jq -r '.publish_at // empty' "$C"); [[ -n "$PUB" ]] && ARGS+=(--publish-at "$PUB")
   (cd scripts && $PY upload_short.py "../out/$ID.mp4" "${ARGS[@]}" --token "${YT_TOKEN:-../token.json}") | tee "out/$ID.upload.log"
 fi

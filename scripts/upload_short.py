@@ -35,7 +35,6 @@ def load_credentials(token_path):
             client_id=os.environ["YT_CLIENT_ID"],
             client_secret=os.environ["YT_CLIENT_SECRET"],
             token_uri="https://oauth2.googleapis.com/token",
-            scopes=SCOPES,
         )
     elif os.path.exists(token_path):
         creds = Credentials.from_authorized_user_file(token_path, SCOPES)
@@ -87,9 +86,9 @@ def check_short(path, force):
             sys.exit("Bukan format Shorts: " + msg + " (pakai --force untuk tetap upload)")
 
 
-def upload(youtube, path, body):
+def upload(youtube, path, body, part="snippet,status"):
     media = MediaFileUpload(path, chunksize=8 * 1024 * 1024, resumable=True)
-    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    request = youtube.videos().insert(part=part, body=body, media_body=media)
     response, retries = None, 0
     while response is None:
         try:
@@ -105,6 +104,46 @@ def upload(youtube, path, body):
     return response
 
 
+def srt_from_props(props_path):
+    """Subtitle Indonesia (SRT) dari timing kata ElevenLabs: membantu YouTube memahami isi video."""
+    p = json.load(open(props_path)); lines = []; n = 0
+    fmt = lambda t: f"{int(t//3600):02d}:{int(t%3600//60):02d}:{int(t%60):02d},{int(t*1000%1000):03d}"
+    for tm in p["timings"]:
+        ws = tm.get("words") or []
+        for i in range(0, len(ws), 6):
+            g = ws[i:i+6]; n += 1
+            lines.append(f"{n}\n{fmt(g[0]['s'])} --> {fmt(g[-1]['e'])}\n{' '.join(w['w'] for w in g)}\n")
+    return "\n".join(lines)
+
+def extras(youtube, vid, args, content):
+    """Langkah SEO tambahan; butuh izin youtube.force-ssl. Dilewati dengan aman kalau izin belum ada."""
+    import io
+    from googleapiclient.http import MediaIoBaseUpload
+    def safe(name, fn):
+        try:
+            fn(); print(f"{name}: OK")
+        except HttpError as e:
+            print(f"{name}: dilewati ({e.resp.status}{', perlu login ulang dengan izin tambahan' if e.resp.status in (401, 403) else ''})")
+    if args.props:
+        srt = srt_from_props(args.props)
+        safe("Subtitle Indonesia", lambda: youtube.captions().insert(part="snippet",
+             body={"snippet": {"videoId": vid, "language": "id", "name": "Indonesia", "isDraft": False}},
+             media_body=MediaIoBaseUpload(io.BytesIO(srt.encode()), mimetype="application/octet-stream")).execute())
+    if content.get("comment"):
+        safe("Komentar pertama", lambda: youtube.commentThreads().insert(part="snippet",
+             body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": content["comment"]}}}}).execute())
+    if args.playlist:
+        def add_pl():
+            pls = youtube.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", [])
+            pl = next((x["id"] for x in pls if x["snippet"]["title"] == args.playlist), None)
+            if not pl:
+                pl = youtube.playlists().insert(part="snippet,status", body={"snippet": {"title": args.playlist,
+                     "description": "Kumpulan fakta seram dan misteri nyata. Video baru setiap hari jam 23.00 WIB.", "defaultLanguage": "id"},
+                     "status": {"privacyStatus": "public"}}).execute()["id"]
+            youtube.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl,
+                "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        safe(f"Playlist '{args.playlist}'", add_pl)
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("video")
@@ -116,6 +155,9 @@ def main():
     p.add_argument("--category", default="22", help="ID kategori YouTube (22 = People & Blogs)")
     p.add_argument("--made-for-kids", action="store_true")
     p.add_argument("--token", default="token.json")
+    p.add_argument("--content", help="content JSON (untuk caption, komentar, playlist, terjemahan)")
+    p.add_argument("--props", help="props.json hasil make_audio (timing kata untuk subtitle)")
+    p.add_argument("--playlist", default="Fakta Seram", help="nama playlist tujuan ('' = tidak)")
     p.add_argument("--thumbnail", help="file JPG/PNG thumbnail (maks 2MB)")
     p.add_argument("--force", action="store_true", help="tetap upload walau bukan format Shorts")
     args = p.parse_args()
@@ -140,13 +182,20 @@ def main():
             "description": description,
             "tags": [t.strip() for t in args.tags.split(",") if t.strip()],
             "categoryId": args.category,
+            "defaultLanguage": "id",
+            "defaultAudioLanguage": "id",
         },
         "status": status,
     }
 
+    content = json.load(open(args.content)) if args.content else {}
+    if content.get("en"):  # judul & deskripsi bahasa Inggris untuk penonton luar negeri
+        body["localizations"] = {"en": {"title": content["en"]["title"][:100], "description": content["en"].get("description", "")}}
+        body["snippet"]["defaultLanguage"] = "id"
     youtube = build("youtube", "v3", credentials=load_credentials(args.token))
     print(f"Mengupload {args.video} ...")
-    resp = upload(youtube, args.video, body)
+    part = "snippet,status,localizations" if "localizations" in body else "snippet,status"
+    resp = upload(youtube, args.video, body, part)
     vid = resp["id"]
     print(f"Selesai. Status: {resp['status']['privacyStatus']}")
     if args.thumbnail:
@@ -155,6 +204,7 @@ def main():
             print("Thumbnail terpasang.")
         except HttpError as e:
             print(f"Thumbnail gagal dipasang ({e.resp.status}): channel mungkin belum diverifikasi nomor HP. Video tetap terupload.")
+    extras(youtube, vid, args, content)
     print(f"https://youtube.com/shorts/{vid}")
 
 

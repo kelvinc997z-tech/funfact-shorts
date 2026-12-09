@@ -27,6 +27,12 @@ Wajib `"style": "horror"` + field `thumbnail` {top, big, emoji}. Contoh lengkap:
 - Akhir video harus nyambung ke awal (loop) supaya penonton menonton ulang.
 
 ## 3. SEO
+- **Riset kata kunci dulu (wajib):** `python3 scripts/keywords.py "<subjek>" "<sinonim>"` → ambil 1 frasa skor tertinggi untuk awal judul, frasa lain untuk kalimat pertama deskripsi & tags. Buang frasa yang tidak relevan/menyesatkan.
+- Kata kunci utama di **awal judul** (contoh: "Danau Paling Mematikan di Dunia, ..."), bukan di akhir.
+- **3 hashtag pertama** di deskripsi tampil di atas judul: urutkan #faktaseram #misteri #<subjek>.
+- `comment`: komentar pertama berupa pertanyaan yang memancing jawaban (otomatis diposting; pin manual di YouTube Studio bila sempat).
+- `en`: {title, description} bahasa Inggris → terjemahan otomatis untuk penonton luar negeri.
+- Upload otomatis juga: subtitle Indonesia (dari timing suara), bahasa video = Indonesia, masuk playlist "Fakta Seram".
 - **Judul** (≤ 70 karakter, idealnya ≤ 60): kata kunci + rasa penasaran + 1 emoji + `#shorts`.
   Rumus: `[Klaim mengejutkan]! [emoji] #shorts #faktaunik` atau `Kenapa [X]? Ternyata... [emoji] #shorts`.
 - **Deskripsi**: 2 baris pertama berisi kata kunci utama (fakta unik, tahukah kamu, fakta menarik, + subjek), lalu ringkasan 1 kalimat, lalu **Sumber** (URL), lalu 3–5 hashtag.
