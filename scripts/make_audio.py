@@ -81,6 +81,92 @@ def eleven(text, prev="", nxt=""):
     if w: words.append({"w": w, "s": ws, "e": prev_e})
     return y, words
 
+
+# ---------------- HOROR ----------------
+def _noise(n, seed=0):
+    return np.random.default_rng(seed).standard_normal(n)
+
+def _band(x, lo, hi):
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(4, [lo, hi], btype="band", fs=SR, output="sos"), x)
+
+def music_horror(dur, seed):
+    """Drone rendah + cluster disonan + angin + lonceng sumbang (orisinal)."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    drone = 0.5 * np.sin(2*np.pi*41.2*t) + 0.5 * np.sin(2*np.pi*41.4*t) + 0.25 * np.sin(2*np.pi*82.4*t + np.sin(t * 0.3))
+    lfo = 0.6 + 0.4 * np.sin(2*np.pi*0.07*t + seed)
+    cluster = sum(np.sin(2*np.pi*f*t) for f in (110, 116.5, 155.6)) / 3 * (0.5 + 0.5*np.sin(2*np.pi*0.05*t))
+    wind = _band(_noise(n, seed), 200, 800); wind /= np.abs(wind).max() + 1e-9
+    wind *= 0.5 + 0.5 * np.sin(2*np.pi*0.11*t + 1)
+    out = 0.13 * drone * lfo + 0.04 * cluster + 0.03 * wind
+    for k in range(int(dur / 7)):  # lonceng sumbang tiap ±7 dtk
+        s0 = int((3 + k * 7) * SR); e = min(n, s0 + 4 * SR)
+        if s0 >= n: break
+        tt = t[s0:e] - t[s0]; f = 659.3 * 2 ** (-30 / 1200)
+        out[s0:e] += 0.035 * np.exp(-tt * 1.2) * (np.sin(2*np.pi*f*tt) + 0.4*np.sin(2*np.pi*f*2.76*tt))
+    fade = np.minimum(1, np.minimum(t / 0.05, (dur - t) / 1.5)); return out * fade
+
+def sfx_horror(kind, seed=0):
+    def env(n, a, d):
+        t = np.arange(n) / SR; return np.minimum(1, t / a) * np.exp(-t / d), t
+    if kind == "boom":
+        n = int(1.6 * SR); e, t = env(n, 0.005, 0.45)
+        f = 35 + 60 * np.exp(-t * 8); ph = 2*np.pi*np.cumsum(f) / SR
+        return 0.9 * np.tanh(2.5 * np.sin(ph) * e) + 0.15 * _band(_noise(n, seed), 80, 400) * e
+    if kind == "heartbeat":
+        out = np.zeros(int(1.7 * SR))
+        for i, (st, f) in enumerate([(0, 58), (0.28, 48), (0.85, 58), (1.13, 48)]):
+            n = int(0.25 * SR); e, t = env(n, 0.004, 0.06); s0 = int(st * SR)
+            out[s0:s0+n] += (0.8 if i % 2 == 0 else 0.6) * np.tanh(3 * np.sin(2*np.pi*f*t) * e)
+        return out
+    if kind == "whisper":
+        n = int(1.4 * SR); x = _band(_noise(n, seed), 1800, 6500); t = np.arange(n) / SR
+        am = (0.5 + 0.5 * np.sin(2*np.pi*5.5*t) * np.sin(2*np.pi*1.3*t)) * np.sin(np.pi * t / t[-1])
+        return 0.25 * x / (np.abs(x).max() + 1e-9) * am
+    if kind == "static":
+        n = int(0.6 * SR); x = _noise(n, seed) * (np.random.default_rng(seed+1).random(n) > 0.4)
+        t = np.arange(n) / SR; return 0.18 * _band(x, 500, 8000) * np.sin(np.pi * t / t[-1]) ** 0.5
+    if kind == "creak":
+        n = int(1.2 * SR); t = np.arange(n) / SR
+        pulses = (np.sin(2*np.pi*(18 + 10*t)*t) > 0.97).astype(float) * _noise(n, seed) * 0.5
+        y = sum(_band(pulses, f*0.95, f*1.05) for f in (620, 1340, 2780))
+        return 0.5 * y / (np.abs(y).max() + 1e-9) * np.sin(np.pi * t / t[-1])
+    if kind == "ping":
+        n = int(1.5 * SR); e, t = env(n, 0.003, 0.35); return 0.3 * e * np.sin(2*np.pi*1500*t)
+    if kind == "tick":
+        out = np.zeros(int(2 * SR))
+        for i in range(4):
+            n = int(0.03 * SR); e, t = env(n, 0.0005, 0.004); s0 = int(i * 0.5 * SR)
+            out[s0:s0+n] += 0.4 * e * _noise(n, seed + i)
+        return _band(out, 1500, 6000) * 3
+    if kind == "drip":
+        n = int(0.5 * SR); e, t = env(n, 0.001, 0.06); f = 900 + 1200 * np.exp(-t * 30)
+        return 0.35 * e * np.sin(2*np.pi*np.cumsum(f) / SR)
+    if kind == "riser":
+        n = int(1.8 * SR); t = np.arange(n) / SR; f = 110 * 8 ** (t / t[-1])
+        return 0.2 * (t / t[-1]) ** 2 * (np.sin(2*np.pi*np.cumsum(f) / SR) + 0.3 * _band(_noise(n, seed), 2000, 8000))
+    if kind == "ring":
+        n = int(1.8 * SR); t = np.arange(n) / SR; return 0.03 * np.sin(2*np.pi*7000*t) * np.exp(-t * 1.5)
+    return np.zeros(1)
+
+SFX_WORDS = [("silence", None), ("boom", "boom"), ("hit", "boom"), ("crack", "boom"), ("heartbeat", "heartbeat"),
+             ("whisper", "whisper"), ("static", "static"), ("buzz", "static"), ("creak", "creak"), ("scrape", "creak"),
+             ("sonar", "ping"), ("ping", "ping"), ("beep", "ping"), ("tick", "tick"), ("typewriter", "tick"),
+             ("drip", "drip"), ("bubbl", "drip"), ("rising", "riser"), ("thud", "boom")]
+
+def sfx_kinds(text):
+    t = (text or "").lower(); return [k for w, k in SFX_WORDS if w in t and k]
+
+def master(x):
+    from scipy.signal import butter, sosfilt
+    x = sosfilt(butter(2, 30, btype="high", fs=SR, output="sos"), x)
+    try:
+        import pyloudnorm as pyln
+        x = pyln.normalize.loudness(x, pyln.Meter(SR).integrated_loudness(x), -14.0)
+    except Exception:
+        x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.2
+    return 0.89 * np.tanh(x)  # limiter lunak, puncak ≤ -1 dBFS
+
 def main(path):
     c = json.load(open(path)); out_dir = os.path.join("public", c["id"]); os.makedirs(out_dir, exist_ok=True)
     use_eleven = os.environ.get("TTS", "eleven") == "eleven"
@@ -93,23 +179,48 @@ def main(path):
             y, words = synth(m, tk, s["say"], s.get("seed", 7 + i)), []
         timings.append({"start": round(cur, 3), "end": round(cur + len(y) / SR, 3),
                         "words": [{"w": x["w"], "s": round(cur + x["s"], 3), "e": round(cur + x["e"], 3)} for x in words]})
-        parts += [y, np.zeros(int(GAP * SR))]; cur += len(y) / SR + GAP
+        gap = GAP + (0.8 if "silence" in s.get("sfx", "").lower() else 0)
+        parts += [y, np.zeros(int(gap * SR))]; cur += len(y) / SR + gap
     voice = np.concatenate(parts); dur = len(voice) / SR + 0.8
     voice = np.pad(voice, (0, int(dur * SR) - len(voice)))
-    bed = music(dur, sum(map(ord, c["id"])))
+    horror = c.get("style") == "horror"
+    bed = (music_horror if horror else music)(dur, sum(map(ord, c["id"])))
     # ducking: musik lebih pelan saat ada suara
     env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
     mix = voice + bed * (1 - 0.55 * np.clip(env * 3, 0, 1))
-    for i, tm in enumerate(timings):  # SFX tiap ganti segmen
+    events = []
+    if horror:
+        mix = voice + bed * (1 - 0.6 * np.clip(env * 3, 0, 1))
+        def put(y, at, gain=1.0):
+            s0 = max(0, int(at * SR)); e = min(len(mix), s0 + len(y)); mix[s0:e] += gain * y[: e - s0]
+        put(sfx_horror("boom", 1), 0.0, 0.6); put(sfx_horror("static", 2), 0.0, 0.8); events.append({"t": 0.0, "kind": "punch"})
+        for i, (sg, tm) in enumerate(zip(segs, timings)):
+            txt = sg.get("sfx", "").lower()
+            if "silence" in txt:  # musik hilang saat jeda hening, lalu scare
+                a, b = int(tm["end"] * SR), int((tm["end"] + 0.8) * SR)
+                mix[a:b] -= bed[a:b] * 0.95
+                put(sfx_horror("riser", i), tm["end"] - 1.6, 0.8)
+                if i + 1 < len(timings):
+                    put(sfx_horror("boom", i), timings[i + 1]["start"], 1.0); put(sfx_horror("ring", i), timings[i + 1]["start"] + 0.3, 1.0)
+                    events.append({"t": timings[i + 1]["start"], "kind": "scare"})
+                events.append({"t": tm["end"], "kind": "blackout", "until": tm["end"] + 0.8})
+            for j, k in enumerate(sfx_kinds(txt)):
+                if k == "boom" and i == 0: continue
+                at = tm["start"] + (0.1 if k in ("boom", "static", "ping") else 0.4 + j * 0.3)
+                put(sfx_horror(k, i * 10 + j), at, 0.55 if k == "boom" else 0.8)
+                if k == "boom": events.append({"t": at, "kind": "punch"})
+            if i > 0: put(sfx_horror("static", 50 + i), tm["start"] - 0.12, 0.35)
+        mix = master(mix)
+    for i, tm in enumerate(timings if not horror else []):  # SFX tiap ganti segmen
         kind = "pop" if i == 0 else ("ding" if i == 1 else "whoosh")
         y = sfx(kind); s0 = max(0, int((tm["start"] - (0.25 if kind == "whoosh" else 0.05)) * SR))
         e = min(len(mix), s0 + len(y)); mix[s0:e] += y[: e - s0]
-    mix = mix / np.abs(mix).max() * 0.95
+    if not horror: mix = mix / np.abs(mix).max() * 0.95
     wav.write(os.path.join(out_dir, "audio.wav"), SR, (mix * 32767).astype(np.int16))
     if c.get("teaser"):
         ts = timings[c["teaser"]["segment"]]["start"]
         c["teaser"] = {"text": c["teaser"]["text"], "from": ts, "to": ts + 2.8}
-    props = {**c, "timings": timings, "duration": round(dur, 3), "audio": f"{c['id']}/audio.wav"}
+    props = {**c, "events": events, "timings": timings, "duration": round(dur, 3), "audio": f"{c['id']}/audio.wav"}
     json.dump(props, open(os.path.join(out_dir, "props.json"), "w"), ensure_ascii=False, indent=1)
     print(f"{c['id']}: {dur:.1f} detik")
 

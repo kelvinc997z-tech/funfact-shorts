@@ -1,7 +1,11 @@
-# Panduan Produksi Harian: Fun Fact Shorts (Kokoh Klepon)
+# Panduan Produksi Harian: Fakta Seram Shorts (Kokoh Klepon)
 
-Target: **2 Short per hari**, Bahasa Indonesia, 30–45 detik, topik campuran (sains, hewan, tubuh manusia, sejarah, luar angkasa, makanan).
-Upload: video 1 ±12.00 WIB, video 2 ±19.00 WIB (jam ramai penonton Indonesia).
+Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 30–45 detik.
+Tayang otomatis **23.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
+Wajib `"style": "horror"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-10-bloop.json`. Spesifikasi editing: `docs/HORROR_EDIT_SPEC.md`.
+
+**Aturan horor aman monetisasi:** fakta nyata dengan ≥2 sumber tepercaya; tanpa gore/kekerasan/korban nyata yang dieksploitasi; legenda disebut sebagai legenda lalu diluruskan dengan sains; emoji terlarang: 🩸 🔪 🪓 🔫 💉 🧟 ⚰️.
+**Per segmen** tambahkan `visual` (arahan) dan `sfx` (kata kunci yang dikenali: boom/hit/crack, heartbeat, whisper, static/buzz, creak/scrape, sonar/ping/beep, tick/typewriter, drip/bubbling, rising, silence). Tepat SATU segmen berisi `silence` (jeda hening + lampu padam) tepat sebelum fakta paling ngeri → otomatis riser + scare boom.
 
 ## 1. Riset topik
 - Pilih fakta yang **mengejutkan tapi BENAR**. Wajib dicek dari minimal 2 sumber tepercaya (jurnal, NASA, NatGeo, Smithsonian, BBC, universitas, museum).

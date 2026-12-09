@@ -1,0 +1,71 @@
+name: Daily Short (23:00 WIB)
+
+on:
+  schedule:
+    - cron: "40 15 * * *"   # 22:40 WIB: render ±15 menit, upload sebelum/di sekitar 23:00 WIB
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "ID konten (kosong = konten hari ini / antrean terlama)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: daily-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pilih konten
+        id: pick
+        run: |
+          ID="${{ github.event.inputs.id }}"
+          if [ -z "$ID" ]; then
+            TODAY=$(TZ=Asia/Jakarta date +%F)
+            for c in $(ls content/$TODAY-*.json 2>/dev/null) $(ls content/*.json | sort); do
+              i=$(basename "$c" .json); [ -f "uploaded/$i.txt" ] || { ID=$i; break; }
+            done
+          fi
+          if [ -z "$ID" ] || [ -f "uploaded/$ID.txt" ]; then echo "Tidak ada konten baru."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
+          echo "id=$ID" >> $GITHUB_OUTPUT; echo "Konten: $ID"
+
+      - uses: actions/setup-node@v4
+        if: steps.pick.outputs.skip != '1'
+        with: {node-version: 22, cache: npm}
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.skip != '1'
+        with: {python-version: "3.12", cache: pip}
+
+      - name: Install
+        if: steps.pick.outputs.skip != '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji jq
+          mkdir -p ~/.fonts && curl -sL https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip -o /tmp/inter.zip && unzip -qo /tmp/inter.zip -d /tmp/inter && cp /tmp/inter/extras/ttf/*.ttf ~/.fonts/ && fc-cache -f
+          npm ci && npm i --no-save playwright && npx playwright install --with-deps chromium
+          pip install -q -r requirements.txt
+
+      - name: Buat, render, upload
+        if: steps.pick.outputs.skip != '1'
+        env:
+          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json"
+
+      - name: Tandai sudah diupload
+        if: steps.pick.outputs.skip != '1'
+        run: |
+          ID=${{ steps.pick.outputs.id }}
+          grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log > uploaded/$ID.txt
+          git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
+          git add uploaded/$ID.txt && git commit -m "Uploaded $ID" && git pull --rebase && git push
+
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.pick.outputs.skip != '1'
+        with: {name: "${{ steps.pick.outputs.id }}", path: "out/${{ steps.pick.outputs.id }}.*", retention-days: 14}

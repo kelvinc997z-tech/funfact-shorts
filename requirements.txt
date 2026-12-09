@@ -2,3 +2,4 @@ numpy
 scipy
 google-api-python-client>=2.100
 google-auth-oauthlib>=1.2
+pyloudnorm

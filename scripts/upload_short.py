@@ -116,6 +116,7 @@ def main():
     p.add_argument("--category", default="22", help="ID kategori YouTube (22 = People & Blogs)")
     p.add_argument("--made-for-kids", action="store_true")
     p.add_argument("--token", default="token.json")
+    p.add_argument("--thumbnail", help="file JPG/PNG thumbnail (maks 2MB)")
     p.add_argument("--force", action="store_true", help="tetap upload walau bukan format Shorts")
     args = p.parse_args()
 
@@ -148,6 +149,12 @@ def main():
     resp = upload(youtube, args.video, body)
     vid = resp["id"]
     print(f"Selesai. Status: {resp['status']['privacyStatus']}")
+    if args.thumbnail:
+        try:
+            youtube.thumbnails().set(videoId=vid, media_body=MediaFileUpload(args.thumbnail)).execute()
+            print("Thumbnail terpasang.")
+        except HttpError as e:
+            print(f"Thumbnail gagal dipasang ({e.resp.status}): channel mungkin belum diverifikasi nomor HP. Video tetap terupload.")
     print(f"https://youtube.com/shorts/{vid}")
 
 
