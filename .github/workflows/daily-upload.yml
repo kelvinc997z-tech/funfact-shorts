@@ -8,6 +8,10 @@ on:
       id:
         description: "ID konten (kosong = konten hari ini / antrean terlama)"
         required: false
+      upload:
+        description: "Upload ke YouTube? (false = tes: render saja)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -26,7 +30,7 @@ jobs:
         run: |
           ID="${{ github.event.inputs.id }}"
           TODAY=$(TZ=Asia/Jakarta date +%F)
-          if [ -z "$ID" ] && grep -qx "$TODAY" uploaded/*.txt 2>/dev/null; then
+          if [ -z "$ID" ] && [ "${{ github.event.inputs.upload }}" != "false" ] && grep -qx "$TODAY" uploaded/*.txt 2>/dev/null; then
             echo "Sudah ada video hari ini ($TODAY)."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
           fi
           if [ -z "$ID" ]; then
@@ -59,10 +63,20 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json"
+        run: |
+          if [ "${{ github.event.inputs.upload }}" = "false" ]; then
+            test -n "$ELEVEN_API_KEY" && echo "ELEVENLABS_API_KEY: ada" || echo "ELEVENLABS_API_KEY: KOSONG"
+            test -n "$YT_REFRESH_TOKEN" && echo "YT_REFRESH_TOKEN: ada" || echo "YT_REFRESH_TOKEN: KOSONG"
+            test -n "$YT_CLIENT_ID" && echo "YT_CLIENT_ID: ada" || echo "YT_CLIENT_ID: KOSONG"
+            test -n "$YT_CLIENT_SECRET" && echo "YT_CLIENT_SECRET: ada" || echo "YT_CLIENT_SECRET: KOSONG"
+            python -c "import os,json,urllib.request,urllib.parse;d=urllib.parse.urlencode({'client_id':os.environ['YT_CLIENT_ID'],'client_secret':os.environ['YT_CLIENT_SECRET'],'refresh_token':os.environ['YT_REFRESH_TOKEN'],'grant_type':'refresh_token'}).encode();r=json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token',d));print('Login YouTube: OK' if 'access_token' in r else r)"
+            scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json" --no-upload
+          else
+            scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json"
+          fi
 
       - name: Tandai sudah diupload
-        if: steps.pick.outputs.skip != '1'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.upload != 'false'
         run: |
           ID=${{ steps.pick.outputs.id }}
           { grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log; TZ=Asia/Jakarta date +%F; } > uploaded/$ID.txt
