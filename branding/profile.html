@@ -1,0 +1,17 @@
+<html><body style="margin:0;width:800px;height:800px;background:radial-gradient(circle at 50% 45%,#3a0a0a 0%,#120303 55%,#000 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Inter">
+<svg width="800" height="800" viewBox="0 0 800 800">
+ <defs>
+  <radialGradient id="iris" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffdf6b"/><stop offset=".45" stop-color="#ff3b1f"/><stop offset="1" stop-color="#5a0000"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .08 0"/></filter>
+ </defs>
+ <!-- mata -->
+ <path d="M90 400 Q400 150 710 400 Q400 650 90 400 Z" fill="#f2e6d8" stroke="#000" stroke-width="10" filter="url(#glow)"/>
+ <g stroke="#a3121299" stroke-width="4" fill="none"><path d="M150 380 q60 -10 110 20"/><path d="M640 420 q-60 15 -110 -15"/><path d="M200 470 q50 -20 90 -5"/><path d="M600 330 q-40 10 -80 0"/></g>
+ <circle cx="400" cy="400" r="150" fill="url(#iris)" filter="url(#glow)"/>
+ <ellipse cx="400" cy="400" rx="38" ry="120" fill="#000"/>
+ <circle cx="455" cy="345" r="22" fill="#fff" opacity=".85"/>
+ <!-- tetes -->
+ <path d="M400 640 q-26 50 0 80 q26 -30 0 -80z" fill="#c4121a" filter="url(#glow)"/>
+ <rect width="800" height="800" filter="url(#grain)"/>
+</svg></body></html>
