@@ -1,0 +1,8 @@
+node_modules/
+out/
+public/*/
+client_secret*.json
+token.json
+.auth_state.json
+__pycache__/
+.venv/

@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-09-madu",
+  "title": "Makanan Ini Awet Ribuan Tahun Tanpa Pengawet! 🍯 #shorts #faktaunik",
+  "description": "Kenapa madu bisa awet ribuan tahun? Ini rahasianya!\n\nSumber:\n- Smithsonian Magazine: https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/\n- Ask Dr. Universe (Washington State University): https://askdruniverse.wsu.edu/2022/10/07/honey-last-forever/\n\n#faktaunik #funfact #madu #sains #makanan",
+  "tags": [
+    "fakta unik",
+    "fun fact",
+    "madu",
+    "sains",
+    "makanan",
+    "tahukah kamu"
+  ],
+  "theme": {
+    "bg1": "#3a1f04",
+    "bg2": "#d98a0b",
+    "accent": "#ffcf5a",
+    "hl": "#ffffff"
+  },
+  "hook": "AWET RIBUAN TAHUN?!",
+  "segments": [
+    {
+      "say": "makanan ini bisa awet ribuan tahun, tanpa pengawet!",
+      "show": "Makanan ini bisa awet RIBUAN TAHUN tanpa pengawet!",
+      "emoji": "❓",
+      "label": "Tebak makanan apa?"
+    },
+    {
+      "say": "jawabannya, madu.",
+      "show": "Jawabannya... MADU!",
+      "emoji": "🍯",
+      "label": "Madu"
+    },
+    {
+      "say": "arkeolog menemukan guci madu ribuan tahun di makam mesir kuno, dan madunya masih awet.",
+      "show": "Madu di makam MESIR KUNO, ribuan tahun, masih AWET!",
+      "emoji": "🏺",
+      "label": "Fakta #1"
+    },
+    {
+      "say": "rahasianya, kadar air madu cuma sekitar delapan belas persen. bakteri tidak bisa bertahan hidup.",
+      "show": "Kadar air madu cuma ±18%. Bakteri TIDAK BISA hidup",
+      "emoji": "💧",
+      "label": "Rahasia #1"
+    },
+    {
+      "say": "madu juga sangat asam, dan enzim lebah menghasilkan hidrogen peroksida, pembunuh kuman.",
+      "show": "Madu sangat ASAM + enzim lebah menghasilkan HIDROGEN PEROKSIDA, pembunuh kuman",
+      "emoji": "🐝",
+      "label": "Rahasia #2"
+    },
+    {
+      "say": "tapi hati-hati, kalau kemasukan air atau tutupnya terbuka, madu bisa berfermentasi.",
+      "show": "Tapi kalau kemasukan AIR atau tutup TERBUKA, madu bisa BERFERMENTASI",
+      "emoji": "⚠️",
+      "label": "Hati-hati"
+    },
+    {
+      "say": "jadi, simpan madumu di wadah tertutup rapat. ikuti untuk fakta unik setiap hari!",
+      "show": "Simpan di wadah TERTUTUP RAPAT! Follow untuk fakta unik tiap hari ✨",
+      "emoji": "✅",
+      "label": "Tips"
+    }
+  ]
+}

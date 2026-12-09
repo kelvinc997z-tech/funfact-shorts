@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-09-gurita",
+  "title": "Hewan Ini Punya 3 Jantung & Darah Biru! 🐙 #shorts #faktaunik",
+  "description": "Gurita punya tiga jantung, darah biru, dan sebagian besar sel sarafnya ada di lengan!\n\nSumber:\n- Smithsonian Magazine: https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/\n- Live Science: https://www.livescience.com/how-many-hearts-does-an-octopus-have\n\n#faktaunik #funfact #gurita #hewan #sains",
+  "tags": [
+    "fakta unik",
+    "fun fact",
+    "gurita",
+    "fakta hewan",
+    "sains",
+    "tahukah kamu"
+  ],
+  "theme": {
+    "bg1": "#0b1d3a",
+    "bg2": "#1f6fb2",
+    "accent": "#5ad1ff",
+    "hl": "#ffd23f"
+  },
+  "hook": "3 JANTUNG & DARAH BIRU?!",
+  "segments": [
+    {
+      "say": "Hewan ini punya tiga jantung, dan darahnya berwarna biru!",
+      "show": "Hewan ini punya 3 JANTUNG dan darahnya BIRU!",
+      "emoji": "❓",
+      "label": "Tebak hewan apa?",
+      "seed": 23
+    },
+    {
+      "say": "namanya, gurita.",
+      "show": "Namanya... GURITA!",
+      "emoji": "🐙",
+      "label": "Gurita"
+    },
+    {
+      "say": "dua jantungnya memompa darah ke insang, dan satu lagi ke seluruh tubuh.",
+      "show": "2 jantung → ke INSANG\n1 jantung → ke SELURUH TUBUH",
+      "emoji": "❤️",
+      "label": "Fakta #1"
+    },
+    {
+      "say": "uniknya, jantung utamanya berhenti berdetak saat gurita berenang. makanya gurita lebih suka merangkak.",
+      "show": "Jantung utamanya BERHENTI saat berenang. Makanya gurita lebih suka MERANGKAK",
+      "emoji": "🏊",
+      "label": "Fakta #2"
+    },
+    {
+      "say": "darahnya biru karena mengandung tembaga, bukan zat besi seperti darah kita.",
+      "show": "Darah BIRU karena TEMBAGA, bukan zat besi seperti darah kita",
+      "emoji": "🩸",
+      "label": "Fakta #3"
+    },
+    {
+      "say": "dan sekitar dua pertiga sel sarafnya ada di lengan, jadi tiap lengan bisa bergerak sendiri.",
+      "show": "±2/3 sel sarafnya ada di LENGAN. Tiap lengan bisa bergerak SENDIRI!",
+      "emoji": "🧠",
+      "label": "Fakta #4"
+    },
+    {
+      "say": "kamu baru tahu yang mana? tulis di komentar!",
+      "show": "Kamu baru tahu yang mana? Tulis di KOMENTAR! 👇",
+      "emoji": "💬",
+      "label": "Komentar"
+    }
+  ],
+  "teaser": {
+    "text": "Fakta #4 paling gila 🤯",
+    "segment": 3
+  }
+}
