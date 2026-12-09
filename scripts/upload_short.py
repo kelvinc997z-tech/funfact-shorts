@@ -140,6 +140,7 @@ def extras(youtube, vid, args, content):
                 pl = youtube.playlists().insert(part="snippet,status", body={"snippet": {"title": args.playlist,
                      "description": "Kumpulan fakta seram dan misteri nyata. Video baru setiap hari jam 23.00 WIB.", "defaultLanguage": "id"},
                      "status": {"privacyStatus": "public"}}).execute()["id"]
+                time.sleep(5)  # playlist baru butuh waktu sebelum bisa diisi (409)
             youtube.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl,
                 "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
         safe(f"Playlist '{args.playlist}'", add_pl)
