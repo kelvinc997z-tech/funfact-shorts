@@ -25,8 +25,11 @@ jobs:
         id: pick
         run: |
           ID="${{ github.event.inputs.id }}"
+          TODAY=$(TZ=Asia/Jakarta date +%F)
+          if [ -z "$ID" ] && grep -qx "$TODAY" uploaded/*.txt 2>/dev/null; then
+            echo "Sudah ada video hari ini ($TODAY)."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
+          fi
           if [ -z "$ID" ]; then
-            TODAY=$(TZ=Asia/Jakarta date +%F)
             for c in $(ls content/$TODAY-*.json 2>/dev/null) $(ls content/*.json | sort); do
               i=$(basename "$c" .json); [ -f "uploaded/$i.txt" ] || { ID=$i; break; }
             done
@@ -62,7 +65,7 @@ jobs:
         if: steps.pick.outputs.skip != '1'
         run: |
           ID=${{ steps.pick.outputs.id }}
-          grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log > uploaded/$ID.txt
+          { grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log; TZ=Asia/Jakarta date +%F; } > uploaded/$ID.txt
           git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
           git add uploaded/$ID.txt && git commit -m "Uploaded $ID" && git pull --rebase && git push
 
