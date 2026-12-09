@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-12-semut-zombie",
+  "title": "Jamur Ini Ubah Semut Jadi Zombie 🧟 #shorts #faktaseram",
+  "description": "Fakta seram & misteri alam: jamur Ophiocordyceps yang mengubah semut jadi zombie. Tahukah kamu semut korbannya menggigit daun tepat tengah hari?\nFakta seram, misteri nyata, tahukah kamu, semut zombie, jamur zombie.\nJamur ini menguasai otot semut, membuatnya memanjat dan menggigit daun sebelum mati; jejaknya ada di fosil 48 juta tahun. (Tenang: jamur ini khusus menyerang semut, bukan manusia.)\n\nSumber:\n- Penn State University: https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon\n- National Geographic: https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants\n- Journal of Experimental Biology (PubMed): https://pubmed.ncbi.nlm.nih.gov/31315924/\n\n#faktaseram #misteri #semutzombie #tahukahkamu #sains",
+  "tags": [
+    "fakta seram",
+    "misteri",
+    "semut zombie",
+    "jamur zombie",
+    "cordyceps",
+    "tahukah kamu",
+    "fakta hewan",
+    "fakta sains",
+    "serangga",
+    "the last of us",
+    "fakta unik",
+    "zombie ant",
+    "ophiocordyceps",
+    "scary facts",
+    "zombie fungus"
+  ],
+  "theme": {
+    "bg1": "#070b05",
+    "bg2": "#23351a",
+    "accent": "#9be15d",
+    "hl": "#ffb627"
+  },
+  "hook": "JAMUR PENGENDALI TUBUH",
+  "teaser": {
+    "text": "Tunggu yang terjadi di kepalanya 😨",
+    "segment": 2
+  },
+  "segments": [
+    {
+      "say": "Ada jamur yang bisa mengendalikan tubuh semut... sampai mati.",
+      "show": "Jamur ini MENGENDALIKAN tubuh semut... sampai MATI",
+      "emoji": "🍄",
+      "label": "Nyata",
+      "visual": "Layar hijau gelap, emoji semut kecil berjalan lalu tiba-tiba kaku; sulur hijau tipis menjalar dari tepi layar; glitch singkat.",
+      "sfx": "low drone hit + creaking"
+    },
+    {
+      "say": "Namanya Ofiokordiseps. Ilmuwan menyebut korbannya: semut zombie.",
+      "show": "OPHIOCORDYCEPS. Korbannya: SEMUT ZOMBIE 🧟",
+      "emoji": "🧟",
+      "label": "Nama ilmiah",
+      "visual": "Nama latin muncul ketikan huruf demi huruf seperti mesin tik; label 'ZOMBIE' merah stempel; grain.",
+      "sfx": "typewriter + thud"
+    },
+    {
+      "say": "Korbannya memanjat, lalu menggigit urat daun... tepat tengah hari, sekitar 25 senti dari tanah.",
+      "show": "Menggigit daun TEPAT TENGAH HARI, ±25 CM dari tanah",
+      "emoji": "🌿",
+      "label": "Fakta #1",
+      "visual": "Siluet tanaman, emoji semut merayap naik; jam analog di sudut berputar ke 12:00; garis ukur '25 CM' muncul; semut berhenti di bawah daun.",
+      "sfx": "clock tick + whisper"
+    },
+    {
+      "say": "Jejak gigitan seperti ini bahkan ditemukan di fosil daun berumur 48 juta tahun.",
+      "show": "Jejaknya ada di FOSIL 48 JUTA TAHUN",
+      "emoji": "🦴",
+      "label": "Fakta #2",
+      "visual": "Angka '48.000.000' besar menghitung cepat; siluet daun fosil abu-abu dengan bekas gigitan kecil; efek debu dan vignette.",
+      "sfx": "deep rumble + stone scrape"
+    },
+    {
+      "say": "Lalu ilmuwan memeriksa tubuhnya... dan menemukan sesuatu.",
+      "show": "Ilmuwan memeriksa tubuhnya... dan MENEMUKAN SESUATU",
+      "emoji": "🔬",
+      "label": "Hening",
+      "visual": "Lampu laboratorium berkedip lalu padam; layar hitam, hanya teks kecil putih. Momen jeda hening.",
+      "sfx": "flicker buzz lalu silence (1 dtk)"
+    },
+    {
+      "say": "Jamur memenuhi otot rahangnya, tapi otaknya dibiarkan utuh. Lalu tangkai jamur tumbuh dari kepalanya.",
+      "show": "Jamur kuasai OTOT, otaknya DIBIARKAN UTUH... lalu TUMBUH dari kepalanya",
+      "emoji": "🧠",
+      "label": "Fakta #3",
+      "visual": "Siluet kepala semut besar; jaringan garis hijau menyebar di area rahang sementara otak tetap putih bersih; tangkai hijau tumbuh keluar dari atas kepala; shake + flash.",
+      "sfx": "wet creak + low boom"
+    },
+    {
+      "say": "Menurutmu, jamur seperti ini bisa menyerang manusia? Tulis di komentar... dan follow.",
+      "show": "Bisa nyerang MANUSIA? Tulis di KOMENTAR 👇 & FOLLOW",
+      "emoji": "💬",
+      "label": "Komentar",
+      "visual": "Sulur hijau kembali merayap dari tepi menuju tengah (loop ke hook); emoji semut kecil berjalan lagi; tombol follow berkedip.",
+      "sfx": "creaking fade-in (nyambung ke hook)"
+    }
+  ],
+  "sources": [
+    "https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon",
+    "https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants",
+    "https://pubmed.ncbi.nlm.nih.gov/31315924/"
+  ]
+}

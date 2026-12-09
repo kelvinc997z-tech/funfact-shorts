@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-11-danau-natron",
+  "title": "Danau Merah Darah yang Bikin Mumi 🩸 #shorts #faktaseram",
+  "description": "Fakta seram & misteri alam: Danau Natron, danau merah darah di Tanzania. Tahukah kamu hewan yang mati di sini tidak membusuk?\nFakta seram, misteri nyata, tahukah kamu, danau mematikan, Danau Natron Tanzania.\nAirnya sangat basa dan panas; hewan yang mati di sini tidak jadi batu seperti legendanya, melainkan mengering jadi mumi karena garam natron.\n\nSumber:\n- Smithsonian Magazine: https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/\n- BBC Wildlife (Discover Wildlife): https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone\n- Live Science: https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone\n\n#faktaseram #misteri #danaunatron #tahukahkamu #alam",
+  "tags": [
+    "fakta seram",
+    "misteri",
+    "danau natron",
+    "danau merah",
+    "tahukah kamu",
+    "danau mematikan",
+    "mumi",
+    "tanzania",
+    "flamingo",
+    "fakta alam",
+    "fakta unik",
+    "lake natron",
+    "scary facts",
+    "deadly lake",
+    "creepy places"
+  ],
+  "theme": {
+    "bg1": "#140404",
+    "bg2": "#5a0f0f",
+    "accent": "#ff4d3d",
+    "hl": "#ffe0c2"
+  },
+  "hook": "DANAU PENGUBAH JADI PATUNG",
+  "teaser": {
+    "text": "Fakta terakhir bikin merinding 😨",
+    "segment": 2
+  },
+  "segments": [
+    {
+      "say": "Ada danau di Afrika yang bikin hewan mati terlihat... seperti patung batu.",
+      "show": "Danau ini bikin hewan mati jadi... PATUNG?",
+      "emoji": "🗿",
+      "label": "Afrika",
+      "visual": "Siluet burung kaku berdiri di atas batu, layar merah gelap; kabut merah tipis bergerak; zoom pelan ke siluet; grain kuat.",
+      "sfx": "low drone hit"
+    },
+    {
+      "say": "Namanya Danau Natron, di Tanzania. Dan airnya... merah darah.",
+      "show": "DANAU NATRON, Tanzania. Airnya MERAH DARAH",
+      "emoji": "🩸",
+      "label": "Tanzania",
+      "visual": "Bentuk danau oval mengisi layar, warnanya memudar dari biru ke merah pekat seperti tinta menyebar; riak air pelan.",
+      "sfx": "water drip + distant wind"
+    },
+    {
+      "say": "Merahnya dari bakteri pencinta garam. Suhunya bisa sampai 60 derajat Celsius.",
+      "show": "Merah dari BAKTERI garam. Suhu s/d 60°C",
+      "emoji": "🌡️",
+      "label": "Fakta #1",
+      "visual": "Angka '60°C' besar menghitung naik dengan efek panas bergelombang (heat distortion); titik-titik bakteri merah berdenyut di latar.",
+      "sfx": "bubbling + rising tone"
+    },
+    {
+      "say": "Kadar basanya bisa mencapai pH 12... setara cairan pemutih.",
+      "show": "pH bisa 12 = setara PEMUTIH ⚠️",
+      "emoji": "☣️",
+      "label": "Fakta #2",
+      "visual": "Skala pH 0-14 vertikal, penanda meluncur ke 12 dan berkedip merah; ikon peringatan glitch; vignette menyempit.",
+      "sfx": "static + warning beep pelan"
+    },
+    {
+      "say": "Dan hewan yang mati di sini... tidak membusuk.",
+      "show": "Hewan yang mati di sini... TIDAK MEMBUSUK",
+      "emoji": "🕯️",
+      "label": "Hening",
+      "visual": "Lampu berkedip 2x lalu layar hampir hitam; hanya teks putih kecil di tengah. Momen jeda hening.",
+      "sfx": "heartbeat 2x lalu silence"
+    },
+    {
+      "say": "Bukan jadi batu. Garam natron menyedot cairannya jadi mumi, bahan mumi Mesir kuno.",
+      "show": "Bukan BATU... tapi MUMI! Garam yang sama dipakai MESIR KUNO",
+      "emoji": "⚱️",
+      "label": "Fakta #3",
+      "visual": "Teks 'BATU' dicoret silang merah, berganti 'MUMI'; siluet burung retak berubah jadi siluet berbalut; ikon piramida samar di belakang; flash putih singkat.",
+      "sfx": "low boom + dry crackle"
+    },
+    {
+      "say": "Anehnya, flamingo justru bersarang di sini. Kamu berani mendekat? Komen, dan follow.",
+      "show": "FLAMINGO justru bersarang di sini 🦩 Berani mendekat? Komen 👇",
+      "emoji": "🦩",
+      "label": "Komentar",
+      "visual": "Siluet flamingo pink muncul di tepi danau merah, kabut kembali menebal menuju frame awal (loop); tombol follow berdenyut.",
+      "sfx": "wind + drone fade-in (nyambung ke hook)"
+    }
+  ],
+  "sources": [
+    "https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/",
+    "https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone",
+    "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-10-bloop",
+  "title": "Suara Misterius dari Dasar Laut 🌊 #shorts #faktaseram",
+  "description": "Fakta seram & misteri laut: suara Bloop tahun 1997. Tahukah kamu suara ini terdengar ribuan kilometer?\nFakta seram, misteri nyata, tahukah kamu, suara misterius laut, Bloop NOAA.\nTahun 1997 hidrofon NOAA merekam suara raksasa di Pasifik selatan yang lebih keras dari hewan mana pun, dan ternyata berasal dari gunung es Antartika yang retak.\n\nSumber:\n- NOAA Ocean Service: https://oceanservice.noaa.gov/facts/bloop.html\n- NOAA PMEL Acoustics: https://pmel.noaa.gov/acoustics/sounds/bloop.html\n- Popular Science: https://www.popsci.com/environment/sea-monster-bloop-sound/\n\n#faktaseram #misteri #bloop #lautdalam #tahukahkamu",
+  "tags": [
+    "fakta seram",
+    "misteri",
+    "misteri laut",
+    "suara misterius",
+    "bloop",
+    "tahukah kamu",
+    "laut dalam",
+    "monster laut",
+    "gunung es",
+    "antartika",
+    "fakta unik",
+    "NOAA",
+    "the bloop",
+    "ocean mystery",
+    "scary facts"
+  ],
+  "theme": {
+    "bg1": "#03070f",
+    "bg2": "#0a2a43",
+    "accent": "#2fd3c6",
+    "hl": "#ff3b3b"
+  },
+  "hook": "SUARA DARI DASAR LAUT",
+  "teaser": {
+    "text": "Jawabannya lebih ngeri dari monster 😨",
+    "segment": 3
+  },
+  "segments": [
+    {
+      "say": "Tahun 1997, lautan mengeluarkan suara... dan tidak ada yang tahu asalnya.",
+      "show": "1997: LAUTAN BERSUARA... asalnya TIDAK DIKETAHUI",
+      "emoji": "🌊",
+      "label": "Rekaman nyata",
+      "visual": "Layar hitam, gelombang suara (waveform) hijau-toska melonjak dari kiri ke kanan; angka 1997 besar muncul dengan glitch; kabut biru tipis di dasar.",
+      "sfx": "low drone hit + deep underwater rumble"
+    },
+    {
+      "say": "Ilmuwan NOAA menamainya Bloop. Terekam di Samudra Pasifik selatan.",
+      "show": "Namanya: THE BLOOP 🎧 Pasifik SELATAN",
+      "emoji": "🎧",
+      "label": "NOAA",
+      "visual": "Teks 'BLOOP' besar bergetar seperti speaker; siluet peta bulat bumi dengan titik merah berkedip di Pasifik selatan; grain halus.",
+      "sfx": "sonar ping"
+    },
+    {
+      "say": "Mikrofon bawah laut yang terpisah lebih dari 3.000 kilometer... semuanya mendengarnya.",
+      "show": "Mikrofon terpisah 3.000+ KM... SEMUA mendengarnya",
+      "emoji": "📡",
+      "label": "Fakta #1",
+      "visual": "Tiga ikon hidrofon (📡) berjauhan, garis putus-putus menghubungkan; angka '3.000 KM' menghitung naik cepat; tiap ikon berkedip saat 'mendengar'.",
+      "sfx": "static crackle + sonar ping x3"
+    },
+    {
+      "say": "Jauh lebih keras dari hewan mana pun. Orang mulai berbisik... monster?",
+      "show": "Lebih keras dari HEWAN MANA PUN... MONSTER?",
+      "emoji": "🦑",
+      "label": "Fakta #2",
+      "visual": "Siluet raksasa samar (bentuk tentakel abstrak) muncul dari bawah layar di balik kabut gelap lalu menghilang; vignette menutup; zoom pelan.",
+      "sfx": "whisper + heartbeat pelan"
+    },
+    {
+      "say": "Bertahun-tahun kemudian, sumbernya ditemukan. Dan itu... bukan hewan.",
+      "show": "Sumbernya ditemukan... BUKAN HEWAN",
+      "emoji": "🔍",
+      "label": "Terungkap",
+      "visual": "Lampu berkedip lalu MATI total 1 detik (layar hitam, hanya teks kecil putih). Momen jeda hening.",
+      "sfx": "silence (1 dtk) setelah kalimat"
+    },
+    {
+      "say": "Itu gunung es Antartika yang retak dan pecah. Dan suaranya makin sering terdengar.",
+      "show": "GUNUNG ES ANTARTIKA retak & pecah... makin SERING",
+      "emoji": "🧊",
+      "label": "Fakta #3",
+      "visual": "Ikon gunung es putih di tengah, garis retakan merah menjalar (crack animation) lalu terbelah dua; efek shake + flash putih singkat; teks 'MAKIN SERING' merah berdenyut.",
+      "sfx": "ice crack + low boom"
+    },
+    {
+      "say": "Menurutmu, laut masih menyembunyikan monster? Komen, dan follow... sebelum suara itu muncul lagi.",
+      "show": "Laut masih sembunyikan MONSTER? Komen 👇 & FOLLOW",
+      "emoji": "💬",
+      "label": "Komentar",
+      "visual": "Waveform kembali muncul kecil di bawah, berdenyut menuju frame awal (loop ke hook); tombol follow berkedip seperti lampu rusak.",
+      "sfx": "rumble fade-in (nyambung ke hook)"
+    }
+  ],
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/bloop.html",
+    "https://pmel.noaa.gov/acoustics/sounds/bloop.html",
+    "https://www.popsci.com/environment/sea-monster-bloop-sound/"
+  ]
+}
