@@ -33,6 +33,17 @@ Setiap segmen WAJIB punya `"scene"`: adegan kartun animasi di monitor Dr. Waru y
 - 2–4 benda per adegan; benda utama besar di tengah. Komposisi bisa digabung (mis. `fungus` di kepala `ant`, lihat `content/2026-12-11-semut-zombie.json`).
 - Benda tak dikenal → tampil sebagai emoji `label`; hindari.
 
+### Gambar AI di layar (standar)
+Setiap segmen boleh (dan sebaiknya) punya `"image"`: deskripsi adegan dalam **bahasa Inggris** untuk gambar AI gratis (SDXL-Turbo, dibuat otomatis oleh `scripts/gen_images.py`; gaya kartun 3D sinematik ditambahkan otomatis). Gambar tampil di monitor dengan gerak kamera pelan; `scene` tetap dipakai untuk label/teks/angka di atasnya (pakai item `text`, `thermometer`, `gauge`, `pin`, `arrow`; hilangkan benda kartun yang sudah ada di gambar).
+- Satu subjek jelas + lokasi + cahaya, mis. "a small bird preserved as a chalky white statue on white salt crust, dramatic side light, close-up".
+- JANGAN: wajah/orang nyata, tulisan di gambar, darah/gore/mayat (kata `blood`, `gore`, `corpse`, `dead body`, `skeleton`, `wound` otomatis ditolak; pakai "crimson" bukan "blood red").
+- Konsep yang terlalu rumit (mis. jamur tumbuh dari kepala semut) sering gagal digambar AI: untuk segmen seperti itu JANGAN isi `image`, pakai `scene` kartun lengkap (lihat segmen 6 `content/2026-12-11-semut-zombie.json`).
+- Kalau pembuatan gambar gagal, segmen otomatis kembali ke adegan kartun `scene`, jadi `scene` tetap wajib lengkap (bg + items).
+
+### Jenis konten: FAKTA SERAM dan KISAH HOROR (selang-seling)
+- **Fakta seram**: fenomena/makhluk/tempat nyata, seperti contoh.
+- **Kisah horor**: kisah NYATA terdokumentasi yang menyeramkan atau misterius (mis. insiden, hilangnya kapal/orang, tempat terbengkalai, eksperimen ganjil) dengan sumber tepercaya; atau legenda/cerita rakyat yang JELAS disebut legenda ("katanya", "menurut legenda") dan diakhiri penjelasan ilmiah/fakta yang diketahui. Tanpa gore, tanpa menyebut korban secara merendahkan, tanpa menuduh orang nyata. Hook boleh "KISAH NYATA ..." ; label segmen boleh "Kronologi", "Kejadian", "Misteri", "Penjelasan". Dr. Waru tetap pencerita kalem, Ucup tetap penakut.
+
 ## 1. Riset topik
 - Pilih fakta yang **mengejutkan tapi BENAR**. Wajib dicek dari minimal 2 sumber tepercaya (jurnal, NASA, NatGeo, Smithsonian, BBC, universitas, museum).
 - Hindari mitos populer yang ternyata salah (contoh: "manusia cuma pakai 10% otak", "Tembok Besar terlihat dari luar angkasa").

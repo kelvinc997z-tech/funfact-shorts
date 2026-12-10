@@ -22,10 +22,10 @@ def main(path):
     import torch
     from diffusers import AutoPipelineForText2Image
     torch.set_num_threads(os.cpu_count() or 4)
-    pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", torch_dtype=torch.float32)
+    pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", variant="fp16", torch_dtype=torch.bfloat16)  # bobot fp16 (±7 GB), hitung bf16 di CPU (hemat RAM)
     pipe.set_progress_bar_config(disable=True)
     for i, pr in todo:
-        seed = int(hashlib.sha1(f"{c['id']}{i}".encode()).hexdigest()[:8], 16)
+        seed = int(hashlib.sha1(f"{c['id']}{i}{pr}".encode()).hexdigest()[:8], 16)
         im = pipe(prompt=STYLE + pr, num_inference_steps=3, guidance_scale=0.0, width=768, height=448,
                   generator=torch.Generator().manual_seed(seed)).images[0]
         im.save(os.path.join(out, f"img_{i}.jpg"), quality=90)

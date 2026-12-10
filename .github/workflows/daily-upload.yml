@@ -48,13 +48,22 @@ jobs:
         if: steps.pick.outputs.skip != '1'
         with: {python-version: "3.12", cache: pip}
 
+      - name: Cache model gambar AI
+        if: steps.pick.outputs.skip != '1'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface/hub/models--stabilityai--sdxl-turbo
+          key: sdxl-turbo-fp16-v1
+
       - name: Install
         if: steps.pick.outputs.skip != '1'
         run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji jq
           mkdir -p ~/.fonts && curl -sL https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip -o /tmp/inter.zip && unzip -qo /tmp/inter.zip -d /tmp/inter && cp /tmp/inter/extras/ttf/*.ttf ~/.fonts/ && fc-cache -f
           npm ci && npm i --no-save playwright && npx playwright install --with-deps chromium
           pip install -q -r requirements.txt
+          (pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate) || echo "PERINGATAN: paket gambar AI gagal dipasang"
 
       - name: Buat, render, upload
         if: steps.pick.outputs.skip != '1'

@@ -44,29 +44,9 @@
    "scene": {
     "bg": "jungle",
     "fx": "spores",
-    "items": [
-     {
-      "k": "ant",
-      "x": 0.5,
-      "y": 0.86,
-      "s": 1.4,
-      "anim": "shake"
-     },
-     {
-      "k": "mushroom",
-      "x": 0.2,
-      "y": 0.86,
-      "s": 0.8,
-      "on": "jamur"
-     },
-     {
-      "k": "exclaim",
-      "x": 0.82,
-      "y": 0.55,
-      "on": "mati"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "a large black carpenter ant on a jungle leaf, glowing pale fungus spores floating around it, dark rainforest, macro shot"
   },
   {
    "speaker": "a",
@@ -80,27 +60,14 @@
     "cam": "zoomin",
     "items": [
      {
-      "k": "magnifier",
-      "x": 0.3,
-      "y": 0.85
-     },
-     {
       "k": "text",
       "x": 0.55,
       "y": 0.28,
       "label": "OPHIOCORDYCEPS"
-     },
-     {
-      "k": "ant",
-      "x": 0.68,
-      "y": 0.75,
-      "s": 1.2,
-      "stone": true,
-      "label": "ZOMBIE",
-      "on": "zombie"
      }
     ]
-   }
+   },
+   "image": "a scientist's microscope view of a strange orange fungus with thread-like hyphae, eerie green lab light"
   },
   {
    "speaker": "b",
@@ -112,23 +79,9 @@
    "react": "panic",
    "scene": {
     "bg": "jungle",
-    "items": [
-     {
-      "k": "ant",
-      "x": 0.2,
-      "y": 0.86,
-      "s": 1.1,
-      "anim": "walk"
-     },
-     {
-      "k": "question",
-      "x": 0.78,
-      "y": 0.5,
-      "anim": "bob",
-      "on": "ngapain"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "a confused black ant walking alone on a mossy branch in a misty rainforest, macro, eerie mood"
   },
   {
    "speaker": "a",
@@ -141,27 +94,6 @@
     "bg": "jungle",
     "items": [
      {
-      "k": "leaf",
-      "x": 0.45,
-      "y": 0.95,
-      "s": 1.6
-     },
-     {
-      "k": "ant",
-      "x": 0.36,
-      "y": 0.98,
-      "s": 0.8,
-      "anim": "climb",
-      "on": "memanjat"
-     },
-     {
-      "k": "sun",
-      "x": 0.82,
-      "y": 0.4,
-      "s": 0.7,
-      "on": "tengah"
-     },
-     {
       "k": "text",
       "x": 0.78,
       "y": 0.88,
@@ -169,7 +101,8 @@
       "on": "senti"
      }
     ]
-   }
+   },
+   "image": "a black ant clinging with its jaws to the vein on the underside of a green leaf, low in the rainforest undergrowth, macro, noon light"
   },
   {
    "speaker": "a",
@@ -183,21 +116,6 @@
     "tint": "#4a3b2a",
     "items": [
      {
-      "k": "leaf",
-      "x": 0.4,
-      "y": 0.92,
-      "s": 1.4,
-      "stone": true,
-      "on": "fosil"
-     },
-     {
-      "k": "clock",
-      "x": 0.78,
-      "y": 0.6,
-      "s": 0.8,
-      "on": "empat"
-     },
-     {
       "k": "text",
       "x": 0.5,
       "y": 0.25,
@@ -205,7 +123,8 @@
       "on": "juta"
      }
     ]
-   }
+   },
+   "image": "an ancient fossil leaf pressed in stone showing small bite marks along its vein, museum lighting, close-up"
   },
   {
    "speaker": "b",
@@ -219,21 +138,9 @@
     "bg": "night",
     "tint": "#0f1a14",
     "fx": "glow",
-    "items": [
-     {
-      "k": "ant",
-      "x": 0.5,
-      "y": 0.85,
-      "s": 1.3
-     },
-     {
-      "k": "question",
-      "x": 0.8,
-      "y": 0.5,
-      "on": "otaknya"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "a dark misty rainforest at night, a single black ant on a leaf lit by a faint beam of light, ominous"
   },
   {
    "speaker": "a",
@@ -285,26 +192,14 @@
     "fx": "spores",
     "items": [
      {
-      "k": "question",
-      "x": 0.3,
-      "y": 0.6,
-      "anim": "bob",
-      "on": "manusia"
-     },
-     {
       "k": "arrow",
       "x": 0.65,
       "y": 0.75,
       "on": "komentar"
-     },
-     {
-      "k": "mushroom",
-      "x": 0.8,
-      "y": 0.95,
-      "s": 0.7
      }
     ]
-   }
+   },
+   "image": "dense rainforest at dusk with tiny glowing spores drifting in the air, ominous fog"
   }
  ],
  "sources": [
@@ -344,5 +239,6 @@
     "style": 0.6
    }
   }
- }
+ },
+ "kind": "fakta"
 }

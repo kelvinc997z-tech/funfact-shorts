@@ -6,6 +6,16 @@ cd "$(dirname "$0")/.."
 C="$1"; ID=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$C")
 PY=${PYTHON:-python3}
 $PY scripts/make_audio.py "$C"
+# gambar AI gratis untuk layar penjelas; kalau gagal, segmen itu kembali ke adegan kartun
+$PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
+$PY - "$ID" <<'PYEOF'
+import json, os, sys
+i = sys.argv[1]; p = f"public/{i}/props.json"; d = json.load(open(p))
+for n, s in enumerate(d["segments"]):
+    if s.get("image") and not os.path.exists(f"public/{i}/img_{n}.jpg"):
+        s.pop("image"); print(f"segmen {n}: tanpa gambar AI")
+json.dump(d, open(p, "w"), ensure_ascii=False)
+PYEOF
 COMP=$( [ "$(jq -r ".style // empty" "$C")" = horror ] && echo FaktaSeram || echo FunFact )
 npx remotion render src/index.ts $COMP "out/$ID.mp4" --props="public/$ID/props.json" --codec=h264 --crf=20 --audio-bitrate=256k && ffmpeg -loglevel error -y -i "out/$ID.mp4" -c:v libx264 -crf 27 -preset slow -c:a copy -movflags +faststart "out/$ID.small.mp4" && mv "out/$ID.small.mp4" "out/$ID.mp4"
 node scripts/thumbnail.js "$C" "out/$ID.jpg"
