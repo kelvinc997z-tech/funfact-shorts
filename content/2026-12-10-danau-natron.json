@@ -45,30 +45,9 @@
     "bg": "lake",
     "tint": "#b8323f",
     "fx": "dust",
-    "items": [
-     {
-      "k": "bird",
-      "x": 0.5,
-      "y": 0.8,
-      "s": 1.3,
-      "stone": true,
-      "on": "patung"
-     },
-     {
-      "k": "question",
-      "x": 0.82,
-      "y": 0.55,
-      "on": "batu"
-     },
-     {
-      "k": "exclaim",
-      "x": 0.18,
-      "y": 0.55,
-      "anim": "pulse",
-      "on": "mati"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "a small bird petrified into white chalky stone statue on a salt crust shore, crimson lake behind, dusk, close-up"
   },
   {
    "speaker": "a",
@@ -82,12 +61,6 @@
     "tint": "#b8323f",
     "cam": "zoomin",
     "items": [
-     {
-      "k": "volcano",
-      "x": 0.8,
-      "y": 0.66,
-      "s": 0.8
-     },
      {
       "k": "pin",
       "x": 0.32,
@@ -103,7 +76,8 @@
       "on": "natron"
      }
     ]
-   }
+   },
+   "image": "vast crimson salt lake in Tanzania at dusk, white salt crust islands, smoking volcano far away, mist, wide shot"
   },
   {
    "speaker": "b",
@@ -116,22 +90,9 @@
    "scene": {
     "bg": "lake",
     "tint": "#b8323f",
-    "items": [
-     {
-      "k": "magnifier",
-      "x": 0.45,
-      "y": 0.95,
-      "s": 1.2
-     },
-     {
-      "k": "question",
-      "x": 0.8,
-      "y": 0.5,
-      "anim": "bob",
-      "on": "kenapa"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "close-up of deep crimson lake water surface with pink foam and salt crystals, eerie light"
   },
   {
    "speaker": "a",
@@ -143,15 +104,7 @@
    "scene": {
     "bg": "lake",
     "tint": "#b8323f",
-    "fx": "steam",
     "items": [
-     {
-      "k": "bacteria",
-      "x": 0.22,
-      "y": 0.75,
-      "s": 1.1,
-      "on": "bakteri"
-     },
      {
       "k": "thermometer",
       "x": 0.55,
@@ -177,7 +130,8 @@
       "on": "pemutih"
      }
     ]
-   }
+   },
+   "image": "glowing red salt lake with steam rising from hot shallow water, pink crystal crust, microscopic red bacteria glow"
   },
   {
    "speaker": "b",
@@ -191,23 +145,9 @@
     "bg": "night",
     "tint": "#1a0f24",
     "fx": "dust",
-    "items": [
-     {
-      "k": "bird",
-      "x": 0.1,
-      "y": 0.45,
-      "anim": "fly",
-      "s": 0.9
-     },
-     {
-      "k": "eye",
-      "x": 0.75,
-      "y": 0.45,
-      "s": 0.7,
-      "on": "hewan"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "dark night over a red salt lake, a lone bird flying low over still water, fog, moonlight"
   },
   {
    "speaker": "a",
@@ -223,36 +163,15 @@
     "fx": "dust",
     "items": [
      {
-      "k": "bird",
-      "x": 0.3,
-      "y": 0.92,
-      "s": 1.25,
-      "stone": true,
-      "on": "membusuk"
-     },
-     {
       "k": "text",
       "x": 0.3,
       "y": 0.28,
       "label": "MUMI",
       "on": "mumi"
-     },
-     {
-      "k": "pyramid",
-      "x": 0.75,
-      "y": 0.88,
-      "s": 1.1,
-      "on": "mesir"
-     },
-     {
-      "k": "mummy",
-      "x": 0.75,
-      "y": 0.97,
-      "s": 0.75,
-      "on": "kuno"
      }
     ]
-   }
+   },
+   "image": "a small bird preserved as a chalky white calcified statue lying on white salt crust, stone texture, dramatic side light, close-up"
   },
   {
    "speaker": "a",
@@ -264,31 +183,9 @@
    "scene": {
     "bg": "lake",
     "tint": "#c9566a",
-    "items": [
-     {
-      "k": "flamingo",
-      "x": 0.15,
-      "y": 0.92,
-      "anim": "walk",
-      "n": 2,
-      "s": 0.9
-     },
-     {
-      "k": "nest",
-      "x": 0.72,
-      "y": 0.95,
-      "on": "bersarang"
-     },
-     {
-      "k": "flamingo",
-      "x": 0.72,
-      "y": 0.82,
-      "s": 0.75,
-      "flip": true,
-      "on": "bersarang"
-     }
-    ]
-   }
+    "items": []
+   },
+   "image": "a huge flock of pink flamingos wading in a red salt lake, mud nests with eggs on salt islands, golden hour"
   },
   {
    "speaker": "b",
@@ -304,27 +201,15 @@
     "fx": "sparkle",
     "items": [
      {
-      "k": "flamingo",
-      "x": 0.3,
-      "y": 0.92,
-      "anim": "bob",
-      "s": 1.1
-     },
-     {
       "k": "text",
       "x": 0.62,
       "y": 0.35,
       "label": "BERANI?",
       "on": "berani"
-     },
-     {
-      "k": "arrow",
-      "x": 0.65,
-      "y": 0.75,
-      "on": "komen"
      }
     ]
-   }
+   },
+   "image": "a pink flamingo looking at the camera, standing in red salt lake, mysterious dusk, cinematic"
   }
  ],
  "sources": [

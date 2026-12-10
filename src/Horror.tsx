@@ -15,7 +15,7 @@ if (typeof window !== 'undefined' && !(window as any).__balooLoaded) {
 }
 
 type Word = {w: string; s: number; e: number};
-type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string; speaker?: string; react?: string; scene?: Scene};
+type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string; speaker?: string; react?: string; scene?: Scene; image?: string};
 type Ev = {t: number; kind: 'punch' | 'scare' | 'blackout'; until?: number};
 export type HorrorProps = {
   id: string; hook: string; duration: number; audio: string;
@@ -158,7 +158,7 @@ export const Horror: React.FC<HorrorProps> = (p) => {
         <>
           <AbsoluteFill style={{opacity: blackout ? 0.15 : 1}}>
             <SceneScreen scene={seg.scene} emoji={seg.emoji} label={seg.label} t={t} segStart={tm.start} segEnd={timings[si + 1]?.start ?? p.duration}
-              words={tm.words} accent={theme.hl} x={50} y={interpolate(hookSmall, [0, 1], [400, 330])} w={980} h={680} />
+              words={tm.words} accent={theme.hl} img={seg.image ? `${p.id}/img_${si}.jpg` : undefined} seed={si} x={50} y={interpolate(hookSmall, [0, 1], [400, 330])} w={980} h={680} />
             <ToonStage frame={frame} fps={fps} t={t} cast={p.cast!} segments={segments} timings={timings} si={si} events={ev} />
           </AbsoluteFill>
           <div style={{position: 'absolute', top: L.cap, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, padding: '0 60px'}}>

@@ -2,6 +2,7 @@
 // Setiap segmen boleh punya "scene": {bg, tint?, items[], fx?, cam?} — semua digambar orisinal gaya toon
 // (garis tebal, warna flat, bayangan tegas) dan dianimasikan step 12fps.
 import React from 'react';
+import {Img, staticFile} from 'remotion';
 import {LINE} from './Toon';
 
 export const W = 900; export const H = 520;
@@ -351,8 +352,8 @@ const Item: React.FC<{it: SceneItem; lt: number; tq: number; dur: number; t0: nu
 // ---------- monitor ----------
 export const SceneScreen: React.FC<{
   scene?: Scene; emoji: string; label: string; t: number; segStart: number; segEnd: number; words?: Word[]; accent: string;
-  x: number; y: number; w: number; h: number;
-}> = ({scene, emoji, label, t, segStart, segEnd, words, accent, x, y, w, h}) => {
+  x: number; y: number; w: number; h: number; img?: string; seed?: number;
+}> = ({scene, emoji, label, t, segStart, segEnd, words, accent, x, y, w, h, img, seed = 0}) => {
   const lt = t - segStart; const tq = Math.floor(t * 12) / 12; const dur = Math.max(1, segEnd - segStart);
   const ph = tq * 6; const boil = Math.floor(t * 12) % 3;
   const sc = scene || {bg: 'night', items: [{k: 'emoji', label: emoji, anim: 'bob', y: 0.8}]};
@@ -363,6 +364,7 @@ export const SceneScreen: React.FC<{
   const sw = Math.max(0, 1 - lt / 0.18); // pindah "channel"
   const pad = 22; const bar = 64; const sx = (w - 2 * pad) / W; const sy = (h - bar - 2 * pad) / H;
   return (
+    <>
     <svg width={w} height={h} x={x} y={y} style={{position: 'absolute', left: x, top: y, overflow: 'visible'}}>
       <defs>
         <filter id="boil2" x="-5%" y="-5%" width="110%" height="110%">
@@ -380,11 +382,20 @@ export const SceneScreen: React.FC<{
         <text x={(w - 10) / 2} y={bar - 18} textAnchor="middle" fontSize={34} fontWeight={800} fill={LINE} fontFamily="Baloo2Local, sans-serif" letterSpacing={3}>{label.toUpperCase()}</text>
         <circle cx={pad + 26} cy={35} r={9} fill={Math.floor(t * 2) % 2 ? '#ff3b5c' : '#5a1020'} stroke={LINE} strokeWidth={4} />
       </g>
+    </svg>
+      {img && (
+        <div style={{position: 'absolute', left: x + pad, top: y + bar, width: W * sx, height: H * sy, borderRadius: 18 * sx, overflow: 'hidden', background: '#000'}}>
+          <Img src={staticFile(img)} style={{width: '100%', height: '100%', objectFit: 'cover',
+            transform: `scale(${1.04 + 0.12 * camK}, ${(1.04 + 0.12 * camK) * (1 - sw * 0.9)}) translate(${(seed % 2 ? -1 : 1) * (camK * 3 - 1.5)}%, ${seed % 3 === 0 ? camK * 2 - 1 : 0}%)`,
+            filter: 'contrast(1.05) saturate(1.05)'}} />
+        </div>
+      )}
+      <svg width={w} height={h} style={{position: 'absolute', left: x, top: y, overflow: 'visible'}}>
       <g transform={`translate(${pad} ${bar}) scale(${sx} ${sy})`}>
         <g clipPath="url(#scr)">
           <g transform={`translate(0 ${H / 2}) scale(1 ${1 - sw * 0.9}) translate(0 ${-H / 2})`}>
             <g transform={cam} filter="url(#boil2)">
-              {bg(ph, sc.tint)}
+              {!img && bg(ph, sc.tint)}
               {(sc.items || []).map((it, i) => {
                 const n = Math.min(6, it.n || 1);
                 return Array.from({length: n}).map((_, j) => (
@@ -403,5 +414,6 @@ export const SceneScreen: React.FC<{
         <rect x={0} y={0} width={W} height={H} rx={18} fill="none" stroke={LINE} strokeWidth={10} />
       </g>
     </svg>
+    </>
   );
 };
