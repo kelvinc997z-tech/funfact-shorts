@@ -198,7 +198,7 @@ def main(path):
         parts += [y, np.zeros(int(gap * SR))]; cur += len(y) / SR + gap
     voice = np.concatenate(parts); dur = len(voice) / SR + 0.8
     voice = np.pad(voice, (0, int(dur * SR) - len(voice)))
-    horror = c.get("style") == "horror"
+    horror = c.get("style") in ("horror", "film")
     bed = (music_horror if horror else music)(dur, sum(map(ord, c["id"])))
     # ducking: musik lebih pelan saat ada suara
     env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")

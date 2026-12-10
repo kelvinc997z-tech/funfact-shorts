@@ -6,14 +6,23 @@ import json, os, sys, hashlib
 
 STYLE = ("stylized 3d cartoon render, animated feature film style, big expressive shapes, soft subsurface shading, "
          "cinematic rim light, eerie horror mood, ")
+FILM_STYLE = ("cinematic horror film still, stylized 3d animated feature film, realistic moody lighting, "
+              "deep shadows, volumetric fog, cold color grade, vertical composition, ")
 NEG_WORDS = ("blood", "gore", "corpse", "dead body", "skeleton", "wound")
 
 
 def main(path):
     c = json.load(open(path))
     out = os.path.join("public", c["id"]); os.makedirs(out, exist_ok=True)
-    todo = [(i, s["image"]) for i, s in enumerate(c["segments"]) if s.get("image")
-            and not os.path.exists(os.path.join(out, f"img_{i}.jpg"))]
+    film = c.get("style") == "film"
+    todo = []
+    for i, s in enumerate(c["segments"]):
+        if film:  # gaya film: beberapa shot potret per segmen -> img_<i>_<k>.jpg
+            for k, pr in enumerate(s.get("shots", [])):
+                todo.append((f"{i}_{k}", pr))
+        elif s.get("image"):
+            todo.append((str(i), s["image"]))
+    todo = [(n, pr) for n, pr in todo if not os.path.exists(os.path.join(out, f"img_{n}.jpg"))]
     if not todo:
         print("Gambar: tidak ada yang perlu dibuat"); return
     for _, pr in todo:
@@ -26,7 +35,8 @@ def main(path):
     pipe.set_progress_bar_config(disable=True)
     for i, pr in todo:
         seed = int(hashlib.sha1(f"{c['id']}{i}{pr}".encode()).hexdigest()[:8], 16)
-        im = pipe(prompt=STYLE + pr, num_inference_steps=3, guidance_scale=0.0, width=768, height=448,
+        w, h = (576, 1024) if film else (768, 448)
+        im = pipe(prompt=(FILM_STYLE if film else STYLE) + pr, num_inference_steps=3, guidance_scale=0.0, width=w, height=h,
                   generator=torch.Generator().manual_seed(seed)).images[0]
         im.save(os.path.join(out, f"img_{i}.jpg"), quality=90)
         print(f"Gambar {i}: OK")
