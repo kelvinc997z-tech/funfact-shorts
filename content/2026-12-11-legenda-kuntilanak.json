@@ -1,0 +1,282 @@
+{
+ "id": "2026-12-11-legenda-kuntilanak",
+ "kind": "kisah",
+ "style": "horror",
+ "title": "Legenda Kuntilanak: Kota Ini Dinamai dari Hantu 😨 #shorts",
+ "description": "Legenda kuntilanak dan asal usul Kota Pontianak: kota di Kalimantan Barat ini, menurut cerita rakyat, dinamai dari hantu. 😨 Tahukah kamu kenapa Sultan menembakkan meriam ke sungai?\nKisah horor klasik Indonesia, legenda kuntilanak, asal usul Pontianak, cerita seram, misteri.\nPontianak didirikan Syarif Abdurrahman Alkadrie pada 23 Oktober 1771. Menurut legenda, rombongannya diganggu puntianak (kuntilanak) saat menyusuri Sungai Kapuas, lalu Sultan menembakkan meriam untuk mengusirnya, dan kota didirikan di tempat peluru jatuh. Ini legenda, bukan catatan sejarah pasti: asal nama Pontianak masih diperdebatkan. Tradisi meriam karbit di tepi Kapuas masih dimainkan menjelang Idul Fitri dan sudah ditetapkan sebagai Warisan Budaya Takbenda.\n\nKomen legenda horor favoritmu, dan follow: video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- detikKalimantan, Nama Pontianak dan Cerita Kuntilanak: https://www.detik.com/kalimantan/budaya/d-8578866/nama-pontianak-dan-cerita-kuntilanak\n- detikKalimantan, Sejarah Kota Pontianak: https://www.detik.com/kalimantan/wisata/d-8174793/sejarah-kota-pontianak-yang-berulang-tahun-ke-254\n- CNN Indonesia, asal-usul kuntilanak menurut pakar: https://www.cnnindonesia.com/teknologi/20230222142559-199-916418/pakar-ungkap-asal-usul-kuntilanak-dan-alasannya-jadi-teror-abadi\n- Kompas TV, meriam karbit: https://www.kompas.tv/article/169137/idulfitri-kian-dekat-warga-mulai-mempersiapkan-meriam-karbit\n- Wikipedia, Syarif Abdurrahman Alkadrie: https://en.wikipedia.org/wiki/Syarif_Abdurrahman_Alkadrie\n\n#kisahhoror #misteri #kuntilanak #pontianak #legendaindonesia #shorts",
+ "tags": [
+  "legenda kuntilanak",
+  "asal usul pontianak",
+  "asal usul kota pontianak",
+  "asal usul pontianak kuntilanak",
+  "fakta kuntilanak",
+  "misteri kuntilanak",
+  "kuntilanak",
+  "pontianak",
+  "legenda asal usul kuntilanak",
+  "asal usul kota pontianak kuntilanak",
+  "misteri legenda di indonesia",
+  "kisah horor",
+  "cerita seram",
+  "meriam karbit",
+  "sungai kapuas",
+  "kalimantan barat",
+  "indonesian ghost legend",
+  "kuntilanak legend"
+ ],
+ "theme": {
+  "bg1": "#04080d",
+  "bg2": "#152434",
+  "accent": "#9fc7e0",
+  "hl": "#ff6b6b"
+ },
+ "hook": "KOTA DINAMAI DARI HANTU?!",
+ "teaser": {
+  "text": "Legenda asli Kalimantan 😨",
+  "segment": 3
+ },
+ "thumbnail": {
+  "top": "LEGENDA · PONTIANAK",
+  "big": "KOTA KUNTILANAK?!",
+  "emoji": "👻"
+ },
+ "comment": "Legenda horor dari daerahmu apa? 👻 Ceritain di bawah 👇",
+ "en": {
+  "title": "Kuntilanak Legend: A City Named After a Ghost 😨 #shorts",
+  "description": "Folklore says Pontianak, Indonesia, was named after the kuntilanak ghost that the founding sultan drove away with cannon fire on the Kapuas River in 1771."
+ },
+ "cast": {
+  "a": {
+   "name": "Dr. Waru",
+   "color": "#3fb8a6",
+   "voice": {
+    "pitch": 0.89,
+    "speed": 0.95,
+    "stability": 0.6,
+    "style": 0.15
+   }
+  },
+  "b": {
+   "name": "Ucup",
+   "color": "#ff8a3d",
+   "voice": {
+    "pitch": 1.26,
+    "speed": 1.12,
+    "stability": 0.3,
+    "style": 0.6
+   }
+  }
+ },
+ "sources": [
+  "https://www.detik.com/kalimantan/budaya/d-8578866/nama-pontianak-dan-cerita-kuntilanak",
+  "https://www.detik.com/kalimantan/wisata/d-8174793/sejarah-kota-pontianak-yang-berulang-tahun-ke-254",
+  "https://www.cnnindonesia.com/teknologi/20230222142559-199-916418/pakar-ungkap-asal-usul-kuntilanak-dan-alasannya-jadi-teror-abadi",
+  "https://www.kompas.tv/article/169137/idulfitri-kian-dekat-warga-mulai-mempersiapkan-meriam-karbit",
+  "https://en.wikipedia.org/wiki/Syarif_Abdurrahman_Alkadrie"
+ ],
+ "segments": [
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Bang! Ada kota di Indonesia yang namanya dari hantu?!",
+   "show": "Kota yang namanya dari HANTU?!",
+   "emoji": "👻",
+   "label": "Legenda Klasik",
+   "sfx": "boom",
+   "image": "a misty wide jungle river at night in Borneo, a lonely wooden boat, a pale figure in a long white dress seen from far behind among distant trees, eerie",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "fx": "dust",
+    "items": [
+     {
+      "k": "question",
+      "x": 0.82,
+      "y": 0.5,
+      "on": "hantu"
+     }
+    ]
+   },
+   "visual": "a misty wide jungle river at night in Borneo, a lonely wooden boat, a pale figure in a long white dress seen from far behind among distant trees, eerie"
+  },
+  {
+   "speaker": "a",
+   "say": "Pontianak, Kalimantan Barat. Didirikan tahun seribu tujuh ratus tujuh puluh satu.",
+   "show": "PONTIANAK, didirikan 1771",
+   "emoji": "🏙️",
+   "label": "Kisah Nyata",
+   "sfx": "whisper",
+   "image": "a riverside town at dusk on a huge brown river in Borneo, old wooden stilt houses and a wooden mosque, mist, wide shot",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "items": [
+     {
+      "k": "pin",
+      "x": 0.75,
+      "y": 0.8,
+      "s": 0.7,
+      "label": "PONTIANAK",
+      "on": "pontianak"
+     },
+     {
+      "k": "text",
+      "x": 0.35,
+      "y": 0.28,
+      "label": "1771",
+      "on": "seribu"
+     }
+    ]
+   },
+   "visual": "a riverside town at dusk on a huge brown river in Borneo, old wooden stilt houses and a wooden mosque, mist, wide shot"
+  },
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Ku, kuntilanak?! Kok bisa jadi nama kota?",
+   "show": "KUNTILANAK jadi nama kota?!",
+   "emoji": "😱",
+   "label": "Ucup Panik",
+   "sfx": "creak",
+   "image": "a huge old tree at night by a river with long white fabric fluttering from a high branch, thick fog, moonlight",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "items": [
+     {
+      "k": "question",
+      "x": 0.8,
+      "y": 0.5,
+      "on": "kota"
+     }
+    ]
+   },
+   "visual": "a huge old tree at night by a river with long white fabric fluttering from a high branch, thick fog, moonlight"
+  },
+  {
+   "speaker": "a",
+   "say": "Legendanya, Sultan Syarif Abdurrahman diganggu puntianak, alias kuntilanak, di Sungai Kapuas.",
+   "show": "LEGENDA: diganggu PUNTIANAK di Sungai Kapuas",
+   "emoji": "🛶",
+   "label": "Legenda",
+   "sfx": "drip",
+   "image": "a traditional Malay royal wooden boat with torches on a dark jungle river at night, fog over the water, 18th century",
+   "scene": {
+    "bg": "ocean",
+    "tint": "#0b2233",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.25,
+      "label": "SUNGAI KAPUAS",
+      "on": "kapuas"
+     }
+    ]
+   },
+   "visual": "a traditional Malay royal wooden boat with torches on a dark jungle river at night, fog over the water, 18th century"
+  },
+  {
+   "speaker": "a",
+   "say": "Dalam cerita rakyat, kuntilanak adalah hantu perempuan bergaun putih, dengan tawa melengking.",
+   "show": "Hantu bergaun PUTIH, tawa MELENGKING",
+   "emoji": "🌙",
+   "label": "Legenda",
+   "sfx": "whisper",
+   "image": "a figure with long black hair in a long white dress seen from behind, standing under a tree at night, moonlight, fog, eerie",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "items": [
+     {
+      "k": "soundwave",
+      "x": 0.8,
+      "y": 0.6,
+      "s": 0.6,
+      "on": "tawa"
+     }
+    ]
+   },
+   "visual": "a figure with long black hair in a long white dress seen from behind, standing under a tree at night, moonlight, fog, eerie"
+  },
+  {
+   "speaker": "b",
+   "react": "scared",
+   "say": "Te, terus... Sultannya ngapain?",
+   "show": "Terus... Sultan NGAPAIN?",
+   "emoji": "🕯️",
+   "label": "Hening",
+   "sfx": "heartbeat lalu silence",
+   "image": "a dark jungle riverbank at night with tall reeds and a single burning torch, fog",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "fx": "dust",
+    "items": []
+   },
+   "visual": "a dark jungle riverbank at night with tall reeds and a single burning torch, fog"
+  },
+  {
+   "speaker": "a",
+   "react": "scream",
+   "say": "Menembakkan meriam untuk mengusirnya. Di tempat pelurunya jatuh, kota itu didirikan.",
+   "show": "MERIAM ditembakkan, di situ kota DIDIRIKAN",
+   "emoji": "💥",
+   "label": "Legenda",
+   "sfx": "boom",
+   "image": "an old bronze cannon on a wooden boat firing with a bright flash and smoke over a dark river at night",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "items": [
+     {
+      "k": "exclaim",
+      "x": 0.75,
+      "y": 0.55,
+      "anim": "pulse",
+      "on": "meriam"
+     },
+     {
+      "k": "pin",
+      "x": 0.3,
+      "y": 0.85,
+      "s": 0.6,
+      "on": "jatuh"
+     }
+    ]
+   },
+   "visual": "an old bronze cannon on a wooden boat firing with a bright flash and smoke over a dark river at night"
+  },
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Pantas ada tradisi meriam karbit! Berani ke Pontianak? Komen, dan follow!",
+   "show": "Tradisi MERIAM KARBIT! Komen & FOLLOW",
+   "emoji": "💬",
+   "label": "Komentar",
+   "sfx": "boom",
+   "image": "rows of giant wooden log cannons along a riverbank at night firing bright flashes and smoke, festival lights reflecting on the river",
+   "scene": {
+    "bg": "night",
+    "tint": "#08121c",
+    "fx": "sparkle",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.25,
+      "label": "MERIAM KARBIT",
+      "on": "karbit"
+     },
+     {
+      "k": "arrow",
+      "x": 0.65,
+      "y": 0.82,
+      "on": "komen"
+     }
+    ]
+   },
+   "visual": "rows of giant wooden log cannons along a riverbank at night firing bright flashes and smoke, festival lights reflecting on the river"
+  }
+ ]
+}
