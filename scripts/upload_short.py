@@ -37,7 +37,7 @@ def load_credentials(token_path):
             token_uri="https://oauth2.googleapis.com/token",
         )
     elif os.path.exists(token_path):
-        creds = Credentials.from_authorized_user_file(token_path, SCOPES)
+        creds = Credentials.from_authorized_user_file(token_path)  # tanpa SCOPES: pakai semua izin yang sudah diberikan
     else:
         sys.exit("Kredensial tidak ditemukan. Jalankan auth.py dulu, atau set env YT_*.")
     if not creds.valid:
