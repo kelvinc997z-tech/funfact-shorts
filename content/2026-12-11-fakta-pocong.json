@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-11-fakta-pocong",
+ "kind": "kisah",
+ "style": "horror",
+ "title": "Fakta Tentang Pocong: Pernah Patroli di Desa Ini 😨 #shorts",
+ "description": "Fakta tentang pocong yang jarang diketahui: tahun 2020, pocong benar-benar \"patroli\" di sebuah desa di Jawa Tengah. 😨 Tahukah kamu kenapa tali pocong harus dibuka?\nKisah nyata, misteri pocong, cerita seram, tali pocong, hantu pocong.\nMenurut legenda Jawa, pocong adalah arwah yang terperangkap di kain kafan karena talinya tidak dilepas. Faktanya, tali kafan memang dilepas saat jenazah dibaringkan di liang lahat. Pada April 2020, relawan di Desa Kepuh, Sukoharjo, berdandan pocong untuk patroli malam agar warga tetap di rumah saat pandemi corona.\n\nKomen pengalaman serammu, dan follow: video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- VOA News (Reuters): https://www.voanews.com/east-asia-pacific/indonesian-neighborhood-uses-ghosts-scare-people-back-home\n- The Jakarta Post: https://www.thejakartapost.com/news/2020/04/02/pocong-out-to-keep-residents-in\n- World Economic Forum (Reuters): https://www.weforum.org/stories/2020/04/ghosts-scare-indonesians-indoors-and-away-from-coronavirus\n- NU Online, hukum melepas tali pocong: https://nu.or.id/syariah/hukum-melepas-tali-pocongkafan-ugWjz\n- Wikipedia, Pocong: https://en.wikipedia.org/wiki/Pocong\n\n#kisahhoror #misteri #pocong #faktaseram #ceritaseram #shorts",
+ "tags": [
+  "fakta tentang pocong",
+  "pocong",
+  "hantu pocong",
+  "misteri pocong",
+  "tali pocong",
+  "tali pocong dibuka",
+  "fakta pocong",
+  "pocong adalah",
+  "kisah nyata",
+  "kisah horor",
+  "cerita seram",
+  "fakta seram",
+  "desa kepuh",
+  "pocong corona",
+  "patroli pocong",
+  "legenda jawa",
+  "indonesian ghost",
+  "pocong ghost"
+ ],
+ "theme": {
+  "bg1": "#06090a",
+  "bg2": "#1b2622",
+  "accent": "#c9d6c4",
+  "hl": "#e8d38a"
+ },
+ "hook": "POCONG PERNAH PATROLI?!",
+ "teaser": {
+  "text": "Ini kisah nyata, bukan film 😨",
+  "segment": 3
+ },
+ "thumbnail": {
+  "top": "KISAH NYATA · 2020",
+  "big": "POCONG PATROLI?!",
+  "emoji": "👻"
+ },
+ "comment": "Jujur, kamu pernah lihat sesuatu yang mirip pocong? 👻 Ceritain di bawah 👇",
+ "en": {
+  "title": "Facts About Pocong: Indonesia's Ghost Once Went on Patrol 😨 #shorts",
+  "description": "In Javanese legend, the pocong is a spirit trapped in its burial shroud. In 2020, volunteers in an Indonesian village dressed as pocong to keep residents home during COVID-19."
+ },
+ "cast": {
+  "a": {
+   "name": "Dr. Waru",
+   "color": "#3fb8a6",
+   "voice": {
+    "pitch": 0.89,
+    "speed": 0.95,
+    "stability": 0.6,
+    "style": 0.15
+   }
+  },
+  "b": {
+   "name": "Ucup",
+   "color": "#ff8a3d",
+   "voice": {
+    "pitch": 1.26,
+    "speed": 1.12,
+    "stability": 0.3,
+    "style": 0.6
+   }
+  }
+ },
+ "sources": [
+  "https://www.voanews.com/east-asia-pacific/indonesian-neighborhood-uses-ghosts-scare-people-back-home",
+  "https://www.thejakartapost.com/news/2020/04/02/pocong-out-to-keep-residents-in",
+  "https://www.weforum.org/stories/2020/04/ghosts-scare-indonesians-indoors-and-away-from-coronavirus",
+  "https://nu.or.id/syariah/hukum-melepas-tali-pocongkafan-ugWjz",
+  "https://en.wikipedia.org/wiki/Pocong"
+ ],
+ "segments": [
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Bang! Pocong itu cuma cerita... atau pernah muncul beneran?!",
+   "show": "Pocong pernah muncul BENERAN?!",
+   "emoji": "👻",
+   "label": "Kisah Nyata",
+   "sfx": "boom",
+   "image": "a ghost wrapped head to toe in white cloth tied at the head, standing far away at the end of a foggy village road at night in Java, lantern light, eerie",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "fx": "dust",
+    "items": [
+     {
+      "k": "question",
+      "x": 0.82,
+      "y": 0.5,
+      "on": "beneran"
+     }
+    ]
+   },
+   "visual": "a white shrouded ghost figure standing far away at the end of a foggy village road at night in Java, lantern light, eerie"
+  },
+  {
+   "speaker": "a",
+   "say": "Legenda Jawa: arwah terperangkap di kain kafan, karena talinya tidak dilepas.",
+   "show": "LEGENDA Jawa: terperangkap di KAIN KAFAN",
+   "emoji": "🕯️",
+   "label": "Legenda",
+   "sfx": "whisper",
+   "image": "old Javanese village cemetery at night with a frangipani tree and drifting fog, moonlight",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.3,
+      "label": "LEGENDA JAWA",
+      "on": "legenda"
+     }
+    ]
+   },
+   "visual": "old Javanese village cemetery at night with a frangipani tree and drifting fog, moonlight"
+  },
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Ta, tali kafan?! Terus kenapa dia lompat-lompat?",
+   "show": "Kenapa LOMPAT-LOMPAT?",
+   "emoji": "🦘",
+   "label": "Ucup Panik",
+   "sfx": "creak",
+   "image": "a ghost wrapped tightly head to toe in white cloth like a cocoon, tied with a knot on top of its head, standing in a foggy bamboo forest at night",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "question",
+      "x": 0.75,
+      "y": 0.5,
+      "on": "lompat"
+     }
+    ]
+   },
+   "visual": "a ghost wrapped tightly head to toe in white cloth like a cocoon, tied with a knot on top of its head, standing in a foggy bamboo forest at night"
+  },
+  {
+   "speaker": "a",
+   "say": "Kakinya terikat. Menurut legenda, ikatan harus dilepas sebelum empat puluh hari.",
+   "show": "Ikatan dilepas sebelum 40 HARI",
+   "emoji": "⏳",
+   "label": "Legenda",
+   "sfx": "tick",
+   "image": "a knotted white cloth tie lying on dark wooden floor, dim candlelight, eerie close-up",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "clock",
+      "x": 0.78,
+      "y": 0.6,
+      "s": 0.7,
+      "on": "empat"
+     },
+     {
+      "k": "text",
+      "x": 0.35,
+      "y": 0.3,
+      "label": "40 HARI",
+      "on": "puluh"
+     }
+    ]
+   },
+   "visual": "a knotted white cloth tie lying on dark wooden floor, dim candlelight, eerie close-up"
+  },
+  {
+   "speaker": "a",
+   "say": "Faktanya, tali kafan memang dilepas saat jenazah dibaringkan di liang lahat.",
+   "show": "FAKTA: tali kafan DILEPAS di liang lahat",
+   "emoji": "🤲",
+   "label": "Fakta",
+   "sfx": "ping",
+   "image": "white jasmine flowers scattered on a fresh earth grave mound with a simple wooden marker, soft morning light, peaceful and respectful",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.3,
+      "label": "FAKTA",
+      "on": "faktanya"
+     }
+    ]
+   },
+   "visual": "white jasmine flowers scattered on a fresh earth grave mound with a simple wooden marker, soft morning light, peaceful and respectful"
+  },
+  {
+   "speaker": "b",
+   "react": "scared",
+   "say": "Tapi... pernah ada pocong asli di jalanan, kan?",
+   "show": "Pocong ASLI di jalanan...?",
+   "emoji": "🌫️",
+   "label": "Hening",
+   "sfx": "heartbeat lalu silence",
+   "image": "an empty dark Indonesian village alley at night, a single street lamp, thick fog",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "fx": "dust",
+    "items": []
+   },
+   "visual": "an empty dark Indonesian village alley at night, a single street lamp, thick fog"
+  },
+  {
+   "speaker": "a",
+   "react": "scream",
+   "say": "Pernah. Tahun dua ribu dua puluh, relawan Desa Kepuh jadi pocong, patroli malam saat corona.",
+   "show": "2020: relawan Desa KEPUH jadi POCONG",
+   "emoji": "🏘️",
+   "label": "Kisah Nyata",
+   "sfx": "boom riser",
+   "image": "a simple Indonesian village entrance gate made of bamboo and brick at night, white cloth-wrapped figures tied at the head standing beside it, fog, oil lamps",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.3,
+      "y": 0.28,
+      "label": "2020",
+      "on": "ribu"
+     },
+     {
+      "k": "pin",
+      "x": 0.8,
+      "y": 0.8,
+      "s": 0.6,
+      "label": "KEPUH",
+      "on": "kepuh"
+     },
+     {
+      "k": "virus",
+      "x": 0.18,
+      "y": 0.9,
+      "s": 0.5,
+      "on": "corona"
+     }
+    ]
+   },
+   "visual": "a simple Indonesian village entrance gate made of bamboo and brick at night, white cloth-wrapped figures tied at the head standing beside it, fog, oil lamps"
+  },
+  {
+   "speaker": "b",
+   "react": "panic",
+   "say": "Hiii, pantas warganya kabur! Kamu berani ketemu pocong? Komen, dan follow!",
+   "show": "BERANI ketemu pocong? KOMEN!",
+   "emoji": "💬",
+   "label": "Komentar",
+   "sfx": "sting",
+   "image": "an empty quiet Javanese village street at night, closed wooden doors, warm window lights, fog",
+   "scene": {
+    "bg": "night",
+    "tint": "#0c1410",
+    "items": [
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.3,
+      "label": "BERANI?",
+      "on": "berani"
+     },
+     {
+      "k": "arrow",
+      "x": 0.65,
+      "y": 0.8,
+      "on": "komen"
+     }
+    ]
+   },
+   "visual": "an empty quiet Javanese village street at night, closed wooden doors, warm window lights, fog"
+  }
+ ]
+}

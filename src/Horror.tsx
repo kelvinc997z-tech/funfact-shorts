@@ -21,7 +21,7 @@ export type HorrorProps = {
   id: string; hook: string; duration: number; audio: string;
   theme: {bg1: string; bg2: string; accent: string; hl: string};
   segments: Seg[]; timings: {start: number; end: number; words?: Word[]}[];
-  teaser?: {text: string; from: number; to: number}; events?: Ev[]; cast?: Record<string, CastMember>;
+  teaser?: {text: string; from: number; to: number}; events?: Ev[]; cast?: Record<string, CastMember>; kind?: string;
 };
 
 const FONT = 'Inter, "Noto Color Emoji", sans-serif';
@@ -172,7 +172,7 @@ export const Horror: React.FC<HorrorProps> = (p) => {
       <div style={{position: 'absolute', left: 0, right: 0, top: interpolate(hookSmall, [0, 1], [toon ? 150 : 190, 100]), display: 'flex', justifyContent: 'center',
         transform: `scale(${interpolate(hookSmall, [0, 1], [1, 0.6])})`}}>
         <div style={{maxWidth: 960, textAlign: 'center'}}>
-          <div style={{color: theme.hl, fontSize: 30, fontWeight: 800, letterSpacing: 10, marginBottom: 10}}>● REC · FAKTA SERAM</div>
+          <div style={{color: theme.hl, fontSize: 30, fontWeight: 800, letterSpacing: 10, marginBottom: 10}}>● REC · {p.kind === 'kisah' ? 'KISAH NYATA' : 'FAKTA SERAM'}</div>
           <div style={{color: '#f2e6d8', fontSize: Math.min(96, Math.floor(1700 / p.hook.length)), fontWeight: 900, lineHeight: 1.05,
             textShadow: `-4px 0 0 rgba(255,0,40,0.7), 4px 0 0 rgba(0,220,255,0.5), 0 0 30px ${theme.hl}88`}}>
             {typed}<span style={{opacity: frame % 16 < 8 ? 1 : 0}}>▌</span>
