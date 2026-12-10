@@ -17,6 +17,22 @@ Setiap video = horor fakta + **dialog dua tokoh kartun orisinal** (gaya sci-fi s
 - Gagap ditulis per suku kata dengan koma ("Ze, zombie?!"), jangan pakai tanda hubung berulang. Nama ilmiah ditulis sesuai bunyi di `say`, ejaan asli di `show`.
 - Jangan meniru karakter, nama, atau gaya bicara acara kartun mana pun.
 
+### Layar animasi per segmen (wajib, bukan ikon)
+Setiap segmen WAJIB punya `"scene"`: adegan kartun animasi di monitor Dr. Waru yang **memperagakan isi kalimat itu** (bukan sekadar ikon).
+```json
+"scene": {"bg": "lake", "tint": "#b8323f", "fx": "steam", "cam": "zoomin",
+  "items": [{"k": "thermometer", "x": 0.55, "y": 0.82, "anim": "fill", "value": 0.85, "label": "60°C", "on": "suhu"}]}
+```
+- `bg`: lake, ocean, deep, jungle, desert, space, cave, lab, sky, night, snow, city. `tint` = warna air/tanah/langit utama (opsional).
+- `items[].k`: flamingo, bird, fish, anglerfish, whale, octopus, jellyfish, ant, fungus, mushroom, bat, frog, snake, spider, volcano, tree, palm, leaf, rock, crystal, cloud, sun, moon, planet, blackhole, star, comet, iceberg, wave, thermometer, gauge, bacteria, virus, atom, dna, beaker, magnifier, pyramid, mummy, ghost, submarine, ship, rocket, satellite, plane, house, globe, pin, clock, eye, soundwave, hazard, nest, egg, bone, question, exclaim, arrow, text, emoji.
+  - `text` memakai `label` sebagai tulisan (≤ 14 huruf); `emoji` memakai `label` sebagai emoji (hanya kalau tidak ada benda yang cocok).
+- `x` 0–1 (kiri→kanan), `y` 0–1 = posisi ALAS benda (0.85–0.95 = di tanah), `s` skala (0.5–1.6), `flip` hadap kiri, `color` warna, `label` papan nama kecil di bawah benda, `value` 0–1 (termometer/gauge/fungus), `stone: true` = jadi batu/fosil/abu-abu, `n` = jumlah salinan berjajar (≤ 6).
+- `anim`: walk, swim, fly, bob, grow, pulse, shake, spin, fall, rise, sink, climb, fill.
+- `on`: potongan kata di `say` → benda muncul TEPAT saat kata itu diucapkan (paling bagus). Atau `at` 0–1 = muncul pada bagian segmen.
+- `fx`: bubbles, steam, spores, rain, snow, stars, dust, sparkle, embers, glow. `cam`: zoomin | pan.
+- 2–4 benda per adegan; benda utama besar di tengah. Komposisi bisa digabung (mis. `fungus` di kepala `ant`, lihat `content/2026-12-11-semut-zombie.json`).
+- Benda tak dikenal → tampil sebagai emoji `label`; hindari.
+
 ## 1. Riset topik
 - Pilih fakta yang **mengejutkan tapi BENAR**. Wajib dicek dari minimal 2 sumber tepercaya (jurnal, NASA, NatGeo, Smithsonian, BBC, universitas, museum).
 - Hindari mitos populer yang ternyata salah (contoh: "manusia cuma pakai 10% otak", "Tembok Besar terlihat dari luar angkasa").

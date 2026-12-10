@@ -1,144 +1,348 @@
 {
-  "id": "2026-12-11-semut-zombie",
-  "title": "Jamur Zombie Ini Kendalikan Tubuh Semut 😨 #shorts",
-  "description": "Jamur zombie itu nyata! Ophiocordyceps mengendalikan tubuh semut sampai mati, ini fakta seramnya. 😨 Tahukah kamu semut korbannya menggigit daun tepat tengah hari?\nFakta seram, misteri nyata, tahukah kamu, semut zombie, jamur zombie.\nJamur ini menguasai otot semut, membuatnya memanjat dan menggigit daun sebelum mati; jejaknya ada di fosil 48 juta tahun. (Tenang: jamur ini khusus menyerang semut, bukan manusia.)\n\nSumber:\n- Penn State University: https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon\n- National Geographic: https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants\n- Journal of Experimental Biology (PubMed): https://pubmed.ncbi.nlm.nih.gov/31315924/\n\n#faktaseram #misteri #semutzombie #tahukahkamu #sains",
-  "tags": [
-    "jamur zombie",
-    "semut zombie",
-    "jamur zombie semut",
-    "jamur semut zombie",
-    "cordyceps",
-    "ophiocordyceps",
-    "fakta zombie",
-    "jamur zombie serangga",
-    "fakta seram",
-    "misteri",
-    "tahukah kamu",
-    "fakta sains",
-    "zombie ant",
-    "zombie fungus",
-    "the last of us",
-    "scary facts",
-    "fakta unik"
-  ],
-  "theme": {
-    "bg1": "#070b05",
-    "bg2": "#23351a",
-    "accent": "#9be15d",
-    "hl": "#ffb627"
+ "id": "2026-12-11-semut-zombie",
+ "title": "Jamur Zombie Ini Kendalikan Tubuh Semut 😨 #shorts",
+ "description": "Jamur zombie itu nyata! Ophiocordyceps mengendalikan tubuh semut sampai mati, ini fakta seramnya. 😨 Tahukah kamu semut korbannya menggigit daun tepat tengah hari?\nFakta seram, misteri nyata, tahukah kamu, semut zombie, jamur zombie.\nJamur ini menguasai otot semut, membuatnya memanjat dan menggigit daun sebelum mati; jejaknya ada di fosil 48 juta tahun. (Tenang: jamur ini khusus menyerang semut, bukan manusia.)\n\nSumber:\n- Penn State University: https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon\n- National Geographic: https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants\n- Journal of Experimental Biology (PubMed): https://pubmed.ncbi.nlm.nih.gov/31315924/\n\n#faktaseram #misteri #semutzombie #tahukahkamu #sains",
+ "tags": [
+  "jamur zombie",
+  "semut zombie",
+  "jamur zombie semut",
+  "jamur semut zombie",
+  "cordyceps",
+  "ophiocordyceps",
+  "fakta zombie",
+  "jamur zombie serangga",
+  "fakta seram",
+  "misteri",
+  "tahukah kamu",
+  "fakta sains",
+  "zombie ant",
+  "zombie fungus",
+  "the last of us",
+  "scary facts",
+  "fakta unik"
+ ],
+ "theme": {
+  "bg1": "#070b05",
+  "bg2": "#23351a",
+  "accent": "#9be15d",
+  "hl": "#ffb627"
+ },
+ "hook": "JAMUR PENGENDALI SEMUT",
+ "teaser": {
+  "text": "Tunggu yang tumbuh dari kepalanya 😨",
+  "segment": 3
+ },
+ "segments": [
+  {
+   "speaker": "b",
+   "say": "Bang! Ada jamur yang bisa ngendaliin tubuh semut... sampai mati?!",
+   "show": "Jamur ini KENDALIKAN tubuh semut?!",
+   "emoji": "🍄",
+   "label": "Nyata",
+   "sfx": "low drone hit + creaking",
+   "react": "panic",
+   "scene": {
+    "bg": "jungle",
+    "fx": "spores",
+    "items": [
+     {
+      "k": "ant",
+      "x": 0.5,
+      "y": 0.86,
+      "s": 1.4,
+      "anim": "shake"
+     },
+     {
+      "k": "mushroom",
+      "x": 0.2,
+      "y": 0.86,
+      "s": 0.8,
+      "on": "jamur"
+     },
+     {
+      "k": "exclaim",
+      "x": 0.82,
+      "y": 0.55,
+      "on": "mati"
+     }
+    ]
+   }
   },
-  "hook": "JAMUR PENGENDALI SEMUT",
-  "teaser": {
-    "text": "Tunggu yang tumbuh dari kepalanya 😨",
-    "segment": 3
+  {
+   "speaker": "a",
+   "say": "Ofiokordiseps. Ilmuwan menyebut korbannya... semut zombie.",
+   "show": "OPHIOCORDYCEPS. Korbannya: SEMUT ZOMBIE",
+   "emoji": "🐜",
+   "label": "Nama ilmiah",
+   "sfx": "typewriter + thud",
+   "scene": {
+    "bg": "lab",
+    "cam": "zoomin",
+    "items": [
+     {
+      "k": "magnifier",
+      "x": 0.3,
+      "y": 0.85
+     },
+     {
+      "k": "text",
+      "x": 0.55,
+      "y": 0.28,
+      "label": "OPHIOCORDYCEPS"
+     },
+     {
+      "k": "ant",
+      "x": 0.68,
+      "y": 0.75,
+      "s": 1.2,
+      "stone": true,
+      "label": "ZOMBIE",
+      "on": "zombie"
+     }
+    ]
+   }
   },
-  "segments": [
-    {
-      "speaker": "b",
-      "say": "Bang! Ada jamur yang bisa ngendaliin tubuh semut... sampai mati?!",
-      "show": "Jamur ini KENDALIKAN tubuh semut?!",
-      "emoji": "🍄",
-      "label": "Nyata",
-      "sfx": "low drone hit + creaking",
-      "react": "panic"
-    },
-    {
-      "speaker": "a",
-      "say": "Ofiokordiseps. Ilmuwan menyebut korbannya... semut zombie.",
-      "show": "OPHIOCORDYCEPS. Korbannya: SEMUT ZOMBIE",
-      "emoji": "🐜",
-      "label": "Nama ilmiah",
-      "sfx": "typewriter + thud"
-    },
-    {
-      "speaker": "b",
-      "say": "Ze, zombie?! Terus semutnya ngapain?",
-      "show": "Terus semutnya NGAPAIN?!",
-      "emoji": "😰",
-      "label": "Ucup panik",
-      "sfx": "static",
-      "react": "panic"
-    },
-    {
-      "speaker": "a",
-      "say": "Memanjat, lalu menggigit urat daun. Tepat tengah hari, sekitar dua puluh lima senti dari tanah.",
-      "show": "Gigit daun TEPAT TENGAH HARI, ±25 CM dari tanah",
-      "emoji": "🌿",
-      "label": "Fakta #1",
-      "sfx": "clock tick + whisper"
-    },
-    {
-      "speaker": "a",
-      "say": "Bekas gigitan seperti ini ada di fosil daun, empat puluh delapan juta tahun.",
-      "show": "Jejaknya ada di FOSIL 48 JUTA TAHUN",
-      "emoji": "🦴",
-      "label": "Fakta #2",
-      "sfx": "deep rumble + stone scrape"
-    },
-    {
-      "speaker": "b",
-      "say": "Ta, tapi... otaknya ikut dimakan, kan?",
-      "show": "Otaknya ikut DIMAKAN...?",
-      "emoji": "🔬",
-      "label": "Hening",
-      "sfx": "heartbeat lalu silence",
-      "react": "scared"
-    },
-    {
-      "speaker": "a",
-      "say": "Tidak. Jamur memenuhi otot rahangnya, otaknya dibiarkan utuh. Lalu tangkai jamur tumbuh dari kepalanya.",
-      "show": "OTOT dikuasai, otak DIBIARKAN UTUH... lalu TUMBUH dari kepala",
-      "emoji": "🧠",
-      "label": "Fakta #3",
-      "sfx": "low boom + wet creak",
-      "react": "scream"
-    },
-    {
-      "speaker": "b",
-      "say": "Hiii! Bisa nyerang manusia nggak?! Tulis di komentar, dan follow!",
-      "show": "Bisa nyerang MANUSIA? KOMEN & FOLLOW 👇",
-      "emoji": "💬",
-      "label": "Komentar",
-      "sfx": "creak",
-      "react": "panic"
-    }
-  ],
-  "sources": [
-    "https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon",
-    "https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants",
-    "https://pubmed.ncbi.nlm.nih.gov/31315924/"
-  ],
-  "style": "horror",
-  "thumbnail": {
-    "top": "NYATA · BUKAN FILM",
-    "big": "JAMUR ZOMBIE!",
-    "emoji": "🍄"
+  {
+   "speaker": "b",
+   "say": "Ze, zombie?! Terus semutnya ngapain?",
+   "show": "Terus semutnya NGAPAIN?!",
+   "emoji": "😰",
+   "label": "Ucup panik",
+   "sfx": "static",
+   "react": "panic",
+   "scene": {
+    "bg": "jungle",
+    "items": [
+     {
+      "k": "ant",
+      "x": 0.2,
+      "y": 0.86,
+      "s": 1.1,
+      "anim": "walk"
+     },
+     {
+      "k": "question",
+      "x": 0.78,
+      "y": 0.5,
+      "anim": "bob",
+      "on": "ngapain"
+     }
+    ]
+   }
   },
-  "comment": "Jujur, kamu lebih takut jamur zombie atau zombie di film? 🍄 Tulis di bawah 👇",
-  "en": {
-    "title": "This Zombie Fungus Controls Ant Bodies 😨 #shorts",
-    "description": "Ophiocordyceps takes over an ant's muscles, makes it bite a leaf at noon, then grows out of its head. Real science, scary facts daily."
+  {
+   "speaker": "a",
+   "say": "Memanjat, lalu menggigit urat daun. Tepat tengah hari, sekitar dua puluh lima senti dari tanah.",
+   "show": "Gigit daun TEPAT TENGAH HARI, ±25 CM dari tanah",
+   "emoji": "🌿",
+   "label": "Fakta #1",
+   "sfx": "clock tick + whisper",
+   "scene": {
+    "bg": "jungle",
+    "items": [
+     {
+      "k": "leaf",
+      "x": 0.45,
+      "y": 0.95,
+      "s": 1.6
+     },
+     {
+      "k": "ant",
+      "x": 0.36,
+      "y": 0.98,
+      "s": 0.8,
+      "anim": "climb",
+      "on": "memanjat"
+     },
+     {
+      "k": "sun",
+      "x": 0.82,
+      "y": 0.4,
+      "s": 0.7,
+      "on": "tengah"
+     },
+     {
+      "k": "text",
+      "x": 0.78,
+      "y": 0.88,
+      "label": "25 cm",
+      "on": "senti"
+     }
+    ]
+   }
   },
-  "cast": {
-    "a": {
-      "name": "Dr. Waru",
-      "color": "#3fb8a6",
-      "voice": {
-        "pitch": 0.89,
-        "speed": 0.95,
-        "stability": 0.6,
-        "style": 0.15
-      }
-    },
-    "b": {
-      "name": "Ucup",
-      "color": "#ff8a3d",
-      "voice": {
-        "pitch": 1.26,
-        "speed": 1.12,
-        "stability": 0.3,
-        "style": 0.6
-      }
-    }
+  {
+   "speaker": "a",
+   "say": "Bekas gigitan seperti ini ada di fosil daun, empat puluh delapan juta tahun.",
+   "show": "Jejaknya ada di FOSIL 48 JUTA TAHUN",
+   "emoji": "🦴",
+   "label": "Fakta #2",
+   "sfx": "deep rumble + stone scrape",
+   "scene": {
+    "bg": "cave",
+    "tint": "#4a3b2a",
+    "items": [
+     {
+      "k": "leaf",
+      "x": 0.4,
+      "y": 0.92,
+      "s": 1.4,
+      "stone": true,
+      "on": "fosil"
+     },
+     {
+      "k": "clock",
+      "x": 0.78,
+      "y": 0.6,
+      "s": 0.8,
+      "on": "empat"
+     },
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.25,
+      "label": "48 JUTA TAHUN",
+      "on": "juta"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "b",
+   "say": "Ta, tapi... otaknya ikut dimakan, kan?",
+   "show": "Otaknya ikut DIMAKAN...?",
+   "emoji": "🔬",
+   "label": "Hening",
+   "sfx": "heartbeat lalu silence",
+   "react": "scared",
+   "scene": {
+    "bg": "night",
+    "tint": "#0f1a14",
+    "fx": "glow",
+    "items": [
+     {
+      "k": "ant",
+      "x": 0.5,
+      "y": 0.85,
+      "s": 1.3
+     },
+     {
+      "k": "question",
+      "x": 0.8,
+      "y": 0.5,
+      "on": "otaknya"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "a",
+   "say": "Tidak. Jamur memenuhi otot rahangnya, otaknya dibiarkan utuh. Lalu tangkai jamur tumbuh dari kepalanya.",
+   "show": "OTOT dikuasai, otak DIBIARKAN UTUH... lalu TUMBUH dari kepala",
+   "emoji": "🧠",
+   "label": "Fakta #3",
+   "sfx": "low boom + wet creak",
+   "react": "scream",
+   "scene": {
+    "bg": "jungle",
+    "cam": "zoomin",
+    "fx": "spores",
+    "items": [
+     {
+      "k": "ant",
+      "x": 0.5,
+      "y": 0.86,
+      "s": 1.4
+     },
+     {
+      "k": "text",
+      "x": 0.38,
+      "y": 0.25,
+      "label": "OTOT RAHANG",
+      "on": "otot"
+     },
+     {
+      "k": "fungus",
+      "x": 0.562,
+      "y": 0.69,
+      "s": 1.2,
+      "anim": "grow",
+      "on": "tangkai"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "b",
+   "say": "Hiii! Bisa nyerang manusia nggak?! Tulis di komentar, dan follow!",
+   "show": "Bisa nyerang MANUSIA? KOMEN & FOLLOW 👇",
+   "emoji": "💬",
+   "label": "Komentar",
+   "sfx": "creak",
+   "react": "panic",
+   "scene": {
+    "bg": "city",
+    "fx": "spores",
+    "items": [
+     {
+      "k": "question",
+      "x": 0.3,
+      "y": 0.6,
+      "anim": "bob",
+      "on": "manusia"
+     },
+     {
+      "k": "arrow",
+      "x": 0.65,
+      "y": 0.75,
+      "on": "komentar"
+     },
+     {
+      "k": "mushroom",
+      "x": 0.8,
+      "y": 0.95,
+      "s": 0.7
+     }
+    ]
+   }
   }
+ ],
+ "sources": [
+  "https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon",
+  "https://www.nationalgeographic.com/animals/article/cordyceps-zombie-fungus-takes-over-ants",
+  "https://pubmed.ncbi.nlm.nih.gov/31315924/"
+ ],
+ "style": "horror",
+ "thumbnail": {
+  "top": "NYATA · BUKAN FILM",
+  "big": "JAMUR ZOMBIE!",
+  "emoji": "🍄"
+ },
+ "comment": "Jujur, kamu lebih takut jamur zombie atau zombie di film? 🍄 Tulis di bawah 👇",
+ "en": {
+  "title": "This Zombie Fungus Controls Ant Bodies 😨 #shorts",
+  "description": "Ophiocordyceps takes over an ant's muscles, makes it bite a leaf at noon, then grows out of its head. Real science, scary facts daily."
+ },
+ "cast": {
+  "a": {
+   "name": "Dr. Waru",
+   "color": "#3fb8a6",
+   "voice": {
+    "pitch": 0.89,
+    "speed": 0.95,
+    "stability": 0.6,
+    "style": 0.15
+   }
+  },
+  "b": {
+   "name": "Ucup",
+   "color": "#ff8a3d",
+   "voice": {
+    "pitch": 1.26,
+    "speed": 1.12,
+    "stability": 0.3,
+    "style": 0.6
+   }
+  }
+ }
 }

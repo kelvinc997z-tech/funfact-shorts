@@ -1,144 +1,368 @@
 {
-  "id": "2026-12-10-danau-natron",
-  "title": "Danau Paling Mematikan di Dunia, Hewan Jadi Mumi 😨 #shorts",
-  "description": "Danau paling mematikan di dunia: Danau Natron di Tanzania, danau merah darah yang bikin hewan jadi mumi. 😨 Tahukah kamu hewan yang mati di sini tidak membusuk?\nFakta seram, misteri nyata, tahukah kamu, danau mematikan, Danau Natron Tanzania.\nAirnya sangat basa dan panas; hewan yang mati di sini tidak jadi batu seperti legendanya, melainkan mengering jadi mumi karena garam natron.\n\nSumber:\n- Smithsonian Magazine: https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/\n- BBC Wildlife (Discover Wildlife): https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone\n- Live Science: https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone\n\n#faktaseram #misteri #danaunatron #tahukahkamu #alam",
-  "tags": [
-    "danau mematikan di dunia",
-    "danau natron",
-    "danau paling mematikan",
-    "danau yang mematikan",
-    "fakta danau natron",
-    "danau berbahaya di dunia",
-    "misteri danau natron",
-    "fakta seram",
-    "misteri dunia",
-    "tahukah kamu",
-    "danau merah",
-    "tanzania",
-    "flamingo",
-    "lake natron",
-    "deadliest lake",
-    "scary facts",
-    "fakta unik"
-  ],
-  "theme": {
-    "bg1": "#140404",
-    "bg2": "#5a0f0f",
-    "accent": "#ff4d3d",
-    "hl": "#ffe0c2"
+ "id": "2026-12-10-danau-natron",
+ "title": "Danau Paling Mematikan di Dunia, Hewan Jadi Mumi 😨 #shorts",
+ "description": "Danau paling mematikan di dunia: Danau Natron di Tanzania, danau merah darah yang bikin hewan jadi mumi. 😨 Tahukah kamu hewan yang mati di sini tidak membusuk?\nFakta seram, misteri nyata, tahukah kamu, danau mematikan, Danau Natron Tanzania.\nAirnya sangat basa dan panas; hewan yang mati di sini tidak jadi batu seperti legendanya, melainkan mengering jadi mumi karena garam natron.\n\nSumber:\n- Smithsonian Magazine: https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/\n- BBC Wildlife (Discover Wildlife): https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone\n- Live Science: https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone\n\n#faktaseram #misteri #danaunatron #tahukahkamu #alam",
+ "tags": [
+  "danau mematikan di dunia",
+  "danau natron",
+  "danau paling mematikan",
+  "danau yang mematikan",
+  "fakta danau natron",
+  "danau berbahaya di dunia",
+  "misteri danau natron",
+  "fakta seram",
+  "misteri dunia",
+  "tahukah kamu",
+  "danau merah",
+  "tanzania",
+  "flamingo",
+  "lake natron",
+  "deadliest lake",
+  "scary facts",
+  "fakta unik"
+ ],
+ "theme": {
+  "bg1": "#140404",
+  "bg2": "#5a0f0f",
+  "accent": "#ff4d3d",
+  "hl": "#ffe0c2"
+ },
+ "hook": "DANAU PALING MEMATIKAN",
+ "teaser": {
+  "text": "Nasib hewannya bikin merinding 😨",
+  "segment": 3
+ },
+ "segments": [
+  {
+   "speaker": "b",
+   "say": "Bang! Ada danau yang bikin hewan mati jadi... patung batu?!",
+   "show": "Danau ini bikin hewan jadi... PATUNG?",
+   "emoji": "🗿",
+   "label": "Afrika",
+   "sfx": "low drone hit",
+   "react": "panic",
+   "scene": {
+    "bg": "lake",
+    "tint": "#b8323f",
+    "fx": "dust",
+    "items": [
+     {
+      "k": "bird",
+      "x": 0.5,
+      "y": 0.8,
+      "s": 1.3,
+      "stone": true,
+      "on": "patung"
+     },
+     {
+      "k": "question",
+      "x": 0.82,
+      "y": 0.55,
+      "on": "batu"
+     },
+     {
+      "k": "exclaim",
+      "x": 0.18,
+      "y": 0.55,
+      "anim": "pulse",
+      "on": "mati"
+     }
+    ]
+   }
   },
-  "hook": "DANAU PALING MEMATIKAN",
-  "teaser": {
-    "text": "Nasib hewannya bikin merinding 😨",
-    "segment": 3
+  {
+   "speaker": "a",
+   "say": "Danau Natron. Di Tanzania. Airnya... merah darah.",
+   "show": "DANAU NATRON, Tanzania. MERAH DARAH",
+   "emoji": "🔴",
+   "label": "Tanzania",
+   "sfx": "water drip",
+   "scene": {
+    "bg": "lake",
+    "tint": "#b8323f",
+    "cam": "zoomin",
+    "items": [
+     {
+      "k": "volcano",
+      "x": 0.8,
+      "y": 0.66,
+      "s": 0.8
+     },
+     {
+      "k": "pin",
+      "x": 0.32,
+      "y": 0.62,
+      "label": "TANZANIA",
+      "on": "tanzania"
+     },
+     {
+      "k": "text",
+      "x": 0.5,
+      "y": 0.3,
+      "label": "DANAU NATRON",
+      "on": "natron"
+     }
+    ]
+   }
   },
-  "segments": [
-    {
-      "speaker": "b",
-      "say": "Bang! Ada danau yang bikin hewan mati jadi... patung batu?!",
-      "show": "Danau ini bikin hewan jadi... PATUNG?",
-      "emoji": "🗿",
-      "label": "Afrika",
-      "sfx": "low drone hit",
-      "react": "panic"
-    },
-    {
-      "speaker": "a",
-      "say": "Danau Natron. Di Tanzania. Airnya... merah darah.",
-      "show": "DANAU NATRON, Tanzania. MERAH DARAH",
-      "emoji": "🔴",
-      "label": "Tanzania",
-      "sfx": "water drip"
-    },
-    {
-      "speaker": "b",
-      "say": "Me, me-merah darah?! Kenapa bisa begitu?",
-      "show": "Kenapa MERAH?!",
-      "emoji": "🌡️",
-      "label": "Fakta #1",
-      "sfx": "static",
-      "react": "panic"
-    },
-    {
-      "speaker": "a",
-      "say": "Bakteri pencinta garam. Suhunya bisa enam puluh derajat. Dan basanya pH dua belas, setara pemutih.",
-      "show": "BAKTERI garam, s/d 60°C, pH 12 = PEMUTIH",
-      "emoji": "☣️",
-      "label": "Fakta #2",
-      "sfx": "bubbling + warning beep"
-    },
-    {
-      "speaker": "b",
-      "say": "Terus... hewan yang mati di situ gimana?",
-      "show": "Hewan yang mati di situ...?",
-      "emoji": "🕯️",
-      "label": "Hening",
-      "sfx": "heartbeat lalu silence",
-      "react": "scared"
-    },
-    {
-      "speaker": "a",
-      "say": "Tidak membusuk. Garam natron mengeringkannya jadi mumi. Garam yang sama dipakai Mesir kuno.",
-      "show": "TIDAK MEMBUSUK. Jadi MUMI, garam MESIR KUNO",
-      "emoji": "⚱️",
-      "label": "Fakta #3",
-      "sfx": "low boom",
-      "react": "scream"
-    },
-    {
-      "speaker": "a",
-      "say": "Anehnya, flamingo justru bersarang di sana.",
-      "show": "FLAMINGO justru bersarang di sana 🦩",
-      "emoji": "🦩",
-      "label": "Plot twist",
-      "sfx": "wind"
-    },
-    {
-      "speaker": "b",
-      "say": "Flamingo nekat banget! Kamu berani ke sana? Komen, dan follow!",
-      "show": "Kamu BERANI ke sana? KOMEN & FOLLOW 👇",
-      "emoji": "💬",
-      "label": "Komentar",
-      "sfx": "creak",
-      "react": "panic"
-    }
-  ],
-  "sources": [
-    "https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/",
-    "https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone",
-    "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone"
-  ],
-  "style": "horror",
-  "thumbnail": {
-    "top": "DANAU NATRON · TANZANIA",
-    "big": "HEWAN JADI MUMI?!",
-    "emoji": "🦩"
+  {
+   "speaker": "b",
+   "say": "Me, me-merah darah?! Kenapa bisa begitu?",
+   "show": "Kenapa MERAH?!",
+   "emoji": "🌡️",
+   "label": "Fakta #1",
+   "sfx": "static",
+   "react": "panic",
+   "scene": {
+    "bg": "lake",
+    "tint": "#b8323f",
+    "items": [
+     {
+      "k": "magnifier",
+      "x": 0.45,
+      "y": 0.95,
+      "s": 1.2
+     },
+     {
+      "k": "question",
+      "x": 0.8,
+      "y": 0.5,
+      "anim": "bob",
+      "on": "kenapa"
+     }
+    ]
+   }
   },
-  "comment": "Kalau kamu jadi flamingo, berani bersarang di danau ini? 🦩 Jawab di bawah 👇",
-  "en": {
-    "title": "The Deadliest Lake on Earth Turns Animals Into Mummies 😨 #shorts",
-    "description": "Lake Natron in Tanzania: blood-red, caustic water (pH up to 12) that dries dead animals into mummies. Scary true facts every day."
+  {
+   "speaker": "a",
+   "say": "Bakteri pencinta garam. Suhunya bisa enam puluh derajat. Dan basanya pH dua belas, setara pemutih.",
+   "show": "BAKTERI garam, s/d 60°C, pH 12 = PEMUTIH",
+   "emoji": "☣️",
+   "label": "Fakta #2",
+   "sfx": "bubbling + warning beep",
+   "scene": {
+    "bg": "lake",
+    "tint": "#b8323f",
+    "fx": "steam",
+    "items": [
+     {
+      "k": "bacteria",
+      "x": 0.22,
+      "y": 0.75,
+      "s": 1.1,
+      "on": "bakteri"
+     },
+     {
+      "k": "thermometer",
+      "x": 0.55,
+      "y": 0.82,
+      "anim": "fill",
+      "value": 0.85,
+      "label": "60°C",
+      "on": "suhu"
+     },
+     {
+      "k": "gauge",
+      "x": 0.82,
+      "y": 0.62,
+      "value": 0.95,
+      "label": "pH 12",
+      "on": "basa"
+     },
+     {
+      "k": "hazard",
+      "x": 0.82,
+      "y": 0.98,
+      "s": 0.5,
+      "on": "pemutih"
+     }
+    ]
+   }
   },
-  "cast": {
-    "a": {
-      "name": "Dr. Waru",
-      "color": "#3fb8a6",
-      "voice": {
-        "pitch": 0.89,
-        "speed": 0.95,
-        "stability": 0.6,
-        "style": 0.15
-      }
-    },
-    "b": {
-      "name": "Ucup",
-      "color": "#ff8a3d",
-      "voice": {
-        "pitch": 1.26,
-        "speed": 1.12,
-        "stability": 0.3,
-        "style": 0.6
-      }
-    }
+  {
+   "speaker": "b",
+   "say": "Terus... hewan yang mati di situ gimana?",
+   "show": "Hewan yang mati di situ...?",
+   "emoji": "🕯️",
+   "label": "Hening",
+   "sfx": "heartbeat lalu silence",
+   "react": "scared",
+   "scene": {
+    "bg": "night",
+    "tint": "#1a0f24",
+    "fx": "dust",
+    "items": [
+     {
+      "k": "bird",
+      "x": 0.1,
+      "y": 0.45,
+      "anim": "fly",
+      "s": 0.9
+     },
+     {
+      "k": "eye",
+      "x": 0.75,
+      "y": 0.45,
+      "s": 0.7,
+      "on": "hewan"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "a",
+   "say": "Tidak membusuk. Garam natron mengeringkannya jadi mumi. Garam yang sama dipakai Mesir kuno.",
+   "show": "TIDAK MEMBUSUK. Jadi MUMI, garam MESIR KUNO",
+   "emoji": "⚱️",
+   "label": "Fakta #3",
+   "sfx": "low boom",
+   "react": "scream",
+   "scene": {
+    "bg": "desert",
+    "cam": "zoomin",
+    "fx": "dust",
+    "items": [
+     {
+      "k": "bird",
+      "x": 0.3,
+      "y": 0.92,
+      "s": 1.25,
+      "stone": true,
+      "on": "membusuk"
+     },
+     {
+      "k": "text",
+      "x": 0.3,
+      "y": 0.28,
+      "label": "MUMI",
+      "on": "mumi"
+     },
+     {
+      "k": "pyramid",
+      "x": 0.75,
+      "y": 0.88,
+      "s": 1.1,
+      "on": "mesir"
+     },
+     {
+      "k": "mummy",
+      "x": 0.75,
+      "y": 0.97,
+      "s": 0.75,
+      "on": "kuno"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "a",
+   "say": "Anehnya, flamingo justru bersarang di sana.",
+   "show": "FLAMINGO justru bersarang di sana 🦩",
+   "emoji": "🦩",
+   "label": "Plot twist",
+   "sfx": "wind",
+   "scene": {
+    "bg": "lake",
+    "tint": "#c9566a",
+    "items": [
+     {
+      "k": "flamingo",
+      "x": 0.15,
+      "y": 0.92,
+      "anim": "walk",
+      "n": 2,
+      "s": 0.9
+     },
+     {
+      "k": "nest",
+      "x": 0.72,
+      "y": 0.95,
+      "on": "bersarang"
+     },
+     {
+      "k": "flamingo",
+      "x": 0.72,
+      "y": 0.82,
+      "s": 0.75,
+      "flip": true,
+      "on": "bersarang"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "b",
+   "say": "Flamingo nekat banget! Kamu berani ke sana? Komen, dan follow!",
+   "show": "Kamu BERANI ke sana? KOMEN & FOLLOW 👇",
+   "emoji": "💬",
+   "label": "Komentar",
+   "sfx": "creak",
+   "react": "panic",
+   "scene": {
+    "bg": "lake",
+    "tint": "#c9566a",
+    "fx": "sparkle",
+    "items": [
+     {
+      "k": "flamingo",
+      "x": 0.3,
+      "y": 0.92,
+      "anim": "bob",
+      "s": 1.1
+     },
+     {
+      "k": "text",
+      "x": 0.62,
+      "y": 0.35,
+      "label": "BERANI?",
+      "on": "berani"
+     },
+     {
+      "k": "arrow",
+      "x": 0.65,
+      "y": 0.75,
+      "on": "komen"
+     }
+    ]
+   }
   }
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/",
+  "https://www.discoverwildlife.com/plant-facts/animal-facts/lake-turns-animals-to-stone",
+  "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone"
+ ],
+ "style": "horror",
+ "thumbnail": {
+  "top": "DANAU NATRON · TANZANIA",
+  "big": "HEWAN JADI MUMI?!",
+  "emoji": "🦩"
+ },
+ "comment": "Kalau kamu jadi flamingo, berani bersarang di danau ini? 🦩 Jawab di bawah 👇",
+ "en": {
+  "title": "The Deadliest Lake on Earth Turns Animals Into Mummies 😨 #shorts",
+  "description": "Lake Natron in Tanzania: blood-red, caustic water (pH up to 12) that dries dead animals into mummies. Scary true facts every day."
+ },
+ "cast": {
+  "a": {
+   "name": "Dr. Waru",
+   "color": "#3fb8a6",
+   "voice": {
+    "pitch": 0.89,
+    "speed": 0.95,
+    "stability": 0.6,
+    "style": 0.15
+   }
+  },
+  "b": {
+   "name": "Ucup",
+   "color": "#ff8a3d",
+   "voice": {
+    "pitch": 1.26,
+    "speed": 1.12,
+    "stability": 0.3,
+    "style": 0.6
+   }
+  }
+ }
 }

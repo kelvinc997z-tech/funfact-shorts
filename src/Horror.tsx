@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, random} from 'remotion';
 import {continueRender, delayRender} from 'remotion';
 import {ToonStage, SpeakerPill, CastMember} from './Toon';
+import {SceneScreen, Scene} from './Scenes';
 
 // Baloo 2 ExtraBold (SIL OFL 1.1), disimpan lokal di public/fonts
 const BALOO = 'Baloo2Local';
@@ -14,7 +15,7 @@ if (typeof window !== 'undefined' && !(window as any).__balooLoaded) {
 }
 
 type Word = {w: string; s: number; e: number};
-type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string; speaker?: string; react?: string};
+type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string; speaker?: string; react?: string; scene?: Scene};
 type Ev = {t: number; kind: 'punch' | 'scare' | 'blackout'; until?: number};
 export type HorrorProps = {
   id: string; hook: string; duration: number; audio: string;
@@ -118,7 +119,7 @@ export const Horror: React.FC<HorrorProps> = (p) => {
   const teaserOn = p.teaser && t >= p.teaser.from && t < p.teaser.to;
   const teaserA = p.teaser ? interpolate(t - p.teaser.from, [0, 0.5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
   const toon = !!p.cast;
-  const L = toon ? {label: 345, emoji: 400, emojiSize: 220, cap: 680, teaser: 250} : {label: 470, emoji: 580, emojiSize: 380, cap: 1090, teaser: 1420};
+  const L = toon ? {label: 345, emoji: 400, emojiSize: 220, cap: 1035, teaser: 900} : {label: 470, emoji: 580, emojiSize: 380, cap: 1090, teaser: 1420};
   const keys = new Set(seg.show.split(/\s+/).filter((w) => /[A-Z]{2,}|\d/.test(w) && w === w.toUpperCase()).map(clean));
 
   return (
@@ -129,17 +130,17 @@ export const Horror: React.FC<HorrorProps> = (p) => {
         <Fog color={theme.accent} />
 
         {/* label kasus */}
-        <div style={{position: 'absolute', top: L.label, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        {!toon && <div style={{position: 'absolute', top: L.label, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
           <div style={{opacity: rise * 0.9, color: theme.accent, fontSize: 44, fontWeight: 800, letterSpacing: 8, textTransform: 'uppercase',
             borderTop: `3px solid ${theme.accent}88`, borderBottom: `3px solid ${theme.accent}88`, padding: '8px 30px'}}>{seg.label}</div>
-        </div>
+        </div>}
 
         {/* emoji muncul dari gelap */}
-        <div style={{position: 'absolute', top: L.emoji, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        {!toon && <div style={{position: 'absolute', top: L.emoji, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
           <div style={{fontSize: L.emojiSize, lineHeight: 1, opacity: 0.25 + 0.75 * rise,
             transform: `translateY(${(1 - rise) * 120 + Math.sin(frame / 18) * 10}px) scale(${0.9 + 0.1 * rise})`,
             filter: `grayscale(0.65) brightness(${0.55 + 0.35 * rise}) contrast(1.2) drop-shadow(0 0 40px ${theme.hl}aa) drop-shadow(0 30px 40px #000)`}}>{seg.emoji}</div>
-        </div>
+        </div>}
 
         {/* subtitle karaoke */}
         {!toon && (
@@ -156,6 +157,8 @@ export const Horror: React.FC<HorrorProps> = (p) => {
       {toon && (
         <>
           <AbsoluteFill style={{opacity: blackout ? 0.15 : 1}}>
+            <SceneScreen scene={seg.scene} emoji={seg.emoji} label={seg.label} t={t} segStart={tm.start} segEnd={timings[si + 1]?.start ?? p.duration}
+              words={tm.words} accent={theme.hl} x={50} y={interpolate(hookSmall, [0, 1], [400, 330])} w={980} h={680} />
             <ToonStage frame={frame} fps={fps} t={t} cast={p.cast!} segments={segments} timings={timings} si={si} events={ev} />
           </AbsoluteFill>
           <div style={{position: 'absolute', top: L.cap, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, padding: '0 60px'}}>

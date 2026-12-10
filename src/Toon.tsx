@@ -142,7 +142,7 @@ export const ToonStage: React.FC<{
   };
   // kamera: close-up reaksi Ucup saat scare / panik
   const focus = scare !== undefined ? 1 : react === 'panic' && spk === 'b' ? 0.35 : 0;
-  const zoom = 1 + focus * 0.3; const fx = 760; const fy = 1300;
+  const zoom = 1 + focus * 0.3; const fx = 780; const fy = 1650;
   const shake = scare !== undefined && scare < 0.35 ? Math.sin(frame * 2.1) * 10 : 0;
   return (
     <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
@@ -154,10 +154,11 @@ export const ToonStage: React.FC<{
       </defs>
       <g transform={`translate(${fx + shake} ${fy}) scale(${zoom}) translate(${-fx} ${-fy})`} filter="url(#boil)">
         {/* lantai panggung: pita warna flat */}
-        <path d="M-20 1560 L1100 1560 L1100 1960 L-20 1960 Z" fill="#2a1838" {...st} />
-        <path d="M-20 1600 L1100 1600" stroke="#3b2550" strokeWidth={14} />
-        <g transform="translate(320 1575)"><Waru p={pose('a')} color={cast.a?.color || '#3fb8a6'} /></g>
-        <g transform="translate(770 1580)"><Ucup p={pose('b')} color={cast.b?.color || '#ff8a3d'} /></g>
+        <path d="M-20 1830 L1100 1830 L1100 1960 L-20 1960 Z" fill="#2a1838" {...st} />
+        <path d="M-20 1860 L1100 1860" stroke="#3b2550" strokeWidth={14} />
+        {spk === 'a' && !blackout && <path d={`M${300 + 0.8 * 130} ${1850 - 0.8 * 165} L240 1080 L840 1080 Z`} fill="#9cff8a" opacity={0.10 + 0.04 * Math.sin(tq * 9)} />}
+        <g transform="translate(300 1850) scale(0.8)"><Waru p={pose('a')} color={cast.a?.color || '#3fb8a6'} /></g>
+        <g transform="translate(780 1855) scale(0.8)"><Ucup p={pose('b')} color={cast.b?.color || '#ff8a3d'} /></g>
       </g>
     </svg>
   );
