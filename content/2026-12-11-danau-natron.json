@@ -27,67 +27,80 @@
     "accent": "#ff4d3d",
     "hl": "#ffe0c2"
   },
-  "hook": "DANAU PENGUBAH JADI PATUNG",
+  "hook": "DANAU PALING MEMATIKAN",
   "teaser": {
-    "text": "Fakta terakhir bikin merinding 😨",
-    "segment": 2
+    "text": "Nasib hewannya bikin merinding 😨",
+    "segment": 3
   },
   "segments": [
     {
-      "say": "Ada danau di Afrika yang bikin hewan mati terlihat... seperti patung batu.",
-      "show": "Danau ini bikin hewan mati jadi... PATUNG?",
+      "speaker": "b",
+      "say": "Bang! Ada danau yang bikin hewan mati jadi... patung batu?!",
+      "show": "Danau ini bikin hewan jadi... PATUNG?",
       "emoji": "🗿",
       "label": "Afrika",
-      "visual": "Siluet burung kaku berdiri di atas batu, layar merah gelap; kabut merah tipis bergerak; zoom pelan ke siluet; grain kuat.",
-      "sfx": "low drone hit"
+      "sfx": "low drone hit",
+      "react": "panic"
     },
     {
-      "say": "Namanya Danau Natron, di Tanzania. Dan airnya... merah darah.",
-      "show": "DANAU NATRON, Tanzania. Airnya MERAH DARAH",
+      "speaker": "a",
+      "say": "Danau Natron. Di Tanzania. Airnya... merah darah.",
+      "show": "DANAU NATRON, Tanzania. MERAH DARAH",
       "emoji": "🔴",
       "label": "Tanzania",
-      "visual": "Bentuk danau oval mengisi layar, warnanya memudar dari biru ke merah pekat seperti tinta menyebar; riak air pelan.",
-      "sfx": "water drip + distant wind"
+      "sfx": "water drip"
     },
     {
-      "say": "Merahnya dari bakteri pencinta garam. Suhunya bisa sampai 60 derajat Celsius.",
-      "show": "Merah dari BAKTERI garam. Suhu s/d 60°C",
+      "speaker": "b",
+      "say": "Me, me-merah darah?! Kenapa bisa begitu?",
+      "show": "Kenapa MERAH?!",
       "emoji": "🌡️",
       "label": "Fakta #1",
-      "visual": "Angka '60°C' besar menghitung naik dengan efek panas bergelombang (heat distortion); titik-titik bakteri merah berdenyut di latar.",
-      "sfx": "bubbling + rising tone"
+      "sfx": "static",
+      "react": "panic"
     },
     {
-      "say": "Kadar basanya bisa mencapai pH 12... setara cairan pemutih.",
-      "show": "pH bisa 12 = setara PEMUTIH ⚠️",
+      "speaker": "a",
+      "say": "Bakteri pencinta garam. Suhunya bisa enam puluh derajat. Dan basanya pH dua belas, setara pemutih.",
+      "show": "BAKTERI garam, s/d 60°C, pH 12 = PEMUTIH",
       "emoji": "☣️",
       "label": "Fakta #2",
-      "visual": "Skala pH 0-14 vertikal, penanda meluncur ke 12 dan berkedip merah; ikon peringatan glitch; vignette menyempit.",
-      "sfx": "static + warning beep pelan"
+      "sfx": "bubbling + warning beep"
     },
     {
-      "say": "Dan hewan yang mati di sini... tidak membusuk.",
-      "show": "Hewan yang mati di sini... TIDAK MEMBUSUK",
+      "speaker": "b",
+      "say": "Terus... hewan yang mati di situ gimana?",
+      "show": "Hewan yang mati di situ...?",
       "emoji": "🕯️",
       "label": "Hening",
-      "visual": "Lampu berkedip 2x lalu layar hampir hitam; hanya teks putih kecil di tengah. Momen jeda hening.",
-      "sfx": "heartbeat 2x lalu silence"
+      "sfx": "heartbeat lalu silence",
+      "react": "scared"
     },
     {
-      "say": "Bukan jadi batu. Garam natron menyedot cairannya jadi mumi, bahan mumi Mesir kuno.",
-      "show": "Bukan BATU... tapi MUMI! Garam yang sama dipakai MESIR KUNO",
+      "speaker": "a",
+      "say": "Tidak membusuk. Garam natron mengeringkannya jadi mumi. Garam yang sama dipakai Mesir kuno.",
+      "show": "TIDAK MEMBUSUK. Jadi MUMI, garam MESIR KUNO",
       "emoji": "⚱️",
       "label": "Fakta #3",
-      "visual": "Teks 'BATU' dicoret silang merah, berganti 'MUMI'; siluet burung retak berubah jadi siluet berbalut; ikon piramida samar di belakang; flash putih singkat.",
-      "sfx": "low boom + dry crackle"
+      "sfx": "low boom",
+      "react": "scream"
     },
     {
-      "say": "Anehnya, flamingo justru bersarang di sini. Kamu berani mendekat? Komen, dan follow.",
-      "show": "FLAMINGO justru bersarang di sini 🦩 Berani mendekat? Komen 👇",
+      "speaker": "a",
+      "say": "Anehnya, flamingo justru bersarang di sana.",
+      "show": "FLAMINGO justru bersarang di sana 🦩",
       "emoji": "🦩",
+      "label": "Plot twist",
+      "sfx": "wind"
+    },
+    {
+      "speaker": "b",
+      "say": "Flamingo nekat banget! Kamu berani ke sana? Komen, dan follow!",
+      "show": "Kamu BERANI ke sana? KOMEN & FOLLOW 👇",
+      "emoji": "💬",
       "label": "Komentar",
-      "visual": "Siluet flamingo pink muncul di tepi danau merah, kabut kembali menebal menuju frame awal (loop); tombol follow berdenyut.",
-      "sfx": "wind + drone fade-in (nyambung ke hook)"
+      "sfx": "creak",
+      "react": "panic"
     }
   ],
   "sources": [
@@ -105,5 +118,27 @@
   "en": {
     "title": "The Deadliest Lake on Earth Turns Animals Into Mummies 😨 #shorts",
     "description": "Lake Natron in Tanzania: blood-red, caustic water (pH up to 12) that dries dead animals into mummies. Scary true facts every day."
+  },
+  "cast": {
+    "a": {
+      "name": "Dr. Waru",
+      "color": "#3fb8a6",
+      "voice": {
+        "pitch": 0.89,
+        "speed": 0.95,
+        "stability": 0.6,
+        "style": 0.15
+      }
+    },
+    "b": {
+      "name": "Ucup",
+      "color": "#ff8a3d",
+      "voice": {
+        "pitch": 1.26,
+        "speed": 1.12,
+        "stability": 0.3,
+        "style": 0.6
+      }
+    }
   }
 }

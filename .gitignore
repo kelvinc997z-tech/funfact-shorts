@@ -1,8 +1,10 @@
 node_modules
 out/
 public/*/
+!public/fonts/
 client_secret*.json
 token.json
 .auth_state.json
 __pycache__/
 .venv/
+.tts_cache/

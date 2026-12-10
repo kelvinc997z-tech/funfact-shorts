@@ -60,15 +60,27 @@ def sfx(kind):
 
 VOICE_ID = os.environ.get("ELEVEN_VOICE_ID", "eESTQeTcGUli0jYysKtx")  # Senandika (Indonesia)
 
-def eleven(text, prev="", nxt=""):
-    """ElevenLabs TTS + timestamp per kata. Key disisipkan proxy (header xi-api-key)."""
+def eleven(text, prev="", nxt="", voice=None):
+    """ElevenLabs TTS + timestamp per kata, dengan cache lokal (hemat kuota saat revisi)."""
+    import hashlib
+    key = hashlib.sha1(json.dumps([text, prev, nxt, voice, VOICE_ID], sort_keys=True).encode()).hexdigest()[:16]
+    cdir = os.path.join(".tts_cache"); os.makedirs(cdir, exist_ok=True); cf = os.path.join(cdir, key + ".npz")
+    if os.path.exists(cf):
+        z = np.load(cf, allow_pickle=True); return z["y"], list(z["words"])
+    y, words = _eleven(text, prev, nxt, voice)
+    np.savez(cf, y=y, words=np.array(words, dtype=object)); return y, words
+
+def _eleven(text, prev="", nxt="", voice=None):
     import base64, subprocess, urllib.request
     body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev, "next_text": nxt,
-                       "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.05}}).encode()
+                       "voice_settings": {"stability": (voice or {}).get("stability", 0.4), "similarity_boost": 0.8, "style": (voice or {}).get("style", 0.35),
+                                          "use_speaker_boost": True, "speed": min(1.2, max(0.7, (voice or {}).get("speed", 1.05)))}}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}/with-timestamps?output_format=mp3_44100_128",
         data=body, headers={"Content-Type": "application/json", "xi-api-key": os.environ.get("ELEVEN_API_KEY", "proxy-injected")})
     d = json.load(urllib.request.urlopen(req, timeout=120))
-    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
+    pitch = (voice or {}).get("pitch", 1.0)
+    af = ["-af", f"rubberband=pitch={pitch}:formant=preserved"] if abs(pitch - 1) > 0.01 else []
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", *af, "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
                          input=base64.b64decode(d["audio_base64"]), capture_output=True, check=True).stdout
     y = np.frombuffer(pcm, dtype=np.float32).copy()
     a = d["alignment"]; words = []; w = ""; ws = None
@@ -174,12 +186,15 @@ def main(path):
     parts = [np.zeros(int(LEAD * SR))]; cur = LEAD; timings = []; segs = c["segments"]
     for i, s in enumerate(segs):
         if use_eleven:
-            y, words = eleven(s["say"], segs[i-1]["say"] if i else "", segs[i+1]["say"] if i + 1 < len(segs) else "")
+            voice = c.get("cast", {}).get(s.get("speaker", ""), {}).get("voice")
+            same = lambda j: c.get("cast") is None or segs[j].get("speaker") == s.get("speaker")
+            y, words = eleven(s["say"], segs[i-1]["say"] if i and same(i-1) else "",
+                              segs[i+1]["say"] if i + 1 < len(segs) and same(i+1) else "", voice)
         else:
             y, words = synth(m, tk, s["say"], s.get("seed", 7 + i)), []
         timings.append({"start": round(cur, 3), "end": round(cur + len(y) / SR, 3),
                         "words": [{"w": x["w"], "s": round(cur + x["s"], 3), "e": round(cur + x["e"], 3)} for x in words]})
-        gap = GAP + (0.8 if "silence" in s.get("sfx", "").lower() else 0)
+        gap = GAP + (1.3 if "silence" in s.get("sfx", "").lower() else 0)
         parts += [y, np.zeros(int(gap * SR))]; cur += len(y) / SR + gap
     voice = np.concatenate(parts); dur = len(voice) / SR + 0.8
     voice = np.pad(voice, (0, int(dur * SR) - len(voice)))
@@ -200,9 +215,10 @@ def main(path):
                 a, b = int(tm["end"] * SR), int((tm["end"] + 0.8) * SR)
                 mix[a:b] -= bed[a:b] * 0.95
                 put(sfx_horror("riser", i), tm["end"] - 1.6, 0.8)
-                if i + 1 < len(timings):
-                    put(sfx_horror("boom", i), timings[i + 1]["start"], 1.0); put(sfx_horror("ring", i), timings[i + 1]["start"] + 0.3, 1.0)
-                    events.append({"t": timings[i + 1]["start"], "kind": "scare"})
+                if i + 1 < len(timings):  # boom tepat setelah gelap, ±0.45 dtk sebelum kalimat berikutnya
+                    tb = tm["end"] + 0.85
+                    put(sfx_horror("boom", i), tb, 1.0); put(sfx_horror("ring", i), tb + 0.3, 1.0)
+                    events.append({"t": tb, "kind": "scare"})
                 events.append({"t": tm["end"], "kind": "blackout", "until": tm["end"] + 0.8})
             for j, k in enumerate(sfx_kinds(txt)):
                 if k == "boom" and i == 0: continue

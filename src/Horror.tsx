@@ -1,14 +1,26 @@
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, random} from 'remotion';
+import {continueRender, delayRender} from 'remotion';
+import {ToonStage, SpeakerPill, CastMember} from './Toon';
+
+// Baloo 2 ExtraBold (SIL OFL 1.1), disimpan lokal di public/fonts
+const BALOO = 'Baloo2Local';
+if (typeof window !== 'undefined' && !(window as any).__balooLoaded) {
+  (window as any).__balooLoaded = true;
+  const h = delayRender('Baloo 2');
+  new FontFace(BALOO, `url(${staticFile('fonts/Baloo2-ExtraBold.woff2')})`, {weight: '800'}).load()
+    .then((f) => { (document as any).fonts.add(f); continueRender(h); })
+    .catch(() => continueRender(h));
+}
 
 type Word = {w: string; s: number; e: number};
-type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string};
+type Seg = {say: string; show: string; emoji: string; label: string; visual?: string; sfx?: string; speaker?: string; react?: string};
 type Ev = {t: number; kind: 'punch' | 'scare' | 'blackout'; until?: number};
 export type HorrorProps = {
   id: string; hook: string; duration: number; audio: string;
   theme: {bg1: string; bg2: string; accent: string; hl: string};
   segments: Seg[]; timings: {start: number; end: number; words?: Word[]}[];
-  teaser?: {text: string; from: number; to: number}; events?: Ev[];
+  teaser?: {text: string; from: number; to: number}; events?: Ev[]; cast?: Record<string, CastMember>;
 };
 
 const FONT = 'Inter, "Noto Color Emoji", sans-serif';
@@ -46,7 +58,7 @@ const Fog: React.FC<{color: string}> = ({color}) => {
   );
 };
 
-const Karaoke: React.FC<{words: Word[]; t: number; keys: Set<string>; hl: string}> = ({words, t, keys, hl}) => {
+const Karaoke: React.FC<{words: Word[]; t: number; keys: Set<string>; hl: string; font?: string; size?: number}> = ({words, t, keys, hl, font, size}) => {
   const groups: Word[][] = [];
   words.forEach((w) => {
     const g = groups[groups.length - 1];
@@ -62,7 +74,7 @@ const Karaoke: React.FC<{words: Word[]; t: number; keys: Set<string>; hl: string
         const ca = active && key ? 7 : 2;
         return (
           <span key={i} style={{
-            display: 'inline-block', margin: '0 18px', fontSize: 96, fontWeight: 900, fontFamily: FONT, textTransform: 'uppercase',
+            display: 'inline-block', margin: '0 18px', fontSize: size || 96, fontWeight: 900, fontFamily: font || FONT, textTransform: 'uppercase',
             color: active ? hl : key ? '#e9d9c9' : '#cfc6bd', opacity: t < w.s ? 0.35 : 1, lineHeight: 1.15,
             textShadow: `${-ca}px 0 0 rgba(255,0,40,0.75), ${ca}px 0 0 rgba(0,220,255,0.55), 0 8px 18px rgba(0,0,0,0.9)`,
             transform: active ? 'scale(1.08)' : 'scale(1)',
@@ -105,6 +117,8 @@ export const Horror: React.FC<HorrorProps> = (p) => {
 
   const teaserOn = p.teaser && t >= p.teaser.from && t < p.teaser.to;
   const teaserA = p.teaser ? interpolate(t - p.teaser.from, [0, 0.5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
+  const toon = !!p.cast;
+  const L = toon ? {label: 345, emoji: 400, emojiSize: 220, cap: 680, teaser: 250} : {label: 470, emoji: 580, emojiSize: 380, cap: 1090, teaser: 1420};
   const keys = new Set(seg.show.split(/\s+/).filter((w) => /[A-Z]{2,}|\d/.test(w) && w === w.toUpperCase()).map(clean));
 
   return (
@@ -115,31 +129,44 @@ export const Horror: React.FC<HorrorProps> = (p) => {
         <Fog color={theme.accent} />
 
         {/* label kasus */}
-        <div style={{position: 'absolute', top: 470, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{position: 'absolute', top: L.label, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
           <div style={{opacity: rise * 0.9, color: theme.accent, fontSize: 44, fontWeight: 800, letterSpacing: 8, textTransform: 'uppercase',
             borderTop: `3px solid ${theme.accent}88`, borderBottom: `3px solid ${theme.accent}88`, padding: '8px 30px'}}>{seg.label}</div>
         </div>
 
         {/* emoji muncul dari gelap */}
-        <div style={{position: 'absolute', top: 580, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
-          <div style={{fontSize: 380, lineHeight: 1, opacity: 0.25 + 0.75 * rise,
+        <div style={{position: 'absolute', top: L.emoji, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+          <div style={{fontSize: L.emojiSize, lineHeight: 1, opacity: 0.25 + 0.75 * rise,
             transform: `translateY(${(1 - rise) * 120 + Math.sin(frame / 18) * 10}px) scale(${0.9 + 0.1 * rise})`,
             filter: `grayscale(0.65) brightness(${0.55 + 0.35 * rise}) contrast(1.2) drop-shadow(0 0 40px ${theme.hl}aa) drop-shadow(0 30px 40px #000)`}}>{seg.emoji}</div>
         </div>
 
         {/* subtitle karaoke */}
-        <div style={{position: 'absolute', top: 1090, left: 0, right: 0, display: 'flex', justifyContent: 'center', padding: '0 70px'}}>
-          {tm.words && tm.words.length ? <Karaoke words={tm.words} t={t} keys={keys} hl={theme.hl} /> : null}
-        </div>
+        {!toon && (
+          <div style={{position: 'absolute', top: L.cap, left: 0, right: 0, display: 'flex', justifyContent: 'center', padding: '0 70px'}}>
+            {tm.words && tm.words.length ? <Karaoke words={tm.words} t={t} keys={keys} hl={theme.hl} /> : null}
+          </div>
+        )}
       </AbsoluteFill>
 
       {/* lapisan atmosfer (tidak ikut kamera) */}
       <AbsoluteFill style={{background: `radial-gradient(ellipse at center, transparent 35%, rgba(0,0,0,${breathe + 0.25}) 100%)`}} />
       <AbsoluteFill style={{background: 'repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0px, rgba(0,0,0,0.18) 2px, transparent 2px, transparent 5px)'}} />
       <Grain />
+      {toon && (
+        <>
+          <AbsoluteFill style={{opacity: blackout ? 0.15 : 1}}>
+            <ToonStage frame={frame} fps={fps} t={t} cast={p.cast!} segments={segments} timings={timings} si={si} events={ev} />
+          </AbsoluteFill>
+          <div style={{position: 'absolute', top: L.cap, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, padding: '0 60px'}}>
+            {seg.speaker && p.cast![seg.speaker] && <SpeakerPill name={p.cast![seg.speaker].name} color={p.cast![seg.speaker].color} font={BALOO} />}
+            {tm.words && tm.words.length ? <Karaoke words={tm.words} t={t} keys={keys} hl={theme.hl} font={BALOO} size={84} /> : null}
+          </div>
+        </>
+      )}
 
       {/* hook */}
-      <div style={{position: 'absolute', left: 0, right: 0, top: interpolate(hookSmall, [0, 1], [190, 100]), display: 'flex', justifyContent: 'center',
+      <div style={{position: 'absolute', left: 0, right: 0, top: interpolate(hookSmall, [0, 1], [toon ? 150 : 190, 100]), display: 'flex', justifyContent: 'center',
         transform: `scale(${interpolate(hookSmall, [0, 1], [1, 0.6])})`}}>
         <div style={{maxWidth: 960, textAlign: 'center'}}>
           <div style={{color: theme.hl, fontSize: 30, fontWeight: 800, letterSpacing: 10, marginBottom: 10}}>● REC · FAKTA SERAM</div>
@@ -151,7 +178,7 @@ export const Horror: React.FC<HorrorProps> = (p) => {
       </div>
 
       {teaserOn && (
-        <div style={{position: 'absolute', top: 1420, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: teaserA}}>
+        <div style={{position: 'absolute', top: L.teaser, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: teaserA}}>
           <div style={{color: '#fff', background: `${theme.hl}cc`, fontWeight: 900, fontSize: 48, padding: '12px 30px', borderRadius: 10, letterSpacing: 1}}>{p.teaser!.text}</div>
         </div>
       )}
