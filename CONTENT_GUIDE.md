@@ -7,6 +7,16 @@ Wajib `"style": "horror"` + field `thumbnail` {top, big, emoji}. Contoh lengkap:
 **Aturan horor aman monetisasi:** fakta nyata dengan ≥2 sumber tepercaya; tanpa gore/kekerasan/korban nyata yang dieksploitasi; legenda disebut sebagai legenda lalu diluruskan dengan sains; emoji terlarang: 🩸 🔪 🪓 🔫 💉 🧟 ⚰️.
 **Per segmen** tambahkan `visual` (arahan) dan `sfx` (kata kunci yang dikenali: boom/hit/crack, heartbeat, whisper, static/buzz, creak/scrape, sonar/ping/beep, tick/typewriter, drip/bubbling, rising, silence). Tepat SATU segmen berisi `silence` (jeda hening + lampu padam) tepat sebelum fakta paling ngeri → otomatis riser + scare boom.
 
+## 0. FORMAT STANDAR: duo kartun Dr. Waru & Ucup (wajib)
+Setiap video = horor fakta + **dialog dua tokoh kartun orisinal** (gaya sci-fi sitcom toon: garis bergetar, warna flat).
+- **Ucup** (`"speaker": "b"`): penakut, bertanya, panik, gagap ("Me, me-merah?!"), membuka video (hook) dan menutup (CTA).
+- **Dr. Waru** (`"speaker": "a"`): ilmuwan kalem, datar, menjawab dengan fakta pendek. Lelucon datang dari kontras reaksi mereka.
+- Salin blok `"cast"` PERSIS dari `content/2026-12-10-danau-natron.json` (nama, warna, setelan suara).
+- 8 segmen: 0 Ucup hook → 1 Waru reveal → 2 Ucup panik bertanya → 3–4 Waru fakta → 5 Ucup takut bertanya (sfx `silence`, react `scared`) → 6 Waru fakta paling ngeri (react `scream`) → 7 Ucup CTA (atau 6 Waru twist + 7 Ucup CTA).
+- `react` opsional per segmen: `panic` (Ucup gemetar + kamera mendekat), `scared` (keduanya tegang), `scream` (dipakai di segmen setelah jeda hening).
+- Gagap ditulis per suku kata dengan koma ("Ze, zombie?!"), jangan pakai tanda hubung berulang. Nama ilmiah ditulis sesuai bunyi di `say`, ejaan asli di `show`.
+- Jangan meniru karakter, nama, atau gaya bicara acara kartun mana pun.
+
 ## 1. Riset topik
 - Pilih fakta yang **mengejutkan tapi BENAR**. Wajib dicek dari minimal 2 sumber tepercaya (jurnal, NASA, NatGeo, Smithsonian, BBC, universitas, museum).
 - Hindari mitos populer yang ternyata salah (contoh: "manusia cuma pakai 10% otak", "Tembok Besar terlihat dari luar angkasa").
@@ -17,6 +27,7 @@ Wajib `"style": "horror"` + field `thumbnail` {top, big, emoji}. Contoh lengkap:
 ## 2. Struktur naskah (± 450–550 karakter total di semua `say`, hemat kuota ElevenLabs)
 | Segmen | Isi | Durasi |
 |---|---|---|
+| (lihat format duo di atas) | | |
 | 0 HOOK | Klaim paling mengejutkan, langsung tanpa basa-basi ("Hewan ini punya 3 jantung!") | 2–3 dtk |
 | 1 REVEAL | Jawaban/subjek ("Namanya gurita.") | 1–2 dtk |
 | 2–5 FAKTA | 3–4 fakta pendek, makin lama makin mengejutkan; tiap kalimat ≤ 15 kata | 5–7 dtk/fakta |
