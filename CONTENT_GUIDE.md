@@ -44,6 +44,9 @@ Setiap segmen boleh (dan sebaiknya) punya `"image"`: deskripsi adegan dalam **ba
 - **Fakta seram**: fenomena/makhluk/tempat nyata, seperti contoh.
 - **Kisah horor**: kisah NYATA terdokumentasi yang menyeramkan atau misterius (mis. insiden, hilangnya kapal/orang, tempat terbengkalai, eksperimen ganjil) dengan sumber tepercaya; atau legenda/cerita rakyat yang JELAS disebut legenda ("katanya", "menurut legenda") dan diakhiri penjelasan ilmiah/fakta yang diketahui. Tanpa gore, tanpa menyebut korban secara merendahkan, tanpa menuduh orang nyata. Hook boleh "KISAH NYATA ..." ; label segmen boleh "Kronologi", "Kejadian", "Misteri", "Penjelasan". Dr. Waru tetap pencerita kalem, Ucup tetap penakut.
 
+### SEO otomatis saat upload (scripts/seo.py)
+Uploader otomatis menambah tag dari riset kata kunci (hanya frasa yang semua kata pentingnya ada di naskah), tag niche channel, tautan "Tonton juga", playlist, link subscribe, dan #shorts. Jangan menaruh nama film/serial/game/merek di tags (dianggap menyesatkan).
+
 ## 1. Riset topik
 - Pilih fakta yang **mengejutkan tapi BENAR**. Wajib dicek dari minimal 2 sumber tepercaya (jurnal, NASA, NatGeo, Smithsonian, BBC, universitas, museum).
 - Hindari mitos populer yang ternyata salah (contoh: "manusia cuma pakai 10% otak", "Tembok Besar terlihat dari luar angkasa").

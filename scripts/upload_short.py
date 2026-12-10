@@ -194,6 +194,14 @@ def main():
         body["localizations"] = {"en": {"title": content["en"]["title"][:100], "description": content["en"].get("description", "")}}
         body["snippet"]["defaultLanguage"] = "id"
     youtube = build("youtube", "v3", credentials=load_credentials(args.token))
+    if content.get("id"):  # SEO otomatis: tag diperkaya riset kata kunci, deskripsi + tautan internal
+        try:
+            import seo
+            desc2, tags2 = seo.enrich(content, youtube)
+            body["snippet"]["description"], body["snippet"]["tags"] = desc2, tags2
+            print(f"SEO: {len(tags2)} tag ({len(','.join(tags2))} karakter), deskripsi {len(desc2)} karakter")
+        except Exception as e:
+            print(f"SEO tambahan dilewati: {e}")
     print(f"Mengupload {args.video} ...")
     part = "snippet,status,localizations" if "localizations" in body else "snippet,status"
     resp = upload(youtube, args.video, body, part)

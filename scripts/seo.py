@@ -1,0 +1,146 @@
+"""Penguat SEO otomatis untuk setiap upload.
+- Tag: diisi sampai ±480 karakter dengan frasa pencarian YouTube Indonesia yang RELEVAN dan JUJUR
+  (setiap kata pentingnya harus ada di naskah/judul/deskripsi), plus tag niche channel.
+- Deskripsi: pastikan #shorts, tambah "Tonton juga" (3 video terakhir), link playlist, link subscribe.
+Pakai manual untuk video lama: python scripts/seo.py update <videoId> content/<id>.json [--token scripts/token.json]
+"""
+import glob, json, os, re, sys
+
+CHANNEL_ID = "UC9A8-dTNpzC6nVMmsyiB3ng"
+NICHE = ["fakta seram", "misteri", "kisah horor", "cerita seram", "fakta menakutkan", "misteri dunia", "fakta unik",
+         "tahukah kamu", "kisah nyata", "horor", "scary facts", "shorts"]
+GENERIC = set("fakta seram misteri unik dunia menakutkan tahukah kamu paling yang di dan ini itu nyata kisah horor cerita "
+              "adalah ternyata bikin merinding terbaru dari ke untuk jadi".split())
+BLOCK = ("the last of us", "minecraft", "roblox", "spongebob", "upin", "anime", "dracin", "drama", "film", "trans7",
+         "cinta", "dong", "sejarah indonesia")
+MAX_TAGS = 480
+
+
+def _words(s):
+    return re.findall(r"[a-z0-9]+", s.lower())
+
+
+def content_text(c):
+    parts = [c.get("title", ""), c.get("description", ""), " ".join(c.get("tags", []))]
+    parts += [s.get("say", "") + " " + s.get("show", "") for s in c.get("segments", [])]
+    return " ".join(parts).lower()
+
+
+def subjects(c):
+    slug = c["id"].split("-", 3)[-1].replace("-", " ")
+    subs = [slug] + [t for t in c.get("tags", [])[:6] if len(t) > 3]
+    seen, out = set(), []
+    for s in subs:
+        if s.lower() not in seen and not any(g == s.lower() for g in NICHE):
+            seen.add(s.lower()); out.append(s)
+    return out[:3]
+
+
+def research(c):
+    try:
+        sys.path.insert(0, os.path.dirname(__file__))
+        from keywords import suggest
+    except Exception:
+        return []
+    text = set(_words(content_text(c)))
+    score = {}
+    for s in subjects(c):
+        for q in [s, f"{s} adalah", f"fakta {s}", f"misteri {s}", f"{s} di"]:
+            for rank, sug in enumerate(suggest(q)):
+                k = sug.lower().strip()
+                if any(b in k for b in BLOCK):
+                    continue
+                important = [w for w in _words(k) if w not in GENERIC and len(w) > 2]
+                if important and all(w in text for w in important):  # jujur: semua kata penting ada di konten
+                    score[k] = score.get(k, 0) + 10 - rank
+    return [k for k, _ in sorted(score.items(), key=lambda x: -x[1])]
+
+
+def build_tags(c, extra=None):
+    tags, total = [], 0
+    for t in list(c.get("tags", [])) + list(extra or []) + NICHE:
+        t = t.strip().lower()
+        if not t or t in tags or any(b in t for b in BLOCK) or len(t) > 60:
+            continue
+        cost = len(t) + (2 if " " in t else 0) + 1  # YouTube menghitung kutip untuk tag berspasi
+        if total + cost > MAX_TAGS:
+            continue
+        tags.append(t); total += cost
+    return tags
+
+
+def recent_videos(cur_id, n=3):
+    root = os.path.join(os.path.dirname(__file__), "..")
+    out = []
+    for f in sorted(glob.glob(os.path.join(root, "uploaded", "*.txt")), reverse=True):
+        vid = os.path.basename(f)[:-4]
+        cf = os.path.join(root, "content", vid + ".json")
+        if vid == cur_id or not os.path.exists(cf):
+            continue
+        url = open(f).read().split()[0]
+        c = json.load(open(cf))
+        if c.get("style") != "horror":
+            continue
+        out.append((re.sub(r"\s*#\w+", "", c["title"]).strip(), url))
+        if len(out) >= n:
+            break
+    return out
+
+
+def build_description(c, playlist_id=None):
+    d = c.get("description", "").rstrip()
+    lines = d.split("\n")
+    # pastikan baris hashtag ada #shorts
+    for i in range(len(lines) - 1, -1, -1):
+        if lines[i].strip().startswith("#"):
+            if "#shorts" not in lines[i].lower():
+                lines[i] = lines[i].rstrip() + " #shorts"
+            break
+    else:
+        lines.append("#faktaseram #misteri #shorts")
+    tags_line = lines.pop(i) if lines and lines[i].strip().startswith("#") else ""
+    body = "\n".join(lines).rstrip()
+    extra = []
+    rv = recent_videos(c["id"])
+    if rv:
+        extra.append("▶️ Tonton juga:\n" + "\n".join(f"• {t}: {u}" for t, u in rv))
+    if playlist_id:
+        extra.append(f"📺 Semua video horor: https://www.youtube.com/playlist?list={playlist_id}")
+    extra.append(f"🔔 Subscribe biar nggak ketinggalan: https://www.youtube.com/channel/{CHANNEL_ID}?sub_confirmation=1")
+    out = body + "\n\n" + "\n\n".join(extra) + ("\n\n" + tags_line if tags_line else "")
+    return out[:4900]
+
+
+def find_playlist(youtube, name="Fakta Seram"):
+    try:
+        for p in youtube.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", []):
+            if p["snippet"]["title"] == name:
+                return p["id"]
+    except Exception:
+        pass
+    return None
+
+
+def enrich(c, youtube=None):
+    """Kembalikan (description, tags) yang sudah diperkuat."""
+    pl = find_playlist(youtube) if youtube else None
+    return build_description(c, pl), build_tags(c, research(c))
+
+
+if __name__ == "__main__" and len(sys.argv) >= 4 and sys.argv[1] == "update":
+    from googleapiclient.discovery import build
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    tok = sys.argv[sys.argv.index("--token") + 1] if "--token" in sys.argv else os.path.join(os.path.dirname(__file__), "token.json")
+    cr = Credentials.from_authorized_user_file(tok); cr.refresh(Request())
+    yt = build("youtube", "v3", credentials=cr)
+    vid, c = sys.argv[2], json.load(open(sys.argv[3]))
+    desc, tags = enrich(c, yt)
+    v = yt.videos().list(part="snippet", id=vid).execute()["items"][0]
+    sn = v["snippet"]; sn["description"] = desc; sn["tags"] = tags
+    yt.videos().update(part="snippet", body={"id": vid, "snippet": {k: sn[k] for k in
+        ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in sn}}).execute()
+    print(f"{vid}: {len(tags)} tag ({len(','.join(tags))} karakter), deskripsi {len(desc)} karakter")
+elif __name__ == "__main__" and len(sys.argv) >= 3 and sys.argv[1] == "preview":
+    c = json.load(open(sys.argv[2])); d, t = enrich(c)
+    print(d); print("\nTAGS", len(",".join(t)), t)
