@@ -38,7 +38,7 @@ jobs:
               i=$(basename "$c" .json); [ -f "uploaded/$i.txt" ] || { ID=$i; break; }
             done
           fi
-          if [ -z "$ID" ] || [ -f "uploaded/$ID.txt" ]; then echo "Tidak ada konten baru."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ -z "$ID" ] || { [ -f "uploaded/$ID.txt" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; }; then echo "Tidak ada konten baru."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
           echo "id=$ID" >> $GITHUB_OUTPUT; echo "Konten: $ID"
 
       - uses: actions/setup-node@v4
