@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-12-kawah-darvaza",
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "title": "Kawah Darvaza: Lubang Api yang Menyala 50 Tahun 😨 #shorts",
+ "description": "Kawah Darvaza, lubang api di gurun Turkmenistan yang terus terbakar lebih dari 50 tahun. Kenapa apinya tidak pernah padam? 🔥\nFakta seram, misteri dunia, kawah gas Darvaza, gerbang neraka Turkmenistan.\n\nKonon pada 1971 tanah di bawah rig pengeboran gas runtuh, lalu gasnya dibakar agar habis dalam beberapa minggu. Nyatanya api itu menyala puluhan tahun, dan seorang penjelajah yang turun ke dasarnya pada 2013 menemukan bakteri yang hidup di sana. Kini apinya mulai meredup.\n\nKamu berani berdiri di pinggir kawah ini? Tulis di komentar! Follow untuk video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- https://www.smithsonianmag.com/travel/giant-hole-ground-has-been-fire-more-40-years-180951247/\n- https://www.nationalgeographic.com/adventure/article/140716-door-to-hell-darvaza-crater-george-kourounis-expedition\n- https://www.npr.org/2022/01/08/1071565479/turkmenistan-gates-of-hell-fire\n- https://www.popsci.com/environment/darvaza-gas-crater/\n- https://en.wikipedia.org/wiki/Darvaza_gas_crater\n\n#faktaseram #misteri #kawahdarvaza #turkmenistan #misteridunia #shorts",
+ "tags": [
+  "kawah darvaza",
+  "kawah gas darvaza",
+  "gerbang neraka",
+  "pintu neraka turkmenistan",
+  "fakta seram",
+  "misteri dunia",
+  "misteri",
+  "fakta unik",
+  "turkmenistan",
+  "gurun karakum",
+  "kawah api",
+  "tempat paling seram di dunia",
+  "fakta menarik",
+  "horor",
+  "darvaza gas crater",
+  "door to hell"
+ ],
+ "hook": "LUBANG API 50 TAHUN",
+ "teaser": {
+  "text": "Yang ada di dasarnya bikin merinding 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#0b0503",
+  "bg2": "#4a1d0a",
+  "accent": "#ffb067",
+  "hl": "#ff8c3a"
+ },
+ "thumbnail": {
+  "top": "FAKTA SERAM · TURKMENISTAN",
+  "big": "API 50 TAHUN?!",
+  "emoji": "🔥"
+ },
+ "comment": "Kamu berani berdiri di pinggir kawah ini? 🔥 Jawab di bawah 👇",
+ "en": {
+  "title": "Darvaza Crater: The Hole That Has Burned for 50 Years 😨 #shorts",
+  "description": "Turkmenistan's Darvaza gas crater has been on fire for more than 50 years, and an explorer who reached its floor in 2013 found bacteria living there."
+ },
+ "sources": [
+  "https://www.smithsonianmag.com/travel/giant-hole-ground-has-been-fire-more-40-years-180951247/",
+  "https://www.nationalgeographic.com/adventure/article/140716-door-to-hell-darvaza-crater-george-kourounis-expedition",
+  "https://www.npr.org/2022/01/08/1071565479/turkmenistan-gates-of-hell-fire",
+  "https://www.popsci.com/environment/darvaza-gas-crater/",
+  "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ada lubang di bumi... yang terbakar 50 tahun.",
+   "show": "Ada lubang di bumi... yang terbakar 50 tahun.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge glowing fiery crater in a dark desert at night seen from above, flames inside the pit, smoke, ominous",
+    "close-up of roaring orange flames on the rocky rim of a burning crater at night"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Kawah Darvaza. Di tengah Gurun Karakum, Turkmenistan.",
+   "show": "Namanya Kawah Darvaza. Di tengah Gurun Karakum, Turkmenistan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of an endless empty sand desert at dusk with a small orange glow on the horizon",
+    "a lone dirt road through a dark desert at night leading toward a distant fiery glow"
+   ],
+   "caption": "KARAKUM · TURKMENISTAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Lebarnya sekitar 70 meter. Dalamnya 30 meter. Isinya... api.",
+   "show": "Lebarnya sekitar 70 meter. Dalamnya 30 meter. Isinya... api.",
+   "label": "",
+   "sfx": "hit",
+   "shots": [
+    "wide view of a giant circular burning pit in the desert at night, a tiny silhouette of a person standing at the rim for scale",
+    "looking down into a deep crater full of hundreds of small fires, heat haze"
+   ],
+   "caption": "KAWAH DARVAZA · ±70 M"
+  },
+  {
+   "speaker": "n",
+   "say": "Konon tahun 1971, tanah di bawah rig pengeboran gas runtuh.",
+   "show": "Konon tahun 1971, tanah di bawah rig pengeboran gas runtuh.",
+   "label": "",
+   "sfx": "creak lalu crack",
+   "shots": [
+    "an old soviet gas drilling rig standing alone in a sandy desert at dusk, dramatic sky",
+    "the ground cracking and collapsing beneath an old metal drilling rig in the desert, dust cloud"
+   ],
+   "caption": "1971"
+  },
+  {
+   "speaker": "n",
+   "say": "Gas beracun menyembur. Mereka membakarnya, berharap padam dalam beberapa minggu.",
+   "show": "Gas beracun menyembur. Mereka membakarnya, berharap padam dalam beberapa minggu.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "silhouette of a worker seen from behind throwing a burning flare toward a dark crater at night in the desert",
+    "a desert crater bursting into flames at night, sparks rising into the sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi api itu... tidak pernah padam.",
+   "show": "Tapi api itu... tidak pernah padam.",
+   "label": "",
+   "sfx": "heartbeat lalu silence",
+   "shots": [
+    "a burning crater glowing quietly under a starry sky in a calm empty desert"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 2013, seorang penjelajah turun ke dasarnya... dan menemukan bakteri hidup.",
+   "show": "Tahun 2013, seorang penjelajah turun ke dasarnya... dan menemukan bakteri hidup.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small silhouette of an explorer in a silver heat protective suit hanging on a rope, descending into a fiery crater, seen from far above",
+    "macro view of glowing microscopic bacteria cells on hot dark rock, orange light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kini apinya mulai meredup. Tapi sampai hari ini... lubang itu masih terbakar. Follow!",
+   "show": "Kini apinya mulai meredup. Tapi sampai hari ini... lubang itu masih terbakar. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a fiery crater in the desert at night seen from far away, the flames weaker and smaller, smoke drifting"
+   ],
+   "caption": "DARVAZA · HARI INI"
+  }
+ ]
+}
