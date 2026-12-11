@@ -2,47 +2,34 @@
 
 Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 30–45 detik.
 Tayang otomatis **23.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
-Wajib `"style": "horror"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-10-bloop.json`. Spesifikasi editing: `docs/HORROR_EDIT_SPEC.md`.
+Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
 
 **Aturan horor aman monetisasi:** fakta nyata dengan ≥2 sumber tepercaya; tanpa gore/kekerasan/korban nyata yang dieksploitasi; legenda disebut sebagai legenda lalu diluruskan dengan sains; emoji terlarang: 🩸 🔪 🪓 🔫 💉 🧟 ⚰️.
 **Per segmen** tambahkan `visual` (arahan) dan `sfx` (kata kunci yang dikenali: boom/hit/crack, heartbeat, whisper, static/buzz, creak/scrape, sonar/ping/beep, tick/typewriter, drip/bubbling, rising, silence). Tepat SATU segmen berisi `silence` (jeda hening + lampu padam) tepat sebelum fakta paling ngeri → otomatis riser + scare boom.
 
-## 0. FORMAT STANDAR: duo kartun Dr. Waru & Ucup (wajib)
-Setiap video = horor fakta + **dialog dua tokoh kartun orisinal** (gaya sci-fi sitcom toon: garis bergetar, warna flat).
-- **Ucup** (`"speaker": "b"`): penakut, bertanya, panik, gagap ("Me, me-merah?!"), membuka video (hook) dan menutup (CTA).
-- **Dr. Waru** (`"speaker": "a"`): ilmuwan kalem, datar, menjawab dengan fakta pendek. Lelucon datang dari kontras reaksi mereka.
-- Salin blok `"cast"` PERSIS dari `content/2026-12-10-danau-natron.json` (nama, warna, setelan suara).
-- 8 segmen: 0 Ucup hook → 1 Waru reveal → 2 Ucup panik bertanya → 3–4 Waru fakta → 5 Ucup takut bertanya (sfx `silence`, react `scared`) → 6 Waru fakta paling ngeri (react `scream`) → 7 Ucup CTA (atau 6 Waru twist + 7 Ucup CTA).
-- `react` opsional per segmen: `panic` (Ucup gemetar + kamera mendekat), `scared` (keduanya tegang), `scream` (dipakai di segmen setelah jeda hening).
-- Gagap ditulis per suku kata dengan koma ("Ze, zombie?!"), jangan pakai tanda hubung berulang. Nama ilmiah ditulis sesuai bunyi di `say`, ejaan asli di `show`.
-- Jangan meniru karakter, nama, atau gaya bicara acara kartun mana pun.
+## 0. FORMAT STANDAR: FILM STORYTELLING (wajib, sejak 2026-12-11)
+Setiap video = **film pendek horor penuh layar dengan satu narator**: adegan sinematik AI berganti-ganti dengan gerak kamera pelan, kartu judul, kartu lokasi terketik, letterbox, grain, subtitle di bawah. Format duo kartun Dr. Waru & Ucup **tidak dipakai lagi** (`style: "horror"` hanya untuk arsip). Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
+- `"style": "film"`, `"kind": "fakta"` atau `"kisah"`, `"series"` (judul seri di kartu judul: "Fakta Seram" atau "Kisah Horor Klasik Indonesia" / "Kisah Nyata"), `"hook"` (≤ 28 karakter HURUF BESAR, tampil di kartu judul).
+- Salin blok `"cast"` PERSIS dari contoh (satu narator `"n"`, suara berat dan pelan). Semua segmen `"speaker": "n"`.
+- **Naskah 450–520 karakter total** di semua `say` (narator pelan → ±40–45 detik). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
+- 8 segmen bercerita:
+  - fakta: 0 hook pertanyaan/pernyataan mengejutkan → 1 reveal subjek + tempat → 2–4 fakta naik bertahap → 5 kalimat tegang pendek (sfx `silence`) → 6 fakta paling ngeri → 7 penutup + "Follow!".
+  - kisah: 0 hook → 1 pembuka (tempat & tahun) → 2–4 kronologi → 5 momen sunyi (sfx `silence`) → 6 puncak/temuan paling ngeri → 7 apa yang diketahui sekarang + "Follow!".
+- Per segmen: `say`, `show` (= say, nama asing dengan ejaan asli), `label` (""), `sfx`, dan **`shots`**: 1–2 deskripsi adegan bahasa Inggris (total 12–15 shot per video; 1 shot untuk segmen pendek). Shot dibagi rata sepanjang segmen dan berganti dengan fade.
+- `caption` opsional per segmen = kartu lokasi terketik di kiri atas, mis. "SUNGAI KAPUAS · 1771", "PALUNG MARIANA · 10.994 M" (≤ 26 karakter, pakai 2–3 kali per video, termasuk segmen 1).
+- `teaser` {text, segment: 3}, `theme` {bg1, bg2, accent, hl} warna gelap (bg2 = tint warna adegan, hl = warna kata aktif subtitle), `thumbnail`, `comment`, `en`, `sources`.
 
-### Layar animasi per segmen (wajib, bukan ikon)
-Setiap segmen WAJIB punya `"scene"`: adegan kartun animasi di monitor Dr. Waru yang **memperagakan isi kalimat itu** (bukan sekadar ikon).
-```json
-"scene": {"bg": "lake", "tint": "#b8323f", "fx": "steam", "cam": "zoomin",
-  "items": [{"k": "thermometer", "x": 0.55, "y": 0.82, "anim": "fill", "value": 0.85, "label": "60°C", "on": "suhu"}]}
-```
-- `bg`: lake, ocean, deep, jungle, desert, space, cave, lab, sky, night, snow, city. `tint` = warna air/tanah/langit utama (opsional).
-- `items[].k`: flamingo, bird, fish, anglerfish, whale, octopus, jellyfish, ant, fungus, mushroom, bat, frog, snake, spider, volcano, tree, palm, leaf, rock, crystal, cloud, sun, moon, planet, blackhole, star, comet, iceberg, wave, thermometer, gauge, bacteria, virus, atom, dna, beaker, magnifier, pyramid, mummy, ghost, submarine, ship, rocket, satellite, plane, house, globe, pin, clock, eye, soundwave, hazard, nest, egg, bone, question, exclaim, arrow, text, emoji.
-  - `text` memakai `label` sebagai tulisan (≤ 14 huruf); `emoji` memakai `label` sebagai emoji (hanya kalau tidak ada benda yang cocok).
-- `x` 0–1 (kiri→kanan), `y` 0–1 = posisi ALAS benda (0.85–0.95 = di tanah), `s` skala (0.5–1.6), `flip` hadap kiri, `color` warna, `label` papan nama kecil di bawah benda, `value` 0–1 (termometer/gauge/fungus), `stone: true` = jadi batu/fosil/abu-abu, `n` = jumlah salinan berjajar (≤ 6).
-- `anim`: walk, swim, fly, bob, grow, pulse, shake, spin, fall, rise, sink, climb, fill.
-- `on`: potongan kata di `say` → benda muncul TEPAT saat kata itu diucapkan (paling bagus). Atau `at` 0–1 = muncul pada bagian segmen.
-- `fx`: bubbles, steam, spores, rain, snow, stars, dust, sparkle, embers, glow. `cam`: zoomin | pan.
-- 2–4 benda per adegan; benda utama besar di tengah. Komposisi bisa digabung (mis. `fungus` di kepala `ant`, lihat `content/2026-12-11-semut-zombie.json`).
-- Benda tak dikenal → tampil sebagai emoji `label`; hindari.
-
-### Gambar AI di layar (standar)
-Setiap segmen boleh (dan sebaiknya) punya `"image"`: deskripsi adegan dalam **bahasa Inggris** untuk gambar AI gratis (SDXL-Turbo, dibuat otomatis oleh `scripts/gen_images.py`; gaya kartun 3D sinematik ditambahkan otomatis). Gambar tampil di monitor dengan gerak kamera pelan; `scene` tetap dipakai untuk label/teks/angka di atasnya (pakai item `text`, `thermometer`, `gauge`, `pin`, `arrow`; hilangkan benda kartun yang sudah ada di gambar).
-- Satu subjek jelas + lokasi + cahaya, mis. "a small bird preserved as a chalky white statue on white salt crust, dramatic side light, close-up".
-- JANGAN: wajah/orang nyata, tulisan di gambar, darah/gore/mayat (kata `blood`, `gore`, `corpse`, `dead body`, `skeleton`, `wound` otomatis ditolak; pakai "crimson" bukan "blood red").
-- Konsep yang terlalu rumit (mis. jamur tumbuh dari kepala semut) sering gagal digambar AI: untuk segmen seperti itu JANGAN isi `image`, pakai `scene` kartun lengkap (lihat segmen 6 `content/2026-12-11-semut-zombie.json`).
-- Kalau pembuatan gambar gagal, segmen otomatis kembali ke adegan kartun `scene`, jadi `scene` tetap wajib lengkap (bg + items).
+### Menulis `shots` (gambar AI gratis, SDXL-Turbo, potret 576×1024)
+Dibuat otomatis oleh `scripts/gen_images.py`; gaya "cinematic horror film still, stylized 3d animated feature film, moody lighting, fog, cold grade" ditambahkan otomatis.
+- Satu subjek jelas + lokasi + cahaya + sudut kamera, mis. "aerial view of a wide misty jungle river at night in Borneo, a lone wooden boat, moonlight".
+- Variasikan sudut: aerial / wide / close-up / dari belakang / siluet. Sosok hantu atau manusia: dari jauh, dari belakang, atau siluet — tanpa wajah jelas.
+- Sebutkan detail lokal agar akurat (mis. "traditional Malay wooden boat", bukan sekadar "boat", supaya tidak jadi kapal layar Eropa).
+- JANGAN: wajah/orang nyata, tulisan di gambar, darah/gore/mayat (kata `blood`, `gore`, `corpse`, `dead body`, `skeleton`, `wound` otomatis ditolak; pakai "crimson").
+- Konsep terlalu rumit (mis. jamur tumbuh dari kepala semut) sering gagal: gambarkan sudut lain yang lebih sederhana (mis. close-up semut di daun dalam kabut).
 
 ### Jenis konten: FAKTA SERAM dan KISAH HOROR (selang-seling)
-- **Fakta seram**: fenomena/makhluk/tempat nyata, seperti contoh.
-- **Kisah horor**: kisah NYATA terdokumentasi yang menyeramkan atau misterius (mis. insiden, hilangnya kapal/orang, tempat terbengkalai, eksperimen ganjil) dengan sumber tepercaya; atau legenda/cerita rakyat yang JELAS disebut legenda ("katanya", "menurut legenda") dan diakhiri penjelasan ilmiah/fakta yang diketahui. Tanpa gore, tanpa menyebut korban secara merendahkan, tanpa menuduh orang nyata. Hook boleh "KISAH NYATA ..." ; label segmen boleh "Kronologi", "Kejadian", "Misteri", "Penjelasan". Dr. Waru tetap pencerita kalem, Ucup tetap penakut.
+- **Fakta seram**: fenomena/makhluk/tempat nyata, diceritakan seperti dokumenter horor.
+- **Kisah horor**: kisah NYATA terdokumentasi yang menyeramkan atau misterius (insiden, hilangnya kapal/orang, tempat terbengkalai, eksperimen ganjil) dengan sumber tepercaya; atau legenda/cerita rakyat yang JELAS disebut legenda ("konon", "menurut legenda") dan diakhiri fakta yang diketahui. Tanpa gore, tanpa merendahkan korban, tanpa menuduh orang nyata.
 
 ### SEO otomatis saat upload (scripts/seo.py)
 Uploader otomatis menambah tag dari riset kata kunci (hanya frasa yang semua kata pentingnya ada di naskah), tag niche channel, tautan "Tonton juga", playlist, link subscribe, dan #shorts. Jangan menaruh nama film/serial/game/merek di tags (dianggap menyesatkan).
@@ -82,7 +69,7 @@ Uploader otomatis menambah tag dari riset kata kunci (hanya frasa yang semua kat
 - Pin komentar pertanyaan (manual / nanti otomatis).
 
 ## 4. Format file `content/YYYY-MM-DD-<slug>.json`
-Lihat contoh `content/2026-12-09-gurita.json`. Field: id, title, description, tags, theme {bg1,bg2,accent,hl}, hook (≤ 26 karakter, HURUF BESAR), teaser {text, segment}, segments [{say, show, emoji, label}], opsional publish_at (ISO 8601 +07:00).
+Lihat contoh `content/2026-12-11-kuntilanak-film.json` (bagian 0). Opsional publish_at (ISO 8601 +07:00).
 Variasikan `theme` (warna) per topik agar channel tidak monoton.
 
 ## 5. Produksi
