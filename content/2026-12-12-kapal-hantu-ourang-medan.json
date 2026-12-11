@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-12-kapal-hantu-ourang-medan",
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Misteri Laut",
+ "title": "Kapal Hantu Ourang Medan: SOS Terakhir yang Ganjil 😨 #shorts",
+ "description": "Kapal hantu Ourang Medan: kisah kapal Belanda di Selat Malaka yang konon mengirim SOS \"semua awak tewas\" lalu meledak dan hilang. Siapa pengirim pesan itu? 😨\nKisah horor, kisah nyata atau legenda, misteri laut, kapal hantu di Indonesia.\n\nMenurut cerita yang beredar sejak akhir 1940-an, kapal penolong menemukan seluruh awak tak bernyawa tanpa luka, sebelum asap keluar dari palka dan kapal itu meledak. Faktanya, tidak pernah ditemukan catatan resmi kapal bernama Ourang Medan, sehingga banyak peneliti menganggapnya legenda.\n\nMenurutmu ini kisah nyata atau karangan? Tulis di komentar! Follow untuk video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Ourang_Medan\n- https://history.howstuffworks.com/history-vs-myth/ourang-medan.htm\n- https://www.mentalfloss.com/history/mystery/ourang-medan-ghost-ship\n- https://explorersweb.com/exploration-mysteries-ourang-medan/\n- https://www.ripleys.com/stories/ss-ourang-medan-ghost-ship\n\n#kisahhoror #misteri #kapalhantu #ourangmedan #misterilaut #shorts",
+ "tags": [
+  "kapal hantu",
+  "ourang medan",
+  "kapal hantu di indonesia",
+  "ss ourang medan",
+  "kisah horor",
+  "kisah nyata",
+  "cerita seram",
+  "misteri laut",
+  "misteri dunia",
+  "selat malaka",
+  "legenda",
+  "misteri",
+  "kapal hantu paling seram",
+  "horor",
+  "ghost ship",
+  "ourang medan story"
+ ],
+ "hook": "SOS DARI KAPAL HANTU",
+ "teaser": {
+  "text": "Akhirnya bikin merinding 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#020806",
+  "bg2": "#16352c",
+  "accent": "#8fd1b8",
+  "hl": "#b9f5d0"
+ },
+ "thumbnail": {
+  "top": "KISAH MISTERI · SELAT MALAKA",
+  "big": "SEMUA AWAK TEWAS?!",
+  "emoji": "🚢"
+ },
+ "comment": "Menurutmu ini kisah nyata atau cuma karangan? 🚢 Jawab di bawah 👇",
+ "en": {
+  "title": "Ourang Medan: The Ghost Ship's Last Strange SOS 😨 #shorts",
+  "description": "Legend says the Dutch ship Ourang Medan sent an SOS from the Strait of Malacca in 1947 before exploding, yet no official record of the ship has ever been found."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ourang_Medan",
+  "https://history.howstuffworks.com/history-vs-myth/ourang-medan.htm",
+  "https://www.mentalfloss.com/history/mystery/ourang-medan-ghost-ship",
+  "https://explorersweb.com/exploration-mysteries-ourang-medan/",
+  "https://www.ripleys.com/stories/ss-ourang-medan-ghost-ship"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "SOS terakhirnya: \"Semua awak tewas... saya juga.\"",
+   "show": "SOS terakhirnya: \"Semua awak tewas... saya juga.\"",
+   "label": "",
+   "sfx": "static",
+   "shots": [
+    "an old 1940s steam cargo ship drifting alone on a dark misty sea at night, a single dim light glowing on board",
+    "close-up of an old ship radio room with a brass morse telegraph key under a dim lamp, an empty chair"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Konon tahun 1947, kapal Belanda Orang Medan mengirim pesan itu dari Selat Malaka.",
+   "show": "Konon tahun 1947, kapal Belanda Ourang Medan mengirim pesan itu dari Selat Malaka.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a narrow tropical strait at dusk with green islands and calm dark water, fog",
+    "an old steel cargo steamship with a single tall smokestack and no sails, moving through a foggy tropical sea, seen from far away"
+   ],
+   "caption": "SELAT MALAKA · 1947"
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal penolong datang. Kapalnya utuh... tapi sunyi total.",
+   "show": "Kapal penolong datang. Kapalnya utuh... tapi sunyi total.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a small rescue ship approaching a silent abandoned freighter on a glassy sea, fog, wide shot",
+    "the empty deck of an old steamship in fog, ropes and lifeboats untouched, eerie silence"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Seluruh awak ditemukan tak bernyawa. Tanpa luka. Wajah menatap ke langit.",
+   "show": "Seluruh awak ditemukan tak bernyawa. Tanpa luka. Wajah menatap ke langit.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a dark empty ship bridge with a large wooden wheel and brass instruments, cold light through foggy windows",
+    "a long dark ship corridor with open cabin doors and a flickering lamp"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu asap tebal keluar dari palka. Para penolong buru-buru kabur.",
+   "show": "Lalu asap tebal keluar dari palka. Para penolong buru-buru kabur.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "thick grey smoke rising from an open cargo hatch on the deck of an old steamship",
+    "silhouettes of sailors seen from behind rowing a small boat away from a smoking ship, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Beberapa menit kemudian...",
+   "show": "Beberapa menit kemudian...",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an old freighter sitting silent on a dark sea at night, thin smoke rising, seen from a distance"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal itu meledak... lalu tenggelam tanpa jejak.",
+   "show": "Kapal itu meledak... lalu tenggelam tanpa jejak.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a massive fireball explosion bursting from the middle of an old steel steamship at night on the open sea, bright orange flames and flying debris reflected on the water",
+    "an old steel steamship tilted steeply with its bow sinking under dark water at night, only the stern above the waves, fire and smoke"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Anehnya, kapal bernama Orang Medan tak pernah tercatat. Lalu... siapa pengirim SOS itu? Follow!",
+   "show": "Anehnya, kapal bernama Ourang Medan tak pernah tercatat. Lalu... siapa pengirim SOS itu? Follow!",
+   "label": "",
+   "sfx": "static",
+   "shots": [
+    "a calm empty dark sea at night under moonlight with a lone life ring floating, fog"
+   ],
+   "caption": "OURANG MEDAN · HARI INI"
+  }
+ ]
+}
