@@ -12,6 +12,11 @@ Setiap video = **film pendek horor penuh layar dengan satu narator**: adegan sin
 - `"style": "film"`, `"kind": "fakta"` atau `"kisah"`, `"series"` (judul seri di kartu judul: "Fakta Seram" atau "Kisah Horor Klasik Indonesia" / "Kisah Nyata"), `"hook"` (≤ 28 karakter HURUF BESAR, tampil di kartu judul).
 - Salin blok `"cast"` PERSIS dari contoh (satu narator `"n"`, suara berat dan pelan). Semua segmen `"speaker": "n"`.
 - **Naskah 450–520 karakter total** di semua `say` (narator pelan → ±40–45 detik). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
+- **Aturan retensi (wajib):**
+  - **Detik pertama langsung mengejutkan**: segmen 0 ≤ 8 kata, langsung klaim/pertanyaan paling seram ("Kota ini... dinamai dari hantu."). Tanpa salam, tanpa "tahukah kamu", tanpa pengantar.
+  - **Durasi 35–45 detik** (total `say` 450–520 karakter). Lebih panjang = lebih banyak yang swipe.
+  - **Ending nyambung ke awal (loop)**: kalimat terakhir sebelum "Follow!" menggantung dan mengarah balik ke kalimat pembuka, supaya penonton otomatis menonton ulang. Contoh: pembuka "Kota ini dinamai dari hantu." → penutup "...dan sejak malam itu, kota ini punya nama.". 
+  - Setiap 2–3 kalimat ada informasi baru atau naik ketegangan; jangan ada kalimat pengisi.
 - 8 segmen bercerita:
   - fakta: 0 hook pertanyaan/pernyataan mengejutkan → 1 reveal subjek + tempat → 2–4 fakta naik bertahap → 5 kalimat tegang pendek (sfx `silence`) → 6 fakta paling ngeri → 7 penutup + "Follow!".
   - kisah: 0 hook → 1 pembuka (tempat & tahun) → 2–4 kronologi → 5 momen sunyi (sfx `silence`) → 6 puncak/temuan paling ngeri → 7 apa yang diketahui sekarang + "Follow!".
