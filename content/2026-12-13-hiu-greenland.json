@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-13-hiu-greenland",
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "title": "Hiu Greenland: Hidup 400 Tahun dan Hampir Buta 😨 #shorts",
+ "description": "Ikan hiu Greenland bisa hidup hampir 400 tahun, artinya ada yang mungkin sudah berenang sejak zaman VOC. 😨\nFakta seram, misteri laut, ikan hiu greenland, hewan paling tua di dunia.\n\nIlmuwan menghitung umurnya dari lensa mata (jurnal Science, 2016). Hiu ini baru dewasa sekitar umur 150 tahun, banyak yang nyaris buta karena parasit di matanya, dagingnya beracun, dan sisa beruang kutub pernah ditemukan di perutnya, kemungkinan dari bangkai.\n\nKalau bisa hidup 400 tahun, kamu mau? Tulis di komentar! Follow untuk video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- https://pubmed.ncbi.nlm.nih.gov/27516602/\n- https://www.nature.com/articles/nature.2016.20406\n- https://ocean.si.edu/ocean-life/sharks-rays/eyes-one-shark-age-nothing-fear\n- https://www.livescience.com/greenland-shark\n- https://en.wikipedia.org/wiki/Greenland_shark\n\n#faktaseram #misteri #hiugreenland #misterilaut #faktaunik #shorts",
+ "tags": [
+  "ikan hiu greenland",
+  "hiu greenland",
+  "greenland shark",
+  "hewan paling tua di dunia",
+  "hewan umur panjang",
+  "fakta seram",
+  "misteri laut",
+  "misteri dunia",
+  "fakta unik",
+  "fakta hiu",
+  "laut arktik",
+  "misteri",
+  "hewan aneh",
+  "fakta menarik",
+  "horor",
+  "ikan purba"
+ ],
+ "hook": "HIDUP SEJAK ZAMAN VOC?!",
+ "teaser": {
+  "text": "Isi perutnya bikin merinding 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#02060c",
+  "bg2": "#1c3550",
+  "accent": "#a8d4ff",
+  "hl": "#7fd8ff"
+ },
+ "thumbnail": {
+  "top": "FAKTA SERAM · ARKTIK",
+  "big": "UMUR 400 TAHUN?!",
+  "emoji": "🦈"
+ },
+ "comment": "Kalau bisa hidup 400 tahun, kamu mau nggak? 🦈 Jawab di bawah 👇",
+ "en": {
+  "title": "Greenland Shark: Alive for 400 Years and Nearly Blind 😨 #shorts",
+  "description": "Eye-lens dating suggests Greenland sharks can live close to 400 years; many are nearly blind from eye parasites and their meat is toxic."
+ },
+ "sources": [
+  "https://pubmed.ncbi.nlm.nih.gov/27516602/",
+  "https://www.nature.com/articles/nature.2016.20406",
+  "https://ocean.si.edu/ocean-life/sharks-rays/eyes-one-shark-age-nothing-fear",
+  "https://www.livescience.com/greenland-shark",
+  "https://en.wikipedia.org/wiki/Greenland_shark"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ikan ini mungkin sudah hidup... sejak zaman VOC.",
+   "show": "Ikan ini mungkin sudah hidup... sejak zaman VOC.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge ancient grey greenland shark swimming slowly in dark freezing arctic water, pale cloudy eyes, close-up",
+    "an old dutch wooden sailing ship of the 1600s on a cold grey sea, seen from far away, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya hiu Grinland. Ia hidup di laut Arktik yang gelap dan beku.",
+   "show": "Namanya hiu Greenland. Ia hidup di laut Arktik yang gelap dan beku.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a frozen arctic sea with floating ice sheets under a dark sky",
+    "underwater view looking up at thick sea ice with dim blue light filtering through"
+   ],
+   "caption": "SAMUDRA ARKTIK"
+  },
+  {
+   "speaker": "n",
+   "say": "Ilmuwan mengukur umurnya dari lensa mata. Hasilnya... hampir 400 tahun.",
+   "show": "Ilmuwan mengukur umurnya dari lensa mata. Hasilnya... hampir 400 tahun.",
+   "label": "",
+   "sfx": "hit",
+   "shots": [
+    "silhouette of a scientist seen from behind in a dim laboratory holding a small glass vial, cold light",
+    "extreme close-up of a large pale cloudy shark eye in dark water"
+   ],
+   "caption": "SCIENCE · 2016"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia baru dewasa di usia sekitar 150 tahun.",
+   "show": "Ia baru dewasa di usia sekitar 150 tahun.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a massive slow grey shark gliding through deep dark blue water, tiny particles floating, wide shot"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dan banyak yang nyaris buta. Parasit menempel di bola matanya.",
+   "show": "Dan banyak yang nyaris buta. Parasit menempel di bola matanya.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "close-up of a grey shark eye with a small pale parasite attached to it, deep dark water",
+    "a greenland shark swimming slowly near the dark seabed, faint light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu di dalam perutnya...",
+   "show": "Lalu di dalam perutnya...",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "dark deep arctic water with the huge shadow of a shark passing below, ominous"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ilmuwan pernah menemukan sisa beruang kutub... kemungkinan dari bangkai.",
+   "show": "Ilmuwan pernah menemukan sisa beruang kutub... kemungkinan dari bangkai.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a polar bear standing on drifting arctic sea ice at night, seen from underwater below the ice",
+    "a giant greenland shark slowly rising from the dark depths toward the ice above"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dagingnya beracun. Dan ia terus berenang pelan... seperti sejak zaman VOC. Follow!",
+   "show": "Dagingnya beracun. Dan ia terus berenang pelan... seperti sejak zaman VOC. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone ancient greenland shark swimming away into the dark blue arctic depths"
+   ],
+   "caption": "ARKTIK · HARI INI"
+  }
+ ]
+}
