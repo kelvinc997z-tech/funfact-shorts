@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-14-dyatlov-pass",
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "title": "Dyatlov Pass: 9 Pendaki Kabur Tengah Malam 😨 #shorts",
+ "description": "Dyatlov Pass: sembilan pendaki merobek tenda mereka dari dalam lalu kabur ke salju minus 30 derajat. Apa yang terjadi malam itu? 😨\nKisah nyata, kisah horor, misteri dunia, insiden Dyatlov Pass 1959.\n\nFebruari 1959 di Pegunungan Ural, Rusia, kelompok Igor Dyatlov meninggalkan tenda mereka di tengah malam, sebagian tanpa sepatu. Tidak ada yang selamat. Puluhan tahun muncul berbagai teori, sampai pada 2021 ilmuwan (jurnal Communications Earth & Environment) menduga longsoran salju kecil menimpa tenda mereka.\n\nMenurutmu, apa yang sebenarnya terjadi? Tulis di komentar! Follow untuk video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov\n- https://www.nature.com/articles/s43247-020-00081-8\n- https://www.nature.com/articles/s43247-022-00393-x\n- https://www.themoscowtimes.com/2021/01/28/study-sheds-new-light-on-russias-dyatlov-pass-mountain-mystery-a72771\n- https://en.wikipedia.org/wiki/Dyatlov_Pass_incident\n\n#kisahhoror #misteri #dyatlovpass #kisahnyata #misteridunia #shorts",
+ "tags": [
+  "dyatlov pass",
+  "dyatlov pass incident",
+  "insiden dyatlov pass",
+  "kisah nyata",
+  "kisah horor",
+  "cerita seram",
+  "misteri dunia",
+  "misteri",
+  "pendaki hilang",
+  "misteri gunung",
+  "pegunungan ural",
+  "misteri yang belum terpecahkan",
+  "horor",
+  "kisah misteri",
+  "fakta seram",
+  "rusia"
+ ],
+ "hook": "TENDA DIROBEK DARI DALAM",
+ "teaser": {
+  "text": "Jawabannya baru ketemu 2021 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#04060a",
+  "bg2": "#2a3442",
+  "accent": "#c9d6e6",
+  "hl": "#e8f1ff"
+ },
+ "thumbnail": {
+  "top": "KISAH NYATA · RUSIA 1959",
+  "big": "KABUR TANPA SEPATU?!",
+  "emoji": "🏔️"
+ },
+ "comment": "Menurutmu apa yang bikin mereka kabur malam itu? 🏔️ Jawab di bawah 👇",
+ "en": {
+  "title": "Dyatlov Pass: 9 Hikers Fled Their Tent at Midnight 😨 #shorts",
+  "description": "In 1959 nine hikers in Russia's Ural Mountains cut their tent open from the inside and fled into the snow; a 2021 study points to a small slab avalanche."
+ },
+ "sources": [
+  "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+  "https://www.nature.com/articles/s43247-020-00081-8",
+  "https://www.nature.com/articles/s43247-022-00393-x",
+  "https://www.themoscowtimes.com/2021/01/28/study-sheds-new-light-on-russias-dyatlov-pass-mountain-mystery-a72771",
+  "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Sembilan pendaki merobek tenda mereka... dari dalam.",
+   "show": "Sembilan pendaki merobek tenda mereka... dari dalam.",
+   "label": "",
+   "sfx": "static",
+   "shots": [
+    "a torn canvas tent half buried in snow on a dark mountain slope at night, a long slash in its side, wind blowing snow",
+    "close-up of a long cut in the wall of an old canvas tent, snow and darkness outside, flashlight beam"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Februari 1959, Pegunungan Ural. Kelompok Igor Diatlov berkemah di lereng salju.",
+   "show": "Februari 1959, Pegunungan Ural. Kelompok Igor Dyatlov berkemah di lereng salju.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of bare snowy ural mountains under a grey winter sky, a tiny tent on a slope",
+    "silhouettes of nine hikers with backpacks and skis walking in a line across a snowy ridge, seen from far behind"
+   ],
+   "caption": "PEGUNUNGAN URAL · 1959"
+  },
+  {
+   "speaker": "n",
+   "say": "Malam itu, sesuatu membuat mereka kabur dari tenda.",
+   "show": "Malam itu, sesuatu membuat mereka kabur dari tenda.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a lone canvas tent on a snowy slope at night lit by a weak lantern, dark sky, ominous",
+    "dark figures seen from far behind running down a snowy slope at night into darkness, blizzard"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Suhu minus 30 derajat. Sebagian hanya berkaus kaki.",
+   "show": "Suhu minus 30 derajat. Sebagian hanya berkaus kaki.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a line of footprints in deep snow going downhill at night, some made by socks, moonlight",
+    "a frozen dark forest edge at the bottom of a snowy slope at night, freezing mist"
+   ],
+   "caption": "MINUS 30°C"
+  },
+  {
+   "speaker": "n",
+   "say": "Tim pencari menemukan tenda robek, barang mereka masih di dalam.",
+   "show": "Tim pencari menemukan tenda robek, barang mereka masih di dalam.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a rescue team in 1950s winter clothes seen from behind approaching a collapsed tent in the snow, daylight, grey sky",
+    "inside a collapsed snowy tent: boots, backpacks and a lantern left behind, cold light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kesembilannya... tidak ada yang selamat.",
+   "show": "Kesembilannya... tidak ada yang selamat.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty snowy mountain pass at dusk with a lone wooden cross-shaped marker, wind, desolate"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Teori pun bermunculan: senjata rahasia, makhluk salju, bahkan alien.",
+   "show": "Teori pun bermunculan: senjata rahasia, makhluk salju, bahkan alien.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "strange orange lights glowing in a dark night sky above snowy mountains",
+    "a huge shadowy figure barely visible in a blizzard on a snowy mountain at night"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 2021, ilmuwan menduga longsoran salju kecil menimpa tenda... membuat mereka merobeknya dari dalam. Follow!",
+   "show": "Tahun 2021, ilmuwan menduga longsoran salju kecil menimpa tenda... membuat mereka merobeknya dari dalam. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small slab of snow sliding down onto a tent on a mountain slope at night, powder snow in the air"
+   ],
+   "caption": "DYATLOV PASS · HARI INI"
+  }
+ ]
+}
