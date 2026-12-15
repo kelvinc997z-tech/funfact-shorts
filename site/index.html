@@ -315,6 +315,7 @@ nav .n{margin-left:6px}
   #view.fitcal>.hint{display:none}
 }
 :root{--ig:#d65b93}
+.rbox{margin:12px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:12px}.rbox .rst{font-size:13px;font-weight:600;margin-bottom:6px}.rbox .act{display:flex;gap:8px;flex-wrap:wrap}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -339,7 +340,7 @@ const SLOTS=[["drack","12:00"],["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon",ig:"Drack News (IG)"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-let VID={},fltCh="all",NEWS=null,IGL=null,igErr="";
+let VID={},fltCh="all",NEWS=null,IGL=null,igErr="",RS=null,rsErr="";
 let tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -634,6 +635,40 @@ function metrics(d){
   const t=el("div","tile wide");t.append(el("b",null,st),el("span",null,"Status di YouTube"));box.append(t);
   return box;
 }
+async function loadRs(){
+  try{const r=await fetch("/api/render",{cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));RS=j;rsErr=""}
+  catch(e){RS=null;rsErr=String(e.message||e)}
+  if(["naskah","keputusan","sched"].includes(tab))render();
+}
+async function runWf(d,act){
+  if(busy["rn"+d.id])return;busy["rn"+d.id]=1;armed="";render();
+  try{
+    const r=await fetch("/api/render",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:d.id,action:act})});
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
+    toast(act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render tes dimulai (tanpa posting). Butuh sekitar 20 menit.");
+    setTimeout(loadRs,15000);
+  }catch(e){toast("Gagal: "+String(e.message||e))}
+  finally{delete busy["rn"+d.id];render()}
+}
+function renderBox(d){
+  const bx=el("div","rbox"),ln=el("div","rst");
+  if(d.channel==="ig"){
+    ln.textContent=d.uploaded?"Sudah tayang di Instagram.":d.rendered?"Video sudah dirender dan tersedia di media repo, menunggu jam tayang otomatis.":"Video belum dirender.";
+    bx.append(ln,el("p","hint","Render dan posting Instagram dijalankan oleh pipeline repo Drack-News. Tombolnya belum tersedia dari dasbor."));return bx;
+  }
+  if(d.uploaded)return bx;
+  if(d.channel==="drack"&&!d.approved){bx.append(el("p","hint","Setujui naskah dulu sebelum bisa dirender atau diposting."));return bx}
+  const a=RS&&RS.artifacts&&RS.artifacts[d.id],run=RS&&(RS.running||[]).some(x=>x.ch===d.channel);
+  ln.textContent=a?"Sudah dirender (tes). Berkas tersedia sampai "+whenTxt(a.exp)+".":RS?"Belum dirender.":rsErr?"Status render belum terbaca: "+rsErr:"Memuat status render.";
+  if(run)ln.textContent+=" Ada proses render berjalan sekarang.";
+  bx.append(ln);
+  const row=el("div","act"),bu=!!busy["rn"+d.id];
+  const b1=el("button","btn","Render saja (tes)");b1.disabled=bu;b1.onclick=()=>runWf(d,"render");
+  const k="rp:"+d.id,b2=el("button","btn "+(armed===k?"arm":"go"),armed===k?"Yakin? Tekan lagi: render dan posting ke YouTube":"Render dan posting");b2.disabled=bu;
+  b2.onclick=()=>{if(armed===k)runWf(d,"post");else{armed=k;render()}};
+  row.append(b1,b2);bx.append(row,el("p","hint","Render saja hanya membuat video tes tanpa mengunggah. Render dan posting mengunggah ke YouTube dengan jadwal tayang otomatis."));
+  return bx;
+}
 function docCard(d){
   const doc=el("article","card doc");
   if(!d)doc.append(el("div","empty","Pilih satu naskah di daftar untuk membaca narasi dan dalilnya."));
@@ -641,7 +676,7 @@ function docCard(d){
     doc.append(el("h2",null,d.title));
     const mt=el("div","mt",d.id+" · "+fmt(d.chars)+" karakter narasi"+(d.series?" · "+d.series:""));doc.append(mt);
     const st=el("div");st.append(pill(d));(d.flags||[]).forEach(f=>{const p=el("span","pill p-warn",f);p.style.marginLeft="6px";st.append(p)});doc.append(st);
-    doc.append(actions(d));if(d.uploaded)doc.append(metrics(d));
+    doc.append(actions(d));doc.append(renderBox(d));if(d.uploaded)doc.append(metrics(d));
     (d.narration||[]).forEach((n,i)=>{
       const b=el("div","beat");b.append(el("div","i",String(i+1).padStart(2,"0")));
       const x=el("div");if(n.cap)x.append(el("span","c",n.cap));x.append(el("p",null,n.say));b.append(x);doc.append(b);
@@ -843,7 +878,7 @@ async function load(){
     if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d})}
     if(NEWS&&NEWS.items&&!Object.keys(busy).length)NEWS.items.slice().sort((a,b)=>new Date(a.at)-new Date(b.at)).forEach((x,i)=>{
       const nar=(x.narration||[]).map(n=>({say:n.say,cap:n.cap}));
-      docs["ig:"+x.key]={id:"ig:"+x.key,channel:"ig",order:i,title:x.title,series:x.format+(x.keyword?" · "+x.keyword:""),chars:nar.reduce((a,n)=>a+n.say.length,0),approved:true,rejected:false,uploaded:x.status==="published",url:x.video,
+      docs["ig:"+x.key]={id:"ig:"+x.key,channel:"ig",order:i,title:x.title,series:x.format+(x.keyword?" · "+x.keyword:""),chars:nar.reduce((a,n)=>a+n.say.length,0),approved:true,rejected:false,uploaded:x.status==="published",rendered:!!x.rendered,url:x.video,
         narration:nar.length?nar:[{say:"Naskah episode ini belum tersedia di repo (cabang produksinya tidak ditemukan). Caption: "+(x.caption||"-"),cap:""}],dalil:x.links||[],flags:x.hook?["hook: "+x.hook]:[]};
     });
     stats=t&&t.kokoh?t:null;hist=h||[];
@@ -864,7 +899,7 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
-render();load().then(()=>{pollLive();pollIg()});setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
+render();load().then(()=>{pollLive();pollIg();loadRs()});setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>

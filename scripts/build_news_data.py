@@ -55,6 +55,15 @@ for f in sorted(glob.glob(os.path.join(repo, "growth", "queue", "*.json"))):
         "hook": d.get("hook_variant"), "score": p.get("score_24h"),
         "cover": MEDIA + d["cover"] if d.get("cover") else "", "video": MEDIA + d["video"] if d.get("video") else "",
     })
+import urllib.request
+def exists(u):
+    if not u: return False
+    try:
+        r = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "dash"})
+        return urllib.request.urlopen(r, timeout=20).status == 200
+    except Exception:
+        return False
+for x in items: x["rendered"] = exists(x["video"])
 items.sort(key=lambda x: x["at"], reverse=True)
 hist = [{"d": k, "f": v.get("followers"), "p": v.get("posts")} for k, v in sorted(st["reports"].items())]
 last = hist[-1] if hist else {}

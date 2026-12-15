@@ -1,0 +1,50 @@
+// Render dan posting dari dasbor lewat GitHub Actions (workflow_dispatch). Login dijaga functions/_middleware.js.
+// Env: GITHUB_TOKEN (fine-grained; Contents: write, Actions: read dan write, repo funfact-shorts).
+const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", "cache-control": "no-store" } });
+const repoOf = env => env.GITHUB_REPO || "kelvinc997z-tech/funfact-shorts";
+const hdr = env => ({ authorization: "Bearer " + env.GITHUB_TOKEN, "user-agent": "dash", accept: "application/vnd.github+json" });
+const gh = (env, p, o = {}) => fetch(`https://api.github.com/repos/${repoOf(env)}/${p}`, { ...o, headers: { ...hdr(env), ...(o.headers || {}) } });
+const WF = { drack: "drack-upload.yml", kokoh: "daily-upload.yml" };
+
+export async function onRequestGet({ env }) {
+  try {
+    if (!env.GITHUB_TOKEN) return json({ error: "GITHUB_TOKEN belum diatur di Cloudflare" }, 501);
+    const a = await gh(env, "actions/artifacts?per_page=100");
+    if (a.status === 403 || a.status === 404) return json({ error: "Token belum punya izin Actions (Read) di repo ini" }, 403);
+    if (!a.ok) return json({ error: "GitHub " + a.status }, 502);
+    const arts = {};
+    for (const x of (await a.json()).artifacts || []) if (!x.expired && !arts[x.name]) arts[x.name] = { at: x.created_at, exp: x.expires_at };
+    const running = [];
+    for (const [k, f] of Object.entries(WF)) for (const st of ["in_progress", "queued"]) {
+      const r = await gh(env, `actions/workflows/${f}/runs?status=${st}&per_page=5`);
+      if (r.ok) for (const x of (await r.json()).workflow_runs || []) running.push({ ch: k, status: st, at: x.created_at, url: x.html_url });
+    }
+    return json({ at: new Date().toISOString(), artifacts: arts, running });
+  } catch (e) { return json({ error: String(e.message || e) }, 502); }
+}
+
+export async function onRequestPost({ request, env }) {
+  try {
+    if (!env.GITHUB_TOKEN) return json({ error: "GITHUB_TOKEN belum diatur di Cloudflare" }, 501);
+    let b; try { b = await request.json(); } catch { return json({ error: "Body tidak valid" }, 400); }
+    const id = String(b.id || ""), act = String(b.action || "");
+    const isDrack = /^drack-[a-z0-9-]+$/.test(id), isKokoh = /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(id);
+    if ((!isDrack && !isKokoh) || !["render", "post"].includes(act)) return json({ error: "Input tidak valid" }, 400);
+    const ch = isDrack ? "drack" : "kokoh";
+    const dir = isDrack ? "content-drack" : "content", upDir = isDrack ? "uploaded-drack" : "uploaded";
+    const f = await gh(env, `contents/${dir}/${id}.json`);
+    if (f.status !== 200) return json({ error: "Naskah tidak ditemukan" }, 404);
+    if (act === "post") {
+      if ((await gh(env, `contents/${upDir}/${id}.txt`)).status === 200) return json({ error: "Naskah ini sudah diunggah" }, 409);
+      if (isDrack) {
+        const j = await f.json();
+        const txt = new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g, "")), c => c.charCodeAt(0)));
+        if (!/"approved":\s*true/.test(txt)) return json({ error: "Naskah Drack belum disetujui" }, 409);
+      }
+    }
+    const d = await gh(env, `actions/workflows/${WF[ch]}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs: { id, upload: act === "post" ? "true" : "false" } }) });
+    if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo ini" }, 403);
+    if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);
+    return json({ ok: true, id, action: act });
+  } catch (e) { return json({ error: "Kesalahan server: " + String(e.message || e) }, 500); }
+}
