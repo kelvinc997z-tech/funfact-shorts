@@ -1,0 +1,187 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-004a-adam-part-1",
+ "kind": "kisah",
+ "series": "Kisah Nabi Adam",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi adam",
+ "title": "Kisah Nabi Adam Part 1: Dari Segenggam Tanah, Asal Warna Kulit Manusia #shorts",
+ "hook": "SEGENGGAM TANAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Manusia pertama diciptakan dari tanah.",
+   "show": "Manusia pertama diciptakan dari tanah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a handful of rich brown soil in open hands glowing in warm golden light, no faces",
+    "a vast earth seen from space with a soft golden glow, serene"
+   ],
+   "caption": "QS. AS-SAJDAH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman kepada para malaikat: Aku akan menjadikan seorang khalifah di bumi.",
+   "show": "Allah berfirman kepada para malaikat: Aku akan menjadikan seorang khalifah di bumi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden clouds parting over a quiet green earth at dawn, heavenly rays, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia diciptakan dari tanah liat kering, dari lumpur hitam yang diberi bentuk.",
+   "show": "Ia diciptakan dari tanah liat kering, dari lumpur hitam yang diberi bentuk.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "wet dark clay being shaped into a smooth form on a stone table, warm light, no faces",
+    "a dried clay pot cracked and glowing in sunlight, macro, no people"
+   ],
+   "caption": "QS. AL-HIJR : 26"
+  },
+  {
+   "speaker": "n",
+   "say": "Setelah sempurna, Allah meniupkan ruh-Nya kepadanya.",
+   "show": "Setelah sempurna, Allah meniupkan ruh-Nya kepadanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a soft golden light descending onto a quiet silhouette-free landscape, ethereal glow",
+    "golden dust particles rising in a beam of light, serene"
+   ],
+   "caption": "QS. SHAD : 71–72"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu Allah mengajarkan nama-nama segala sesuatu kepada Adam.",
+   "show": "Lalu Allah mengajarkan nama-nama segala sesuatu kepada Adam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient open book glowing with soft light on a stone pedestal, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 31"
+  },
+  {
+   "speaker": "n",
+   "say": "Para malaikat diperintah sujud. Semua sujud, kecuali Iblis yang menolak karena sombong.",
+   "show": "Para malaikat diperintah sujud. Semua sujud, kecuali Iblis yang menolak karena sombong.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rows of soft golden light beams bowing in a vast radiant hall, no people",
+    "a single dark shadow standing apart in a bright hall, no faces"
+   ],
+   "caption": "QS. AL-BAQARAH : 34"
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah ﷺ bersabda: Allah menciptakan Adam dari segenggam tanah yang diambil dari seluruh bumi.",
+   "show": "Rasulullah ﷺ bersabda: Allah menciptakan Adam dari segenggam tanah yang diambil dari seluruh bumi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "handfuls of soil in many colors, red, brown, pale and black, laid side by side on a cloth in warm light, macro",
+    "a world map of colorful soils seen from above, soft light"
+   ],
+   "caption": "HR. ABU DAWUD NO. 4693"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka keturunan Adam datang sesuai tanahnya: ada yang merah, putih, hitam, dan antara itu.",
+   "show": "Maka keturunan Adam datang sesuai tanahnya: ada yang merah, putih, hitam, dan antara itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "four small mounds of red, white, black and brown earth in warm light, macro, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 2955"
+  },
+  {
+   "speaker": "n",
+   "say": "Perbedaan bahasa dan warna kulit adalah tanda kebesaran Allah.",
+   "show": "Perbedaan bahasa dan warna kulit adalah tanda kebesaran Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide golden sunrise over rolling hills of many colors, calm and hopeful"
+   ],
+   "caption": "QS. AR-RUM : 22"
+  },
+  {
+   "speaker": "n",
+   "say": "Bersambung ke Part 2. Ikuti Drack Bercerita.",
+   "show": "Bersambung ke Part 2. Ikuti Drack Bercerita.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Part 2 segera · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/32/7-9",
+  "https://quran.com/2/30-34",
+  "https://quran.com/15/26-29",
+  "https://quran.com/38/71-72",
+  "https://quran.com/30/22"
+ ],
+ "description": "Kisah Nabi Adam Part 1: penciptaan manusia pertama dari tanah, para malaikat yang diperintah sujud, dan asal keragaman warna kulit keturunan Adam menurut hadis sahih.\nKisah nabi, kisah Nabi Adam, penciptaan manusia, warna kulit dalam hadis.\n\nSumber (Al-Qur'an):\n- https://quran.com/32/7-9\n- https://quran.com/2/30-34\n- https://quran.com/15/26-29\n- https://quran.com/38/71-72\n- https://quran.com/30/22\n\nDalil hadis:\n- HR. Abu Dawud no. 4693\n- HR. Tirmidzi no. 2955 (sahih)\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
+ "tags": [
+  "penciptaan nabi adam",
+  "warna kulit manusia islam",
+  "asal usul manusia",
+  "nabi adam",
+  "kisah nabi adam",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Dari tanah apa Adam diciptakan? 🌍",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH NABI ADAM · PART 1",
+  "big": "DARI TANAH"
+ },
+ "comment": "Menurutmu, apa pelajaran dari asal-usul kita semua? 🌍",
+ "en": {
+  "title": "Prophet Adam Part 1: From a Handful of Earth, the Origin of Skin Colors #shorts",
+  "description": "Prophet Adam was created from a handful of earth taken from all of the earth, as the sahih hadith says, so his descendants come in many colors."
+ },
+ "approved": false,
+ "part": 1
+}
