@@ -22,6 +22,8 @@ Setiap video = **film pendek horor penuh layar dengan satu narator**: adegan sin
   - kisah: 0 hook → 1 pembuka (tempat & tahun) → 2–4 kronologi → 5 momen sunyi (sfx `silence`) → 6 puncak/temuan paling ngeri → 7 apa yang diketahui sekarang + "Follow!".
 - Per segmen: `say`, `show` (= say, nama asing dengan ejaan asli), `label` (""), `sfx`, dan **`shots`**: 1–2 deskripsi adegan bahasa Inggris (total 12–15 shot per video; 1 shot untuk segmen pendek). Shot dibagi rata sepanjang segmen dan berganti dengan fade.
 - `caption` opsional per segmen = kartu lokasi terketik di kiri atas, mis. "SUNGAI KAPUAS · 1771", "PALUNG MARIANA · 10.994 M" (≤ 26 karakter, pakai 2–3 kali per video, termasuk segmen 1).
+- `atmos` = partikel bergerak di atas gambar: `dust` (default, gua/ruang tertutup), `snow` (salju/kutub), `embers` (api/kawah), `rain` (badai/laut), `spores` (hutan/jamur), `none`. Kabut mengalir selalu aktif.
+- Setiap gambar otomatis diberi peta kedalaman (`scripts/gen_depth.py`) sehingga bergerak 2.5D (parallax). Shot dengan subjek dekat yang jelas di depan latar jauh memberi efek 3D paling kuat.
 - `teaser` {text, segment: 3}, `theme` {bg1, bg2, accent, hl} warna gelap (bg2 = tint warna adegan, hl = warna kata aktif subtitle), `thumbnail`, `comment`, `en`, `sources`.
 
 ### Menulis `shots` (gambar AI gratis, SDXL-Turbo, potret 576×1024)

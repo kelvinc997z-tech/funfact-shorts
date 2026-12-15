@@ -4,20 +4,21 @@ import React from 'react';
 import {AbsoluteFill, Audio, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 type Word = {w: string; s: number; e: number};
-type Seg = {say: string; show?: string; caption?: string; shotFiles?: string[]; label?: string};
+type Seg = {say: string; show?: string; caption?: string; shotFiles?: string[]; depthFiles?: (string | null)[]; label?: string};
 type Ev = {t: number; kind: 'punch' | 'scare' | 'blackout'; until?: number};
 export type FilmProps = {
   id: string; hook: string; duration: number; audio: string; series?: string;
   theme: {bg1: string; bg2: string; accent: string; hl: string};
   segments: Seg[]; timings: {start: number; end: number; words?: Word[]}[];
   teaser?: {text: string; from: number; to: number}; events?: Ev[];
+  atmos?: 'dust' | 'embers' | 'snow' | 'rain' | 'spores' | 'none';
 };
 
 const FONT = 'Inter, "Noto Color Emoji", sans-serif';
 const BAR = 120; // letterbox
 const XF = 0.45; // durasi crossfade antar shot (detik)
 
-type Shot = {src: string; a: number; b: number; g: number; seg: number};
+type Shot = {src: string; depth?: string | null; a: number; b: number; g: number; seg: number};
 
 const buildShots = (p: FilmProps): Shot[] => {
   const out: Shot[] = []; let g = 0;
@@ -26,24 +27,77 @@ const buildShots = (p: FilmProps): Shot[] => {
     const b = p.timings[i + 1] ? p.timings[i + 1].start - 0.15 : p.duration;
     const files = s.shotFiles && s.shotFiles.length ? s.shotFiles : out.length ? [out[out.length - 1].src] : [];
     const n = files.length;
-    files.forEach((f, k) => { out.push({src: f, a: a + ((b - a) * k) / n, b: a + ((b - a) * (k + 1)) / n, g: g++, seg: i}); });
+    const depths = s.shotFiles && s.shotFiles.length ? s.depthFiles || [] : out.length ? [out[out.length - 1].depth] : [];
+    files.forEach((f, k) => { out.push({src: f, depth: depths[k] || null, a: a + ((b - a) * k) / n, b: a + ((b - a) * (k + 1)) / n, g: g++, seg: i}); });
   });
   return out;
 };
 
+// Parallax 2.5D: piksel digeser sesuai peta kedalaman (dekat bergeser lebih jauh dari latar),
+// arah dan besar geseran beranimasi sepanjang shot -> terasa seperti kamera bergerak di ruang 3D.
+const PX = 46; // besar parallax (px)
 const ShotLayer: React.FC<{s: Shot; t: number; opacity: number}> = ({s, t, opacity}) => {
   const k = Math.min(1, Math.max(0, (t - s.a) / Math.max(0.5, s.b - s.a + XF)));
+  const e = k * k * (3 - 2 * k); // gerak halus (ease)
   const mode = s.g % 4; // variasi gerak kamera
-  const z0 = mode === 1 ? 1.22 : 1.06; const z1 = mode === 1 ? 1.08 : 1.2;
-  const z = z0 + (z1 - z0) * k;
-  const dx = (mode === 2 ? -1 : mode === 3 ? 1 : 0) * (k * 4 - 2);
-  const dy = (mode === 0 ? -1 : mode === 1 ? 1 : 0) * (k * 3 - 1.5);
+  const z0 = mode === 1 ? 1.2 : 1.08; const z1 = mode === 1 ? 1.09 : 1.2;
+  const z = z0 + (z1 - z0) * e;
+  const dx = (mode === 2 ? -1 : mode === 3 ? 1 : 0) * (e * 3 - 1.5);
+  const dy = (mode === 0 ? -1 : mode === 1 ? 1 : 0) * (e * 2.4 - 1.2);
+  const vertical = mode === 0 || mode === 1; // shot naik/turun: parallax vertikal, lainnya horizontal
+  const dir = mode === 2 || mode === 1 ? -1 : 1;
+  const sc = dir * PX * (1 - 2 * e);
+  const id = `dm${s.g}`;
+  const grade = 'contrast(1.12) saturate(0.82) brightness(0.92)';
   return (
     <AbsoluteFill style={{opacity}}>
-      <Img src={staticFile(s.src)} style={{width: '100%', height: '100%', objectFit: 'cover',
-        transform: `scale(${z}) translate(${dx}%, ${dy}%)`, filter: 'contrast(1.12) saturate(0.82) brightness(0.92)'}} />
+      {s.depth && (
+        <>
+          <Img src={staticFile(s.depth)} style={{position: 'absolute', width: 1, height: 1, opacity: 0}} />
+          <svg width="0" height="0" style={{position: 'absolute'}}>
+            <filter id={id} x="0" y="0" width="1080" height="1920" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+              <feImage href={staticFile(s.depth)} x="0" y="0" width="1080" height="1920" preserveAspectRatio="none" result="d" />
+              <feDisplacementMap in="SourceGraphic" in2="d" scale={sc} xChannelSelector={vertical ? 'G' : 'R'} yChannelSelector={vertical ? 'B' : 'G'} />
+            </filter>
+          </svg>
+        </>
+      )}
+      <div style={{position: 'absolute', inset: 0, transform: `scale(${z}) translate(${dx}%, ${dy}%)`}}>
+        <Img src={staticFile(s.src)} style={{width: 1080, height: 1920, objectFit: 'cover', display: 'block',
+          filter: s.depth ? `url(#${id}) ${grade}` : grade}} />
+      </div>
     </AbsoluteFill>
   );
+};
+
+// Suasana bergerak: kabut mengalir + partikel melayang (debu/bara/salju/hujan/spora)
+const Atmos: React.FC<{f: number; kind: string; tint: string}> = ({f, kind, tint}) => {
+  const t = f / 30;
+  const fog = (
+    <>
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{position: 'absolute', left: -600 + ((t * (14 + i * 7) + i * 500) % 2200) - 300, top: 300 + i * 420, width: 1400, height: 700,
+          background: `radial-gradient(ellipse at center, ${i === 1 ? tint : '#cfd8dc'}55 0%, transparent 65%)`, filter: 'blur(40px)', opacity: 0.32, mixBlendMode: 'screen'}} />
+      ))}
+    </>
+  );
+  if (kind === 'none') return fog;
+  const N = kind === 'rain' ? 70 : 46;
+  const dots = Array.from({length: N}, (_, i) => {
+    const r1 = random(`a${i}`), r2 = random(`b${i}`), r3 = random(`c${i}`);
+    const sz = kind === 'rain' ? 2 : kind === 'snow' ? 4 + r3 * 6 : kind === 'embers' ? 3 + r3 * 5 : 2 + r3 * 4;
+    const sp = kind === 'rain' ? 1400 : kind === 'snow' ? 70 + r3 * 60 : kind === 'embers' ? 60 + r3 * 90 : 12 + r3 * 20;
+    const up = kind === 'embers' || kind === 'spores';
+    let y = (r2 * 1920 + (up ? -1 : 1) * t * sp) % 1920; if (y < 0) y += 1920;
+    const x = (r1 * 1080 + Math.sin(t * (0.4 + r3) + i) * (kind === 'rain' ? 0 : 30) + (kind === 'rain' ? t * 200 : 0)) % 1080;
+    const tw = kind === 'embers' ? 0.5 + 0.5 * Math.sin(t * 6 + i) : 0.6 + 0.4 * Math.sin(t * 1.5 + i);
+    const col = kind === 'embers' ? '#ffb347' : kind === 'spores' ? tint : '#f4efe8';
+    return <div key={i} style={{position: 'absolute', left: x, top: y, width: sz, height: kind === 'rain' ? 46 : sz, borderRadius: kind === 'rain' ? 1 : '50%',
+      background: col, opacity: (kind === 'rain' ? 0.25 : kind === 'dust' ? 0.35 : 0.7) * tw,
+      boxShadow: kind === 'embers' ? `0 0 ${sz * 3}px ${col}` : kind === 'dust' ? 'none' : `0 0 ${sz}px ${col}`,
+      transform: kind === 'rain' ? 'rotate(10deg)' : undefined, filter: r3 > 0.7 && kind !== 'rain' ? 'blur(2px)' : undefined}} />;
+  });
+  return <>{fog}{dots}</>;
 };
 
 const Grain: React.FC<{f: number}> = ({f}) => (
@@ -113,6 +167,7 @@ export const Film: React.FC<FilmProps> = (p) => {
         {prev && !hardCut && fadeIn < 1 && <ShotLayer s={prev} t={t} opacity={1} />}
         {cur && <ShotLayer s={cur} t={t} opacity={hardCut ? 1 : fadeIn} />}
       </AbsoluteFill>
+      <Atmos f={frame} kind={p.atmos || 'dust'} tint={p.theme.accent} />
       {/* grading: bayangan biru-hijau dingin + vignette */}
       <AbsoluteFill style={{background: `linear-gradient(180deg, ${p.theme.bg1}cc 0%, transparent 28%, transparent 62%, ${p.theme.bg1}ee 100%)`}} />
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0,0,0,0.75) 100%)'}} />

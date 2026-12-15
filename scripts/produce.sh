@@ -8,6 +8,8 @@ PY=${PYTHON:-python3}
 $PY scripts/make_audio.py "$C"
 # gambar AI gratis untuk layar penjelas; kalau gagal, segmen itu kembali ke adegan kartun
 $PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
+# peta kedalaman untuk parallax 2.5D (gaya film); kalau gagal, gambar tetap tampil tanpa parallax
+[[ "$(jq -r '.style // empty' "$C")" == film ]] && { $PY scripts/gen_depth.py "$C" || echo "PERINGATAN: peta kedalaman gagal"; }
 $PY - "$ID" <<'PYEOF'
 import json, os, sys
 i = sys.argv[1]; p = f"public/{i}/props.json"; d = json.load(open(p))
@@ -15,7 +17,9 @@ for n, s in enumerate(d["segments"]):
     if s.get("image") and not os.path.exists(f"public/{i}/img_{n}.jpg"):
         s.pop("image"); print(f"segmen {n}: tanpa gambar AI")
     if s.get("shots"):
-        s["shotFiles"] = [f"{i}/img_{n}_{k}.jpg" for k in range(len(s["shots"])) if os.path.exists(f"public/{i}/img_{n}_{k}.jpg")]
+        ks = [k for k in range(len(s["shots"])) if os.path.exists(f"public/{i}/img_{n}_{k}.jpg")]
+        s["shotFiles"] = [f"{i}/img_{n}_{k}.jpg" for k in ks]
+        s["depthFiles"] = [f"{i}/img_{n}_{k}_d.png" if os.path.exists(f"public/{i}/img_{n}_{k}_d.png") else None for k in ks]
 json.dump(d, open(p, "w"), ensure_ascii=False)
 PYEOF
 case "$(jq -r '.style // empty' "$C")" in horror) COMP=FaktaSeram;; film) COMP=Film;; *) COMP=FunFact;; esac
