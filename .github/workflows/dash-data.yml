@@ -1,0 +1,32 @@
+name: dash-data
+on:
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["content/**", "content-drack/**", "uploaded/**", "uploaded-drack/**"]
+permissions:
+  contents: write
+concurrency: dash-data
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Bangun data dasbor
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
+        run: python scripts/build_dash_data.py
+      - name: Commit bila berubah
+        run: |
+          git config user.name "dash-bot"; git config user.email "dash-bot@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet && exit 0
+          git commit -m "dasbor: perbarui data [skip ci]"
+          git pull --rebase -q && git push -q

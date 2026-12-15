@@ -1,0 +1,70 @@
+"""Bangun data dasbor: site/data/scripts.json (dari content/ dan content-drack/) dan
+site/data/stats.json (statistik YouTube, bila env token tersedia)."""
+import glob, json, os, re, urllib.parse, urllib.request, datetime
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+J = lambda *p: os.path.join(ROOT, *p)
+WIB = datetime.timezone(datetime.timedelta(hours=7))
+
+def marker(folder, cid):
+    p = J(folder, cid + ".txt")
+    if not os.path.exists(p):
+        return False, ""
+    t = open(p, encoding="utf-8").read().split()
+    return True, next((x for x in t if x.startswith("http")), "")
+
+def build_scripts():
+    out = []
+    for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("kokoh", "content", "uploaded")):
+        for i, f in enumerate(sorted(glob.glob(J(folder, "*.json")))):
+            d = json.load(open(f, encoding="utf-8"))
+            cid = d.get("id") or os.path.basename(f)[:-5]
+            up, url = marker(mk, cid)
+            segs = [s for s in d.get("segments", []) if s.get("speaker", "n") in ("n", "N", None) and s.get("say")]
+            nar = []
+            for s in segs:
+                cap = s.get("caption") or s.get("label") or ""
+                if not cap and s.get("show") and s["show"] != s["say"] and re.match(r"^(QS|HR)", s["show"]):
+                    cap = s["show"]
+                nar.append({"say": s["say"], "cap": cap})
+            out.append({
+                "id": cid, "channel": ch, "order": i, "title": d.get("title", cid),
+                "series": d.get("series", ""), "kind": d.get("kind", ""),
+                "chars": sum(len(n["say"]) for n in nar),
+                "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
+                "uploaded": up, "url": url, "narration": nar,
+                "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
+                "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []),
+            })
+    json.dump(out, open(J("site", "data", "scripts.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("scripts", len(out))
+
+def yt(cid, secret, rt, label):
+    d = urllib.parse.urlencode({"client_id": cid, "client_secret": secret, "refresh_token": rt, "grant_type": "refresh_token"}).encode()
+    tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
+    def api(path):
+        r = urllib.request.Request("https://www.googleapis.com/youtube/v3/" + path, headers={"Authorization": "Bearer " + tok})
+        return json.load(urllib.request.urlopen(r))
+    ch = api("channels?part=statistics,snippet&mine=true")["items"][0]
+    ids = [i["id"]["videoId"] for i in api("search?part=id&forMine=true&type=video&maxResults=50")["items"]]
+    vids = []
+    for v in api("videos?part=snippet,statistics&id=" + ",".join(ids))["items"]:
+        s = v["statistics"]
+        vids.append({"id": v["id"], "t": v["snippet"]["title"][:70], "v": int(s.get("viewCount", 0)), "l": int(s.get("likeCount", 0))})
+    vids.sort(key=lambda x: -x["v"])
+    s = ch["statistics"]
+    return {"title": ch["snippet"]["title"], "subs": int(s["subscriberCount"]), "views": int(s["viewCount"]),
+            "videos": int(s["videoCount"]), "sum": sum(v["v"] for v in vids), "top": vids[:6]}
+
+def build_stats():
+    cid, sec = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
+    if not (cid and sec):
+        return
+    st = {"at": datetime.datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB")}
+    for k, env in (("kokoh", "YT_REFRESH_TOKEN"), ("drack", "YT_REFRESH_TOKEN_DRACK")):
+        if os.environ.get(env):
+            st[k] = yt(cid, sec, os.environ[env], k)
+    json.dump(st, open(J("site", "data", "stats.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("stats ok")
+
+if __name__ == "__main__":
+    build_scripts(); build_stats()
