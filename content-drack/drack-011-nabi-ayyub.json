@@ -105,6 +105,28 @@
   },
   {
    "speaker": "n",
+   "say": "Allah menjadikannya rahmat dari sisi-Nya, dan pelajaran bagi orang-orang yang beribadah.",
+   "show": "Allah menjadikannya rahmat dari sisi-Nya, dan pelajaran bagi orang-orang yang beribadah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise light over a green valley with a quiet spring, calm"
+   ],
+   "caption": "QS. AL-ANBIYA : 84"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: sungguh Kami mendapatinya sabar. Sebaik-baik hamba, sungguh ia sangat taat.",
+   "show": "Allah berfirman: sungguh Kami mendapatinya sabar. Sebaik-baik hamba, sungguh ia sangat taat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone old tree blooming on a hill at sunrise, hopeful"
+   ],
+   "caption": "QS. SHAD : 44"
+  },
+  {
+   "speaker": "n",
    "say": "Sabar bukan berarti tak sakit... tapi tak putus berharap.",
    "show": "Sabar bukan berarti tak sakit... tapi tak putus berharap.",
    "label": "",
@@ -169,5 +191,6 @@
   "title": "The Story of Prophet Ayyub: Patience Through Illness, Then Healing #shorts",
   "description": "The story of Prophet Ayyub (Job) from the Qur'an: tested with a long illness, he stayed patient and called upon Allah, who healed him and restored his family."
  },
- "approved": true
+ "approved": false,
+ "lengthened": true
 }

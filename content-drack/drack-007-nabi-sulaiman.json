@@ -35,6 +35,17 @@
   },
   {
    "speaker": "n",
+   "say": "Ia dan ayahnya, Nabi Daud, sama-sama diberi ilmu oleh Allah.",
+   "show": "Ia dan ayahnya, Nabi Daud, sama-sama diberi ilmu oleh Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient open scroll and a lamp on a stone table in golden light, no people"
+   ],
+   "caption": "QS. AN-NAML : 15"
+  },
+  {
+   "speaker": "n",
    "say": "Nabi Sulaiman ‘alaihissalam diberi kerajaan yang sangat besar.",
    "show": "Nabi Sulaiman ‘alaihissalam diberi kerajaan yang sangat besar.",
    "label": "",
@@ -47,6 +58,28 @@
   },
   {
    "speaker": "n",
+   "say": "Ia mewarisi Daud, dan diajari bahasa burung-burung.",
+   "show": "Ia mewarisi Daud, dan diajari bahasa burung-burung.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bird perched on an ancient stone wall at sunrise, shallow focus, golden light"
+   ],
+   "caption": "QS. AN-NAML : 16"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: ini benar-benar karunia yang nyata dari Tuhanku.",
+   "show": "Ia berkata: ini benar-benar karunia yang nyata dari Tuhanku.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden light over a hilltop palace and gardens, no people"
+   ],
+   "caption": "QS. AN-NAML : 16"
+  },
+  {
+   "speaker": "n",
    "say": "Pasukannya terdiri dari jin, manusia, dan burung.",
    "show": "Pasukannya terdiri dari jin, manusia, dan burung.",
    "label": "",
@@ -54,6 +87,17 @@
    "shots": [
     "a flock of birds flying in formation across a golden sky over a valley",
     "a long caravan of tiny silhouettes far away crossing a wide valley at sunset"
+   ],
+   "caption": "QS. AN-NAML : 17"
+  },
+  {
+   "speaker": "n",
+   "say": "Pasukannya dikumpulkan dan diatur dalam barisan yang rapi.",
+   "show": "Pasukannya dikumpulkan dan diatur dalam barisan yang rapi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long orderly column of tiny silhouettes marching across a valley at golden hour, far away"
    ],
    "caption": "QS. AN-NAML : 17"
   },
@@ -87,6 +131,17 @@
    "sfx": "",
    "shots": [
     "a giant shadow of a marching army falling over a tiny ant hill at sunset"
+   ],
+   "caption": "QS. AN-NAML : 18"
+  },
+  {
+   "speaker": "n",
+   "say": "Kalimat sang semut menunjukkan kepedulian: jangan sampai terinjak tanpa sengaja.",
+   "show": "Kalimat sang semut menunjukkan kepedulian: jangan sampai terinjak tanpa sengaja.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single ant on a sunlit leaf carrying a seed, macro, warm light"
    ],
    "caption": "QS. AN-NAML : 18"
   },
@@ -170,5 +225,6 @@
   "title": "The Story of Prophet Sulaiman: Hearing an Ant Speak #shorts",
   "description": "The story of Prophet Sulaiman (Solomon) from the Qur'an: he understood the speech of an ant, smiled, and prayed to always be grateful."
  },
- "approved": true
+ "approved": false,
+ "lengthened": true
 }

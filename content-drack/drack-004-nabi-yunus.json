@@ -71,6 +71,17 @@
   },
   {
    "speaker": "n",
+   "say": "Ia dalam keadaan tercela, karena pergi tanpa menunggu izin Tuhannya.",
+   "show": "Ia dalam keadaan tercela, karena pergi tanpa menunggu izin Tuhannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dark water with faint golden light far below the surface, deep sea, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 142"
+  },
+  {
+   "speaker": "n",
    "say": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
    "show": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
    "label": "",
@@ -83,6 +94,28 @@
   },
   {
    "speaker": "n",
+   "say": "Seandainya ia bukan termasuk orang yang bertasbih, ia akan tinggal di perutnya sampai hari kebangkitan.",
+   "show": "Seandainya ia bukan termasuk orang yang bertasbih, ia akan tinggal di perutnya sampai hari kebangkitan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a faint golden glow spreading in dark water, calm, rays of light"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 143–144"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: Kami selamatkan dia dari kesusahan. Demikianlah Kami menyelamatkan orang-orang beriman.",
+   "show": "Allah berfirman: Kami selamatkan dia dari kesusahan. Demikianlah Kami menyelamatkan orang-orang beriman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "sunlight piercing the sea surface from below in golden rays"
+   ],
+   "caption": "QS. AL-ANBIYA : 88"
+  },
+  {
+   "speaker": "n",
    "say": "Allah menyelamatkannya, dan melemparkannya ke daratan dalam keadaan lemah.",
    "show": "Allah menyelamatkannya, dan melemparkannya ke daratan dalam keadaan lemah.",
    "label": "",
@@ -92,6 +125,17 @@
     "gentle waves on an empty shore at sunrise"
    ],
    "caption": "QS. ASH-SHAFFAT : 145"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menumbuhkan pohon dari jenis labu untuknya, agar ia bernaung.",
+   "show": "Allah menumbuhkan pohon dari jenis labu untuknya, agar ia bernaung.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a large green gourd vine with broad leaves growing on a sandy shore at sunrise, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 146"
   },
   {
    "speaker": "n",
@@ -171,5 +215,6 @@
   "title": "The Story of Prophet Yunus: Swallowed by a Great Fish, Then He Prayed #shorts",
   "description": "The story of Prophet Yunus (Jonah) from the Qur'an: he left his people in anger, was swallowed by a great fish, called out in the darkness, and was saved by Allah."
  },
- "approved": true
+ "approved": false,
+ "lengthened": true
 }
