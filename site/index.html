@@ -323,6 +323,7 @@ nav .n{margin-left:6px}
   #view.fitcal .calc{overflow:visible;min-height:min-content;gap:1px}
   #view.fitcal .chip2{font-size:10.5px;line-height:1.25;padding:1px 5px;flex:none}
 }
+.spin{display:inline-block;width:11px;height:11px;margin-right:8px;border:2px solid var(--lav);border-top-color:transparent;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-1px}@keyframes sp{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -653,7 +654,7 @@ async function runWf(d,act){
     const r=await fetch("/api/render",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:d.id,action:act})});
     const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
     toast(act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render tes dimulai (tanpa posting). Butuh sekitar 20 menit.");
-    setTimeout(loadRs,15000);
+    setTimeout(loadRs,8000);
   }catch(e){toast("Gagal: "+String(e.message||e))}
   finally{delete busy["rn"+d.id];render()}
 }
@@ -665,13 +666,13 @@ function renderBox(d){
   }
   if(d.uploaded)return bx;
   if(d.channel==="drack"&&!d.approved){bx.append(el("p","hint","Setujui naskah dulu sebelum bisa dirender atau diposting."));return bx}
-  const a=RS&&RS.artifacts&&RS.artifacts[d.id],run=RS&&(RS.running||[]).some(x=>x.ch===d.channel);
-  ln.textContent=a?"Sudah dirender (tes). Berkas tersedia sampai "+whenTxt(a.exp)+".":RS?"Belum dirender.":rsErr?"Status render belum terbaca: "+rsErr:"Memuat status render.";
-  if(run)ln.textContent+=" Ada proses render berjalan sekarang.";
+  const a=RS&&RS.artifacts&&RS.artifacts[d.id],rn=RS&&(RS.running||[]).filter(x=>x.ch===d.channel)[0],run=!!rn;
+  ln.textContent=run?"Sedang dirender, mulai "+whenTxt(rn.at)+". Perkiraan selesai sekitar 20 menit.":a?"Sudah dirender. Berkas tersedia sampai "+whenTxt(a.exp)+".":RS?"Belum dirender.":rsErr?"Status render belum terbaca: "+rsErr:"Memuat status render.";
+  if(run){const sp=el("span","spin");ln.prepend(sp)}
   bx.append(ln);
-  const row=el("div","act"),bu=!!busy["rn"+d.id];
-  const b1=el("button","btn","Render saja (tes)");b1.disabled=bu;b1.onclick=()=>runWf(d,"render");
-  const k="rp:"+d.id,b2=el("button","btn "+(armed===k?"arm":"go"),armed===k?"Yakin? Tekan lagi: render dan posting ke YouTube":"Render dan posting");b2.disabled=bu;
+  const row=el("div","act"),bu=!!busy["rn"+d.id]||run;
+  const b1=el("button","btn",run?"Sedang berjalan":"Render saja (tes)");b1.disabled=bu;b1.onclick=()=>runWf(d,"render");
+  const k="rp:"+d.id,b2=el("button","btn "+(armed===k?"arm":"go"),armed===k?"Yakin? Tekan lagi: render dan posting ke YouTube":"Render dan posting");b2.disabled=bu;if(run)b2.textContent="Render dan posting";
   b2.onclick=()=>{if(armed===k)runWf(d,"post");else{armed=k;render()}};
   row.append(b1,b2);bx.append(row,el("p","hint","Render saja hanya membuat video tes tanpa mengunggah. Render dan posting mengunggah ke YouTube dengan jadwal tayang otomatis."));
   return bx;
@@ -914,7 +915,7 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
-render();load().then(()=>{pollLive();pollIg();loadRs()});setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
+render();load().then(()=>{pollLive();pollIg();loadRs()});setInterval(pollLive,60000);setInterval(pollIg,60000);setInterval(()=>{if(!document.hidden&&RS&&(RS.running||[]).length)loadRs()},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>
