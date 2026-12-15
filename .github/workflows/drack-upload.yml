@@ -29,7 +29,7 @@ jobs:
         id: pick
         run: |
           ID="${{ github.event.inputs.id }}"
-          LIST=$(for f in $(ls content-drack/*.json | sort); do jq -e '.approved == true' "$f" >/dev/null 2>&1 && echo "$f"; done)
+          LIST=$(for f in $(ls content-drack/*.json | sort); do jq -e '.approved == true' "$f" >/dev/null 2>&1 && echo "$f" || true; done)
           TODAY=$(TZ=Asia/Jakarta date +%F)
           if [ -z "$ID" ] && [ "${{ github.event.inputs.upload }}" != "false" ] && grep -qx "$TODAY" uploaded-drack/*.txt 2>/dev/null; then
             echo "Sudah ada video hari ini ($TODAY)."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
