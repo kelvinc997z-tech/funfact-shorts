@@ -148,6 +148,14 @@ tr.rise{animation-duration:.4s}
 .arc{transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1)}
 .hero .big{font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:reduce){.rise,.pg>*,.pg .vgrid>*,.pg .cal>*{animation:none!important}.bcol .bar,.chart .ln,.chart .area,.chart .dotp,.arc{transition:none!important}}
+.reqfab{position:fixed;right:18px;bottom:18px;z-index:20;border:0;border-radius:24px;background:var(--lav);color:var(--lavink);font:700 14px var(--sans);padding:12px 20px;cursor:pointer;box-shadow:0 8px 26px #0005;transition:transform .2s}
+.reqfab:hover{transform:translateY(-2px)}
+.reqbox{position:fixed;inset:0;z-index:30;background:#0008;display:grid;place-items:center;padding:16px}
+.reqbox[hidden]{display:none}
+.reqbox form{background:var(--card);border-radius:20px;padding:22px;width:min(480px,100%);display:flex;flex-direction:column;gap:8px;animation:rise .3s both}
+.reqbox h2{font:700 18px var(--sans)}
+.reqbox label{font-size:12px;font-weight:600;color:var(--mute)}
+.reqbox textarea{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px;resize:vertical}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .vcard{background:var(--card);border-radius:20px;overflow:hidden;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;color:inherit}
 .vcard[aria-current="true"]{box-shadow:0 0 0 2px var(--lav)}
@@ -188,6 +196,13 @@ td.day small{display:block;font-weight:400;color:var(--mute);font-size:11.5px}
 </style>
 </head>
 <body>
+<button class="reqfab" id="reqfab" aria-haspopup="dialog">Minta update</button>
+<div class="reqbox" id="reqbox" hidden role="dialog" aria-modal="true" aria-labelledby="reqt">
+  <form id="reqform"><h2 id="reqt">Minta update ke Claude</h2>
+  <p class="sub">Tulis apa yang mau diubah atau ditambah. Permintaan disimpan di repo dan dikerjakan pada sinkron berikutnya (paling lama sekitar satu jam). Untuk jawaban langsung, tulis di obrolan sesi.</p>
+  <label for="reqtext">Permintaan</label><textarea id="reqtext" maxlength="2000" rows="5" required placeholder="Contoh: tambah 7 naskah Kokoh untuk minggu depan"></textarea>
+  <div class="act"><button class="btn go" type="submit" id="reqsend">Kirim permintaan</button><button class="btn" type="button" id="reqx">Batal</button></div></form>
+</div>
 <div class="app">
   <aside><div class="brand"><i></i>KONTEN</div><nav id="tabs" role="tablist" aria-label="Bagian"></nav><div class="side-foot">Data YouTube dan naskah diperbarui tiap jam.</div></aside>
   <main><div class="top"><h1 id="ttl">Ringkasan</h1><div class="stamp" id="stamp">memuat data</div></div><div id="view"></div></main>
@@ -250,7 +265,7 @@ function deltaOf(key){
   if(hist.length<2)return"";
   const last=hist[hist.length-1],t=new Date(last.t).getTime()-864e5;let base=hist[0];
   for(const x of hist){if(new Date(x.t).getTime()<=t)base=x}
-  const d=last[key]-base[key],hr=Math.round((new Date(last.t)-new Date(base.t))/36e5);
+  const d=last[key]-base[key];if(!d)return"";const hr=Math.round((new Date(last.t)-new Date(base.t))/36e5);
   return(d>0?"+":"")+fmt(d)+" dalam "+hr+" jam";
 }
 function seg(){
@@ -345,7 +360,7 @@ function Ringkasan(){
 let rk=null,tk=0;
 function renderRingkasan(v){
   if(rk&&rk.el.isConnected){rk.root.render(RE(Ringkasan,{tick:++tk}));return true}
-  const c=document.createElement("div");v.append(c);rk={el:c,root:ReactDOM.createRoot(c)};rk.root.render(RE(Ringkasan,{tick:++tk}));return true;
+  v.textContent="";const c=document.createElement("div");v.append(c);rk={el:c,root:ReactDOM.createRoot(c)};rk.root.render(RE(Ringkasan,{tick:++tk}));return true;
 }
 function renderTabs(){
   const t=$("#tabs");t.textContent="";
@@ -579,6 +594,20 @@ async function load(){
   }catch(e){}
   ready=true;render();
 }
+const rb=$("#reqbox"),rt=$("#reqtext");
+$("#reqfab").onclick=()=>{rb.hidden=false;rt.focus()};
+$("#reqx").onclick=()=>{rb.hidden=true};
+rb.addEventListener("click",e=>{if(e.target===rb)rb.hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")rb.hidden=true});
+$("#reqform").onsubmit=async e=>{
+  e.preventDefault();const b=$("#reqsend");b.disabled=true;
+  try{
+    const r=await fetch("/api/request",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({text:rt.value})});
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
+    rt.value="";rb.hidden=true;toast("Permintaan terkirim. Dikerjakan pada sinkron berikutnya.");
+  }catch(x){toast("Gagal mengirim: "+(x.message||x))}
+  finally{b.disabled=false}
+};
 render();load();setInterval(load,300000);
 </script>
 </body>
