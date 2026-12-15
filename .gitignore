@@ -9,3 +9,4 @@ __pycache__/
 .venv/
 .tts_cache/
 assets/ayah/_raw/
+.dash/
