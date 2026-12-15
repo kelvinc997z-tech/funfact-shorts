@@ -161,6 +161,18 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Tuhanmu tidak meninggalkanmu dan tidak pula membencimu.",
+   "show": "Artinya: Tuhanmu tidak meninggalkanmu dan tidak pula membencimu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AD-DUHA : 3",
+   "ayah": "93:3"
+  },
+  {
+   "speaker": "n",
    "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
    "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
    "label": "",
@@ -179,7 +191,7 @@
   "https://quran.com/21/87-88",
   "https://quran.com/37/139-148"
  ],
- "description": "Kisah Nabi Yunus ‘alaihissalam: meninggalkan kaumnya dalam keadaan marah, ditelan ikan besar, lalu berdoa dalam kegelapan dan Allah menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Yunus dan ikan besar, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Yunus pergi dalam keadaan marah, menaiki kapal, lalu dilempar ke laut dan ditelan ikan besar. Dalam gelap berlapis ia berdoa: “Tiada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.” Allah menyelamatkannya dan kemudian ia diutus kepada seratus ribu orang atau lebih, yang akhirnya beriman.\n\nPelajaran: kembali kepada Allah dengan doa, bahkan di saat tersulit.\n\nSumber (Al-Qur'an):\n- QS. Al-Anbiya 21:87–88 https://quran.com/21/87-88\n- QS. Ash-Shaffat 37:139–148 https://quran.com/37/139-148\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyunus #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Yunus ‘alaihissalam: meninggalkan kaumnya dalam keadaan marah, ditelan ikan besar, lalu berdoa dalam kegelapan dan Allah menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Yunus dan ikan besar, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Yunus pergi dalam keadaan marah, menaiki kapal, lalu dilempar ke laut dan ditelan ikan besar. Dalam gelap berlapis ia berdoa: “Tiada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.” Allah menyelamatkannya dan kemudian ia diutus kepada seratus ribu orang atau lebih, yang akhirnya beriman.\n\nPelajaran: kembali kepada Allah dengan doa, bahkan di saat tersulit.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:3 https://quran.com/93/3 (ayat penutup)\n- QS. Al-Anbiya 21:87–88 https://quran.com/21/87-88\n- QS. Ash-Shaffat 37:139–148 https://quran.com/37/139-148\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyunus #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi yunus",
   "nabi yunus",
@@ -216,5 +228,6 @@
   "description": "The story of Prophet Yunus (Jonah) from the Qur'an: he left his people in anger, was swallowed by a great fish, called out in the darkness, and was saved by Allah."
  },
  "approved": false,
- "lengthened": true
+ "lengthened": true,
+ "ayat_penutup": true
 }

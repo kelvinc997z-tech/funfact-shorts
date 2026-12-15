@@ -173,6 +173,21 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Dan sungguh, akhirat itu lebih baik bagimu daripada permulaan. Dan sungguh, kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, sehingga engkau menjadi puas.",
+   "show": "Artinya: Dan sungguh, akhirat itu lebih baik bagimu daripada permulaan. Dan sungguh, kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, sehingga engkau menjadi puas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AD-DUHA : 4–5",
+   "ayah": [
+    "93:4",
+    "93:5"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
    "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
    "label": "",
@@ -194,7 +209,7 @@
   "https://quran.com/12/92",
   "https://quran.com/12/90"
  ],
- "description": "Kisah Nabi Yusuf ‘alaihissalam: bermimpi sebelas bintang, dibuang ke sumur, dipenjara, lalu menjadi pembesar Mesir dan memaafkan saudara-saudaranya.\nKisah nabi, kisah para nabi, kisah Nabi Yusuf, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nYusuf bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya. Saudara-saudaranya iri dan melemparkannya ke sumur. Ia dijual di Mesir, difitnah, dan dipenjara. Ia menafsirkan mimpi sang raja tentang tujuh sapi gemuk dan tujuh sapi kurus, lalu diangkat mengurus persediaan pangan. Saat saudara-saudaranya datang, ia berkata: “Pada hari ini tidak ada cercaan terhadap kamu, semoga Allah mengampuni kamu.”\n\nPelajaran: kesabaran dan memaafkan membawa kemuliaan.\n\nSumber (Al-Qur'an):\n- QS. Yusuf 12:4–6 https://quran.com/12/4-6\n- QS. Yusuf 12:15–20 https://quran.com/12/15-20\n- QS. Yusuf 12:43–56 https://quran.com/12/43-56\n- QS. Yusuf 12:92 https://quran.com/12/92\nSumber tambahan: https://quran.com/12/90\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyusuf #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Yusuf ‘alaihissalam: bermimpi sebelas bintang, dibuang ke sumur, dipenjara, lalu menjadi pembesar Mesir dan memaafkan saudara-saudaranya.\nKisah nabi, kisah para nabi, kisah Nabi Yusuf, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nYusuf bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya. Saudara-saudaranya iri dan melemparkannya ke sumur. Ia dijual di Mesir, difitnah, dan dipenjara. Ia menafsirkan mimpi sang raja tentang tujuh sapi gemuk dan tujuh sapi kurus, lalu diangkat mengurus persediaan pangan. Saat saudara-saudaranya datang, ia berkata: “Pada hari ini tidak ada cercaan terhadap kamu, semoga Allah mengampuni kamu.”\n\nPelajaran: kesabaran dan memaafkan membawa kemuliaan.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:4–5 https://quran.com/93/4-5 (ayat penutup)\n- QS. Yusuf 12:4–6 https://quran.com/12/4-6\n- QS. Yusuf 12:15–20 https://quran.com/12/15-20\n- QS. Yusuf 12:43–56 https://quran.com/12/43-56\n- QS. Yusuf 12:92 https://quran.com/12/92\nSumber tambahan: https://quran.com/12/90\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyusuf #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi yusuf",
   "nabi yusuf",
@@ -231,5 +246,6 @@
   "description": "The story of Prophet Yusuf (Joseph) from the Qur'an: the dream of eleven stars, the well, prison, interpreting the king's dream, and forgiving his brothers."
  },
  "approved": false,
- "lengthened": true
+ "lengthened": true,
+ "ayat_penutup": true
 }

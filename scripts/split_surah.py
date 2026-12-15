@@ -25,7 +25,12 @@ def split(n, basmalah=None):
     cuts_file = os.path.join("assets", "ayah", "cfs_cuts.json")  # batas manual hasil verifikasi (detik), utamakan ini
     manual = json.load(open(cuts_file)).get(str(n)) if os.path.exists(cuts_file) else None
     need = cnt + (1 if basmalah else 0) - 1   # jumlah titik potong
-    if manual: sil = [(c, c) for c in manual]
+    if manual:  # batas perkiraan -> geser ke tengah jeda terdekat (±1,2 dtk) bila ada
+        snapped = []
+        for c in manual:
+            near = [((a + b) / 2) for a, b in silences(raw) if abs((a + b) / 2 - c) <= 1.2]
+            snapped.append(min(near, key=lambda x: abs(x - c)) if near else c)
+        sil = [(c, c) for c in snapped]
     top = sorted(sorted(sil, key=lambda x: x[1]-x[0], reverse=True)[:need])
     if manual and len(top) != need: raise SystemExit(f'cuts manual surah {n}: {len(top)} != {need}')
     if len(top) < need: raise SystemExit(f"surah {n}: hanya {len(top)} jeda ditemukan, butuh {need}")

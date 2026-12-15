@@ -114,6 +114,18 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
+   "show": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AN-NASR : 3",
+   "ayah": "110:3"
+  },
+  {
+   "speaker": "n",
    "say": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
    "show": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
    "label": "",
@@ -133,7 +145,7 @@
   "https://quran.com/2/36-38",
   "https://quran.com/20/121-123"
  ],
- "description": "Kisah Nabi Adam Part 4: doa taubat Adam dan Hawa, diterimanya taubat mereka, dan turun ke bumi.\nKisah nabi, kisah Nabi Adam, doa taubat Adam.\n\nSumber (Al-Qur'an):\n- https://quran.com/7/23-25\n- https://quran.com/2/36-38\n- https://quran.com/20/121-123\n\nDalil hadis:\n- HR. Tirmidzi no. 2499 (hasan)\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Adam Part 4: doa taubat Adam dan Hawa, diterimanya taubat mereka, dan turun ke bumi.\nKisah nabi, kisah Nabi Adam, doa taubat Adam.\n\nSumber (Al-Qur'an):\n- QS. An-Nasr 110:3 https://quran.com/110/3 (ayat penutup)\n- https://quran.com/7/23-25\n- https://quran.com/2/36-38\n- https://quran.com/20/121-123\n\nDalil hadis:\n- HR. Tirmidzi no. 2499 (hasan)\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
  "tags": [
   "doa taubat nabi adam",
   "rabbana zhalamna anfusana",
@@ -166,5 +178,6 @@
   "description": "Adam and his wife asked Allah's forgiveness, and He accepted their repentance."
  },
  "approved": false,
- "part": 4
+ "part": 4,
+ "ayat_penutup": true
 }

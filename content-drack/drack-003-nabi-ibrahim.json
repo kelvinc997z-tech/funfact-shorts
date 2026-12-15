@@ -180,6 +180,23 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
    "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
    "label": "",
@@ -199,7 +216,7 @@
   "https://quran.com/37/83-98",
   "https://quran.com/21/51-71"
  ],
- "description": "Kisah Nabi Ibrahim ‘alaihissalam: menghancurkan berhala, dilempar ke api yang menyala, lalu Allah memerintahkan api menjadi dingin dan menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Ibrahim dan api, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Ibrahim hidup di tengah kaum penyembah berhala. Ia menghancurkan berhala-berhala itu kecuali yang terbesar. Kaumnya murka dan menyalakan api yang sangat besar. Allah berfirman: “Wahai api, jadilah dingin dan penyelamat bagi Ibrahim.” Mereka ingin mencelakainya, tetapi merekalah yang merugi.\n\nPelajaran: iman yang teguh adalah kekuatan terbesar.\n\nSumber (Al-Qur'an):\n- QS. Al-Anbiya 21:51–70 https://quran.com/21/51-70\n- QS. Ash-Shaffat 37:83–98 https://quran.com/37/83-98\nSumber tambahan: https://quran.com/21/51-71\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiibrahim #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Ibrahim ‘alaihissalam: menghancurkan berhala, dilempar ke api yang menyala, lalu Allah memerintahkan api menjadi dingin dan menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Ibrahim dan api, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Ibrahim hidup di tengah kaum penyembah berhala. Ia menghancurkan berhala-berhala itu kecuali yang terbesar. Kaumnya murka dan menyalakan api yang sangat besar. Allah berfirman: “Wahai api, jadilah dingin dan penyelamat bagi Ibrahim.” Mereka ingin mencelakainya, tetapi merekalah yang merugi.\n\nPelajaran: iman yang teguh adalah kekuatan terbesar.\n\nSumber (Al-Qur'an):\n- QS. Al-Ikhlas 112:1–4 https://quran.com/112 (ayat penutup)\n- QS. Al-Anbiya 21:51–70 https://quran.com/21/51-70\n- QS. Ash-Shaffat 37:83–98 https://quran.com/37/83-98\nSumber tambahan: https://quran.com/21/51-71\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiibrahim #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi ibrahim",
   "nabi ibrahim",
@@ -236,5 +253,6 @@
   "description": "The story of Prophet Ibrahim from the Qur'an: he broke the idols, his people threw him into a great fire, and Allah commanded the fire to be cool and safe for him."
  },
  "approved": false,
- "lengthened": true
+ "lengthened": true,
+ "ayat_penutup": true
 }

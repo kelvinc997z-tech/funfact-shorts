@@ -136,6 +136,22 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.",
+   "show": "Artinya: Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-ASR : 1–3",
+   "ayah": [
+    "103:1",
+    "103:2",
+    "103:3"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
    "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
    "label": "",
@@ -155,7 +171,7 @@
   "https://quran.com/4/1",
   "https://quran.com/49/13"
  ],
- "description": "Kisah Nabi Adam Part 5: dua putra Adam, kurban yang diterima dan yang ditolak, gagak yang mengajarkan penguburan, lalu keturunan Adam yang tersebar di bumi dan makna keragaman manusia.\nKisah nabi, kisah Nabi Adam, Qabil dan Habil.\n\nSumber (Al-Qur'an):\n- https://quran.com/5/27-31\n- https://quran.com/4/1\n- https://quran.com/49/13\n\nDalil hadis:\n- HR. Abu Dawud no. 4693\n- HR. Tirmidzi no. 2955\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Adam Part 5: dua putra Adam, kurban yang diterima dan yang ditolak, gagak yang mengajarkan penguburan, lalu keturunan Adam yang tersebar di bumi dan makna keragaman manusia.\nKisah nabi, kisah Nabi Adam, Qabil dan Habil.\n\nSumber (Al-Qur'an):\n- QS. Al-Asr 103:1–3 https://quran.com/103 (ayat penutup)\n- https://quran.com/5/27-31\n- https://quran.com/4/1\n- https://quran.com/49/13\n\nDalil hadis:\n- HR. Abu Dawud no. 4693\n- HR. Tirmidzi no. 2955\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah qabil dan habil",
   "dua putra adam",
@@ -188,5 +204,6 @@
   "description": "The story of the two sons of Adam, the raven, and how Allah spread mankind across the earth."
  },
  "approved": false,
- "part": 5
+ "part": 5,
+ "ayat_penutup": true
 }

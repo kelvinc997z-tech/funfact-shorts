@@ -159,6 +159,21 @@
   },
   {
    "speaker": "n",
+   "say": "Artinya: Apabila telah datang pertolongan Allah dan kemenangan, dan engkau melihat manusia berbondong-bondong masuk agama Allah.",
+   "show": "Artinya: Apabila telah datang pertolongan Allah dan kemenangan, dan engkau melihat manusia berbondong-bondong masuk agama Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AN-NASR : 1–2",
+   "ayah": [
+    "110:1",
+    "110:2"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
    "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
    "label": "",
@@ -177,7 +192,7 @@
   "https://quran.com/26/52-67",
   "https://quran.com/20/77-78"
  ],
- "description": "Kisah Nabi Musa ‘alaihissalam: memimpin Bani Israil keluar dari Mesir, dikejar pasukan Firaun, lalu laut terbelah atas perintah Allah.\nKisah nabi, kisah para nabi, kisah Nabi Musa dan laut terbelah, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nDi depan laut, di belakang pasukan Firaun. Pengikut Musa panik, tetapi Musa menjawab tenang: “Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku, Dia akan memberi petunjuk kepadaku.” Allah memerintahkannya memukul laut dengan tongkat. Laut terbelah, setiap belahan bagaikan gunung besar. Bani Israil selamat, Firaun dan pasukannya tenggelam.\n\nPelajaran: pertolongan Allah datang saat kita tidak menyangka.\n\nSumber (Al-Qur'an):\n- QS. Asy-Syu'ara 26:52–67 https://quran.com/26/52-67\n- QS. Thaha 20:77–78 https://quran.com/20/77-78\nSumber tambahan: https://quran.com/20/77-78\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabimusa #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Musa ‘alaihissalam: memimpin Bani Israil keluar dari Mesir, dikejar pasukan Firaun, lalu laut terbelah atas perintah Allah.\nKisah nabi, kisah para nabi, kisah Nabi Musa dan laut terbelah, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nDi depan laut, di belakang pasukan Firaun. Pengikut Musa panik, tetapi Musa menjawab tenang: “Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku, Dia akan memberi petunjuk kepadaku.” Allah memerintahkannya memukul laut dengan tongkat. Laut terbelah, setiap belahan bagaikan gunung besar. Bani Israil selamat, Firaun dan pasukannya tenggelam.\n\nPelajaran: pertolongan Allah datang saat kita tidak menyangka.\n\nSumber (Al-Qur'an):\n- QS. An-Nasr 110:1–2 https://quran.com/110/1-2 (ayat penutup)\n- QS. Asy-Syu'ara 26:52–67 https://quran.com/26/52-67\n- QS. Thaha 20:77–78 https://quran.com/20/77-78\nSumber tambahan: https://quran.com/20/77-78\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabimusa #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi musa",
   "nabi musa",
@@ -214,5 +229,6 @@
   "description": "The story of Prophet Musa (Moses) from the Qur'an: led his people out of Egypt, the sea split at Allah's command, and Pharaoh's army drowned."
  },
  "approved": false,
- "lengthened": true
+ "lengthened": true,
+ "ayat_penutup": true
 }
