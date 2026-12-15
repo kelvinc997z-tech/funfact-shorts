@@ -1,183 +1,183 @@
 {
- "style": "film",
- "mood": "calm",
- "brand": "DRACK BERCERITA",
- "cast": {
-  "n": {
-   "name": "Narator",
-   "color": "#ffd98a",
-   "voice": {
-    "pitch": 1.0,
-    "speed": 0.9,
-    "stability": 0.7,
-    "style": 0.25
-   }
-  }
- },
- "channel": "drack",
- "id": "drack-004d-adam-part-4",
- "kind": "kisah",
- "series": "Kisah Nabi Adam",
- "playlist": "Kisah Para Nabi",
- "subject": "nabi adam",
- "title": "Kisah Nabi Adam Part 4: Turun ke Bumi dan Taubat #shorts",
- "hook": "DOA TAUBAT",
- "segments": [
-  {
-   "speaker": "n",
-   "say": "Mereka melakukan kesalahan... dan langsung menyesal.",
-   "show": "Mereka melakukan kesalahan... dan langsung menyesal.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "a quiet garden at dusk with a single oil lamp glowing, no people"
-   ],
-   "caption": "QS. AL-A'RAF : 23"
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1.0,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
   },
-  {
-   "speaker": "n",
-   "say": "Adam dan istrinya berdoa: Ya Tuhan kami, kami telah menzalimi diri kami.",
-   "show": "Adam dan istrinya berdoa: Ya Tuhan kami, kami telah menzalimi diri kami.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "an open ancient book with a faint golden glow beside a lamp, no people",
-    "a night sky full of stars over a quiet garden"
-   ],
-   "caption": "QS. AL-A'RAF : 23"
+  "channel": "drack",
+  "id": "drack-004d-adam-part-4",
+  "kind": "kisah",
+  "series": "Kisah Nabi Adam",
+  "playlist": "Kisah Para Nabi",
+  "subject": "nabi adam",
+  "title": "Kisah Nabi Adam Part 4: Turun ke Bumi dan Taubat #shorts",
+  "hook": "DOA TAUBAT",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Mereka melakukan kesalahan... dan langsung menyesal.",
+      "show": "Mereka melakukan kesalahan... dan langsung menyesal.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a quiet garden at dusk with a single oil lamp glowing, no people"
+      ],
+      "caption": "QS. AL-A'RAF : 23"
+    },
+    {
+      "speaker": "n",
+      "say": "Adam dan istrinya berdoa: Ya Tuhan kami, kami telah menzalimi diri kami.",
+      "show": "Adam dan istrinya berdoa: Ya Tuhan kami, kami telah menzalimi diri kami.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an open ancient book with a faint golden glow beside a lamp, no people",
+        "a night sky full of stars over a quiet garden"
+      ],
+      "caption": "QS. AL-A'RAF : 23"
+    },
+    {
+      "speaker": "n",
+      "say": "Jika Engkau tidak mengampuni dan merahmati kami, tentulah kami termasuk orang yang rugi.",
+      "show": "Jika Engkau tidak mengampuni dan merahmati kami, tentulah kami termasuk orang yang rugi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "soft golden light rays through night clouds, hopeful, no people"
+      ],
+      "caption": "QS. AL-A'RAF : 23"
+    },
+    {
+      "speaker": "n",
+      "say": "Adam menerima beberapa kalimat dari Tuhannya, lalu Allah menerima taubatnya.",
+      "show": "Adam menerima beberapa kalimat dari Tuhannya, lalu Allah menerima taubatnya.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "sunrise breaking through dark clouds over a quiet valley, golden light"
+      ],
+      "caption": "QS. AL-BAQARAH : 37"
+    },
+    {
+      "speaker": "n",
+      "say": "Allah berfirman: turunlah kalian, sebagian menjadi musuh bagi sebagian yang lain.",
+      "show": "Allah berfirman: turunlah kalian, sebagian menjadi musuh bagi sebagian yang lain.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a vast earth landscape of mountains and valleys at dawn, wide shot, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 36"
+    },
+    {
+      "speaker": "n",
+      "say": "Di bumi ada tempat tinggal dan kesenangan sampai waktu yang ditentukan.",
+      "show": "Di bumi ada tempat tinggal dan kesenangan sampai waktu yang ditentukan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "green hills and a calm river at sunrise, soft light, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 36"
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa yang mengikuti petunjuk-Ku, tidak ada ketakutan atas mereka, dan mereka tidak bersedih.",
+      "show": "Siapa yang mengikuti petunjuk-Ku, tidak ada ketakutan atas mereka, dan mereka tidak bersedih.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "golden sunrise path leading across a peaceful valley, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 38"
+    },
+    {
+      "speaker": "n",
+      "say": "Setiap anak Adam bisa salah. Yang terbaik adalah yang segera bertaubat.",
+      "show": "Setiap anak Adam bisa salah. Yang terbaik adalah yang segera bertaubat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a lone sprout in wet earth at sunrise, golden light"
+      ],
+      "caption": "HR. TIRMIDZI NO. 2499"
+    },
+    {
+      "speaker": "n",
+      "say": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
+      "show": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+      ],
+      "caption": "QS. AN-NASR : 3",
+      "ayah": "110:3"
+    },
+    {
+      "speaker": "n",
+      "say": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
+      "show": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
+      "label": "",
+      "sfx": "boom",
+      "endcard": true,
+      "shots": [
+        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Part 5 segera · setiap hari 12.00 & 17.40 WIB"
   },
-  {
-   "speaker": "n",
-   "say": "Jika Engkau tidak mengampuni dan merahmati kami, tentulah kami termasuk orang yang rugi.",
-   "show": "Jika Engkau tidak mengampuni dan merahmati kami, tentulah kami termasuk orang yang rugi.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "soft golden light rays through night clouds, hopeful, no people"
-   ],
-   "caption": "QS. AL-A'RAF : 23"
+  "sources": [
+    "https://quran.com/7/23-25",
+    "https://quran.com/2/36-38",
+    "https://quran.com/20/121-123"
+  ],
+  "description": "Kisah Nabi Adam Part 4: doa taubat Adam dan Hawa, diterimanya taubat mereka, dan turun ke bumi.\nKisah nabi, kisah Nabi Adam, doa taubat Adam.\n\nSumber (Al-Qur'an):\n- QS. An-Nasr 110:3 https://quran.com/110/3 (ayat penutup)\n- https://quran.com/7/23-25\n- https://quran.com/2/36-38\n- https://quran.com/20/121-123\n\nDalil hadis:\n- HR. Tirmidzi no. 2499 (hasan)\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
+  "tags": [
+    "doa taubat nabi adam",
+    "rabbana zhalamna anfusana",
+    "turun ke bumi",
+    "nabi adam",
+    "kisah nabi adam",
+    "kisah para nabi",
+    "kisah islami",
+    "cerita islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Doa apa yang diucapkan Adam? 🤲",
+    "segment": 3
   },
-  {
-   "speaker": "n",
-   "say": "Adam menerima beberapa kalimat dari Tuhannya, lalu Allah menerima taubatnya.",
-   "show": "Adam menerima beberapa kalimat dari Tuhannya, lalu Allah menerima taubatnya.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "sunrise breaking through dark clouds over a quiet valley, golden light"
-   ],
-   "caption": "QS. AL-BAQARAH : 37"
+  "theme": {
+    "bg1": "#06121c",
+    "bg2": "#1f4a63",
+    "accent": "#9fd3e6",
+    "hl": "#f3c969"
   },
-  {
-   "speaker": "n",
-   "say": "Allah berfirman: turunlah kalian, sebagian menjadi musuh bagi sebagian yang lain.",
-   "show": "Allah berfirman: turunlah kalian, sebagian menjadi musuh bagi sebagian yang lain.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a vast earth landscape of mountains and valleys at dawn, wide shot, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 36"
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KISAH NABI ADAM · PART 4",
+    "big": "TAUBAT ADAM"
   },
-  {
-   "speaker": "n",
-   "say": "Di bumi ada tempat tinggal dan kesenangan sampai waktu yang ditentukan.",
-   "show": "Di bumi ada tempat tinggal dan kesenangan sampai waktu yang ditentukan.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "green hills and a calm river at sunrise, soft light, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 36"
+  "comment": "Doa taubat Nabi Adam menyentuh hatimu bagian mana? 🤲",
+  "en": {
+    "title": "Prophet Adam Part 4: Descent to Earth and Repentance #shorts",
+    "description": "Adam and his wife asked Allah's forgiveness, and He accepted their repentance."
   },
-  {
-   "speaker": "n",
-   "say": "Siapa yang mengikuti petunjuk-Ku, tidak ada ketakutan atas mereka, dan mereka tidak bersedih.",
-   "show": "Siapa yang mengikuti petunjuk-Ku, tidak ada ketakutan atas mereka, dan mereka tidak bersedih.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "golden sunrise path leading across a peaceful valley, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 38"
-  },
-  {
-   "speaker": "n",
-   "say": "Setiap anak Adam bisa salah. Yang terbaik adalah yang segera bertaubat.",
-   "show": "Setiap anak Adam bisa salah. Yang terbaik adalah yang segera bertaubat.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a lone sprout in wet earth at sunrise, golden light"
-   ],
-   "caption": "HR. TIRMIDZI NO. 2499"
-  },
-  {
-   "speaker": "n",
-   "say": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
-   "show": "Artinya: Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
-   ],
-   "caption": "QS. AN-NASR : 3",
-   "ayah": "110:3"
-  },
-  {
-   "speaker": "n",
-   "say": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
-   "show": "Bersambung ke Part 5. Ikuti Drack Bercerita.",
-   "label": "",
-   "sfx": "boom",
-   "endcard": true,
-   "shots": [
-    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-   ]
-  }
- ],
- "endcard": {
-  "title": "DRACK BERCERITA",
-  "sub": "Part 5 segera · setiap hari 12.00 & 17.40 WIB"
- },
- "sources": [
-  "https://quran.com/7/23-25",
-  "https://quran.com/2/36-38",
-  "https://quran.com/20/121-123"
- ],
- "description": "Kisah Nabi Adam Part 4: doa taubat Adam dan Hawa, diterimanya taubat mereka, dan turun ke bumi.\nKisah nabi, kisah Nabi Adam, doa taubat Adam.\n\nSumber (Al-Qur'an):\n- QS. An-Nasr 110:3 https://quran.com/110/3 (ayat penutup)\n- https://quran.com/7/23-25\n- https://quran.com/2/36-38\n- https://quran.com/20/121-123\n\nDalil hadis:\n- HR. Tirmidzi no. 2499 (hasan)\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
- "tags": [
-  "doa taubat nabi adam",
-  "rabbana zhalamna anfusana",
-  "turun ke bumi",
-  "nabi adam",
-  "kisah nabi adam",
-  "kisah para nabi",
-  "kisah islami",
-  "cerita islami",
-  "drack bercerita"
- ],
- "teaser": {
-  "text": "Doa apa yang diucapkan Adam? 🤲",
-  "segment": 3
- },
- "theme": {
-  "bg1": "#06121c",
-  "bg2": "#1f4a63",
-  "accent": "#9fd3e6",
-  "hl": "#f3c969"
- },
- "atmos": "glow",
- "thumbnail": {
-  "top": "KISAH NABI ADAM · PART 4",
-  "big": "TAUBAT ADAM"
- },
- "comment": "Doa taubat Nabi Adam menyentuh hatimu bagian mana? 🤲",
- "en": {
-  "title": "Prophet Adam Part 4: Descent to Earth and Repentance #shorts",
-  "description": "Adam and his wife asked Allah's forgiveness, and He accepted their repentance."
- },
- "approved": false,
- "part": 4,
- "ayat_penutup": true
+  "approved": true,
+  "part": 4,
+  "ayat_penutup": true
 }

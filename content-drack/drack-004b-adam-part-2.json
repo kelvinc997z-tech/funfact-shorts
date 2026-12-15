@@ -1,186 +1,186 @@
 {
- "style": "film",
- "mood": "calm",
- "brand": "DRACK BERCERITA",
- "cast": {
-  "n": {
-   "name": "Narator",
-   "color": "#ffd98a",
-   "voice": {
-    "pitch": 1.0,
-    "speed": 0.9,
-    "stability": 0.7,
-    "style": 0.25
-   }
-  }
- },
- "channel": "drack",
- "id": "drack-004b-adam-part-2",
- "kind": "kisah",
- "series": "Kisah Nabi Adam",
- "playlist": "Kisah Para Nabi",
- "subject": "nabi adam",
- "title": "Kisah Nabi Adam Part 2: Penciptaan Hawa #shorts",
- "hook": "PASANGAN ADAM",
- "segments": [
-  {
-   "speaker": "n",
-   "say": "Adam diciptakan... lalu Allah menciptakan pasangannya.",
-   "show": "Adam diciptakan... lalu Allah menciptakan pasangannya.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "a quiet green garden with golden morning light and two gentle paths, no people",
-    "glowing soft light between two trees in a paradise garden, no people"
-   ],
-   "caption": "QS. AN-NISA : 1"
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1.0,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
   },
-  {
-   "speaker": "n",
-   "say": "Allah berfirman: Dia menciptakan kamu dari satu diri, dan darinya Dia menciptakan pasangannya.",
-   "show": "Allah berfirman: Dia menciptakan kamu dari satu diri, dan darinya Dia menciptakan pasangannya.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a single glowing seed splitting into two golden sprouts, macro, soft light"
-   ],
-   "caption": "QS. AN-NISA : 1"
+  "channel": "drack",
+  "id": "drack-004b-adam-part-2",
+  "kind": "kisah",
+  "series": "Kisah Nabi Adam",
+  "playlist": "Kisah Para Nabi",
+  "subject": "nabi adam",
+  "title": "Kisah Nabi Adam Part 2: Penciptaan Hawa #shorts",
+  "hook": "PASANGAN ADAM",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Adam diciptakan... lalu Allah menciptakan pasangannya.",
+      "show": "Adam diciptakan... lalu Allah menciptakan pasangannya.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a quiet green garden with golden morning light and two gentle paths, no people",
+        "glowing soft light between two trees in a paradise garden, no people"
+      ],
+      "caption": "QS. AN-NISA : 1"
+    },
+    {
+      "speaker": "n",
+      "say": "Allah berfirman: Dia menciptakan kamu dari satu diri, dan darinya Dia menciptakan pasangannya.",
+      "show": "Allah berfirman: Dia menciptakan kamu dari satu diri, dan darinya Dia menciptakan pasangannya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a single glowing seed splitting into two golden sprouts, macro, soft light"
+      ],
+      "caption": "QS. AN-NISA : 1"
+    },
+    {
+      "speaker": "n",
+      "say": "Itulah Hawa. Pasangan Adam, istri pertama.",
+      "show": "Itulah Hawa. Pasangan Adam, istri pertama.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two matching white flowers blooming side by side in morning dew, golden light"
+      ],
+      "caption": "QS. AL-A'RAF : 189"
+    },
+    {
+      "speaker": "n",
+      "say": "Allah menjadikan di antara mereka rasa tenang, kasih, dan sayang.",
+      "show": "Allah menjadikan di antara mereka rasa tenang, kasih, dan sayang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two lanterns glowing close together in the dark, warm light, no people",
+        "soft golden light over a calm lake at dawn"
+      ],
+      "caption": "QS. AR-RUM : 21"
+    },
+    {
+      "speaker": "n",
+      "say": "Al-Qur'an tidak merinci bagaimana Hawa diciptakan, jadi kita tidak menambah-nambahnya.",
+      "show": "Al-Qur'an tidak merinci bagaimana Hawa diciptakan, jadi kita tidak menambah-nambahnya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an open ancient book with a single golden line of light across the page, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kisah populer tentang mereka berpisah, mencari, lalu bertemu, tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih.",
+      "show": "Kisah populer tentang mereka berpisah, mencari, lalu bertemu, tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet desert path under a vast starry sky, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Yang pasti: Allah menempatkan mereka di surga, dan berfirman: tinggallah di sana.",
+      "show": "Yang pasti: Allah menempatkan mereka di surga, dan berfirman: tinggallah di sana.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "the gates of a lush golden garden bathed in light, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 35"
+    },
+    {
+      "speaker": "n",
+      "say": "Makanlah dengan leluasa dari mana saja yang kamu suka.",
+      "show": "Makanlah dengan leluasa dari mana saja yang kamu suka.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a lush garden of fruit trees and flowing rivers in soft golden light, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 35"
+    },
+    {
+      "speaker": "n",
+      "say": "Artinya: Segala puji bagi Allah, Tuhan seluruh alam. Yang Maha Pengasih, Maha Penyayang.",
+      "show": "Artinya: Segala puji bagi Allah, Tuhan seluruh alam. Yang Maha Pengasih, Maha Penyayang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+      ],
+      "caption": "QS. AL-FATIHAH : 2–3",
+      "ayah": [
+        "1:2",
+        "1:3"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bersambung ke Part 3. Ikuti Drack Bercerita.",
+      "show": "Bersambung ke Part 3. Ikuti Drack Bercerita.",
+      "label": "",
+      "sfx": "boom",
+      "endcard": true,
+      "shots": [
+        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Part 3 segera · setiap hari 12.00 & 17.40 WIB"
   },
-  {
-   "speaker": "n",
-   "say": "Itulah Hawa. Pasangan Adam, istri pertama.",
-   "show": "Itulah Hawa. Pasangan Adam, istri pertama.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "two matching white flowers blooming side by side in morning dew, golden light"
-   ],
-   "caption": "QS. AL-A'RAF : 189"
+  "sources": [
+    "https://quran.com/4/1",
+    "https://quran.com/7/189",
+    "https://quran.com/30/21",
+    "https://quran.com/2/35"
+  ],
+  "description": "Kisah Nabi Adam Part 2: penciptaan Hawa, pasangan Adam. Hanya yang disebut Al-Qur'an dan hadis sahih yang kami ceritakan.\nKisah nabi, kisah Nabi Adam, Hawa.\n\nSumber (Al-Qur'an):\n- QS. Al-Fatihah 1:2–3 https://quran.com/1/2-3 (ayat penutup)\n- https://quran.com/4/1\n- https://quran.com/7/189\n- https://quran.com/30/21\n- https://quran.com/2/35\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
+  "tags": [
+    "penciptaan hawa",
+    "kisah hawa dan adam",
+    "istri nabi adam",
+    "nabi adam",
+    "kisah nabi adam",
+    "kisah para nabi",
+    "kisah islami",
+    "cerita islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Dari mana Hawa diciptakan? 💫",
+    "segment": 3
   },
-  {
-   "speaker": "n",
-   "say": "Allah menjadikan di antara mereka rasa tenang, kasih, dan sayang.",
-   "show": "Allah menjadikan di antara mereka rasa tenang, kasih, dan sayang.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "two lanterns glowing close together in the dark, warm light, no people",
-    "soft golden light over a calm lake at dawn"
-   ],
-   "caption": "QS. AR-RUM : 21"
+  "theme": {
+    "bg1": "#06121c",
+    "bg2": "#1f4a63",
+    "accent": "#9fd3e6",
+    "hl": "#f3c969"
   },
-  {
-   "speaker": "n",
-   "say": "Al-Qur'an tidak merinci bagaimana Hawa diciptakan, jadi kita tidak menambah-nambahnya.",
-   "show": "Al-Qur'an tidak merinci bagaimana Hawa diciptakan, jadi kita tidak menambah-nambahnya.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "an open ancient book with a single golden line of light across the page, no people"
-   ]
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KISAH NABI ADAM · PART 2",
+    "big": "PENCIPTAAN HAWA"
   },
-  {
-   "speaker": "n",
-   "say": "Kisah populer tentang mereka berpisah, mencari, lalu bertemu, tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih.",
-   "show": "Kisah populer tentang mereka berpisah, mencari, lalu bertemu, tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a quiet desert path under a vast starry sky, no people"
-   ]
+  "comment": "Apa hikmah pasangan hidup menurutmu? 💫",
+  "en": {
+    "title": "Prophet Adam Part 2: The Creation of Hawa #shorts",
+    "description": "The Qur'an says Allah created from one soul its mate, and placed Adam and his wife in the Garden."
   },
-  {
-   "speaker": "n",
-   "say": "Yang pasti: Allah menempatkan mereka di surga, dan berfirman: tinggallah di sana.",
-   "show": "Yang pasti: Allah menempatkan mereka di surga, dan berfirman: tinggallah di sana.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "the gates of a lush golden garden bathed in light, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 35"
-  },
-  {
-   "speaker": "n",
-   "say": "Makanlah dengan leluasa dari mana saja yang kamu suka.",
-   "show": "Makanlah dengan leluasa dari mana saja yang kamu suka.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a lush garden of fruit trees and flowing rivers in soft golden light, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 35"
-  },
-  {
-   "speaker": "n",
-   "say": "Artinya: Segala puji bagi Allah, Tuhan seluruh alam. Yang Maha Pengasih, Maha Penyayang.",
-   "show": "Artinya: Segala puji bagi Allah, Tuhan seluruh alam. Yang Maha Pengasih, Maha Penyayang.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
-   ],
-   "caption": "QS. AL-FATIHAH : 2–3",
-   "ayah": [
-    "1:2",
-    "1:3"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Bersambung ke Part 3. Ikuti Drack Bercerita.",
-   "show": "Bersambung ke Part 3. Ikuti Drack Bercerita.",
-   "label": "",
-   "sfx": "boom",
-   "endcard": true,
-   "shots": [
-    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-   ]
-  }
- ],
- "endcard": {
-  "title": "DRACK BERCERITA",
-  "sub": "Part 3 segera · setiap hari 12.00 & 17.40 WIB"
- },
- "sources": [
-  "https://quran.com/4/1",
-  "https://quran.com/7/189",
-  "https://quran.com/30/21",
-  "https://quran.com/2/35"
- ],
- "description": "Kisah Nabi Adam Part 2: penciptaan Hawa, pasangan Adam. Hanya yang disebut Al-Qur'an dan hadis sahih yang kami ceritakan.\nKisah nabi, kisah Nabi Adam, Hawa.\n\nSumber (Al-Qur'an):\n- QS. Al-Fatihah 1:2–3 https://quran.com/1/2-3 (ayat penutup)\n- https://quran.com/4/1\n- https://quran.com/7/189\n- https://quran.com/30/21\n- https://quran.com/2/35\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kisah-kisah populer yang tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih sengaja tidak dimasukkan. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#nabiadam #kisahnabi #kisahislami #kisahparanabi #shorts",
- "tags": [
-  "penciptaan hawa",
-  "kisah hawa dan adam",
-  "istri nabi adam",
-  "nabi adam",
-  "kisah nabi adam",
-  "kisah para nabi",
-  "kisah islami",
-  "cerita islami",
-  "drack bercerita"
- ],
- "teaser": {
-  "text": "Dari mana Hawa diciptakan? 💫",
-  "segment": 3
- },
- "theme": {
-  "bg1": "#06121c",
-  "bg2": "#1f4a63",
-  "accent": "#9fd3e6",
-  "hl": "#f3c969"
- },
- "atmos": "glow",
- "thumbnail": {
-  "top": "KISAH NABI ADAM · PART 2",
-  "big": "PENCIPTAAN HAWA"
- },
- "comment": "Apa hikmah pasangan hidup menurutmu? 💫",
- "en": {
-  "title": "Prophet Adam Part 2: The Creation of Hawa #shorts",
-  "description": "The Qur'an says Allah created from one soul its mate, and placed Adam and his wife in the Garden."
- },
- "approved": false,
- "part": 2,
- "ayat_penutup": true
+  "approved": true,
+  "part": 2,
+  "ayat_penutup": true
 }
