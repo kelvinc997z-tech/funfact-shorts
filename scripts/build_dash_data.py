@@ -49,11 +49,13 @@ def yt(cid, secret, rt, label):
     vids = []
     for v in api("videos?part=snippet,statistics&id=" + ",".join(ids))["items"]:
         s = v["statistics"]
-        vids.append({"id": v["id"], "t": v["snippet"]["title"][:70], "v": int(s.get("viewCount", 0)), "l": int(s.get("likeCount", 0))})
+        vids.append({"id": v["id"], "t": v["snippet"]["title"][:70], "v": int(s.get("viewCount", 0)), "l": int(s.get("likeCount", 0)), "p": v["snippet"].get("publishedAt", "")})
     vids.sort(key=lambda x: -x["v"])
     s = ch["statistics"]
-    return {"title": ch["snippet"]["title"], "subs": int(s["subscriberCount"]), "views": int(s["viewCount"]),
-            "videos": int(s["videoCount"]), "sum": sum(v["v"] for v in vids), "top": vids[:6]}
+    cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    wk = [v for v in vids if v["p"] >= cut]
+    return {"title": ch["snippet"]["title"], "subs": int(s["subscriberCount"]), "videos": int(s["videoCount"]),
+            "wviews": sum(v["v"] for v in wk), "wvideos": len(wk), "wlikes": sum(v["l"] for v in wk), "top": wk[:6]}
 
 def build_stats():
     cid, sec = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
@@ -68,8 +70,8 @@ def build_stats():
         hp = J("site", "data", "history.json")
         h = json.load(open(hp)) if os.path.exists(hp) else []
         h.append({"t": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-                  "ks": st["kokoh"]["subs"], "kv": max(st["kokoh"]["views"], st["kokoh"]["sum"]),
-                  "ds": st["drack"]["subs"], "dv": max(st["drack"]["views"], st["drack"]["sum"])})
+                  "ks": st["kokoh"]["subs"], "kv": st["kokoh"]["wviews"],
+                  "ds": st["drack"]["subs"], "dv": st["drack"]["wviews"]})
         json.dump(h[-1500:], open(hp, "w"))
     print("stats ok")
 

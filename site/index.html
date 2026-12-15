@@ -154,7 +154,7 @@ function state(d){
   return["Menunggu keputusan","p-warn"];
 }
 function pill(d){const s=state(d);return el("span","pill "+s[1],s[0])}
-function views(c){return Math.max(c.views||0,c.sum||0)}
+function views(c){return c.wviews||0}
 function toast(m){const t=el("div","toast",m);t.setAttribute("role","status");document.body.append(t);setTimeout(()=>t.remove(),5000)}
 
 async function decide(d,val){
@@ -201,12 +201,12 @@ function cardHd(title,sub,right){const hd=el("div","hd"),l=el("div");l.append(el
 function heroCard(){
   const c=el("section","card hero c4"),h2=el("h2"),ic=el("span","ico");
   ic.innerHTML='<svg viewBox="0 0 24 24"><path d="M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M21 20v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>';
-  h2.append(ic,document.createTextNode("Subscriber dan tayangan"));c.append(h2);
+  h2.append(ic,document.createTextNode("Subscriber dan tayangan 7 hari"));c.append(h2);
   if(!stats){c.append(el("div","empty","Belum ada data."));return c}
   ["kokoh","drack"].forEach(k=>{
     const s=stats[k],x=el("div","ch");x.append(el("div","nm",NAME[k]));
     x.append(el("div","big",fmt(s.subs)));
-    const r=el("div","row");r.append(el("span","mini",fmt(views(s))+" tayangan"));
+    const r=el("div","row");r.append(el("span","mini",fmt(views(s))+" tayangan, 7 hari"));
     const d=deltaOf(k==="kokoh"?"ks":"ds");if(d)r.append(el("span","dl",d));
     x.append(r);c.append(x);
   });
@@ -214,7 +214,7 @@ function heroCard(){
 }
 function barCard(){
   const c=el("section","card c4");
-  c.append(cardHd("Tayangan video","Enam video teratas",seg()));
+  c.append(cardHd("Tayangan video","Video 7 hari terakhir, teratas",seg()));
   const s=stats&&stats[chSel];
   if(!s||!(s.top||[]).length){c.append(el("div","empty","Belum ada data."));return c}
   const top=s.top.slice(0,6),W=300,H=170,mx=Math.max(1,...top.map(x=>x.v)),bw=28,gap=(W-top.length*bw)/(top.length+1);
@@ -371,11 +371,11 @@ function renderNaskah(v){
 /* ---- analitik ---- */
 function renderAnalitik(v){
   if(!stats||!stats.kokoh){v.append(el("div","empty","Data analitik belum ada."));return}
-  v.append(el("p","hint","Diambil dari YouTube Data API tiap jam. Counter YouTube bisa tertunda; total tayangan dihitung dari jumlah tayangan semua video bila lebih besar dari counter channel."));
+  v.append(el("p","hint","Diambil dari YouTube Data API tiap jam. Hanya video yang terbit dalam 7 hari terakhir; video lama tidak dihitung. Subscriber adalah total channel."));
   const g=el("div","grid");
   ["kokoh","drack"].forEach(k=>{
     const c=stats[k],cd=el("section","card c6");cd.style.setProperty("--c","var(--"+k+")");
-    cd.append(cardHd(NAME[k],"Video teratas menurut tayangan"));
+    cd.append(cardHd(NAME[k],"Terbit 7 hari terakhir, menurut tayangan"));
     const mx=Math.max(1,...(c.top||[]).map(x=>x.v));
     (c.top||[]).forEach(x=>{
       const r=el("div","vr"),a=el("a",null,x.t);a.href="https://www.youtube.com/watch?v="+encodeURIComponent(x.id);a.target="_blank";a.rel="noopener";
