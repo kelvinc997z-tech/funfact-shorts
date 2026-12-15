@@ -118,6 +118,7 @@ main{padding:22px 22px 28px;min-width:0}
 .calc{min-height:118px;background:var(--card2);border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:4px;min-width:0}
 .calc.off{background:none}
 .calc.today{box-shadow:inset 0 0 0 2px var(--lav)}
+.calc{scroll-margin-top:64px}
 .calc .cn{font:600 12px var(--sans);color:var(--mute);padding:0 2px}
 .calc.today .cn{color:var(--ink)}
 .chip2{display:block;width:100%;text-align:left;font:500 11px/1.3 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:7px;padding:3px 6px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -436,6 +437,40 @@ aside{position:relative;z-index:30}
 .pie{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.pie .leg{flex:1;min-width:120px;font-size:12.5px}
 @media(max-width:1000px){.rv .c4,.rv .c8,.rv .card.c3{grid-column:span 12}}
 @media(max-width:700px){.tp{grid-template-columns:repeat(2,minmax(0,1fr))}.hr{grid-template-columns:28px repeat(8,minmax(0,1fr));gap:3px}.pc .big{font-size:26px}}
+/* ---- HP: bilah tab di bawah, header ramping, kartu ringkas ---- */
+@media(max-width:700px){
+  aside{position:sticky;top:0;flex-wrap:nowrap;padding:8px 12px;gap:8px;background:var(--app);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:1px solid var(--line)}
+  .brand .bt b{font-size:15px}
+  nav#tabs{position:fixed;left:0;right:0;bottom:0;z-index:60;order:0;flex:none;width:100%;display:flex;gap:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:var(--app);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+  nav#tabs::-webkit-scrollbar{display:none}
+  nav#tabs button{position:relative;flex:0 0 21%;min-width:76px;flex-direction:column;justify-content:center;gap:3px;padding:7px 2px;font-size:11px;line-height:1.15;text-align:center;border-radius:14px;scroll-snap-align:start;min-height:52px}
+  nav#tabs button svg{display:block;width:22px;height:22px}
+  nav#tabs button[aria-selected="true"]{background:var(--ink);color:var(--app)}
+  nav#tabs .n{position:absolute;top:2px;right:14px;margin:0;padding:0 6px}
+  .nfpanel{top:56px}
+  main{padding:8px 12px calc(96px + env(safe-area-inset-bottom))}
+  .top{margin-bottom:8px;flex-wrap:nowrap;align-items:center}
+  .top h1{font-size:20px}
+  .top .stamp{font-size:11px;text-align:right}
+  .reqfab{right:12px;bottom:calc(76px + env(safe-area-inset-bottom));padding:9px 14px;font-size:12.5px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .card{padding:14px;border-radius:18px}
+  .rv{gap:10px}
+  .rv .card{border-radius:18px}
+  .pc{padding:12px 14px}
+  .pc .pch .sub{display:none}.plg{width:28px;height:28px}
+  .pc .pcn{margin-top:6px}
+  .pc .big{font-size:24px;margin:1px 0 4px}.pc .big.sm{font-size:18px}
+  .rv .hd{flex-direction:column;align-items:stretch;gap:8px}
+  .rv .hd .sub{font-size:11.5px}
+  .chips{justify-content:flex-start;gap:6px}
+  .chips .seg,.rv .hd>.seg{width:100%}
+  .chips .seg button,.rv .hd>.seg button{flex:1}
+  .gchart{height:170px}
+  .feed{gap:12px}
+  .btn,button.btn,.seg button{min-height:44px}
+  .fi img{width:46px;height:46px}
+  .tpm b{font-size:12px}
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -762,7 +797,7 @@ function renderTabs(){
     const b=el("button");b.setAttribute("role","tab");b.setAttribute("aria-selected",String(k===tab));
     b.innerHTML='<svg viewBox="0 0 24 24">'+(IC[k==="ringkasan"?"ring":k])+'</svg>';b.append(document.createTextNode(n));
     if(k==="keputusan"&&w)b.append(el("span","n",String(w)));
-    b.onclick=()=>{tab=k;render();if(k==="ig")pollIg()};t.append(b);
+    b.onclick=()=>{tab=k;window.__calScrolled=0;render();if(k==="ig")pollIg();window.scrollTo(0,0)};t.append(b);
   });
   const ac=t.querySelector('[aria-selected="true"]');if(ac&&t.scrollWidth>t.clientWidth)t.scrollLeft=ac.offsetLeft-(t.clientWidth-ac.offsetWidth)/2;
 }
@@ -1327,6 +1362,7 @@ function render(){
   v.classList.remove("pg");void v.offsetWidth;v.classList.add("pg");
   if(sel&&sel!==lastSel&&innerWidth<1000){setTimeout(()=>{const d=document.querySelector("#view .card.doc");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})},60)}
   lastSel=sel;
+  if(tab==="jadwal"&&innerWidth<=700&&!docs[sel]&&!window.__calScrolled){window.__calScrolled=1;setTimeout(()=>{const t=document.querySelector("#view .calc.today");if(t)t.scrollIntoView({block:"start"})},120)}
   ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan,ig:renderInstagram})[tab](v);
 }
 async function pollLive(force){
