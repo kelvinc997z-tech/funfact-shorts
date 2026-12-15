@@ -19,7 +19,7 @@ body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;back
 .app{width:min(880px,100%);display:grid;grid-template-columns:1fr 1fr;background:var(--app);border-radius:26px;overflow:hidden}
 .hero{background:var(--lav);color:var(--lavink);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:360px}
 .brand{font-weight:700;letter-spacing:.14em;font-size:13px;display:flex;gap:8px;align-items:center}
-.brand i{width:18px;height:18px;border-radius:6px;background:#fff;display:inline-block}
+.brand i{width:34px;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 role=%22img%22 aria-label=%22Drack Media%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23c4b8ff%22/%3E%3Cstop offset=%221%22 stop-color=%22%238a76ee%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2218%22 fill=%22url%28%23g%29%22/%3E%3Cpath fill=%22%23fff%22 fill-rule=%22evenodd%22 d=%22M15 14h14c10.5 0 17 6.8 17 17s-6.5 17-17 17H15zM23 22v18h6c5 0 9-3.5 9-9s-4-9-9-9z%22/%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%227.5%22 fill=%22%23f28b5b%22 stroke=%22%238a76ee%22 stroke-width=%223%22/%3E%3C/svg%3E") center/contain no-repeat;display:inline-block}
 .hero h1{margin:0;font:700 30px/1.15 "DM Sans",sans-serif;letter-spacing:-.02em;text-wrap:balance}
 .hero p{margin:10px 0 0;font-size:13.5px;opacity:.8;max-width:34ch}
 .hero ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:13px;font-weight:500}

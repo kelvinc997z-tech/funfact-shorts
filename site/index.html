@@ -287,7 +287,22 @@ nav button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 nav button[aria-selected="true"]{background:var(--ink);color:var(--app);font-weight:600;box-shadow:0 3px 10px #0003}
 nav .n{margin-left:6px}
 @media(max-width:1100px){nav{justify-content:flex-start;overflow-x:auto}aside{overflow-x:auto}}
+
+@media(min-width:1000px){
+  #view.fit .hero .big,#view.fit .vw .big{font-size:clamp(22px,4.4vh,34px);line-height:1.05}
+  #view.fit .hero .ch,#view.fit .vw .ch{padding-top:4px;padding-bottom:0}
+  #view.fit .hero .nm,#view.fit .vw .nm{margin-bottom:0}
+}
+@media(min-width:1000px) and (max-height:820px){#view.fit .livest{display:none}}
+
+.brand i{width:32px;height:32px;border-radius:0;background:url(logo.svg) center/contain no-repeat}
+@media(min-width:1000px) and (max-height:700px){
+  #view.fit .hero .big,#view.fit .vw .big{font-size:21px!important}
+  #view.fit .vw .row,#view.fit .hero .row{margin-top:0}
+  #view.fit .card{padding:8px 12px}
+}
 </style>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
 <body>
 <button class="reqfab" id="reqfab" aria-haspopup="dialog">Minta update</button>
@@ -398,8 +413,7 @@ function IgHero(){
   const live=!!IGL,f=live?IGL.followers:NEWS&&NEWS.followers;if(f==null)return null;
   return RE("div",{className:"ch",key:"ig"},
     RE("div",{className:"nm"},"Drack News (IG)",RE("span",{className:"lv"+(live?" on":""),title:live?"Dibaca langsung dari Instagram tiap menit":"Dari laporan harian repo"},live?"LIVE":"per hari")),
-    RE("div",{className:"big"},RE(Num,{v:f}),RE("small",null," follower")),
-    RE("div",{className:"row"},RE("span",{className:"dl"},"akun Instagram")));
+    RE("div",{className:"big"},RE(Num,{v:f}),RE("small",null," follower")));
 }
 function IgViews(){
   const live=!!IGL,v=igSum("views");if(!live&&!NEWS)return null;
@@ -416,7 +430,7 @@ function Hero(){
       return RE("div",{className:"ch",key:k},
         RE("div",{className:"nm"},NAME[k],RE("span",{className:"lv"+(s.live?" on":""),title:s.live?"Dibaca langsung dari YouTube tiap menit":"Dibaca tiap jam"},s.live?"LIVE":"per jam")),
         RE("div",{className:"big",title:s.subs>=1000?"YouTube membulatkan subscriber di atas 1.000 ke tiga angka penting. Angka pastinya ada di YouTube Studio.":""},s.subs>=1000?"\u2248 ":null,RE(Num,{v:s.subs}),RE("small",null," subscriber")),
-        RE("div",{className:"row"},d?RE("span",{className:"dl"},d):RE("span",{className:"dl"},"total channel")));
+        d?RE("div",{className:"row"},RE("span",{className:"dl"},d)):null);
     }),
     IgHero());
 }
