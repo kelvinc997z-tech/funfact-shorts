@@ -108,6 +108,14 @@ Playlist: "Gaya Hidup Nabi". Usulan topik, semua dalil di bawah masih **perlu di
 
 Aturan tambahan: tanpa menampilkan sosok nabi, hanya tangan/air/siluet generik tanpa wajah; narasi menjelaskan, bukan memberi fatwa.
 
+### Bacaan ayat (audio asli)
+
+- Segmen naskah boleh punya `"ayah": "21:69"` (atau daftar `["21:69","21:70"]`). Video memutar bacaan Arab Syaikh Ali Al-Hudzaifi, jeda sebentar, lalu terjemahan Indonesia (TTS). Arab tidak pernah dibuat TTS.
+- Ayat panjang bisa dipotong dengan `"ayah_trim": [mulai, selesai]` (detik); potong di batas kata, dan jangan memotong makna. Ayat pendek (mis. 21:69 = 11 detik) lebih aman untuk Shorts.
+- Klip diunduh otomatis ke `assets/ayah/` (hanya yang dipakai) dari everyayah.com (rekaman Hudhaify).
+- Wajib di deskripsi: `Bacaan ayat: Syaikh Ali Al-Hudzaifi, rekaman Mujamma' Raja Fahd.`
+- STATUS LISENSI: halaman lisensi Mujamma' (qurancomplex.gov.sa/en/?p=3979) tidak bisa dibuka (404) saat dicek, jadi izin pakai belum terverifikasi. Pemilik yang menyetujui; sebelum dipakai di naskah tayang, cek ulang izinnya.
+
 ### Format video
 
 - Shorts 35–45 detik dengan gaya FILM (format yang sama dengan channel horor).

@@ -330,6 +330,27 @@ def calm_mix(c, voice, dur, timings, segs):
     mix = vox + (bed + fx) * (1 - 0.5 * np.clip(env * 3, 0, 1))
     return master(mix), []
 
+AYAH_DIR = os.path.join("assets", "ayah")
+AYAH_URL = "https://everyayah.com/data/Hudhaify_64kbps/{s:03d}{a:03d}.mp3"
+def ayah_clip(ref, trim=None):
+    """Bacaan Arab (Syaikh Ali Al-Hudzaifi) untuk 'surah:ayat'. Disimpan di assets/ayah, hanya klip yang dipakai."""
+    import subprocess, urllib.request
+    s, a = [int(x) for x in str(ref).split(":")]
+    os.makedirs(AYAH_DIR, exist_ok=True); f = os.path.join(AYAH_DIR, f"{s:03d}{a:03d}.mp3")
+    if not os.path.exists(f):
+        req = urllib.request.Request(AYAH_URL.format(s=s, a=a), headers={"User-Agent": "Mozilla/5.0"})
+        open(f, "wb").write(urllib.request.urlopen(req, timeout=60).read())
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    y = np.frombuffer(raw, dtype=np.float32).copy()
+    nz = np.where(np.abs(y) > 0.01)[0]
+    if len(nz): y = y[max(0, nz[0] - int(0.05 * SR)): nz[-1] + int(0.15 * SR)]  # potong hening
+    if trim:  # [mulai, selesai] detik, untuk ayat yang panjang
+        y = y[int(trim[0] * SR): int(trim[1] * SR)]
+    fo = min(len(y), int(0.35 * SR)); y[-fo:] *= np.linspace(1, 0, fo)
+    y *= 0.8 / max(1e-6, np.abs(y).max())
+    return y
+
 def main(path):
     c = json.load(open(path)); out_dir = os.path.join("public", c["id"]); os.makedirs(out_dir, exist_ok=True)
     use_eleven = os.environ.get("TTS", "eleven") == "eleven"
@@ -343,6 +364,11 @@ def main(path):
                               segs[i+1]["say"] if i + 1 < len(segs) and same(i+1) else "", voice)
         else:
             y, words = synth(m, tk, s["say"], s.get("seed", 7 + i)), []
+        if s.get("ayah"):  # bacaan Arab asli, jeda, lalu terjemahan (TTS)
+            refs = s["ayah"] if isinstance(s["ayah"], list) else [s["ayah"]]
+            ar = np.concatenate([np.concatenate([ayah_clip(r, s.get("ayah_trim")), np.zeros(int(0.25 * SR))]) for r in refs])
+            lead = np.concatenate([ar, np.zeros(int(0.45 * SR))]); off = len(lead) / SR
+            y = np.concatenate([lead, y]); words = [{"w": x["w"], "s": x["s"] + off, "e": x["e"] + off} for x in words]
         timings.append({"start": round(cur, 3), "end": round(cur + len(y) / SR, 3),
                         "words": [{"w": x["w"], "s": round(cur + x["s"], 3), "e": round(cur + x["e"], 3)} for x in words]})
         gap = GAP + (1.3 if "silence" in s.get("sfx", "").lower() else 0)
