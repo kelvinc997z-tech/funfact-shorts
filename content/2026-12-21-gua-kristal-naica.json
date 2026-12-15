@@ -40,6 +40,26 @@
   },
   {
    "speaker": "n",
+   "say": "Gua ini terletak sekitar 300 meter di bawah tanah.",
+   "show": "Gua ini terletak sekitar 300 meter di bawah tanah.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a deep dark mine tunnel descending underground, dim lamps, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Para penambang menemukannya saat menggali terowongan baru.",
+   "show": "Para penambang menemukannya saat menggali terowongan baru.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a narrow mine tunnel opening into a glowing cavern of huge white crystal beams"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Kristal raksasanya sepanjang lebih dari sepuluh meter.",
    "show": "Kristal raksasanya sepanjang lebih dari sepuluh meter.",
    "label": "",
@@ -73,6 +93,16 @@
   },
   {
    "speaker": "n",
+   "say": "Dengan baju pendingin pun, waktu peneliti sangat terbatas.",
+   "show": "Dengan baju pendingin pun, waktu peneliti sangat terbatas.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "huge white crystal beams in a hot hazy cave, steam, dim light, empty"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Kristal itu tumbuh... selama ratusan ribu tahun, dalam gelap.",
    "show": "Kristal itu tumbuh... selama ratusan ribu tahun, dalam gelap.",
    "label": "",
@@ -90,6 +120,16 @@
    "shots": [
     "a water pump machine abandoned in a dark mine tunnel with rising water",
     "rising dark water flooding a mine tunnel with crystal cave glow beneath"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Di dalam kristalnya, ditemukan mikroba purba yang tertidur puluhan ribu tahun.",
+   "show": "Di dalam kristalnya, ditemukan mikroba purba yang tertidur puluhan ribu tahun.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a close-up of a translucent crystal with tiny dark specks inside, dim blue light"
    ]
   },
   {
@@ -127,7 +167,7 @@
  ],
  "teaser": {
   "text": "Apa yang terjadi sejak 2015? 😨",
-  "segment": 3
+  "segment": 5
  },
  "theme": {
   "bg1": "#080606",

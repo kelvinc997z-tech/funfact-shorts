@@ -51,6 +51,16 @@
   },
   {
    "speaker": "n",
+   "say": "Awalnya hanya api kecil di tempat pembakaran sampah. Merambat ke tambang di bawahnya.",
+   "show": "Awalnya hanya api kecil di tempat pembakaran sampah. Merambat ke tambang di bawahnya.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a small smouldering fire in an abandoned strip mine pit at dusk, smoke curling up"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Asap keluar dari retakan jalan. Tanahnya panas.",
    "show": "Asap keluar dari retakan jalan. Tanahnya panas.",
    "label": "",
@@ -62,6 +72,26 @@
   },
   {
    "speaker": "n",
+   "say": "Tahun 1981, tanah terbuka di bawah kaki anak 12 tahun. Ia berhasil diselamatkan.",
+   "show": "Tahun 1981, tanah terbuka di bawah kaki anak 12 tahun. Ia berhasil diselamatkan.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a narrow dark sinkhole opening in a grassy yard with faint steam rising, empty garden"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gas karbon monoksida mulai merembes ke rumah-rumah.",
+   "show": "Gas karbon monoksida mulai merembes ke rumah-rumah.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a quiet row of old brick houses with thin haze in the street, evening"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Warganya dipindahkan. Rumah-rumah dirobohkan.",
    "show": "Warganya dipindahkan. Rumah-rumah dirobohkan.",
    "label": "",
@@ -69,6 +99,16 @@
    "shots": [
     "an empty lot where houses used to be, only a concrete stair and grass, haze",
     "a lonely old church on a hill beside empty land, misty morning"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pemerintah menyiapkan sekitar 42 juta dolar untuk memindahkan warga.",
+   "show": "Pemerintah menyiapkan sekitar 42 juta dolar untuk memindahkan warga.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty paved street with demolished house foundations along the sides, grey sky"
    ]
   },
   {
@@ -92,6 +132,16 @@
     "an empty graffiti-covered old road at dusk, steam rising, trees"
    ],
    "caption": "SENSUS 2020 · 5 PENDUDUK"
+  },
+  {
+   "speaker": "n",
+   "say": "Kode posnya dicabut tahun 2002. Jalan lamanya kini dipenuhi coretan.",
+   "show": "Kode posnya dicabut tahun 2002. Jalan lamanya kini dipenuhi coretan.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "an abandoned cracked highway covered in colourful graffiti, bare trees, grey sky"
+   ]
   },
   {
    "speaker": "n",
@@ -129,7 +179,7 @@
  ],
  "teaser": {
   "text": "Berapa lama lagi api itu menyala? 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#0a0604",

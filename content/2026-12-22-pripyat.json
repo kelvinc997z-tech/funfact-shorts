@@ -40,6 +40,26 @@
   },
   {
    "speaker": "n",
+   "say": "Kota ini dibangun untuk para pekerja pembangkit listrik.",
+   "show": "Kota ini dibangun untuk para pekerja pembangkit listrik.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "rows of empty soviet apartment blocks with broken windows, trees growing in the street"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Reaktor Chernobyl meledak sehari sebelumnya. Warga baru diperintah pergi keesokan harinya.",
+   "show": "Reaktor Chernobyl meledak sehari sebelumnya. Warga baru diperintah pergi keesokan harinya.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a distant power plant under a hazy dawn sky, thin smoke, an empty apartment block in front"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Warga diminta membawa barang secukupnya. Katanya hanya tiga hari.",
    "show": "Warga diminta membawa barang secukupnya. Katanya hanya tiga hari.",
    "label": "",
@@ -60,6 +80,16 @@
     "an old Soviet bus driving away from a grey city at dawn, dust"
    ],
    "caption": "±49.000 WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Taman bermainnya dijadwalkan dibuka 1 Mei. Tak pernah resmi dibuka.",
+   "show": "Taman bermainnya dijadwalkan dibuka 1 Mei. Tak pernah resmi dibuka.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a rusty ferris wheel and bumper cars in an overgrown abandoned amusement park, overcast"
+   ]
   },
   {
    "speaker": "n",
@@ -91,6 +121,16 @@
    "shots": [
     "a distant nuclear power plant with a tall chimney in grey haze behind a forest",
     "a faded Soviet mosaic on an apartment wall covered in moss"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Zona terlarang sejauh 30 kilometer dibuat mengelilingi reaktor.",
+   "show": "Zona terlarang sejauh 30 kilometer dibuat mengelilingi reaktor.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lonely road with a barrier gate and warning sign leading into a misty pine forest"
    ]
   },
   {
@@ -130,7 +170,7 @@
  ],
  "teaser": {
   "text": "Sudah berapa lama kota ini kosong? 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#060707",

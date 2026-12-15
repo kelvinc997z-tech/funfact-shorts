@@ -40,12 +40,42 @@
   },
   {
    "speaker": "n",
+   "say": "Danau kecil, luasnya hanya sekitar 0,15 kilometer persegi.",
+   "show": "Danau kecil, luasnya hanya sekitar 0,15 kilometer persegi.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a small grey lake surrounded by barren flat land and a distant industrial plant, overcast"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kota terdekatnya, Ozyorsk, dulu tertutup dan tak ada di peta.",
+   "show": "Kota terdekatnya, Ozyorsk, dulu tertutup dan tak ada di peta.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a quiet closed town with a fence and a guard booth on a snowy road, grey sky"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Sejak 1951, limbah radioaktif dibuang ke dalamnya.",
    "show": "Sejak 1951, limbah radioaktif dibuang ke dalamnya.",
    "label": "",
    "sfx": "rising",
    "shots": [
     "rusty industrial pipes discharging into a dark lake at dusk, steam"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 1957, ledakan tangki limbah di Mayak sudah mencemari wilayah sekitar.",
+   "show": "Tahun 1957, ledakan tangki limbah di Mayak sudah mencemari wilayah sekitar.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a distant industrial complex under a heavy grey sky with a faint haze, empty fields"
    ]
   },
   {
@@ -69,6 +99,16 @@
    "shots": [
     "dust storm blowing across a dry lake bed toward a distant village, ominous sky",
     "dry cracked lake bed stretching to the horizon, wind, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sebuah lembaga lingkungan menyebutnya salah satu tempat paling tercemar di Bumi.",
+   "show": "Sebuah lembaga lingkungan menyebutnya salah satu tempat paling tercemar di Bumi.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a lifeless barren lakeshore with cracked dry earth and no plants, pale sky"
    ]
   },
   {
@@ -128,7 +168,7 @@
  ],
  "teaser": {
   "text": "Apa yang terbuka saat kemarau 1967? 😨",
-  "segment": 3
+  "segment": 6
  },
  "theme": {
   "bg1": "#060806",

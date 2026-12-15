@@ -40,6 +40,36 @@
   },
   {
    "speaker": "n",
+   "say": "Mercusuar itu baru berdiri setahun, di pulau karang terpencil.",
+   "show": "Mercusuar itu baru berdiri setahun, di pulau karang terpencil.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a newly built white lighthouse on a barren rocky island, grey sea, overcast sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penjaganya tiga orang: James Ducat, Thomas Marshall, dan Donald MacArthur.",
+   "show": "Penjaganya tiga orang: James Ducat, Thomas Marshall, dan Donald MacArthur.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an old wooden table with three tin mugs and a kerosene lamp inside a stone lighthouse room, empty chairs"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Beberapa hari sebelumnya, kapal yang lewat melihat lampunya tak menyala.",
+   "show": "Beberapa hari sebelumnya, kapal yang lewat melihat lampunya tak menyala.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a dark lighthouse tower on a headland at night with no light, a distant steamship on a black sea"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Kapal pengganti tiba. Tak ada yang menyambut.",
    "show": "Kapal pengganti tiba. Tak ada yang menyambut.",
    "label": "",
@@ -83,6 +113,16 @@
   },
   {
    "speaker": "n",
+   "say": "Di dermaga barat, pagar besi bengkok dan peralatan rusak. Tanda ombak besar.",
+   "show": "Di dermaga barat, pagar besi bengkok dan peralatan rusak. Tanda ombak besar.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "twisted iron railings and a smashed wooden crate on a rocky landing platform after a storm, wet rocks"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
    "show": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
    "label": "",
@@ -90,6 +130,16 @@
    "shots": [
     "gigantic wave crashing over a stone jetty on a rocky island in a storm, spray, dramatic",
     "stormy sea seen from the top of a cliff, white foam, dark clouds"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ada pula legenda kapal hantu dan makhluk laut. Tak ada buktinya.",
+   "show": "Ada pula legenda kapal hantu dan makhluk laut. Tak ada buktinya.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a ghostly old sailing ship silhouette on a misty sea at night, pale moon"
    ]
   },
   {
@@ -128,7 +178,7 @@
  ],
  "teaser": {
   "text": "Mengapa hanya dua mantel yang hilang? 😨",
-  "segment": 3
+  "segment": 6
  },
  "theme": {
   "bg1": "#050a10",

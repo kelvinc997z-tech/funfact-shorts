@@ -40,6 +40,26 @@
   },
   {
    "speaker": "n",
+   "say": "Dulu, tahun 1587, sekitar 115 orang Inggris mendirikan koloni di sini.",
+   "show": "Dulu, tahun 1587, sekitar 115 orang Inggris mendirikan koloni di sini.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a small wooden settlement with a palisade on a sandy forested coast, 1580s, overcast"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gubernur mereka, John White, pulang ke Inggris mencari bantuan.",
+   "show": "Gubernur mereka, John White, pulang ke Inggris mencari bantuan.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old wooden sailing ship leaving a wooded island coast under grey clouds"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "John White kembali setelah tiga tahun. Kampungnya kosong.",
    "show": "John White kembali setelah tiga tahun. Kampungnya kosong.",
    "label": "",
@@ -73,6 +93,27 @@
   },
   {
    "speaker": "n",
+   "say": "Di pohon lain, terukir tiga huruf: CRO.",
+   "show": "Di pohon lain, terukir tiga huruf: CRO.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "three letters carved in the bark of an old tree trunk, moss, dim forest light"
+   ],
+   "caption": "POHON · CRO"
+  },
+  {
+   "speaker": "n",
+   "say": "Croatoan adalah nama pulau, sekaligus suku yang bersahabat.",
+   "show": "Croatoan adalah nama pulau, sekaligus suku yang bersahabat.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a quiet sandy island shoreline with dune grass and still water, hazy morning"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Mereka berjanji menggambar salib jika dalam bahaya. Salib itu tak ada.",
    "show": "Mereka berjanji menggambar salib jika dalam bahaya. Salib itu tak ada.",
    "label": "",
@@ -90,6 +131,16 @@
    "shots": [
     "a small empty wooden cradle on the ground in an abandoned forest village, dusk",
     "fog-covered forest path leading away from a deserted settlement"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 2012, peta lama menyingkap simbol benteng. Artinya masih diperdebatkan.",
+   "show": "Tahun 2012, peta lama menyingkap simbol benteng. Artinya masih diperdebatkan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "an antique parchment map under a lamp with a faint hidden symbol, dark desk"
    ]
   },
   {
@@ -128,7 +179,7 @@
  ],
  "teaser": {
   "text": "Mengapa salib itu tidak ada? 😨",
-  "segment": 3
+  "segment": 5
  },
  "theme": {
   "bg1": "#050805",

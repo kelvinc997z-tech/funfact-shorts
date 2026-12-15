@@ -51,6 +51,26 @@
   },
   {
    "speaker": "n",
+   "say": "Kapalnya membawa 1.701 barel alkohol industri menuju Genoa, Italia.",
+   "show": "Kapalnya membawa 1.701 barel alkohol industri menuju Genoa, Italia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "wooden barrels stacked in the dark hold of an old sailing ship, lantern light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Persediaan makanan dan air cukup untuk enam bulan.",
+   "show": "Persediaan makanan dan air cukup untuk enam bulan.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "wooden crates and water casks inside an old ship's storeroom, dim lantern"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Kapalnya masih layak berlayar. Muatannya nyaris utuh.",
    "show": "Kapalnya masih layak berlayar. Muatannya nyaris utuh.",
    "label": "",
@@ -62,8 +82,8 @@
   },
   {
    "speaker": "n",
-   "say": "Sekoci hilang. Catatan terakhir bertanggal sepuluh hari sebelumnya.",
-   "show": "Sekoci hilang. Catatan terakhir bertanggal sepuluh hari sebelumnya.",
+   "say": "Sekoci hilang. Catatan terakhir bertanggal sembilan hari sebelumnya.",
+   "show": "Sekoci hilang. Catatan terakhir bertanggal sembilan hari sebelumnya.",
    "label": "",
    "sfx": "creak",
    "shots": [
@@ -91,6 +111,26 @@
    "shots": [
     "wooden barrels of alcohol in a ship hold with faint vapor in lantern light",
     "a small wooden lifeboat tied behind a ship on a rough sea, dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal Dei Gratia menemukannya, lalu membawanya ke Gibraltar.",
+   "show": "Kapal Dei Gratia menemukannya, lalu membawanya ke Gibraltar.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old brigantine sailing slowly toward a rocky harbour at dawn, calm sea"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah sarapan masih hangat di meja? Itu karangan cerita fiksi.",
+   "show": "Kisah sarapan masih hangat di meja? Itu karangan cerita fiksi.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "an empty ship's cabin table with a tin plate and cup, dim morning light, nobody there"
    ]
   },
   {
@@ -129,7 +169,7 @@
  ],
  "teaser": {
   "text": "Mengapa sekoci mereka hilang? 😨",
-  "segment": 3
+  "segment": 6
  },
  "theme": {
   "bg1": "#06090d",
