@@ -147,6 +147,7 @@ tr.rise{animation-duration:.4s}
 .chart .dotp{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .4s 1.2s cubic-bezier(.3,1.6,.5,1)}.chart .dotp.on{transform:scale(1)}
 .arc{transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1)}
 .hero .big{font-variant-numeric:tabular-nums}
+.livest{font-size:11.5px;opacity:.75;border-top:1px solid #2a285833;padding-top:8px}
 .hero .big small{font-size:13px;font-weight:600;opacity:.7;letter-spacing:0}
 .lv{margin-left:8px;font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:7px;background:#2a285822}
 .lv.on{background:#2a2858;color:#fff}
@@ -313,7 +314,8 @@ function Hero(){
         RE("div",{className:"nm"},NAME[k],RE("span",{className:"lv"+(s.live?" on":""),title:s.live?"Dibaca langsung dari YouTube tiap menit":"Dibaca tiap jam"},s.live?"LIVE":"per jam")),
         RE("div",{className:"big"},RE(Num,{v:s.subs}),RE("small",null," subscriber")),
         RE("div",{className:"row"},RE("span",{className:"mini"},RE(Num,{v:s.total})," tayangan total"),RE("span",{className:"mini"},RE(Num,{v:s.wk})," dalam 7 hari"),d&&RE("span",{className:"dl"},d)));
-    }));
+    }),
+    RE("div",{className:"livest"},LIVE?"Terhubung ke YouTube, diperbarui "+new Date(LIVE.at).toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB":(liveErr?"Live belum tersambung: "+liveErr:"Menghubungkan ke YouTube...")));
 }
 function Bars({ch,set}){
   const s=stats&&stats[ch],go=useGo(ch),[hv,setHv]=useState(-1);
@@ -612,7 +614,7 @@ async function pollLive(){
     LIVE=j;liveErr="";
     Object.entries(j.vids||{}).forEach(([i,x])=>{if(VID[i]){VID[i].v=x.v;VID[i].l=x.l;VID[i].c=x.c}});
     render();
-  }catch(e){liveErr=String(e.message||e);LIVE=null}
+  }catch(e){liveErr=String(e.message||e);LIVE=null;render()}
 }
 async function load(){
   try{
