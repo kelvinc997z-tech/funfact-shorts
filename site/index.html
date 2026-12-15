@@ -680,7 +680,7 @@ async function runWf(d,act){
     const body=d.channel==="ig"?{channel:"ig",key:d.igkey,story:d.story,action:act}:{id:d.id,action:act};
     const r=await fetch("/api/render",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
     const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
-    toast(d.channel==="ig"?(act==="post"?"Posting Instagram dimulai. Hasilnya muncul di notifikasi.":"Render Instagram dimulai (memakai suara Liam yang sudah tersimpan). Hasilnya muncul di notifikasi."):act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render tes dimulai (tanpa posting). Butuh sekitar 20 menit.");
+    toast(d.channel==="ig"?(act==="post"?"Posting Instagram dimulai. Hasilnya muncul di notifikasi.":"Render Instagram dimulai (memakai suara Liam yang sudah tersimpan). Hasilnya muncul di notifikasi."):act==="post_ready"?"Posting hasil render dimulai. Butuh beberapa menit, hasilnya muncul di tab Terjadwal.":act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render dimulai tanpa posting. Butuh sekitar 20 menit.");
     setTimeout(loadRs,8000);
   }catch(e){toast("Gagal: "+String(e.message||e))}
   finally{delete busy["rn"+d.id];render()}
@@ -719,10 +719,16 @@ function renderBox(d){
     bx.append(t);
   }
   const row=el("div","act"),bu=!!busy["rn"+d.id]||run;
-  const b1=el("button","btn",run?"Sedang berjalan":"Render saja (tes)");b1.disabled=bu;b1.onclick=()=>runWf(d,"render");
-  const k="rp:"+d.id,b2=el("button","btn "+(armed===k?"arm":"go"),armed===k?"Yakin? Tekan lagi: render dan posting ke YouTube":"Render dan posting");b2.disabled=bu;
-  b2.onclick=()=>{if(armed===k)runWf(d,"post");else{armed=k;render()}};
-  row.append(b1,b2);bx.append(row,el("p","hint","Render saja hanya membuat video tes tanpa mengunggah. Render dan posting mengunggah ke YouTube dengan jadwal tayang otomatis."));
+  const k="rp:"+d.id,kr="rq:"+d.id;
+  const mk=(key,txt,armTxt,act,cls)=>{const b=el("button","btn "+(armed===key?"arm":cls),armed===key?armTxt:txt);b.disabled=bu;b.onclick=()=>{if(armed===key)runWf(d,act);else{armed=key;render()}};return b};
+  const bRe=el("button","btn",run?"Sedang berjalan":a?"Render ulang":"Render saja");bRe.disabled=bu;bRe.onclick=()=>runWf(d,"render");
+  if(a){
+    row.append(mk(k,"Posting hasil render","Yakin? Tekan lagi: posting ke YouTube sekarang","post_ready","go"),bRe);
+    bx.append(row,el("p","hint","Posting memakai video yang sudah dirender, tanpa render ulang. Video diunggah ke YouTube dengan jadwal tayang otomatis. Render ulang membuat video baru dan mengganti berkas ini."));
+  }else{
+    row.append(bRe,mk(k,"Render dan posting","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
+    bx.append(row,el("p","hint","Render saja hanya membuat video tanpa mengunggah. Render dan posting mengunggah ke YouTube dengan jadwal tayang otomatis."));
+  }
   return bx;
 }
 function docCard(d){

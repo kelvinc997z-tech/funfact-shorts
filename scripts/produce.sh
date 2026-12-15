@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
-# Pakai: scripts/produce.sh content/<id>.json [--no-upload]
+# Pakai: scripts/produce.sh content/<id>.json [--no-upload | --upload-only]
+# --upload-only: pakai hasil render di out/ (tanpa render ulang), langsung upload.
 # Buat narasi (ElevenLabs) -> render (Remotion) -> upload ke YouTube Shorts.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 C="$1"; ID=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$C")
 PY=${PYTHON:-python3}
+if [[ "${2:-}" != "--upload-only" ]]; then
 $PY scripts/make_audio.py "$C"
 # gambar AI gratis untuk layar penjelas; kalau gagal, segmen itu kembali ke adegan kartun
 $PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
@@ -25,8 +27,10 @@ PYEOF
 case "$(jq -r '.style // empty' "$C")" in horror) COMP=FaktaSeram;; film) COMP=Film;; *) COMP=FunFact;; esac
 npx remotion render src/index.ts $COMP "out/$ID.mp4" --props="public/$ID/props.json" --codec=h264 --crf=20 --audio-bitrate=256k && ffmpeg -loglevel error -y -i "out/$ID.mp4" -c:v libx264 -crf 27 -preset slow -c:a copy -movflags +faststart "out/$ID.small.mp4" && mv "out/$ID.small.mp4" "out/$ID.mp4"
 node scripts/thumbnail.js "$C" "out/$ID.jpg"
+fi
 if [[ "${2:-}" != "--no-upload" ]]; then
-  ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --props "../public/$ID/props.json" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
+  ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
+  [[ -f "public/$ID/props.json" ]] && ARGS+=(--props "../public/$ID/props.json")
   PUB=$(jq -r '.publish_at // empty' "$C")
   [[ -z "$PUB" && -n "${PUBLISH_AT_TIME:-}" ]] && PUB="$(TZ=Asia/Jakarta date +%F)T${PUBLISH_AT_TIME}:00+07:00"  # jadwal tayang harian (Drack: 17:40)
   [[ -n "$PUB" ]] && ARGS+=(--publish-at "$PUB")
