@@ -1,0 +1,241 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-035-daud-dan-jalut",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi daud",
+ "title": "Kisah Daud dan Jalut: Pasukan Kecil Mengalahkan yang Besar #shorts",
+ "hook": "PASUKAN KECIL",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Pasukan kecil mengalahkan pasukan besar... dengan izin Allah.",
+   "show": "Pasukan kecil mengalahkan pasukan besar... dengan izin Allah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small group of banners in a vast desert valley at sunrise, no people, wind"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Bani Israil berkata kepada seorang nabi: angkatlah seorang raja untuk kami.",
+   "show": "Bani Israil berkata kepada seorang nabi: angkatlah seorang raja untuk kami.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient council hall with long shadows and torchlight, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 246"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menunjuk Thalut sebagai raja mereka.",
+   "show": "Allah menunjuk Thalut sebagai raja mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a banner on a stone watchtower at dawn, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 247"
+  },
+  {
+   "speaker": "n",
+   "say": "Sebagian protes: ia kurang harta, mengapa dia yang jadi raja?",
+   "show": "Sebagian protes: ia kurang harta, mengapa dia yang jadi raja?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet stone road in a hillside town at dusk, empty"
+   ],
+   "caption": "QS. AL-BAQARAH : 247"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah melebihkannya dalam ilmu dan kekuatan tubuh.",
+   "show": "Allah melebihkannya dalam ilmu dan kekuatan tubuh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a golden sunrise over a rocky camp ground with banners, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 247"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat berangkat, Thalut berkata: Allah akan menguji kalian dengan sebuah sungai.",
+   "show": "Saat berangkat, Thalut berkata: Allah akan menguji kalian dengan sebuah sungai.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a flowing river across a dry valley at dawn, clear water"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Siapa yang minum darinya, bukan golonganku, kecuali seciduk saja.",
+   "show": "Siapa yang minum darinya, bukan golonganku, kecuali seciduk saja.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "clear river water sparkling under a pale sun, quiet"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Kebanyakan mereka minum, kecuali sedikit.",
+   "show": "Kebanyakan mereka minum, kecuali sedikit.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty river bank with scattered footprints, a few left behind"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Yang tersisa berkata: kami tak punya kekuatan melawan Jalut.",
+   "show": "Yang tersisa berkata: kami tak punya kekuatan melawan Jalut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a distant army silhouette at the horizon of a desert valley"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Tetapi yang yakin akan bertemu Allah menjawab: berapa banyak pasukan kecil menang!",
+   "show": "Tetapi yang yakin akan bertemu Allah menjawab: berapa banyak pasukan kecil menang!",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a banner rising in the wind over a rocky valley at sunrise, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 249"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka berdoa: ya Tuhan, limpahkan kesabaran, kokohkan langkah kami.",
+   "show": "Mereka berdoa: ya Tuhan, limpahkan kesabaran, kokohkan langkah kami.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm dawn over the desert valley with rays of light"
+   ],
+   "caption": "QS. AL-BAQARAH : 250"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka mereka mengalahkan musuh dengan izin Allah, dan Daud membunuh Jalut.",
+   "show": "Maka mereka mengalahkan musuh dengan izin Allah, dan Daud membunuh Jalut.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "dust and golden light over an empty battlefield at dawn, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 251"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memberi Daud kerajaan dan hikmah, dan mengajarkan apa yang Dia kehendaki.",
+   "show": "Allah memberi Daud kerajaan dan hikmah, dan mengajarkan apa yang Dia kehendaki.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a golden sunrise above a peaceful hill, serene"
+   ],
+   "caption": "QS. AL-BAQARAH : 251"
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/2/246-251",
+  "https://quran.com/2/249",
+  "https://quran.com/38/17-20"
+ ],
+ "description": "Kisah pasukan Thalut yang kecil menghadapi Jalut yang kuat, dan Daud ‘alaihissalam mengalahkannya dengan izin Allah, dalam Surah Al-Baqarah.\nKisah nabi, kisah para nabi, nabi daud, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/2/246-251\n- https://quran.com/2/249\n- https://quran.com/38/17-20\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi daud",
+  "nabi daud",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Banyak yang gugur di sungai ⚔️",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#0f0d0a",
+  "bg2": "#6a5a3a",
+  "accent": "#e8c987",
+  "hl": "#f3dca8"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI DAUD"
+ },
+ "comment": "Apa pelajaran terbaik dari kisah ini menurutmu? ⚔️",
+ "en": {
+  "title": "Daud and Jalut: A Small Army Overcomes a Great One #shorts",
+  "description": "The Qur’an tells how a small faithful army under Talut faced Jalut, and Daud defeated him by Allah’s will."
+ },
+ "approved": false
+}

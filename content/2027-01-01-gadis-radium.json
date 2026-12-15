@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2027-01-01-gadis-radium",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Cat itu bersinar di gelap... dan perlahan merusak mereka.",
+   "show": "Cat itu bersinar di gelap... dan perlahan merusak mereka.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark factory room with tiny glowing green watch dials on a workbench, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Amerika Serikat, tahun 1917.",
+   "show": "Amerika Serikat, tahun 1917.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "an old American factory building at dusk with brick walls and smoke, haze",
+    "a workbench with tiny wristwatch faces and brushes under a single lamp"
+   ],
+   "caption": "AMERIKA · 1917"
+  },
+  {
+   "speaker": "n",
+   "say": "Para perempuan muda melukis angka jam dengan cat radium.",
+   "show": "Para perempuan muda melukis angka jam dengan cat radium.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a row of old workbenches with fine paintbrushes and watch dials in a dim factory, empty"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Cat itu membuat angka jam menyala dalam gelap.",
+   "show": "Cat itu membuat angka jam menyala dalam gelap.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "green glowing watch numerals in a dark room, a soft halo of light"
+   ],
+   "caption": "CAT RADIUM"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka diajari meruncingkan kuas dengan bibir. Katanya aman.",
+   "show": "Mereka diajari meruncingkan kuas dengan bibir. Katanya aman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "close up of a fine paintbrush tip beside a small pot of glowing green paint, dim light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bertahun-tahun kemudian, banyak yang jatuh sakit.",
+   "show": "Bertahun-tahun kemudian, banyak yang jatuh sakit.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty hospital bed in a quiet dim room with a window of grey light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tulang rahang dan gigi mereka rusak parah oleh radiasi.",
+   "show": "Tulang rahang dan gigi mereka rusak parah oleh radiasi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old doctor desk with xray style plates and a lamp in a dim office, no people"
+   ],
+   "caption": "RADIUM DALAM TUBUH"
+  },
+  {
+   "speaker": "n",
+   "say": "Pada 1928, mereka menggugat perusahaan dan akhirnya mencapai penyelesaian.",
+   "show": "Pada 1928, mereka menggugat perusahaan dan akhirnya mencapai penyelesaian.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old courthouse interior with wooden benches and a gavel under a lamp, empty"
+   ],
+   "caption": "GUGATAN 1928"
+  },
+  {
+   "speaker": "n",
+   "say": "Kasus itu mengubah aturan keselamatan kerja di Amerika.",
+   "show": "Kasus itu mengubah aturan keselamatan kerja di Amerika.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet factory floor in morning light with clean safety signs, empty"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Cat itu mungkin sudah padam... tapi pelajarannya masih menyala. Follow!",
+   "show": "Cat itu mungkin sudah padam... tapi pelajarannya masih menyala. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a glowing green wristwatch dial alone in a dark room, soft halo of light"
+   ],
+   "caption": "KISAH NYATA"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Radium_Girls",
+  "https://www.history.com/news/radium-girls-death-factory-workers",
+  "https://www.smithsonianmag.com/history/the-radium-girls-6537"
+ ],
+ "title": "Gadis Radium: Pekerja Pabrik Jam yang Dikorbankan Cat Bersinar 😨 #shorts",
+ "hook": "CAT YANG BERSINAR",
+ "description": "Radium Girls adalah para pekerja pabrik jam di Amerika Serikat yang terpapar cat radium pada 1910-an dan 1920-an. Kisah nyata dan sejarah keselamatan kerja.\n\nPara pekerja diberi tahu cat itu aman dan diminta menjilat kuas. Gugatan hukum mereka pada 1928 membantu melahirkan standar keselamatan kerja.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Radium_Girls\n- https://www.history.com/news/radium-girls-death-factory-workers\n- https://www.smithsonianmag.com/history/the-radium-girls-6537\n\n#faktaseram #misteri #gadisradium #shorts",
+ "tags": [
+  "radium girls",
+  "gadis radium",
+  "kisah nyata",
+  "sejarah",
+  "keselamatan kerja",
+  "kisah misteri",
+  "fakta seram",
+  "amerika serikat",
+  "kisah horor",
+  "fakta sejarah"
+ ],
+ "teaser": {
+  "text": "Mereka diberi tahu cat itu aman 😨",
+  "segment": 4
+ },
+ "theme": {
+  "bg1": "#050807",
+  "bg2": "#2e5a44",
+  "accent": "#9fe8b8",
+  "hl": "#c9f7d9"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH NYATA · AMERIKA 1920",
+  "big": "CAT YANG BERSINAR",
+  "emoji": "⚛️"
+ },
+ "comment": "Menurutmu, apa pelajaran terbesar dari kisah ini? ⚛️ Tulis di bawah 👇",
+ "en": {
+  "title": "The Radium Girls: Factory Workers Harmed by Glowing Paint 😨 #shorts",
+  "description": "The Radium Girls were US watch-dial painters exposed to radium paint in the 1910s and 1920s. Their lawsuit changed workplace safety."
+ }
+}

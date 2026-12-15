@@ -1,0 +1,240 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-030-nabi-zakariya",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi zakariya",
+ "title": "Kisah Nabi Zakariya: Doa Lirih di Usia Senja #shorts",
+ "hook": "DOA YANG LIRIH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia berdoa dengan suara yang lirih... dan Allah mendengarnya.",
+   "show": "Ia berdoa dengan suara yang lirih... dan Allah mendengarnya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a warm lantern in a quiet stone prayer room at night, no people"
+   ],
+   "caption": "QS. MARYAM : 3"
+  },
+  {
+   "speaker": "n",
+   "say": "Zakariya telah tua, tulangnya lemah, kepalanya dipenuhi uban.",
+   "show": "Zakariya telah tua, tulangnya lemah, kepalanya dipenuhi uban.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet stone room lit by a single window of dawn light, dust floating"
+   ],
+   "caption": "QS. MARYAM : 4"
+  },
+  {
+   "speaker": "n",
+   "say": "Namun ia tak pernah kecewa dalam berdoa kepada Tuhannya.",
+   "show": "Namun ia tak pernah kecewa dalam berdoa kepada Tuhannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient prayer niche with warm light, no people"
+   ],
+   "caption": "QS. MARYAM : 4"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia khawatir pada kerabatnya sepeninggalnya.",
+   "show": "Ia khawatir pada kerabatnya sepeninggalnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty ancient courtyard in the evening light"
+   ],
+   "caption": "QS. MARYAM : 5"
+  },
+  {
+   "speaker": "n",
+   "say": "Istrinya mandul. Ia memohon seorang penerus dari sisi Allah.",
+   "show": "Istrinya mandul. Ia memohon seorang penerus dari sisi Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet garden at dusk with a single olive tree, no people"
+   ],
+   "caption": "QS. MARYAM : 5–6"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menjawab: wahai Zakariya, kami beri kabar gembira tentang seorang anak.",
+   "show": "Allah menjawab: wahai Zakariya, kami beri kabar gembira tentang seorang anak.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden light spreading across a stone prayer room, serene"
+   ],
+   "caption": "QS. MARYAM : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Yahya. Belum pernah ada yang bernama demikian sebelumnya.",
+   "show": "Namanya Yahya. Belum pernah ada yang bernama demikian sebelumnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open ancient book with golden light on a wooden table, no people"
+   ],
+   "caption": "QS. MARYAM : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Zakariya bertanya: bagaimana aku bisa punya anak?",
+   "show": "Zakariya bertanya: bagaimana aku bisa punya anak?",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an ancient wall with a window of pale dawn light, hushed and still"
+   ],
+   "caption": "QS. MARYAM : 8"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menjawab: bagi-Ku itu mudah. Dahulu pun Aku ciptakan engkau.",
+   "show": "Allah menjawab: bagi-Ku itu mudah. Dahulu pun Aku ciptakan engkau.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast morning sky glowing with golden clouds, calm"
+   ],
+   "caption": "QS. MARYAM : 9"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia meminta sebuah tanda.",
+   "show": "Ia meminta sebuah tanda.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone candle burning softly in a dark room, no people"
+   ],
+   "caption": "QS. MARYAM : 10"
+  },
+  {
+   "speaker": "n",
+   "say": "Tandanya: tidak berbicara kepada manusia selama tiga malam.",
+   "show": "Tandanya: tidak berbicara kepada manusia selama tiga malam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet moonlit stone courtyard at night, no people, three crescents of light"
+   ],
+   "caption": "QS. MARYAM : 10"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia keluar dari mihrab, lalu memberi isyarat agar bertasbih pagi dan petang.",
+   "show": "Ia keluar dari mihrab, lalu memberi isyarat agar bertasbih pagi dan petang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm dawn light on a stone prayer room doorway, no people"
+   ],
+   "caption": "QS. MARYAM : 11"
+  },
+  {
+   "speaker": "n",
+   "say": "Doa yang lirih bisa menembus langit.",
+   "show": "Doa yang lirih bisa menembus langit.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a peaceful sunrise over a calm horizon, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/19/2-11",
+  "https://quran.com/3/38-41",
+  "https://quran.com/21/89-90"
+ ],
+ "description": "Nabi Zakariya ‘alaihissalam berdoa lirih kepada Allah di usia senja. Allah mengabulkan doanya dan memberinya putra bernama Yahya.\nKisah nabi, kisah para nabi, nabi zakariya, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/19/2-11\n- https://quran.com/3/38-41\n- https://quran.com/21/89-90\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi zakariya",
+  "nabi zakariya",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Tanda itu berlangsung tiga malam 🤲",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#0b1016",
+  "bg2": "#3a5a7a",
+  "accent": "#a8c8e8",
+  "hl": "#cfe3f5"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI ZAKARIYA"
+ },
+ "comment": "Doa apa yang sedang kamu panjatkan hari ini? 🤲",
+ "en": {
+  "title": "The Story of Prophet Zakariyya: A Whispered Prayer in Old Age #shorts",
+  "description": "Prophet Zakariyya whispered a prayer for a child in his old age, and Allah gave him Yahya."
+ },
+ "approved": false
+}

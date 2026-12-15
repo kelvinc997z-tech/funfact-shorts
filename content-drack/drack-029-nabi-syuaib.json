@@ -1,0 +1,240 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-029-nabi-syuaib",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi syuaib",
+ "title": "Kisah Nabi Syu‘aib: Jangan Curang dalam Takaran #shorts",
+ "hook": "SEMPURNAKAN TAKARAN",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Timbangan yang curang, dan satu negeri yang menolak nasihat.",
+   "show": "Timbangan yang curang, dan satu negeri yang menolak nasihat.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old brass balance scale on a wooden market table at dawn, no people"
+   ],
+   "caption": "QS. HUD : 84"
+  },
+  {
+   "speaker": "n",
+   "say": "Penduduk Madyan hidup dari perniagaan.",
+   "show": "Penduduk Madyan hidup dari perniagaan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient market street with empty stalls and baskets, warm light, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 85"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengutus saudara mereka, Syu‘aib.",
+   "show": "Allah mengutus saudara mereka, Syu‘aib.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet morning over a hillside town, calm light"
+   ],
+   "caption": "QS. AL-A‘RAF : 85"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: sembahlah Allah. Sempurnakanlah takaran dan timbangan.",
+   "show": "Ia berkata: sembahlah Allah. Sempurnakanlah takaran dan timbangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a balanced old scale on a wooden table in warm light, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 85"
+  },
+  {
+   "speaker": "n",
+   "say": "Jangan kurangi hak orang lain, dan jangan membuat kerusakan di bumi.",
+   "show": "Jangan kurangi hak orang lain, dan jangan membuat kerusakan di bumi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "sacks of grain on a wooden cart in soft morning light, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 85"
+  },
+  {
+   "speaker": "n",
+   "say": "Jangan pula menghadang jalan dan menakut-nakuti orang beriman.",
+   "show": "Jangan pula menghadang jalan dan menakut-nakuti orang beriman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dim road crossing a desert with long shadows, empty"
+   ],
+   "caption": "QS. AL-A‘RAF : 86"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka berkata: wahai Syu‘aib, kami akan mengusirmu.",
+   "show": "Mereka berkata: wahai Syu‘aib, kami akan mengusirmu.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dark stone gate with a wind-blown torch at night, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 88"
+  },
+  {
+   "speaker": "n",
+   "say": "Syu‘aib mengingatkan mereka agar tidak tertimpa azab seperti kaum sebelumnya.",
+   "show": "Syu‘aib mengingatkan mereka agar tidak tertimpa azab seperti kaum sebelumnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stormy distant horizon over a desert town, no people"
+   ],
+   "caption": "QS. HUD : 89"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka tetap menolak, lalu minta langit dijatuhkan kepada mereka.",
+   "show": "Mereka tetap menolak, lalu minta langit dijatuhkan kepada mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dark heavy clouds gathering over rooftops of an old town, no people"
+   ],
+   "caption": "QS. ASY-SYU‘ARA : 187"
+  },
+  {
+   "speaker": "n",
+   "say": "Datanglah hari yang gelap, azab hari naungan.",
+   "show": "Datanglah hari yang gelap, azab hari naungan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark thick cloud shadow covering an ancient town at midday, no people"
+   ],
+   "caption": "QS. ASY-SYU‘ARA : 189"
+  },
+  {
+   "speaker": "n",
+   "say": "Syu‘aib dan orang beriman diselamatkan, dengan rahmat Allah.",
+   "show": "Syu‘aib dan orang beriman diselamatkan, dengan rahmat Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bright sunrise over a green valley, relief and calm"
+   ],
+   "caption": "QS. HUD : 94"
+  },
+  {
+   "speaker": "n",
+   "say": "Sedangkan yang zalim ditimpa suara dahsyat dan menjadi kaku di rumah mereka.",
+   "show": "Sedangkan yang zalim ditimpa suara dahsyat dan menjadi kaku di rumah mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "empty weathered houses at dawn with a still gray sky"
+   ],
+   "caption": "QS. HUD : 94"
+  },
+  {
+   "speaker": "n",
+   "say": "Kejujuran sekecil takaran pun... bagian dari iman.",
+   "show": "Kejujuran sekecil takaran pun... bagian dari iman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a balanced scale in warm golden light, calm and still"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/7/85-93",
+  "https://quran.com/11/84-95",
+  "https://quran.com/26/176-191"
+ ],
+ "description": "Nabi Syu‘aib ‘alaihissalam mengajak penduduk Madyan menyempurnakan takaran dan timbangan. Mereka menolak, lalu Allah membinasakan mereka.\nKisah nabi, kisah para nabi, nabi syu‘aib, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/7/85-93\n- https://quran.com/11/84-95\n- https://quran.com/26/176-191\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi syu‘aib",
+  "nabi syu‘aib",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Hari itu tertutup awan gelap ⚖️",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#0d1210",
+  "bg2": "#4a5a3a",
+  "accent": "#bcd49a",
+  "hl": "#d9ecbb"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI SYU‘AIB"
+ },
+ "comment": "Menurutmu, apa arti jujur dalam berdagang? ⚖️",
+ "en": {
+  "title": "The Story of Prophet Shuaib: Do Not Cheat in Measure #shorts",
+  "description": "Prophet Shuaib called the people of Madyan to give full measure. They refused and were destroyed."
+ },
+ "approved": false
+}

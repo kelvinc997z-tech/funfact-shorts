@@ -1,0 +1,252 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-031-kelahiran-nabi-isa",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi isa",
+ "title": "Kisah Kelahiran Nabi Isa: Maryam dan Pohon Kurma #shorts",
+ "hook": "BAYI YANG BERBICARA",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seorang bayi berbicara... untuk membela ibunya.",
+   "show": "Seorang bayi berbicara... untuk membela ibunya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a single palm tree in a quiet desert at dawn with a faint stream, no people"
+   ],
+   "caption": "QS. MARYAM : 29–30"
+  },
+  {
+   "speaker": "n",
+   "say": "Maryam menyendiri di tempat yang timur untuk beribadah.",
+   "show": "Maryam menyendiri di tempat yang timur untuk beribadah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet stone sanctuary in warm eastern light, no people"
+   ],
+   "caption": "QS. MARYAM : 16"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengutus Ruh-Nya kepadanya dalam rupa manusia sempurna.",
+   "show": "Allah mengutus Ruh-Nya kepadanya dalam rupa manusia sempurna.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light in an empty stone room, calm, no people"
+   ],
+   "caption": "QS. MARYAM : 17"
+  },
+  {
+   "speaker": "n",
+   "say": "Maryam kaget dan berlindung kepada Allah yang Maha Pengasih.",
+   "show": "Maryam kaget dan berlindung kepada Allah yang Maha Pengasih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lantern glowing in a still dark room"
+   ],
+   "caption": "QS. MARYAM : 18"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia diberi kabar gembira tentang seorang anak yang suci.",
+   "show": "Ia diberi kabar gembira tentang seorang anak yang suci.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft dawn light on a stone window ledge, calm"
+   ],
+   "caption": "QS. MARYAM : 19"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia bertanya: bagaimana aku punya anak, padahal tak seorang pun menyentuhku?",
+   "show": "Ia bertanya: bagaimana aku punya anak, padahal tak seorang pun menyentuhku?",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a still pool of water reflecting a pale sky, hushed"
+   ],
+   "caption": "QS. MARYAM : 20"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menjawab: Tuhanmu berfirman, hal itu mudah bagi-Ku.",
+   "show": "Allah menjawab: Tuhanmu berfirman, hal itu mudah bagi-Ku.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast golden sky with calm clouds, serene"
+   ],
+   "caption": "QS. MARYAM : 21"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat tiba waktunya, Maryam bersandar pada pangkal pohon kurma.",
+   "show": "Saat tiba waktunya, Maryam bersandar pada pangkal pohon kurma.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone palm tree trunk at dusk in a quiet desert, no people"
+   ],
+   "caption": "QS. MARYAM : 23"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: andai aku mati sebelum ini, dan terlupakan.",
+   "show": "Ia berkata: andai aku mati sebelum ini, dan terlupakan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dim desert path with long shadows at dusk, empty"
+   ],
+   "caption": "QS. MARYAM : 23"
+  },
+  {
+   "speaker": "n",
+   "say": "Ada suara menyeru: jangan bersedih, Tuhanmu telah menjadikan anak sungai di bawahmu.",
+   "show": "Ada suara menyeru: jangan bersedih, Tuhanmu telah menjadikan anak sungai di bawahmu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small clear stream running beneath a palm tree at dawn, no people"
+   ],
+   "caption": "QS. MARYAM : 24"
+  },
+  {
+   "speaker": "n",
+   "say": "Goyanglah pangkal pohon kurma, niscaya jatuh kurma matang untukmu.",
+   "show": "Goyanglah pangkal pohon kurma, niscaya jatuh kurma matang untukmu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ripe dates in a palm tree in warm light, no people"
+   ],
+   "caption": "QS. MARYAM : 25"
+  },
+  {
+   "speaker": "n",
+   "say": "Makanlah, minumlah, dan tenangkan hatimu.",
+   "show": "Makanlah, minumlah, dan tenangkan hatimu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small stream beside a palm tree and soft green leaves at sunrise"
+   ],
+   "caption": "QS. MARYAM : 26"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika kaumnya mencela, Maryam hanya menunjuk kepada bayinya.",
+   "show": "Ketika kaumnya mencela, Maryam hanya menunjuk kepada bayinya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet doorway with soft morning light, no people"
+   ],
+   "caption": "QS. MARYAM : 27–29"
+  },
+  {
+   "speaker": "n",
+   "say": "Bayi itu berkata: aku ini hamba Allah. Dia memberiku kitab dan menjadikanku nabi.",
+   "show": "Bayi itu berkata: aku ini hamba Allah. Dia memberiku kitab dan menjadikanku nabi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden dawn light across a calm sky, hopeful"
+   ],
+   "caption": "QS. MARYAM : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/19/16-33",
+  "https://quran.com/3/45-47",
+  "https://quran.com/66/12"
+ ],
+ "description": "Kisah kelahiran Nabi Isa ‘alaihissalam menurut Al-Qur’an: Maryam melahirkan di bawah pohon kurma, dan bayi itu berbicara membela ibunya.\nKisah nabi, kisah para nabi, nabi isa, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/19/16-33\n- https://quran.com/3/45-47\n- https://quran.com/66/12\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi isa",
+  "nabi isa",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Bayi itu bicara pertama kali 🌴",
+  "segment": 9
+ },
+ "theme": {
+  "bg1": "#0a1210",
+  "bg2": "#3a6a5a",
+  "accent": "#a8e0c8",
+  "hl": "#cdf1e1"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI ISA"
+ },
+ "comment": "Bagian mana yang paling menyentuhmu? 🌴",
+ "en": {
+  "title": "The Birth of Prophet Isa: Maryam and the Palm Tree #shorts",
+  "description": "The Qur’an tells how Maryam gave birth to Isa beneath a palm tree, and the baby spoke."
+ },
+ "approved": false
+}

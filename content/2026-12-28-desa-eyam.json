@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-28-desa-eyam",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu desa memilih mengurung diri... demi desa lain.",
+   "show": "Satu desa memilih mengurung diri... demi desa lain.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a quiet English stone village in a valley at dusk, mist, a church tower, empty lane"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Desa Eyam, Inggris. Tahun 1665.",
+   "show": "Desa Eyam, Inggris. Tahun 1665.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a small English stone village in a misty valley",
+    "an old English village lane with stone cottages at dusk, fog"
+   ],
+   "caption": "EYAM · INGGRIS · 1665"
+  },
+  {
+   "speaker": "n",
+   "say": "Wabah pes datang lewat sekantong kain dari London.",
+   "show": "Wabah pes datang lewat sekantong kain dari London.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old bundle of cloth on a wooden table in a dim cottage, candlelight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penduduknya mulai sakit. Sang pastor mengajak mereka mengisolasi diri.",
+   "show": "Penduduknya mulai sakit. Sang pastor mengajak mereka mengisolasi diri.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old English stone church at dusk with candlelight in the windows, fog"
+   ],
+   "caption": "DIISOLASI SEKITAR 14 BULAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka menandai batas desa dengan batu, dan tak keluar.",
+   "show": "Mereka menandai batas desa dengan batu, dan tak keluar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a mossy boundary stone with a shallow hollow on a hillside path at dusk, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Uang ditinggalkan di lubang batu berisi cuka, untuk dibersihkan.",
+   "show": "Uang ditinggalkan di lubang batu berisi cuka, untuk dibersihkan.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a stone with a small hollow holding vinegar and coins on a misty hillside path"
+   ],
+   "caption": "UANG DI BATU BERCUKA"
+  },
+  {
+   "speaker": "n",
+   "say": "Makanan dari desa tetangga dikirim dan ditaruh di batas.",
+   "show": "Makanan dari desa tetangga dikirim dan ditaruh di batas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a basket left on a rocky path at the edge of a misty hill village at dawn"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sekitar 260 warga desa meninggal dalam wabah itu.",
+   "show": "Sekitar 260 warga desa meninggal dalam wabah itu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small quiet churchyard on a hillside at dawn with old stone markers in fog"
+   ],
+   "caption": "±260 WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi wabah tidak menyebar ke desa-desa sekitarnya.",
+   "show": "Tapi wabah tidak menyebar ke desa-desa sekitarnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a green valley with distant cottages in clear morning light, calm mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka terkurung... agar dunia di luar tetap aman. Follow!",
+   "show": "Mereka terkurung... agar dunia di luar tetap aman. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an English village at dawn with a thin line of smoke from one chimney, still"
+   ],
+   "caption": "EYAM · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eyam",
+  "https://www.bbc.co.uk/history/british/plague_eyam_01.shtml",
+  "https://www.britannica.com/place/Eyam"
+ ],
+ "title": "Desa Eyam 1665: Satu Desa Mengunci Diri Demi Menyelamatkan Desa Lain 😨 #shorts",
+ "hook": "DESA YANG MENGUNCI DIRI",
+ "description": "Desa Eyam di Inggris mengisolasi diri pada 1665 saat wabah pes agar penyakit tidak menyebar ke desa sekitar. Kisah nyata, sejarah wabah dan keberanian.\n\nWabah tiba lewat kain dari London. Warga sepakat mengisolasi diri sekitar 14 bulan, meninggalkan uang di sumur berisi cuka, dan sekitar 260 orang meninggal.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Eyam\n- https://www.bbc.co.uk/history/british/plague_eyam_01.shtml\n- https://www.britannica.com/place/Eyam\n\n#faktaseram #misteri #desaeyam #shorts",
+ "tags": [
+  "desa eyam",
+  "eyam plague",
+  "wabah pes 1665",
+  "kisah nyata",
+  "sejarah wabah",
+  "karantina desa",
+  "misteri sejarah",
+  "fakta seram",
+  "inggris",
+  "kisah horor"
+ ],
+ "teaser": {
+  "text": "Cara mereka bertransaksi... sangat unik 😨",
+  "segment": 4
+ },
+ "theme": {
+  "bg1": "#060707",
+  "bg2": "#394147",
+  "accent": "#bccbd1",
+  "hl": "#dde9ec"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH NYATA · INGGRIS 1665",
+  "big": "DESA YANG MENGUNCI DIRI",
+  "emoji": "🏘️"
+ },
+ "comment": "Kalau kamu warga Eyam, kamu ikut mengurung diri? 🏘️ Jawab di bawah 👇",
+ "en": {
+  "title": "Eyam 1665: The Village That Locked Itself In to Save Others 😨 #shorts",
+  "description": "In 1665 the English village of Eyam isolated itself during the plague to protect neighbouring villages."
+ }
+}

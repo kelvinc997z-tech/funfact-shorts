@@ -1,0 +1,240 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-027-nabi-shalih",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi shalih",
+ "title": "Kisah Nabi Shalih: Unta Betina sebagai Tanda dari Allah #shorts",
+ "hook": "UNTA BETINA ALLAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Sebuah tanda dari Allah berdiri di depan mereka... lalu mereka membinasakannya.",
+   "show": "Sebuah tanda dari Allah berdiri di depan mereka... lalu mereka membinasakannya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast desert valley with carved rock tombs at sunset, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 73"
+  },
+  {
+   "speaker": "n",
+   "say": "Kaum Tsamud memahat rumah-rumah kokoh di gunung batu.",
+   "show": "Kaum Tsamud memahat rumah-rumah kokoh di gunung batu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ancient homes carved into rocky mountainsides in a warm sunset, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 74"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengutus saudara mereka sendiri: Shalih.",
+   "show": "Allah mengutus saudara mereka sendiri: Shalih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm desert dawn with golden light on cliffs, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 73"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia mengajak mereka menyembah Allah saja.",
+   "show": "Ia mengajak mereka menyembah Allah saja.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a still desert sky with soft clouds at sunrise"
+   ],
+   "caption": "QS. AL-A‘RAF : 73"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka meminta bukti. Maka Allah memberi seekor unta betina.",
+   "show": "Mereka meminta bukti. Maka Allah memberi seekor unta betina.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone camel silhouette far away on a rocky desert plain at sunrise, tiny"
+   ],
+   "caption": "QS. AL-A‘RAF : 73"
+  },
+  {
+   "speaker": "n",
+   "say": "Unta itu tanda dari Allah. Biarkan ia makan di bumi Allah.",
+   "show": "Unta itu tanda dari Allah. Biarkan ia makan di bumi Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide green pasture on a desert plain at sunrise, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 73"
+  },
+  {
+   "speaker": "n",
+   "say": "Air dibagi: sehari untuk unta itu, sehari untuk mereka.",
+   "show": "Air dibagi: sehari untuk unta itu, sehari untuk mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone well with calm water in a desert at dawn, no people"
+   ],
+   "caption": "QS. ASY-SYU‘ARA : 155"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka dilarang menyakitinya, agar tidak ditimpa azab.",
+   "show": "Mereka dilarang menyakitinya, agar tidak ditimpa azab.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a quiet desert valley with a still dark sky, tension in the air"
+   ],
+   "caption": "QS. ASY-SYU‘ARA : 156"
+  },
+  {
+   "speaker": "n",
+   "say": "Namun mereka menyembelih unta itu dan menantang azab.",
+   "show": "Namun mereka menyembelih unta itu dan menantang azab.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "dark stormy sky over carved rock tombs in a desert, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 77"
+  },
+  {
+   "speaker": "n",
+   "say": "Shalih berkata: bersenang-senanglah tiga hari di rumah kalian.",
+   "show": "Shalih berkata: bersenang-senanglah tiga hari di rumah kalian.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone doorway carved into rock with a long shadow at dusk, empty"
+   ],
+   "caption": "QS. HUD : 65"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu datang suara dahsyat, dan mereka menjadi seperti rumput kering.",
+   "show": "Lalu datang suara dahsyat, dan mereka menjadi seperti rumput kering.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "dry brittle yellow grass swept by wind in a desert, no people"
+   ],
+   "caption": "QS. AL-QAMAR : 31"
+  },
+  {
+   "speaker": "n",
+   "say": "Shalih dan orang beriman diselamatkan, dengan rahmat Allah.",
+   "show": "Shalih dan orang beriman diselamatkan, dengan rahmat Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a sunrise over green hills with a gentle breeze, serene"
+   ],
+   "caption": "QS. HUD : 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Tanda sudah datang. Yang menentukan adalah hati yang mau menerima.",
+   "show": "Tanda sudah datang. Yang menentukan adalah hati yang mau menerima.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over rocky cliffs and a calm valley, hope"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/7/73-79",
+  "https://quran.com/26/141-158",
+  "https://quran.com/54/23-31"
+ ],
+ "description": "Nabi Shalih ‘alaihissalam diutus kepada kaum Tsamud. Allah memberi unta betina sebagai tanda, tetapi mereka melanggar dan menyembelihnya.\nKisah nabi, kisah para nabi, nabi shalih, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/7/73-79\n- https://quran.com/26/141-158\n- https://quran.com/54/23-31\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi shalih",
+  "nabi shalih",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Air itu dibagi dengan adil 🐪",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#12100a",
+  "bg2": "#7a5a30",
+  "accent": "#e8b878",
+  "hl": "#f1cc9a"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI SHALIH"
+ },
+ "comment": "Apa pelajaran dari kisah unta Nabi Shalih menurutmu? 🐪",
+ "en": {
+  "title": "The Story of Prophet Salih: The She-Camel as a Sign From Allah #shorts",
+  "description": "Prophet Salih was sent to Thamud. Allah sent a she-camel as a sign, but they hamstrung her."
+ },
+ "approved": false
+}

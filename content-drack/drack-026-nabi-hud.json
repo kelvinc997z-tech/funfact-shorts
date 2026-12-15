@@ -1,0 +1,251 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-026-nabi-hud",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi hud",
+ "title": "Kisah Nabi Hud: Kaum Ad dan Angin yang Membinasakan #shorts",
+ "hook": "ANGIN DARI AWAN",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Mereka melihat awan... dan mengira itu hujan.",
+   "show": "Mereka melihat awan... dan mengira itu hujan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge dark storm cloud over a desert valley at dusk, golden light at the edge"
+   ],
+   "caption": "QS. AL-AHQAF : 24"
+  },
+  {
+   "speaker": "n",
+   "say": "Kaum Ad hidup di negeri yang kuat dan makmur.",
+   "show": "Kaum Ad hidup di negeri yang kuat dan makmur.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ancient tall stone buildings carved in a sandy region, warm sunset, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 69"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengutus kepada mereka saudara mereka sendiri: Hud.",
+   "show": "Allah mengutus kepada mereka saudara mereka sendiri: Hud.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden dunes at sunrise with a calm warm sky, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 65"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: sembahlah Allah, tak ada tuhan bagimu selain-Nya.",
+   "show": "Ia berkata: sembahlah Allah, tak ada tuhan bagimu selain-Nya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear dawn sky over desert rocks, calm light, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 65"
+  },
+  {
+   "speaker": "n",
+   "say": "Pemuka kaumnya menuduh Hud kurang akal dan pendusta.",
+   "show": "Pemuka kaumnya menuduh Hud kurang akal dan pendusta.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dim ancient stone gate with torch shadows at night, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Hud menjawab: aku utusan Tuhan semesta alam.",
+   "show": "Hud menjawab: aku utusan Tuhan semesta alam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone lantern on a stone ledge glowing softly in the desert night"
+   ],
+   "caption": "QS. AL-A‘RAF : 67–68"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia mengingatkan: Allah telah menambah kekuatan tubuh kalian.",
+   "show": "Ia mengingatkan: Allah telah menambah kekuatan tubuh kalian.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "massive ancient stone columns under a golden sky, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 69"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka tetap menolak dan menantang azab itu datang.",
+   "show": "Mereka tetap menolak dan menantang azab itu datang.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "still heavy air over a silent desert, a dark horizon slowly rising"
+   ],
+   "caption": "QS. AL-A‘RAF : 70"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu datang awan yang mengarah ke lembah mereka.",
+   "show": "Lalu datang awan yang mengarah ke lembah mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dark cloud rolling toward a desert valley, wind lifting sand"
+   ],
+   "caption": "QS. AL-AHQAF : 24"
+  },
+  {
+   "speaker": "n",
+   "say": "Hud dan orang beriman diselamatkan dengan rahmat Allah.",
+   "show": "Hud dan orang beriman diselamatkan dengan rahmat Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet green oasis at dawn with soft light, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 72"
+  },
+  {
+   "speaker": "n",
+   "say": "Sedangkan angin dingin yang dahsyat menimpa mereka tujuh malam delapan hari.",
+   "show": "Sedangkan angin dingin yang dahsyat menimpa mereka tujuh malam delapan hari.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a violent sandstorm sweeping over ancient stone ruins at night, no people"
+   ],
+   "caption": "QS. AL-HAQQAH : 6–7"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka bergelimpangan, seperti pangkal pohon kurma yang tumbang.",
+   "show": "Mereka bergelimpangan, seperti pangkal pohon kurma yang tumbang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "toppled palm trunks lying on sand at dawn, silent wind, no people"
+   ],
+   "caption": "QS. AL-HAQQAH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Pada akhirnya yang tersisa hanyalah kampung yang kosong.",
+   "show": "Pada akhirnya yang tersisa hanyalah kampung yang kosong.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "empty weathered stone ruins at sunrise with golden light, quiet"
+   ],
+   "caption": "QS. AL-AHQAF : 25"
+  },
+  {
+   "speaker": "n",
+   "say": "Setiap kali menolak kebenaran, kita pun perlu takut akibatnya.",
+   "show": "Setiap kali menolak kebenaran, kita pun perlu takut akibatnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over calm desert dunes, hope after storm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/7/65-72",
+  "https://quran.com/46/21-25",
+  "https://quran.com/69/6-8"
+ ],
+ "description": "Nabi Hud ‘alaihissalam diutus kepada kaum Ad. Mereka menolak seruannya, lalu Allah membinasakan mereka dengan angin yang dahsyat.\nKisah nabi, kisah para nabi, nabi hud, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/7/65-72\n- https://quran.com/46/21-25\n- https://quran.com/69/6-8\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi hud",
+  "nabi hud",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Awan itu bukan pembawa hujan 🌪️",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#140d08",
+  "bg2": "#8a5a28",
+  "accent": "#f0b76a",
+  "hl": "#f6cc8c"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI HUD"
+ },
+ "comment": "Pelajaran apa yang paling kamu ingat dari kaum Ad? 🌪️",
+ "en": {
+  "title": "The Story of Prophet Hud: The People of Ad and the Destroying Wind #shorts",
+  "description": "Prophet Hud was sent to the people of Ad. They denied him and Allah destroyed them with a violent wind."
+ },
+ "approved": false
+}

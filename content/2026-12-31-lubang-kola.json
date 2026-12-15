@@ -1,0 +1,166 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-31-lubang-kola",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Manusia pernah mengebor sedalam 12 kilometer ke dalam bumi.",
+   "show": "Manusia pernah mengebor sedalam 12 kilometer ke dalam bumi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a rusty drilling tower on a snowy Arctic plain at dusk, steam, desolate"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Semenanjung Kola, Rusia.",
+   "show": "Semenanjung Kola, Rusia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a desolate Arctic tundra with an abandoned drilling tower, snow, haze",
+    "a rusted metal cap bolted over a drill hole in snow at dusk"
+   ],
+   "caption": "SEMENANJUNG KOLA · RUSIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Proyeknya dimulai tahun 1970 oleh Uni Soviet.",
+   "show": "Proyeknya dimulai tahun 1970 oleh Uni Soviet.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old Soviet drilling rig with a red star in snow at dawn, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pada 1989, bor mencapai 12.262 meter.",
+   "show": "Pada 1989, bor mencapai 12.262 meter.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a long drill pipe descending into a dark borehole lit by a single lamp, steam"
+   ],
+   "caption": "12.262 METER"
+  },
+  {
+   "speaker": "n",
+   "say": "Itu titik terdalam buatan manusia di bumi, sampai sekarang.",
+   "show": "Itu titik terdalam buatan manusia di bumi, sampai sekarang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a deep dark shaft descending into black earth with faint orange glow at the bottom"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu bor menemui masalah: panasnya jauh lebih tinggi dari perkiraan.",
+   "show": "Lalu bor menemui masalah: panasnya jauh lebih tinggi dari perkiraan.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a glowing hot drill bit emerging from a dark hole with embers and heat shimmer"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Suhu di dasar mencapai sekitar 180 derajat Celsius.",
+   "show": "Suhu di dasar mencapai sekitar 180 derajat Celsius.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "orange heat haze rising from a dark borehole in snow at night, embers"
+   ],
+   "caption": "±180°C"
+  },
+  {
+   "speaker": "n",
+   "say": "Pengeboran dihentikan tahun 1992.",
+   "show": "Pengeboran dihentikan tahun 1992.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an abandoned snowy drill site with rusted pipes under a pale sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rekaman jeritan dari \"neraka\" yang viral? Itu hoaks.",
+   "show": "Rekaman jeritan dari \"neraka\" yang viral? Itu hoaks.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a cassette tape and old speaker on a table in a dim room, dust, shadows"
+   ],
+   "caption": "HOAKS"
+  },
+  {
+   "speaker": "n",
+   "say": "Lubangnya kini tertutup... tapi yang mendalam justru pertanyaan kita. Follow!",
+   "show": "Lubangnya kini tertutup... tapi yang mendalam justru pertanyaan kita. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a rusted metal cap on a snowy plain at dusk with a lone gust of steam"
+   ],
+   "caption": "KOLA · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "https://www.britannica.com/technology/Kola-Superdeep-Borehole",
+  "https://www.atlasobscura.com/places/kola-superdeep-borehole"
+ ],
+ "title": "Lubang Kola: Terdalam di Dunia, Berhenti Karena Terlalu Panas 😨 #shorts",
+ "hook": "LUBANG TERDALAM DI DUNIA",
+ "description": "Kola Superdeep Borehole di Rusia mencapai 12.262 meter dan menjadi titik terdalam buatan manusia. Fakta seram dan sains; kisah jeritan neraka adalah hoaks.\n\nPengeboran dimulai 1970 dan mencapai 12.262 meter pada 1989. Dihentikan 1992 karena suhu sekitar 180 derajat. Rekaman jeritan neraka adalah hoaks.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole\n- https://www.britannica.com/technology/Kola-Superdeep-Borehole\n- https://www.atlasobscura.com/places/kola-superdeep-borehole\n\n#faktaseram #misteri #lubangkola #shorts",
+ "tags": [
+  "kola superdeep borehole",
+  "lubang terdalam di dunia",
+  "sumur neraka",
+  "fakta seram",
+  "misteri sains",
+  "rusia",
+  "hoaks sumur neraka",
+  "fakta unik",
+  "fakta menarik"
+ ],
+ "teaser": {
+  "text": "Yang bikin berhenti bukan hantu, tapi suhu 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#070606",
+  "bg2": "#4a2e24",
+  "accent": "#f0a070",
+  "hl": "#ffd0b0"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "FAKTA SERAM · RUSIA",
+  "big": "LUBANG TERDALAM DI DUNIA",
+  "emoji": "🕳️"
+ },
+ "comment": "Menurutmu, apa yang ada di dasar bumi? 🕳️ Tulis di bawah 👇",
+ "en": {
+  "title": "Kola Borehole: The Deepest Hole on Earth, Stopped by Heat 😨 #shorts",
+  "description": "The Kola Superdeep Borehole in Russia reached 12,262 metres, the deepest point ever drilled by humans."
+ }
+}

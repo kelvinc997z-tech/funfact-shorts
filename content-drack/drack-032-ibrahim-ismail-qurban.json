@@ -1,0 +1,241 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-032-ibrahim-ismail-qurban",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi ibrahim",
+ "title": "Kisah Ibrahim dan Putranya: Asal Mula Qurban #shorts",
+ "hook": "TEBUSAN YANG BESAR",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia diperintah menyembelih putranya... lalu Allah menggantinya.",
+   "show": "Ia diperintah menyembelih putranya... lalu Allah menggantinya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a rocky desert hill under a golden dawn sky, calm light, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 102"
+  },
+  {
+   "speaker": "n",
+   "say": "Ibrahim berkata: aku pergi menuju Tuhanku, Dia akan memberi petunjuk.",
+   "show": "Ibrahim berkata: aku pergi menuju Tuhanku, Dia akan memberi petunjuk.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long desert road toward a distant hill at dawn, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 99"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berdoa: Ya Tuhanku, anugerahkan kepadaku anak yang saleh.",
+   "show": "Ia berdoa: Ya Tuhanku, anugerahkan kepadaku anak yang saleh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet starry night over an ancient tent camp, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 100"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memberinya kabar gembira, seorang anak yang sabar.",
+   "show": "Allah memberinya kabar gembira, seorang anak yang sabar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a gentle sunrise over a desert tent, calm"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 101"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika anak itu sudah mulai berusaha bersamanya, Ibrahim berkata:",
+   "show": "Ketika anak itu sudah mulai berusaha bersamanya, Ibrahim berkata:",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a footpath on a desert hillside in soft morning light, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 102"
+  },
+  {
+   "speaker": "n",
+   "say": "Wahai anakku, aku bermimpi menyembelihmu. Bagaimana pendapatmu?",
+   "show": "Wahai anakku, aku bermimpi menyembelihmu. Bagaimana pendapatmu?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open ancient book on a wooden table in dim lantern light, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 102"
+  },
+  {
+   "speaker": "n",
+   "say": "Anak itu menjawab: lakukanlah yang diperintahkan kepadamu.",
+   "show": "Anak itu menjawab: lakukanlah yang diperintahkan kepadamu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lantern glowing in the dark with quiet stillness"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 102"
+  },
+  {
+   "speaker": "n",
+   "say": "Insya Allah, engkau akan mendapatiku termasuk orang yang sabar.",
+   "show": "Insya Allah, engkau akan mendapatiku termasuk orang yang sabar.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a hushed dawn on a rocky hill, soft golden light, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 102"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika keduanya telah berserah diri, dan Ibrahim membaringkan pelipisnya.",
+   "show": "Ketika keduanya telah berserah diri, dan Ibrahim membaringkan pelipisnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone slab on a barren hilltop under a still sky, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 103"
+  },
+  {
+   "speaker": "n",
+   "say": "Kami panggil: wahai Ibrahim, sungguh engkau telah membenarkan mimpi itu.",
+   "show": "Kami panggil: wahai Ibrahim, sungguh engkau telah membenarkan mimpi itu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a ray of golden light breaking through clouds over a rocky hill, no people"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 104–105"
+  },
+  {
+   "speaker": "n",
+   "say": "Sungguh, ini ujian yang nyata.",
+   "show": "Sungguh, ini ujian yang nyata.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm dawn light over rocky hills with soft shadows"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 106"
+  },
+  {
+   "speaker": "n",
+   "say": "Kami tebus dia dengan sembelihan yang besar.",
+   "show": "Kami tebus dia dengan sembelihan yang besar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet meadow with a sheep silhouette far away at sunrise, tiny and calm"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 107"
+  },
+  {
+   "speaker": "n",
+   "say": "Salam sejahtera bagi Ibrahim. Demikianlah Kami balas orang yang berbuat baik.",
+   "show": "Salam sejahtera bagi Ibrahim. Demikianlah Kami balas orang yang berbuat baik.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden sunrise over soft green hills, serene"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 109–110"
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/37/99-111",
+  "https://quran.com/2/124",
+  "https://quran.com/22/34"
+ ],
+ "description": "Kisah ujian terbesar Nabi Ibrahim ‘alaihissalam bersama putranya menurut Al-Qur’an, dan tebusan dengan sembelihan yang besar.\nKisah nabi, kisah para nabi, nabi ibrahim, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/37/99-111\n- https://quran.com/2/124\n- https://quran.com/22/34\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi ibrahim",
+  "nabi ibrahim",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Tebusan itu datang tepat waktu 🐑",
+  "segment": 9
+ },
+ "theme": {
+  "bg1": "#100d0a",
+  "bg2": "#7a5a30",
+  "accent": "#f2c27a",
+  "hl": "#f6d9a6"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI IBRAHIM"
+ },
+ "comment": "Menurutmu, apa inti dari ujian ini? 🐑",
+ "en": {
+  "title": "Ibrahim and His Son: The Origin of Qurban #shorts",
+  "description": "The Qur’an tells how Ibrahim was commanded to sacrifice his son, and Allah ransomed him with a great sacrifice."
+ },
+ "approved": false
+}

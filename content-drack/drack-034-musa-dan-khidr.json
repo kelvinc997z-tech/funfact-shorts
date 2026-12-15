@@ -1,0 +1,250 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-034-musa-dan-khidr",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi musa",
+ "title": "Kisah Nabi Musa dan Hamba yang Berilmu: Tiga Peristiwa Aneh #shorts",
+ "hook": "TIGA PERISTIWA ANEH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Musa bertemu seorang hamba yang diberi ilmu dari sisi Allah.",
+   "show": "Musa bertemu seorang hamba yang diberi ilmu dari sisi Allah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "the meeting point of two seas at sunrise, golden light over calm water, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 65"
+  },
+  {
+   "speaker": "n",
+   "say": "Musa berkata: aku tak akan berhenti sebelum mencapai pertemuan dua laut.",
+   "show": "Musa berkata: aku tak akan berhenti sebelum mencapai pertemuan dua laut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long coastline road at dawn, endless and calm, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 60"
+  },
+  {
+   "speaker": "n",
+   "say": "Ikan yang mereka bawa menemukan jalannya ke laut, dengan ajaib.",
+   "show": "Ikan yang mereka bawa menemukan jalannya ke laut, dengan ajaib.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small fish swimming into clear sea water, golden light"
+   ],
+   "caption": "QS. AL-KAHFI : 61"
+  },
+  {
+   "speaker": "n",
+   "say": "Musa meminta: bolehkah aku mengikutimu untuk belajar?",
+   "show": "Musa meminta: bolehkah aku mengikutimu untuk belajar?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm shoreline with footprints on wet sand at dawn, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Jawabnya: engkau tak akan sabar bersamaku.",
+   "show": "Jawabnya: engkau tak akan sabar bersamaku.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a still sea with a single sailboat silhouette far away at dawn"
+   ],
+   "caption": "QS. AL-KAHFI : 67"
+  },
+  {
+   "speaker": "n",
+   "say": "Syaratnya: jangan bertanya sebelum aku sendiri yang menjelaskannya.",
+   "show": "Syaratnya: jangan bertanya sebelum aku sendiri yang menjelaskannya.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a quiet beach at sunrise with soft ripples, calm"
+   ],
+   "caption": "QS. AL-KAHFI : 70"
+  },
+  {
+   "speaker": "n",
+   "say": "Peristiwa pertama: sebuah perahu dilubangi.",
+   "show": "Peristiwa pertama: sebuah perahu dilubangi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wooden boat on calm water with sun glare, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 71"
+  },
+  {
+   "speaker": "n",
+   "say": "Musa bertanya, dan ia diingatkan agar bersabar.",
+   "show": "Musa bertanya, dan ia diingatkan agar bersabar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "sunlight on small ripples near a wooden dock, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 72–73"
+  },
+  {
+   "speaker": "n",
+   "say": "Peristiwa kedua: seorang anak muda diambil nyawanya.",
+   "show": "Peristiwa kedua: seorang anak muda diambil nyawanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet hillside path under a gray evening sky, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 74"
+  },
+  {
+   "speaker": "n",
+   "say": "Peristiwa ketiga: sebuah dinding yang hampir roboh ditegakkan kembali.",
+   "show": "Peristiwa ketiga: sebuah dinding yang hampir roboh ditegakkan kembali.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old mud brick wall in a village at dusk, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 77"
+  },
+  {
+   "speaker": "n",
+   "say": "Setelah itu, hamba tersebut menjelaskan semuanya.",
+   "show": "Setelah itu, hamba tersebut menjelaskan semuanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden light on a desert path at sunrise, calm"
+   ],
+   "caption": "QS. AL-KAHFI : 78"
+  },
+  {
+   "speaker": "n",
+   "say": "Perahu itu dirusak agar tidak dirampas oleh raja yang zalim.",
+   "show": "Perahu itu dirusak agar tidak dirampas oleh raja yang zalim.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small boat on the sea at sunrise, golden light"
+   ],
+   "caption": "QS. AL-KAHFI : 79"
+  },
+  {
+   "speaker": "n",
+   "say": "Dinding itu menyimpan harta dua anak yatim, dan ayah mereka orang saleh.",
+   "show": "Dinding itu menyimpan harta dua anak yatim, dan ayah mereka orang saleh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone wall on a quiet hill at sunrise with soft light, no people"
+   ],
+   "caption": "QS. AL-KAHFI : 82"
+  },
+  {
+   "speaker": "n",
+   "say": "Ilmu Allah jauh lebih luas dari yang tampak oleh mata kita.",
+   "show": "Ilmu Allah jauh lebih luas dari yang tampak oleh mata kita.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast sky over a calm sea at sunrise, serene"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/18/60-82",
+  "https://quran.com/18/65-82"
+ ],
+ "description": "Perjalanan Nabi Musa ‘alaihissalam bertemu seorang hamba Allah yang diberi ilmu khusus, dan tiga peristiwa yang tampak aneh, dalam Surah Al-Kahfi.\nKisah nabi, kisah para nabi, nabi musa, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/18/60-82\n- https://quran.com/18/65-82\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi musa",
+  "nabi musa",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Penjelasannya ada di akhir 🌊",
+  "segment": 7
+ },
+ "theme": {
+  "bg1": "#08111a",
+  "bg2": "#2a5a8a",
+  "accent": "#8ac4f0",
+  "hl": "#b9dcf7"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUSA"
+ },
+ "comment": "Peristiwa mana yang paling membuatmu berpikir? 🌊",
+ "en": {
+  "title": "Prophet Musa and the Knowledgeable Servant: Three Strange Events #shorts",
+  "description": "Musa traveled to meet a servant of Allah given special knowledge and witnessed three strange events."
+ },
+ "approved": false
+}

@@ -1,0 +1,166 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-25-jembatan-overtoun",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Di jembatan ini, anjing-anjing melompat. Di titik yang sama.",
+   "show": "Di jembatan ini, anjing-anjing melompat. Di titik yang sama.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old stone arched bridge in the Scottish woods at dusk, mist, tall stone parapet"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Jembatan Overtoun, dekat Dumbarton, Skotlandia.",
+   "show": "Jembatan Overtoun, dekat Dumbarton, Skotlandia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of an old stone bridge over a wooded ravine in Scotland, fog",
+    "a stone bridge parapet with moss at dusk, empty"
+   ],
+   "caption": "JEMBATAN OVERTOUN · SKOTLANDIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Jembatan batu ini selesai dibangun tahun 1895.",
+   "show": "Jembatan batu ini selesai dibangun tahun 1895.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old Victorian stone bridge in a misty Scottish estate, tall trees"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak sekitar 1950-an, ada laporan anjing melompat dari sisinya.",
+   "show": "Sejak sekitar 1950-an, ada laporan anjing melompat dari sisinya.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a lone dog silhouette near a stone parapet at dusk in thick fog, seen from far away"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Biasanya di bagian yang mirip, pada hari yang kering dan cerah.",
+   "show": "Biasanya di bagian yang mirip, pada hari yang kering dan cerah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the stone parapet of a bridge at dusk with a ravine below, mist"
+   ],
+   "caption": "TITIK YANG SAMA"
+  },
+  {
+   "speaker": "n",
+   "say": "Sebagian besar anjing berhidung panjang.",
+   "show": "Sebagian besar anjing berhidung panjang.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dog silhouette sniffing the air at the edge of an old stone wall, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Puluhan anjing dilaporkan terjun. Sebagian selamat.",
+   "show": "Puluhan anjing dilaporkan terjun. Sebagian selamat.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a deep wooded ravine under a stone bridge in morning mist"
+   ],
+   "caption": "DILAPORKAN PULUHAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Satu teori: bau cerpelai dari bawah jembatan menarik mereka.",
+   "show": "Satu teori: bau cerpelai dari bawah jembatan menarik mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a close up of a small wild mink on a mossy rock at dusk in forest mist"
+   ],
+   "caption": "TEORI BAU CERPELAI"
+  },
+  {
+   "speaker": "n",
+   "say": "Teori itu belum terbukti. Yang tercatat hanya pola yang aneh.",
+   "show": "Teori itu belum terbukti. Yang tercatat hanya pola yang aneh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old bridge in a forest seen from below at dusk, mist and shadows"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sampai kini, pemilik anjing diminta menahan tali di sana. Follow!",
+   "show": "Sampai kini, pemilik anjing diminta menahan tali di sana. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a stone bridge in the fog with a lone lamp, empty path, dusk"
+   ],
+   "caption": "JEMBATAN OVERTOUN · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Overtoun_Bridge",
+  "https://www.bbc.com/news/uk-scotland-glasgow-west-34211788",
+  "https://www.atlasobscura.com/places/overtoun-bridge"
+ ],
+ "title": "Jembatan Overtoun: Puluhan Anjing Melompat di Titik yang Sama 😨 #shorts",
+ "hook": "ANJING MELOMPAT DI SINI",
+ "description": "Jembatan Overtoun di Skotlandia dikenal karena puluhan anjing dilaporkan melompat dari sisinya. Fakta seram, misteri dunia dan teori sains.\n\nSejak sekitar 1950-an banyak anjing dilaporkan melompat di titik yang mirip. Ada teori bau hewan buruan seperti cerpelai, tapi belum ada jawaban pasti.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Overtoun_Bridge\n- https://www.bbc.com/news/uk-scotland-glasgow-west-34211788\n- https://www.atlasobscura.com/places/overtoun-bridge\n\n#faktaseram #misteri #jembatanovertoun #shorts",
+ "tags": [
+  "jembatan overtoun",
+  "overtoun bridge",
+  "anjing melompat",
+  "misteri jembatan",
+  "fakta seram",
+  "misteri dunia",
+  "skotlandia",
+  "fakta unik",
+  "fakta menarik"
+ ],
+ "teaser": {
+  "text": "Teori bau itu masuk akal... mungkin 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#060808",
+  "bg2": "#3b4a3a",
+  "accent": "#b9d3a8",
+  "hl": "#dcefcf"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "FAKTA SERAM · SKOTLANDIA",
+  "big": "ANJING MELOMPAT DI SINI",
+  "emoji": "🌉"
+ },
+ "comment": "Menurutmu, bau atau hal lain? 🌉 Tulis teorimu di bawah 👇",
+ "en": {
+  "title": "Overtoun Bridge: Dozens of Dogs Jumped From the Same Spot 😨 #shorts",
+  "description": "Overtoun Bridge in Scotland is known for dozens of reported dog jumps from the same stretch of its parapet."
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-033-musa-bayi-sungai",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi musa",
+ "title": "Kisah Bayi Musa: Dihanyutkan di Sungai Nil #shorts",
+ "hook": "BAYI DI ATAS SUNGAI",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seorang ibu menaruh bayinya di sungai, karena Allah telah berfirman.",
+   "show": "Seorang ibu menaruh bayinya di sungai, karena Allah telah berfirman.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small wooden basket floating on a calm river at dawn, mist"
+   ],
+   "caption": "QS. AL-QASHASH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat itu, para bayi laki-laki diancam di negeri Firaun.",
+   "show": "Saat itu, para bayi laki-laki diancam di negeri Firaun.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient stone palace beside a wide river at dawn, mist, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 4"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengilhamkan kepada ibu Musa: susuilah dia.",
+   "show": "Allah mengilhamkan kepada ibu Musa: susuilah dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm light in a quiet reed hut near a river at dawn, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Jika engkau khawatir, hanyutkan dia ke sungai.",
+   "show": "Jika engkau khawatir, hanyutkan dia ke sungai.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet river bank with tall reeds in soft light"
+   ],
+   "caption": "QS. AL-QASHASH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Jangan takut dan jangan bersedih. Kami akan mengembalikannya kepadamu.",
+   "show": "Jangan takut dan jangan bersedih. Kami akan mengembalikannya kepadamu.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a still river at dawn, wisps of mist, absolute quiet"
+   ],
+   "caption": "QS. AL-QASHASH : 7"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menaruh bayinya dalam peti, dan peti itu terbawa arus.",
+   "show": "Ia menaruh bayinya dalam peti, dan peti itu terbawa arus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small wooden chest floating on gentle river waves, golden light"
+   ],
+   "caption": "QS. THAHA : 39"
+  },
+  {
+   "speaker": "n",
+   "say": "Keluarga Firaun memungutnya, agar ia menjadi musuh dan kesedihan bagi mereka.",
+   "show": "Keluarga Firaun memungutnya, agar ia menjadi musuh dan kesedihan bagi mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a river bank near a palace with fine reeds in morning light, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 8"
+  },
+  {
+   "speaker": "n",
+   "say": "Istri Firaun berkata: ia penyejuk mata bagiku dan bagimu.",
+   "show": "Istri Firaun berkata: ia penyejuk mata bagiku dan bagimu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a palace garden with soft morning light on a pond, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 9"
+  },
+  {
+   "speaker": "n",
+   "say": "Sementara itu, hati ibu Musa menjadi kosong.",
+   "show": "Sementara itu, hati ibu Musa menjadi kosong.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty doorway in a mud brick house at dusk, soft light"
+   ],
+   "caption": "QS. AL-QASHASH : 10"
+  },
+  {
+   "speaker": "n",
+   "say": "Hampir saja ia mengungkapkannya, kalau Allah tidak meneguhkan hatinya.",
+   "show": "Hampir saja ia mengungkapkannya, kalau Allah tidak meneguhkan hatinya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet river at night with a faint moon glow, calm"
+   ],
+   "caption": "QS. AL-QASHASH : 10"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menyuruh saudara perempuan Musa untuk mengikutinya.",
+   "show": "Ia menyuruh saudara perempuan Musa untuk mengikutinya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long riverbank path under a pale sky, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 11"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mencegah bayi itu menyusu kepada selain ibunya.",
+   "show": "Allah mencegah bayi itu menyusu kepada selain ibunya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft light on a woven cradle in a quiet room, no people"
+   ],
+   "caption": "QS. AL-QASHASH : 12"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka Allah mengembalikannya kepada ibunya, agar tenang hatinya.",
+   "show": "Maka Allah mengembalikannya kepada ibunya, agar tenang hatinya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a warm sunrise on a calm river and reeds, peaceful"
+   ],
+   "caption": "QS. AL-QASHASH : 13"
+  },
+  {
+   "speaker": "n",
+   "say": "Janji Allah itu benar. Namun kebanyakan manusia tidak mengetahui.",
+   "show": "Janji Allah itu benar. Namun kebanyakan manusia tidak mengetahui.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a golden dawn reflected on a calm river, serene"
+   ],
+   "caption": "QS. AL-QASHASH : 13"
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/28/7-13",
+  "https://quran.com/20/37-40"
+ ],
+ "description": "Kisah bayi Musa ‘alaihissalam menurut Al-Qur’an: ilham kepada ibunya, hanyut di sungai, dipungut keluarga Firaun, lalu dikembalikan kepada ibunya.\nKisah nabi, kisah para nabi, nabi musa, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/28/7-13\n- https://quran.com/20/37-40\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi musa",
+  "nabi musa",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Hati ibu itu menjadi kosong 🌊",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#0a1012",
+  "bg2": "#2a5a6a",
+  "accent": "#8fd0e0",
+  "hl": "#c0ebf3"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUSA"
+ },
+ "comment": "Bagian mana yang paling menenangkan hatimu? 🌊",
+ "en": {
+  "title": "The Story of Baby Musa: Set Afloat on the River #shorts",
+  "description": "The Qur’an tells how Musa’s mother set him on the river by Allah’s inspiration, and he returned to her."
+ },
+ "approved": false
+}

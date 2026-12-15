@@ -1,0 +1,189 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-23-danau-nyos",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Sebuah danau... bernapas, dan satu lembah terdiam.",
+   "show": "Sebuah danau... bernapas, dan satu lembah terdiam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a calm crater lake in the Cameroon highlands at dusk, mist lying on the water, green hills"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Danau Nyos, Kamerun. 21 Agustus 1986.",
+   "show": "Danau Nyos, Kamerun. 21 Agustus 1986.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a deep blue crater lake in Africa surrounded by steep green slopes, hazy sky",
+    "a quiet African mountain village at dusk, thatched roofs, mist"
+   ],
+   "caption": "DANAU NYOS · KAMERUN · 1986"
+  },
+  {
+   "speaker": "n",
+   "say": "Danau ini terletak di kawah gunung berapi.",
+   "show": "Danau ini terletak di kawah gunung berapi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a deep volcanic crater filled with dark blue water, steep walls, low cloud"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dari bawah dasarnya, gas karbon dioksida merembes ke dalam air.",
+   "show": "Dari bawah dasarnya, gas karbon dioksida merembes ke dalam air.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "bubbles rising through deep dark water, cold teal light from above"
+   ],
+   "caption": "GAS CO2 DARI MAGMA"
+  },
+  {
+   "speaker": "n",
+   "say": "Gas itu menumpuk bertahun-tahun di lapisan dasar yang dalam.",
+   "show": "Gas itu menumpuk bertahun-tahun di lapisan dasar yang dalam.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "deep dark lake water with faint rising bubbles, cold blue light, murky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu, pada suatu malam... sesuatu memicunya.",
+   "show": "Lalu, pada suatu malam... sesuatu memicunya.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a still lake surface at night under a dim moon, thin mist, absolute stillness"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Awan gas pekat menyembur, lalu mengalir menuruni lembah.",
+   "show": "Awan gas pekat menyembur, lalu mengalir menuruni lembah.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a thick white cloud rolling down a green valley at night, moonlight",
+    "a heavy pale mist pouring over a hillside, eerie"
+   ],
+   "caption": "LEBIH BERAT DARI UDARA"
+  },
+  {
+   "speaker": "n",
+   "say": "Gas itu tidak berbau dan tidak berwarna. Tak ada yang sempat curiga.",
+   "show": "Gas itu tidak berbau dan tidak berwarna. Tak ada yang sempat curiga.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a quiet village street at night under thin fog, lanterns glowing, empty"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sekitar 1.746 orang di desa-desa sekitar meninggal, bersama ribuan ternak.",
+   "show": "Sekitar 1.746 orang di desa-desa sekitar meninggal, bersama ribuan ternak.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a still valley at dawn with low drifting mist, empty fields and huts"
+   ],
+   "caption": "±1.746 JIWA"
+  },
+  {
+   "speaker": "n",
+   "say": "Pemicunya sampai kini masih diperdebatkan para ilmuwan.",
+   "show": "Pemicunya sampai kini masih diperdebatkan para ilmuwan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "scientists silhouettes on a lake shore at dawn with instruments, fog, wide shot"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sekarang pipa-pipa dipasang agar gas keluar pelan-pelan.",
+   "show": "Sekarang pipa-pipa dipasang agar gas keluar pelan-pelan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long pipe rising from a lake with a fountain of water spraying, misty dawn"
+   ],
+   "caption": "PIPA PELEPAS GAS"
+  },
+  {
+   "speaker": "n",
+   "say": "Danau itu masih di sana... dan masih bernapas. Follow!",
+   "show": "Danau itu masih di sana... dan masih bernapas. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone calm crater lake at dusk with thin mist over dark water"
+   ],
+   "caption": "DANAU NYOS · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Nyos",
+  "https://www.britannica.com/place/Lake-Nyos",
+  "https://pubs.usgs.gov/fs/fs-0114-00/"
+ ],
+ "title": "Danau Nyos: Danau yang \"Bernapas\" dan Menyunyikan Satu Lembah 😨 #shorts",
+ "hook": "DANAU YANG BERNAPAS",
+ "description": "Danau Nyos di Kamerun melepaskan awan karbon dioksida pada 21 Agustus 1986 dan menewaskan sekitar 1.746 orang. Fakta seram, bencana alam dan sains.\n\nGas karbon dioksida merembes dari bawah kawah, menumpuk di dasar danau, lalu meledak naik dalam satu malam. Kini pipa pelepas gas dipasang agar danau melepaskan gasnya pelan-pelan.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Lake_Nyos\n- https://www.britannica.com/place/Lake-Nyos\n- https://pubs.usgs.gov/fs/fs-0114-00/\n\n#faktaseram #misteri #danaunyos #shorts",
+ "tags": [
+  "danau nyos",
+  "bencana danau nyos",
+  "danau mematikan",
+  "fakta seram",
+  "misteri dunia",
+  "kamerun",
+  "limnic eruption",
+  "fakta menarik",
+  "fakta unik",
+  "1986"
+ ],
+ "teaser": {
+  "text": "Pemicunya masih diperdebatkan 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#050809",
+  "bg2": "#2d4a52",
+  "accent": "#9fd3dc",
+  "hl": "#c9eef3"
+ },
+ "atmos": "rain",
+ "thumbnail": {
+  "top": "FAKTA SERAM · KAMERUN 1986",
+  "big": "DANAU YANG BERNAPAS",
+  "emoji": "🌫️"
+ },
+ "comment": "Danau secantik itu ternyata menyimpan gas. Kamu pernah dengar fenomena ini? 🌫️ Tulis di bawah 👇",
+ "en": {
+  "title": "Lake Nyos: The Lake That \"Breathed\" and Silenced a Valley 😨 #shorts",
+  "description": "On 21 August 1986 Lake Nyos in Cameroon released a huge cloud of carbon dioxide that killed about 1,746 people."
+ }
+}

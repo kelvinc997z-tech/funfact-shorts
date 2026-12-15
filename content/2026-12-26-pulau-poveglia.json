@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-26-pulau-poveglia",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Pulau ini ditutup untuk umum. Dan ada alasannya.",
+   "show": "Pulau ini ditutup untuk umum. Dan ada alasannya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an abandoned bell tower on a small overgrown island in a misty lagoon at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Poveglia, Laguna Venesia, Italia.",
+   "show": "Poveglia, Laguna Venesia, Italia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a small overgrown island in a misty Venetian lagoon",
+    "an old brick bell tower rising from trees on a lagoon island at dusk"
+   ],
+   "caption": "POVEGLIA · VENESIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak abad ke-18, pulau ini jadi pos karantina kapal.",
+   "show": "Sejak abad ke-18, pulau ini jadi pos karantina kapal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old stone quarantine building on a lagoon shore with a wooden dock, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal yang dicurigai membawa wabah ditahan di sini.",
+   "show": "Kapal yang dicurigai membawa wabah ditahan di sini.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old wooden sailing ship waiting in a foggy lagoon at dusk, empty deck"
+   ],
+   "caption": "POS KARANTINA"
+  },
+  {
+   "speaker": "n",
+   "say": "Konon, ribuan korban wabah dimakamkan di pulau ini.",
+   "show": "Konon, ribuan korban wabah dimakamkan di pulau ini.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an overgrown island with fallen bricks and trees under a grey sky, haze"
+   ],
+   "caption": "KONON · BELUM TERBUKTI"
+  },
+  {
+   "speaker": "n",
+   "say": "Pada abad ke-20, bangunan di sini jadi rumah sakit.",
+   "show": "Pada abad ke-20, bangunan di sini jadi rumah sakit.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty abandoned hospital corridor with peeling walls and shafts of light, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah dokter jahat dan jeritan malam beredar luas.",
+   "show": "Kisah dokter jahat dan jeritan malam beredar luas.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a broken window of an abandoned hospital with a lagoon beyond in mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sejarawan menegaskan: kisah itu legenda, bukan catatan.",
+   "show": "Sejarawan menegaskan: kisah itu legenda, bukan catatan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old archive shelf with dusty ledger books in candle light"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi pulau itu memang tertutup, dan bangunannya runtuh.",
+   "show": "Tapi pulau itu memang tertutup, dan bangunannya runtuh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a collapsed brick building overgrown with ivy on a lagoon island at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Menara itu masih berdiri... memandangi laguna yang sunyi. Follow!",
+   "show": "Menara itu masih berdiri... memandangi laguna yang sunyi. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old bell tower silhouette over a misty lagoon at dusk, still water"
+   ],
+   "caption": "POVEGLIA · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Poveglia",
+  "https://www.atlasobscura.com/places/poveglia-island",
+  "https://www.britannica.com/place/Venetian-Lagoon"
+ ],
+ "title": "Pulau Poveglia: Pulau Karantina Wabah yang Kini Dilarang Dikunjungi 😨 #shorts",
+ "hook": "PULAU YANG DILARANG",
+ "description": "Pulau Poveglia di Laguna Venesia, Italia, dipakai sebagai pos karantina dan kini ditutup untuk umum. Kisah nyata, sejarah wabah dan legenda hantu.\n\nPoveglia dipakai sebagai pos karantina wabah dan kemudian rumah sakit. Cerita hantunya hanya legenda, tapi pulau itu memang ditutup untuk umum.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Poveglia\n- https://www.atlasobscura.com/places/poveglia-island\n- https://www.britannica.com/place/Venetian-Lagoon\n\n#faktaseram #misteri #pulaupoveglia #shorts",
+ "tags": [
+  "pulau poveglia",
+  "poveglia",
+  "pulau terlarang",
+  "venesia",
+  "kisah nyata",
+  "pulau hantu",
+  "misteri dunia",
+  "fakta seram",
+  "kisah horor",
+  "tempat terlarang di dunia"
+ ],
+ "teaser": {
+  "text": "Cerita hantunya hanya legenda 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#050606",
+  "bg2": "#4a4338",
+  "accent": "#d6c9a8",
+  "hl": "#efe5c8"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH NYATA · VENESIA",
+  "big": "PULAU YANG DILARANG",
+  "emoji": "🏝️"
+ },
+ "comment": "Kalau diajak menginap semalam di sana, kamu berani? 🏝️ Jawab di bawah 👇",
+ "en": {
+  "title": "Poveglia Island: The Plague Quarantine Island Now Closed to Visitors 😨 #shorts",
+  "description": "Poveglia in the Venetian Lagoon served as a quarantine station and is now closed to the public."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-028-nabi-luth",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi luth",
+ "title": "Kisah Nabi Luth: Kaum yang Melampaui Batas #shorts",
+ "hook": "NEGERI YANG DIBALIK",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Pagi itu, negeri itu dibalikkan, dan hujan batu pun turun.",
+   "show": "Pagi itu, negeri itu dibalikkan, dan hujan batu pun turun.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an ancient ruined town at dawn under a stormy red sky, no people"
+   ],
+   "caption": "QS. HUD : 82"
+  },
+  {
+   "speaker": "n",
+   "say": "Luth diutus kepada kaum yang melampaui batas.",
+   "show": "Luth diutus kepada kaum yang melampaui batas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient walled city at dusk with a purple sky, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 80"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: apakah kalian melakukan perbuatan keji yang belum pernah dilakukan siapa pun sebelum kalian?",
+   "show": "Ia berkata: apakah kalian melakukan perbuatan keji yang belum pernah dilakukan siapa pun sebelum kalian?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet street in an ancient city with long shadows at dusk, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 80"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menyeru mereka kembali kepada fitrah yang lurus.",
+   "show": "Ia menyeru mereka kembali kepada fitrah yang lurus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm lantern light in an ancient stone window at night, calm"
+   ],
+   "caption": "QS. AL-A‘RAF : 81"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka justru mengancam akan mengusir Luth dan pengikutnya.",
+   "show": "Mereka justru mengancam akan mengusir Luth dan pengikutnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone gate of an ancient city at night with a lone torch, no people"
+   ],
+   "caption": "QS. AL-A‘RAF : 82"
+  },
+  {
+   "speaker": "n",
+   "say": "Luth berdoa: ya Tuhanku, selamatkan aku dan keluargaku.",
+   "show": "Luth berdoa: ya Tuhanku, selamatkan aku dan keluargaku.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear night sky with stars over an ancient city, calm, no people"
+   ],
+   "caption": "QS. ASY-SYU‘ARA : 169"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengutus utusan-Nya membawa kabar untuk menyelamatkannya.",
+   "show": "Allah mengutus utusan-Nya membawa kabar untuk menyelamatkannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet path leading out of a city under moonlight, no people"
+   ],
+   "caption": "QS. HUD : 81"
+  },
+  {
+   "speaker": "n",
+   "say": "Luth diperintah berangkat di sebagian malam, tanpa menoleh.",
+   "show": "Luth diperintah berangkat di sebagian malam, tanpa menoleh.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dark path in the desert at night under stars, empty, a faint glow behind"
+   ],
+   "caption": "QS. HUD : 81"
+  },
+  {
+   "speaker": "n",
+   "say": "Istrinya termasuk yang tertinggal, karena ia tidak beriman.",
+   "show": "Istrinya termasuk yang tertinggal, karena ia tidak beriman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone doorway of an ancient house at night, an empty threshold"
+   ],
+   "caption": "QS. AL-A‘RAF : 83"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat waktu yang ditentukan tiba, negeri itu dibalik.",
+   "show": "Saat waktu yang ditentukan tiba, negeri itu dibalik.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "ancient ruins inverted by a storm of dust and rock at dawn, no people"
+   ],
+   "caption": "QS. HUD : 82"
+  },
+  {
+   "speaker": "n",
+   "say": "Hujan batu dari tanah liat yang terbakar menimpa mereka.",
+   "show": "Hujan batu dari tanah liat yang terbakar menimpa mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "heavy dark rain and stones over a ruined valley at dawn, no people"
+   ],
+   "caption": "QS. HUD : 82"
+  },
+  {
+   "speaker": "n",
+   "say": "Luth dan keluarganya yang beriman diselamatkan.",
+   "show": "Luth dan keluarganya yang beriman diselamatkan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet green hillside at sunrise with golden light, serene"
+   ],
+   "caption": "QS. AL-A‘RAF : 83"
+  },
+  {
+   "speaker": "n",
+   "say": "Di kisah itu ada tanda bagi orang-orang yang mau memperhatikan.",
+   "show": "Di kisah itu ada tanda bagi orang-orang yang mau memperhatikan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm morning light over a quiet desert valley, reflective"
+   ],
+   "caption": "QS. AL-HIJR : 75"
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/7/80-84",
+  "https://quran.com/11/77-83",
+  "https://quran.com/15/57-77"
+ ],
+ "description": "Nabi Luth ‘alaihissalam mengingatkan kaumnya yang melampaui batas. Allah menyelamatkan Luth dan keluarganya, lalu membinasakan negeri itu.\nKisah nabi, kisah para nabi, nabi luth, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nSumber (Al-Qur'an):\n- https://quran.com/7/80-84\n- https://quran.com/11/77-83\n- https://quran.com/15/57-77\n\nCatatan: tidak ada gambar nabi, malaikat, maupun sahabat dalam video ini; visual hanya suasana dan alam.\n\n#kisahnabi #kisahparanabi #ceritaislami #drackbercerita #shorts",
+ "tags": [
+  "kisah nabi luth",
+  "nabi luth",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Hanya satu yang tertinggal 🌅",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#0b0b12",
+  "bg2": "#5a3a40",
+  "accent": "#e9a08a",
+  "hl": "#f4c0ac"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI LUTH"
+ },
+ "comment": "Apa pelajaran yang paling kamu ambil dari kisah ini? 🌅",
+ "en": {
+  "title": "The Story of Prophet Lut: The People Who Transgressed #shorts",
+  "description": "Prophet Lut warned a people who transgressed. Allah saved him and his family and destroyed the town."
+ },
+ "approved": false
+}
