@@ -122,8 +122,31 @@ main{padding:22px 22px 28px;min-width:0}
 .chip2{display:block;width:100%;text-align:left;font:500 11px/1.3 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:7px;padding:3px 6px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 div.chip2{cursor:default}
 .chip2 .ct{color:var(--mute);margin-right:5px;font-weight:600}
+.chip2 .tick{display:inline-block;margin-right:4px;font-weight:800;color:var(--ok)}
+.chip2.live{background:color-mix(in srgb,var(--ok) 12%,var(--card))}
 .chip2.kosong{background:none;border-style:dotted;color:var(--mute)}
 .chip2.live{background:var(--card)}
+@media(min-width:1000px) and (min-height:620px){
+  body{padding:10px}
+  .app{height:calc(100vh - 20px);min-height:0;max-width:1800px}
+  aside{padding:10px 20px}
+  main{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:14px 20px 16px}
+  .top{margin-bottom:10px}.top h1{font-size:22px}
+  #view{flex:1;min-height:0}
+  #view.fit>div{height:100%}
+  #view.fit .grid{height:100%;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  #view.fit .card{display:flex;flex-direction:column;overflow:hidden;padding:14px 16px;min-height:0}
+  #view.fit .card .hd{flex:none;margin-bottom:6px}
+  #view.fit .hero{gap:6px}.hero .big{font-size:34px}
+  #view.fit .hero .ch{padding-top:6px}
+  #view.fit .bars{flex:1;min-height:0}#view.fit .bars .plot{flex:1;height:auto;min-height:0}
+  #view.fit .chart{flex:1;min-height:0;height:auto}
+  #view.fit .wrapx{flex:1;min-height:0;overflow:auto}
+  #view.fit .tbl td{padding:6px 8px}
+  #view.fit .donutwrap{flex:none;margin:0}#view.fit .donutwrap svg{width:104px;height:104px}#view.fit .donutwrap .mid b{font-size:20px}#view.fit .donutwrap .mid span{font-size:10px}
+  #view.fit .leg{gap:3px;font-size:12px}
+  #view.fit .empty{padding:10px}
+}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .rise{animation:rise .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
 tr.rise{animation-duration:.4s}
@@ -147,6 +170,7 @@ tr.rise{animation-duration:.4s}
 .chart .dotp{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .4s 1.2s cubic-bezier(.3,1.6,.5,1)}.chart .dotp.on{transform:scale(1)}
 .arc{transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1)}
 .hero .big{font-variant-numeric:tabular-nums}
+.lblrow{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--mute);margin-top:6px}.lblrow b{color:var(--ink);font-weight:600}
 .livest{font-size:11.5px;opacity:.75;border-top:1px solid #2a285833;padding-top:8px}
 .hero .big small{font-size:13px;font-weight:600;opacity:.7;letter-spacing:0}
 .lv{margin-left:8px;font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:7px;background:#2a285822}
@@ -217,7 +241,7 @@ td.day small{display:block;font-weight:400;color:var(--mute);font-size:11.5px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script>
 const IC={sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
-const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","Sudah tayang"],["sched","Terjadwal"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
+const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","\u2713 Sudah tayang"],["sched","Terjadwal"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
 const SLOTS=[["drack","12:00"],["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
@@ -340,8 +364,8 @@ function Line({ch,set}){
       RE("path",{d:d+"L"+L[0]+" "+(H-24)+"L"+xy[0][0]+" "+(H-24)+"Z",fill:"var(--lav)",className:"area"+(go?" on":"")}),
       RE("path",{d,fill:"none",stroke:"var(--lav)",strokeWidth:2.5,pathLength:1,className:"ln"+(go?" on":""),vectorEffect:"non-scaling-stroke",strokeLinejoin:"round"}),
       RE("circle",{cx:L[0],cy:L[1],r:5,fill:"var(--card)",stroke:"var(--org)",strokeWidth:2.5,className:"dotp"+(go?" on":"")}),
-      RE("text",{x:L[0]-6,y:L[1]-10,textAnchor:"end",style:{fill:"var(--ink)",fontWeight:600}},fmt(pts[pts.length-1])),
-      RE("text",{x:2,y:H-6},fmt(lo)),RE("text",{x:W-2,y:H-6,textAnchor:"end"},fmt(hi)));
+      );
+    body=RE(React.Fragment,null,body,RE("div",{className:"lblrow"},RE("span",null,"Terendah "+fmt(lo)),RE("b",null,"Kini "+fmt(pts[pts.length-1])),RE("span",null,"Tertinggi "+fmt(hi))));
   }
   return RE("section",{className:"card c4 rise",style:{"--i":2}},RE(Hd,{t:"Tren subscriber",s:"Dibaca tiap jam",r:RE(Seg,{v:ch,set})}),body);
 }
@@ -353,7 +377,7 @@ function Donut(){
   const leg=[["Drack antre",qd,"var(--lav)"],["Kokoh antre",qk,"var(--org)"],["Menunggu keputusan",list("drack").filter(d=>!d.uploaded&&!d.approved&&!d.rejected).length,"var(--warn)"],["Drack tayang",list("drack").filter(d=>d.uploaded).length,"var(--ok)"]];
   return RE("section",{className:"card c4 rise",style:{"--i":4}},RE(Hd,{t:"Antrean 7 hari",s:"Slot tayang yang sudah terisi"}),
     RE("div",{className:"donutwrap"},RE("svg",{viewBox:"0 0 140 140",width:150,height:150},RE("circle",{cx:70,cy:70,r:R,fill:"none",stroke:"var(--card2)",strokeWidth:13}),arc(a1,0,"var(--lav)"),arc(a2,a1,"var(--org)")),
-      RE("div",{className:"mid"},RE("b",null,pct+"%"),RE("span",null,(fd+fk)+" dari "+tot+" slot"))),
+      RE("div",{className:"mid"},RE("b",null,pct+"%"),RE("span",null,(fd+fk)+"/"+tot+" slot"))),
     RE("div",{className:"leg"},leg.map(([l,n,c])=>RE("div",{key:l},RE("span",{className:"dot",style:{"--c":c}}),l,RE("b",null,n)))));
 }
 function Rows(){
@@ -442,6 +466,7 @@ function renderJadwal(v){
     c.append(el("div","cn",String(d)));
     (ev[k]||[]).sort((a,b)=>a.tm.localeCompare(b.tm)).forEach(o=>{
       const b=o.d?el("button","chip2 "+o.kind):el("div","chip2 "+o.kind);b.style.setProperty("--c","var(--"+o.ch+")");
+      if(o.kind==="live"){const ck=el("span","tick","\u2713");ck.title="Sudah tayang";b.append(ck)}
       b.append(el("span","ct",o.tm));b.append(document.createTextNode(o.d?o.d.title:(o.ch==="kokoh"?"Kokoh kosong":"Drack kosong")));
       if(o.d){b.title=o.d.title;b.onclick=()=>{sel=o.d.id;render();window.scrollTo({top:0,behavior:"smooth"})}}
       c.append(b);
@@ -596,6 +621,7 @@ function render(){
   renderTabs();$("#stamp").textContent=stats&&stats.at?"Data YouTube: "+stats.at:"Data belum dimuat";
   $("#ttl").textContent=(TABS.find(x=>x[0]===tab)||[])[1]||"";
   const v=$("#view");
+  v.classList.toggle("fit",tab==="ringkasan");
   if(tab==="ringkasan"&&ready){renderRingkasan(v);return}
   if(rk){rk.root.unmount();rk=null}
   v.textContent="";
