@@ -1,6 +1,6 @@
 # Panduan Produksi Harian: Fakta Seram Shorts (Kokoh Klepon)
 
-Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 30–45 detik.
+Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 35–75 detik (batas atas 1 menit 15 detik; kisah bernama boleh panjang, fakta ringan tetap 35–50 detik).
 Tayang otomatis **21.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
 Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
 
@@ -11,10 +11,10 @@ Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `
 Setiap video = **film pendek horor penuh layar dengan satu narator**: adegan sinematik AI berganti-ganti dengan gerak kamera pelan, kartu judul, kartu lokasi terketik, letterbox, grain, subtitle di bawah. Format duo kartun Dr. Waru & Ucup **tidak dipakai lagi** (`style: "horror"` hanya untuk arsip). Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
 - `"style": "film"`, `"kind": "fakta"` atau `"kisah"`, `"series"` (judul seri di kartu judul: "Fakta Seram" atau "Kisah Horor Klasik Indonesia" / "Kisah Nyata"), `"hook"` (≤ 28 karakter HURUF BESAR, tampil di kartu judul).
 - Salin blok `"cast"` PERSIS dari contoh (satu narator `"n"`, suara berat dan pelan). Semua segmen `"speaker": "n"`.
-- **Naskah 450–520 karakter total** di semua `say` (narator pelan → ±40–45 detik). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
+- **Naskah 450–760 karakter total** di semua `say` (narator pelan: ±450 karakter = 40 detik, ±750 karakter = 1 menit 15 detik; jangan lewat 760). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
 - **Aturan retensi (wajib):**
   - **Detik pertama langsung mengejutkan**: segmen 0 ≤ 8 kata, langsung klaim/pertanyaan paling seram ("Kota ini... dinamai dari hantu."). Tanpa salam, tanpa "tahukah kamu", tanpa pengantar.
-  - **Durasi 35–45 detik** (total `say` 450–520 karakter). Lebih panjang = lebih banyak yang swipe.
+  - **Durasi 35–75 detik** (total `say` 450–760 karakter). Panjang hanya kalau tiap kalimat tetap membawa informasi baru; kalau mulai berputar, potong. Retensi lebih penting dari durasi.
   - **Ending nyambung ke awal (loop)**: kalimat terakhir sebelum "Follow!" menggantung dan mengarah balik ke kalimat pembuka, supaya penonton otomatis menonton ulang. Contoh: pembuka "Kota ini dinamai dari hantu." → penutup "...dan sejak malam itu, kota ini punya nama.". 
   - Setiap 2–3 kalimat ada informasi baru atau naik ketegangan; jangan ada kalimat pengisi.
 - 8 segmen bercerita:
