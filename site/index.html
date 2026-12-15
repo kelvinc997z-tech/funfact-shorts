@@ -316,6 +316,13 @@ nav .n{margin-left:6px}
 }
 :root{--ig:#d65b93}
 .rbox{margin:12px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:12px}.rbox .rst{font-size:13px;font-weight:600;margin-bottom:6px}.rbox .act{display:flex;gap:8px;flex-wrap:wrap}
+
+@media(min-width:1000px) and (min-height:420px){
+  #view.fitcal>.wrapx{overflow:auto}
+  #view.fitcal .cal{min-height:0;flex:1 1 auto;grid-template-rows:auto repeat(var(--wk,6),minmax(min-content,1fr))}
+  #view.fitcal .calc{overflow:visible;min-height:min-content;gap:1px}
+  #view.fitcal .chip2{font-size:10.5px;line-height:1.25;padding:1px 5px;flex:none}
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
