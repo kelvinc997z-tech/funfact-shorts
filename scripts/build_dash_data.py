@@ -64,6 +64,13 @@ def build_stats():
         if os.environ.get(env):
             st[k] = yt(cid, sec, os.environ[env], k)
     json.dump(st, open(J("site", "data", "stats.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    if "kokoh" in st and "drack" in st:
+        hp = J("site", "data", "history.json")
+        h = json.load(open(hp)) if os.path.exists(hp) else []
+        h.append({"t": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                  "ks": st["kokoh"]["subs"], "kv": max(st["kokoh"]["views"], st["kokoh"]["sum"]),
+                  "ds": st["drack"]["subs"], "dv": max(st["drack"]["views"], st["drack"]["sum"])})
+        json.dump(h[-1500:], open(hp, "w"))
     print("stats ok")
 
 if __name__ == "__main__":
