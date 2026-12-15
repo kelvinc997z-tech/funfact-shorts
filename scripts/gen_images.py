@@ -39,8 +39,9 @@ def main(path):
     pipe.set_progress_bar_config(disable=True)
     for i, pr in todo:
         seed = int(hashlib.sha1(f"{c['id']}{i}{pr}".encode()).hexdigest()[:8], 16)
-        w, h = (576, 1024) if film else (768, 448)
-        im = pipe(prompt=(CALM_STYLE + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr, num_inference_steps=3, guidance_scale=0.0, width=w, height=h,
+        w, h = (1024, 576) if c.get("format") == "long" else (576, 1024) if film else (768, 448)
+        wide = c.get("format") == "long"
+        im = pipe(prompt=((CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr, num_inference_steps=3, guidance_scale=0.0, width=w, height=h,
                   generator=torch.Generator().manual_seed(seed)).images[0]
         im.save(os.path.join(out, f"img_{i}.jpg"), quality=90)
         print(f"Gambar {i}: OK")

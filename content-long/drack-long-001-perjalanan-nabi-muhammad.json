@@ -1,0 +1,530 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "format": "long",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-long-001-perjalanan-nabi-muhammad",
+ "kind": "kisah",
+ "series": "Sirah Nabawiyah",
+ "playlist": "Sirah Nabawiyah",
+ "subject": "nabi muhammad",
+ "title": "Kisah Nabi Muhammad ﷺ Lengkap: Sirah Nabawiyah dari Lahir hingga Wafat | Drack Bercerita",
+ "hook": "PERJALANAN NABI MUHAMMAD ﷺ",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seorang anak yatim, di lembah yang tandus... yang kelak membawa cahaya bagi seluruh alam.",
+   "show": "Seorang anak yatim, di lembah yang tandus... yang kelak membawa cahaya bagi seluruh alam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a single soft golden orb of light rising above a vast dark desert valley at night, stars, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Inilah perjalanan Nabi Muhammad, shallallahu ‘alaihi wa sallam.",
+   "show": "Inilah perjalanan Nabi Muhammad, shallallahu ‘alaihi wa sallam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden dawn light over the rocky valley of Makkah, quiet, no people"
+   ],
+   "caption": "SHALLALLAHU ‘ALAIHI WA SALLAM"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: Tidaklah Kami mengutusmu, kecuali sebagai rahmat bagi seluruh alam.",
+   "show": "Allah berfirman: Tidaklah Kami mengutusmu, kecuali sebagai rahmat bagi seluruh alam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden rays spreading over a calm night sky full of stars above empty dark desert dunes, no people, no figures"
+   ],
+   "caption": "QS. AL-ANBIYA : 107"
+  },
+  {
+   "speaker": "n",
+   "say": "Makkah, sekitar tahun 570 Masehi. Kota kecil di antara bukit-bukit batu, dengan Ka‘bah di tengahnya.",
+   "show": "Makkah, sekitar tahun 570 Masehi. Kota kecil di antara bukit-bukit batu, dengan Ka‘bah di tengahnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ancient black cube Kaaba in an empty open stone courtyard surrounded by rocky hills at dawn, simple low stone walls, no minarets, no modern buildings, no people"
+   ],
+   "caption": "BAB 1 · KELAHIRAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun itu dikenang sebagai Tahun Gajah, ketika Allah menggagalkan pasukan yang hendak menghancurkan Ka‘bah.",
+   "show": "Tahun itu dikenang sebagai Tahun Gajah, ketika Allah menggagalkan pasukan yang hendak menghancurkan Ka‘bah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dark storm of small birds in the sky over desert hills at dawn, far away silhouettes, dramatic clouds"
+   ],
+   "caption": "QS. AL-FIL : 1–5"
+  },
+  {
+   "speaker": "n",
+   "say": "Menurut para ahli sirah, di tahun itulah beliau lahir. Ayahnya telah wafat sebelum beliau dilahirkan.",
+   "show": "Menurut para ahli sirah, di tahun itulah beliau lahir. Ayahnya telah wafat sebelum beliau dilahirkan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone oil lamp glowing in a mud brick house at night, warm light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ibunya, Aminah, wafat saat beliau masih kecil. Kakeknya, Abdul Muthalib, lalu pamannya, Abu Thalib, merawatnya.",
+   "show": "Ibunya, Aminah, wafat saat beliau masih kecil. Kakeknya, Abdul Muthalib, lalu pamannya, Abu Thalib, merawatnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small desert path leading between old mud brick houses at dusk, long shadows, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengingatkan: bukankah Dia mendapatimu yatim, lalu melindungimu?",
+   "show": "Allah mengingatkan: bukankah Dia mendapatimu yatim, lalu melindungimu?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear starry sky over a silent desert with a faint path of light on the sand"
+   ],
+   "caption": "QS. AD-DHUHA : 6–8",
+   "ayah": [
+    "93:6",
+    "93:7",
+    "93:8"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak muda, beliau dikenal jujur. Orang Makkah menjulukinya Al-Amin, yang dapat dipercaya.",
+   "show": "Sejak muda, beliau dikenal jujur. Orang Makkah menjulukinya Al-Amin, yang dapat dipercaya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old marketplace of Makkah with woven baskets and sacks in warm morning light, no people"
+   ],
+   "caption": "BAB 2 · AL-AMIN"
+  },
+  {
+   "speaker": "n",
+   "say": "Di usia sekitar dua puluh lima tahun, beliau menikah dengan Khadijah, seorang pedagang yang terhormat.",
+   "show": "Di usia sekitar dua puluh lima tahun, beliau menikah dengan Khadijah, seorang pedagang yang terhormat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a caravan trail of camel silhouettes far away in the desert at sunset, tiny and calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namun hatinya gelisah melihat penyembahan berhala di sekelilingnya. Beliau sering menyendiri di Gua Hira.",
+   "show": "Namun hatinya gelisah melihat penyembahan berhala di sekelilingnya. Beliau sering menyendiri di Gua Hira.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dark mountain cave entrance on a rocky peak at dusk, a faint warm glow inside, no people"
+   ],
+   "caption": "GUA HIRA"
+  },
+  {
+   "speaker": "n",
+   "say": "Pada usia empat puluh tahun, di bulan Ramadan, turunlah wahyu pertama.",
+   "show": "Pada usia empat puluh tahun, di bulan Ramadan, turunlah wahyu pertama.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dark cave interior with a soft beam of golden light falling from above, dust floating, no people"
+   ],
+   "caption": "BAB 3 · WAHYU PERTAMA"
+  },
+  {
+   "speaker": "n",
+   "say": "Perintah pertama yang turun: Iqra’. Bacalah, dengan nama Tuhanmu yang menciptakan.",
+   "show": "Perintah pertama yang turun: Iqra’. Bacalah, dengan nama Tuhanmu yang menciptakan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden light spreading across an open ancient manuscript on a stone ledge, calm"
+   ],
+   "caption": "QS. AL-‘ALAQ : 1–5"
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah ini diriwayatkan dalam Shahih Bukhari nomor 3. Beliau pulang dengan gemetar, dan Khadijah menenangkannya.",
+   "show": "Kisah ini diriwayatkan dalam Shahih Bukhari nomor 3. Beliau pulang dengan gemetar, dan Khadijah menenangkannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet house doorway lit by a warm lantern at night, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau berdakwah secara diam-diam, lalu diperintah menyampaikan secara terang-terangan.",
+   "show": "Beliau berdakwah secara diam-diam, lalu diperintah menyampaikan secara terang-terangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "sunrise over the rocky hill of Safa with a clear sky and a gentle breeze, no people"
+   ],
+   "caption": "BAB 4 · DAKWAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Kaum Quraisy menentang. Pengikutnya disiksa, dan kaum Muslimin diboikot bertahun-tahun.",
+   "show": "Kaum Quraisy menentang. Pengikutnya disiksa, dan kaum Muslimin diboikot bertahun-tahun.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stone wall casting a long shadow across an empty street at dusk, harsh light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Di tahun yang disebut Tahun Duka, wafatlah Khadijah dan paman beliau, Abu Thalib, para pelindungnya.",
+   "show": "Di tahun yang disebut Tahun Duka, wafatlah Khadijah dan paman beliau, Abu Thalib, para pelindungnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single candle burning low in a dark room, the flame bending, no people"
+   ],
+   "caption": "TAHUN DUKA"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau lalu pergi ke Thaif, berharap penduduknya menerima Islam.",
+   "show": "Beliau lalu pergi ke Thaif, berharap penduduknya menerima Islam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long road through barren mountains toward a distant green town, golden dusk, no people"
+   ],
+   "caption": "BAB 5 · THAIF"
+  },
+  {
+   "speaker": "n",
+   "say": "Namun mereka menolak, dan anak-anak mengusir beliau dengan lemparan batu.",
+   "show": "Namun mereka menolak, dan anak-anak mengusir beliau dengan lemparan batu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a rocky hillside with scattered stones at dusk, long shadows, no people"
+   ],
+   "caption": "MENURUT PARA AHLI SIRAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika ditawari agar kaum yang menolaknya dibinasakan, beliau menolak. Beliau berharap dari keturunan mereka lahir orang yang menyembah Allah.",
+   "show": "Ketika ditawari agar kaum yang menolaknya dibinasakan, beliau menolak. Beliau berharap dari keturunan mereka lahir orang yang menyembah Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet orchard with vines at dusk, warm light falling through leaves, no people"
+   ],
+   "caption": "HR. BUKHARI 3231 · MUSLIM 1795"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memperjalankan hamba-Nya pada suatu malam, dari Masjidil Haram ke Masjidil Aqsha.",
+   "show": "Allah memperjalankan hamba-Nya pada suatu malam, dari Masjidil Haram ke Masjidil Aqsha.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a glowing path of light across a night sky from a desert valley to a distant hill, stars, no people"
+   ],
+   "caption": "BAB 6 · ISRA’ MI‘RAJ"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menyebutnya sebagai bagian dari tanda-tanda kebesaran-Nya.",
+   "show": "Allah menyebutnya sebagai bagian dari tanda-tanda kebesaran-Nya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a soft golden light over a calm sea of clouds under a vast starry sky"
+   ],
+   "caption": "QS. AL-ISRA’ : 1"
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 622 Masehi. Kaum Quraisy bersekongkol untuk menghentikan dakwah beliau.",
+   "show": "Tahun 622 Masehi. Kaum Quraisy bersekongkol untuk menghentikan dakwah beliau.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "torchlight flickering on a stone wall in a dark alley at night, no people"
+   ],
+   "caption": "BAB 7 · HIJRAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: mereka membuat tipu daya, dan Allah pun membalas tipu daya mereka.",
+   "show": "Allah berfirman: mereka membuat tipu daya, dan Allah pun membalas tipu daya mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a still dark night sky with scattered clouds covering the moon"
+   ],
+   "caption": "QS. AL-ANFAL : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau berangkat bersama sahabatnya, Abu Bakar, dan bersembunyi di Gua Tsur.",
+   "show": "Beliau berangkat bersama sahabatnya, Abu Bakar, dan bersembunyi di Gua Tsur.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a rocky mountain cave entrance at night with a thin web of moonlit mist, no people"
+   ],
+   "caption": "GUA TSUR"
+  },
+  {
+   "speaker": "n",
+   "say": "Di dalam gua, beliau menenangkan sahabatnya: janganlah engkau bersedih, sesungguhnya Allah bersama kita.",
+   "show": "Di dalam gua, beliau menenangkan sahabatnya: janganlah engkau bersedih, sesungguhnya Allah bersama kita.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light pooling at the mouth of a dark cave at dawn, no people"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka menempuh padang pasir yang panjang menuju Yatsrib, yang kelak bernama Madinah.",
+   "show": "Mereka menempuh padang pasir yang panjang menuju Yatsrib, yang kelak bernama Madinah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long empty desert road under a rising sun, golden dust, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penduduk Madinah menyambut dengan penuh kegembiraan.",
+   "show": "Penduduk Madinah menyambut dengan penuh kegembiraan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small ancient date palm oasis settlement with simple low mud brick houses and flat roofs, sandy lanes, golden evening light, no arches, no tiles, no people"
+   ],
+   "caption": "BAB 8 · MADINAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau membangun masjid, mempersaudarakan kaum Muhajirin dan Anshar, dan menata kehidupan bersama yang adil.",
+   "show": "Beliau membangun masjid, mempersaudarakan kaum Muhajirin dan Anshar, dan menata kehidupan bersama yang adil.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a very simple ancient open courtyard mosque of mud brick walls with rows of palm trunk pillars and a palm leaf roof, no dome, no minaret, warm sunrise light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menyebut: sungguh pada diri Rasulullah terdapat teladan yang baik bagi kalian.",
+   "show": "Allah menyebut: sungguh pada diri Rasulullah terdapat teladan yang baik bagi kalian.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm palm grove at sunrise with soft sunbeams, serene"
+   ],
+   "caption": "QS. AL-AHZAB : 21"
+  },
+  {
+   "speaker": "n",
+   "say": "Dan Allah memuji: sesungguhnya engkau benar-benar berakhlak yang agung.",
+   "show": "Dan Allah memuji: sesungguhnya engkau benar-benar berakhlak yang agung.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a field of palm trees reflecting in a calm pool at sunset, golden light"
+   ],
+   "caption": "QS. AL-QALAM : 4"
+  },
+  {
+   "speaker": "n",
+   "say": "Delapan tahun setelah hijrah, beliau kembali ke Makkah bersama ribuan kaum Muslimin.",
+   "show": "Delapan tahun setelah hijrah, beliau kembali ke Makkah bersama ribuan kaum Muslimin.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast desert valley at dawn filled with distant tents and banners in soft light, far away, no faces"
+   ],
+   "caption": "BAB 9 · KEMBALI KE MAKKAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau memasuki kota dengan penuh ketundukan. Menurut riwayat sirah, beliau memaafkan penduduk yang dahulu memusuhinya.",
+   "show": "Beliau memasuki kota dengan penuh ketundukan. Menurut riwayat sirah, beliau memaafkan penduduk yang dahulu memusuhinya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the Kaaba courtyard at sunrise with soft golden light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman dalam Surah An-Nashr: apabila telah datang pertolongan Allah dan kemenangan.",
+   "show": "Allah berfirman dalam Surah An-Nashr: apabila telah datang pertolongan Allah dan kemenangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden dawn light over rocky hills and a calm valley, quiet"
+   ],
+   "caption": "QS. AN-NASHR : 1–3",
+   "ayah": [
+    "110:1",
+    "110:2",
+    "110:3"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Beberapa tahun kemudian, beliau wafat di Madinah pada tahun 11 Hijriah, sekitar 632 Masehi.",
+   "show": "Beberapa tahun kemudian, beliau wafat di Madinah pada tahun 11 Hijriah, sekitar 632 Masehi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet palm grove at night under a crescent moon, stars, no people"
+   ],
+   "caption": "BAB 10 · WAFAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengingatkan: Muhammad hanyalah seorang rasul. Sebelumnya pun telah berlalu para rasul.",
+   "show": "Allah mengingatkan: Muhammad hanyalah seorang rasul. Sebelumnya pun telah berlalu para rasul.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single lantern glowing on a stone ledge at night, calm"
+   ],
+   "caption": "QS. ALI IMRAN : 144"
+  },
+  {
+   "speaker": "n",
+   "say": "Risalahnya terus hidup, lewat Al-Qur’an dan teladan yang beliau tinggalkan.",
+   "show": "Risalahnya terus hidup, lewat Al-Qur’an dan teladan yang beliau tinggalkan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an open ancient book on a wooden table, calm, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Perjalanan itu mengajarkan kita: kesabaran saat ditolak, dan kasih sayang saat berkuasa.",
+   "show": "Perjalanan itu mengajarkan kita: kesabaran saat ditolak, dan kasih sayang saat berkuasa.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm sunrise over a green valley with a soft path of light, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Semoga kita bisa mencintai beliau, dengan meneladani beliau. Allahumma shalli ‘ala Muhammad.",
+   "show": "Semoga kita bisa mencintai beliau, dengan meneladani beliau. Allahumma shalli ‘ala Muhammad.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a glowing crescent moon over a quiet desert at night with stars, serene"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah-kisah berikutnya.",
+   "show": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah-kisah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ],
+   "endcard": true
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah-kisah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/21/107",
+  "https://quran.com/105",
+  "https://quran.com/93/6-8",
+  "https://quran.com/96/1-5",
+  "https://quran.com/17/1",
+  "https://quran.com/8/30",
+  "https://quran.com/9/40",
+  "https://quran.com/33/21",
+  "https://quran.com/68/4",
+  "https://quran.com/110",
+  "https://quran.com/3/144",
+  "https://sunnah.com/bukhari:3",
+  "https://sunnah.com/bukhari:3231",
+  "https://sunnah.com/muslim:1795"
+ ],
+ "description": "Kisah Nabi Muhammad ﷺ lengkap dalam 5 menit: sirah nabawiyah dari kelahiran di Makkah, wahyu pertama di Gua Hira, dakwah dan cobaan di Thaif, Isra’ Mi‘raj, hijrah ke Madinah, Fathu Makkah, hingga wafat beliau. Disusun dari Al-Qur’an dan hadis shahih, dengan musik relaksasi dan tanpa gambar Nabi.\n\nDaftar bab:\n0:00 Pembuka\n0:18 Kelahiran\n1:19 Al-Amin\n1:43 Wahyu Pertama\n2:06 Dakwah\n2:28 Thaif\n2:50 Isra’ (Perjalanan Malam)\n3:02 Hijrah\n3:36 Madinah\n4:00 Kembali Ke Makkah\n4:50 Wafat\n5:28 Penutup\n\nCocok untuk: belajar sirah nabawiyah, kisah nabi untuk keluarga dan anak muslim, bahan renungan, dan teman santai sebelum tidur.\n\nSumber:\n- Al-Qur’an: QS. 21:107, 105:1-5, 93:6-8, 96:1-5, 17:1, 8:30, 9:40, 33:21, 68:4, 110:1-3, 3:144 (quran.com)\n- HR. Bukhari no. 3 dan no. 3231, HR. Muslim no. 1795 (sunnah.com)\n- Rincian peristiwa lain mengikuti para ahli sirah.\n\nCatatan: tidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan alam. Bacaan Arab dari rekaman CC0.\n\nSubscribe Drack Bercerita untuk kisah para nabi setiap hari jam 12.00 dan 17.40 WIB.\n\n#sirahnabawiyah #kisahnabimuhammad #kisahparanabi #ceritaislami #drackbercerita",
+ "tags": [
+  "kisah nabi muhammad",
+  "sirah nabawiyah",
+  "perjalanan nabi muhammad",
+  "sejarah nabi muhammad",
+  "kisah nabi muhammad lengkap",
+  "sejarah islam",
+  "kisah islami",
+  "cerita islami",
+  "hijrah nabi muhammad",
+  "isra miraj",
+  "gua hira",
+  "wahyu pertama",
+  "fathu makkah",
+  "kisah para nabi",
+  "kisah nabi",
+  "drack bercerita",
+  "sirah nabawiyah singkat",
+  "kisah nabi untuk anak"
+ ],
+ "teaser": {
+  "text": "Perjalanan yang mengubah dunia",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#07101a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3d9a0"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SIRAH NABAWIYAH",
+  "big": "PERJALANAN NABI MUHAMMAD ﷺ"
+ },
+ "comment": "Bagian mana dari perjalanan beliau yang paling menyentuh hatimu? Tulis di bawah. Shallallahu ‘alaihi wa sallam 🤍",
+ "en": {
+  "title": "The Story of Prophet Muhammad ﷺ: Complete Seerah From Birth to Passing | Drack Bercerita",
+  "description": "The life journey of Prophet Muhammad ﷺ from the Qur’an and authentic hadith. No depiction of the Prophet, companions, or angels."
+ },
+ "approved": true,
+ "youtube_id": "YsXssaAUFvg"
+}
