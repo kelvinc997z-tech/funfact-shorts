@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Ruang kendali tayang</title>
@@ -346,6 +347,7 @@ a.nf:hover{background:var(--card2)}
 .nfpanel .card.nflist{background:none;border:0;box-shadow:none;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none}
 aside{position:relative;z-index:30}
 .nfpanel{background:color-mix(in srgb,var(--card) 97%,transparent)}
+#theme{margin-left:auto}.bellwrap{margin-left:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -358,7 +360,7 @@ aside{position:relative;z-index:30}
   <div class="act"><button class="btn go" type="submit" id="reqsend">Kirim permintaan</button><button class="btn" type="button" id="reqx">Batal</button></div></form>
 </div>
 <div class="app">
-  <aside><div class="brand"><i></i><span class="bt"><b>Drack Media</b><small>PT. Drack Things Indonesia</small></span></div><nav id="tabs" role="tablist" aria-label="Bagian"></nav><div class="bellwrap"><button class="bell" id="bell" aria-label="Notifikasi" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg><span class="bdg" id="bdg" hidden></span></button><div class="nfpanel" id="nfpanel" hidden></div></div><div class="side-foot">Data YouTube dan naskah diperbarui tiap jam.</div></aside>
+  <aside><div class="brand"><i></i><span class="bt"><b>Drack Media</b><small>PT. Drack Things Indonesia</small></span></div><nav id="tabs" role="tablist" aria-label="Bagian"></nav><button class="bell" id="theme" aria-label="Ganti mode terang atau gelap" title="Ganti mode terang atau gelap"><svg viewBox="0 0 24 24" id="themeic"></svg></button><div class="bellwrap"><button class="bell" id="bell" aria-label="Notifikasi" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg><span class="bdg" id="bdg" hidden></span></button><div class="nfpanel" id="nfpanel" hidden></div></div><div class="side-foot">Data YouTube dan naskah diperbarui tiap jam.</div></aside>
   <main><div class="top"><h1 id="ttl">Ringkasan</h1><div class="stamp" id="stamp">memuat data</div></div><div id="view"></div></main>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
@@ -1023,6 +1025,14 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
+(function(){
+  const SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',MOON='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+  const root=document.documentElement,mq=window.matchMedia("(prefers-color-scheme:dark)");
+  const cur=()=>root.getAttribute("data-theme")||(mq.matches?"dark":"light");
+  const paint=()=>{const d=cur()==="dark",b=document.getElementById("theme");$("#themeic").innerHTML=d?SUN:MOON;b.title=d?"Ganti ke mode terang":"Ganti ke mode gelap";b.setAttribute("aria-label",b.title)};
+  document.getElementById("theme").onclick=()=>{const n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}paint()};
+  mq.addEventListener&&mq.addEventListener("change",paint);paint();
+})();
 render();load().then(()=>{pollLive();pollIg();loadRs();loadNf()});setInterval(pollLive,60000);setInterval(pollIg,60000);setInterval(()=>{if(!document.hidden)loadNf()},120000);setInterval(()=>{if(!document.hidden&&RS&&(RS.running||[]).length)loadRs()},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
