@@ -107,6 +107,18 @@ main{padding:22px 22px 28px 8px;min-width:0}
 .list button:hover{background:var(--card2)}
 .list button[aria-current="true"]{background:var(--card2);box-shadow:inset 3px 0 var(--c)}
 .list .s{display:block;font-size:11.5px;color:var(--mute)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.vcard{background:var(--card);border-radius:20px;overflow:hidden;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;color:inherit}
+.vcard[aria-current="true"]{box-shadow:0 0 0 2px var(--lav)}
+.vcard .th{aspect-ratio:9/12;background:var(--card2);width:100%;overflow:hidden;position:relative}
+.vcard .th img{width:100%;height:100%;object-fit:cover;display:block}
+.vcard .th .ch{position:absolute;left:10px;top:10px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:8px;background:#000a;color:#fff}
+.vcard .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.vcard .tt{font-weight:600;font-size:13.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vcard .st{display:flex;gap:12px;font-size:12px;color:var(--mute)}
+.vcard .st b{color:var(--ink);font-weight:600}
+.vcard .dt{font-size:11.5px;color:var(--mute)}
+.dethd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:12px 0 6px}
 .tile{background:var(--card2);border-radius:14px;padding:12px 14px}
 .tile b{display:block;font:700 22px/1.15 var(--sans)}
@@ -140,13 +152,13 @@ td.day small{display:block;font-weight:400;color:var(--mute);font-size:11.5px}
   <main><div class="top"><h1 id="ttl">Ringkasan</h1><div class="stamp" id="stamp">memuat data</div></div><div id="view"></div></main>
 </div>
 <script>
-const IC={tayang:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
-const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["tayang","Konten tayang"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
+const IC={sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
+const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","Sudah tayang"],["sched","Terjadwal"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
 const SLOTS=[["drack","12:00"],["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-let VID={};
+let VID={},fltCh="all";
 let tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -345,7 +357,7 @@ function renderKeputusan(v){
 }
 
 /* ---- naskah ---- */
-function vidOf(d){return Object.values(VID).find(x=>x.sid===d.id)||null}
+function vidOf(d){const e=Object.entries(VID).find(([k,x])=>x.sid===d.id);return e?Object.assign({id:e[0]},e[1]):null}
 function dur(s){const m=/PT(?:(\d+)M)?(?:(\d+)S)?/.exec(s||"");return m?((+m[1]||0)+":"+String(+m[2]||0).padStart(2,"0")):""}
 function whenTxt(s){if(!s)return"";const d=new Date(s);return d.toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Asia/Jakarta"})+" WIB"}
 function metrics(d){
@@ -357,19 +369,8 @@ function metrics(d){
   const t=el("div","tile wide");t.append(el("b",null,st),el("span",null,"Status di YouTube"));box.append(t);
   return box;
 }
-function renderNaskah(v,only){
-  if(only&&!(docs[sel]&&docs[sel].uploaded)){const f=list("drack").concat(list("kokoh")).filter(d=>d.uploaded).pop();if(f)sel=f.id}
-  const sp=el("div","split"),ls=el("div","card list");
-  ["drack","kokoh"].forEach(ch=>{
-    ls.append(el("div","gh",NAME[ch]));
-    list(ch).filter(d=>!only||d.uploaded).slice().reverse().forEach(d=>{
-      const b=el("button");b.style.setProperty("--c","var(--"+ch+")");
-      if(d.id===sel)b.setAttribute("aria-current","true");
-      const vx=only&&vidOf(d);b.append(document.createTextNode(d.title),el("span","s",vx?fmt(vx.v)+" tayangan · "+fmt(vx.l)+" suka":state(d)[0]+" · "+fmt(d.chars)+" kar."));
-      b.onclick=()=>{sel=d.id;render()};ls.append(b);
-    });
-  });
-  const doc=el("article","card doc"),d=docs[sel];
+function docCard(d){
+  const doc=el("article","card doc");
   if(!d)doc.append(el("div","empty","Pilih satu naskah di daftar untuk membaca narasi dan dalilnya."));
   else{
     doc.append(el("h2",null,d.title));
@@ -384,6 +385,58 @@ function renderNaskah(v,only){
     if(links.length){const s=el("p","hint","Sumber: ");s.style.marginTop="14px";links.forEach(u=>{const a=el("a",null,u.replace("https://","").slice(0,42));a.href=u;a.target="_blank";a.rel="noopener";s.append(a,document.createTextNode("  "))});doc.append(s)}
     if(d.url&&/^https:\/\//.test(d.url)){const a=el("a",null,"Buka video di YouTube");a.href=d.url;a.target="_blank";a.rel="noopener";const p=el("p","hint");p.append(a);doc.append(p)}
   }
+  return doc;
+}
+function renderTayang(v,live){
+  const items=Object.values(docs).filter(d=>d.uploaded).map(d=>({d,x:vidOf(d)})).filter(o=>o.x&&((o.x.p==="public")===live));
+  items.sort((a,b)=>live?new Date(b.x.at)-new Date(a.x.at):new Date(a.x.at)-new Date(b.x.at));
+  const top=el("div","dethd");
+  top.append(el("p","hint",live?"Konten yang sudah publik, terbaru di atas. Pilih satu untuk melihat statistik dan narasinya.":"Konten yang sudah diunggah dan menunggu jam tayang (privat sampai jamnya)."));
+  const sg=el("div","seg");[["all","Semua"],["drack","Drack"],["kokoh","Kokoh"]].forEach(([k,n])=>{const b=el("button",null,n);b.setAttribute("aria-pressed",String(fltCh===k));b.onclick=()=>{fltCh=k;render()};sg.append(b)});
+  top.append(sg);v.append(top);
+  const shown=items.filter(o=>fltCh==="all"||o.d.channel===fltCh);
+  const cur=shown.find(o=>o.d.id===sel);
+  if(cur){const w=el("div");w.style.marginBottom="14px";const x=el("button","btn","Tutup detail");x.style.marginBottom="8px";x.onclick=()=>{sel="";render()};w.append(x,docCard(cur.d));v.append(w)}
+  if(!shown.length){const c=el("div","card");c.append(el("div","empty",live?"Belum ada konten publik.":"Tidak ada konten terjadwal saat ini."));v.append(c);return}
+  if(live){
+    const g=el("div","vgrid");
+    shown.forEach(({d,x})=>{
+      const b=el("button","vcard");if(d.id===sel)b.setAttribute("aria-current","true");
+      const th=el("div","th"),im=el("img");im.src="https://i.ytimg.com/vi/"+encodeURIComponent(x.id)+"/hqdefault.jpg";im.alt="Thumbnail "+d.title;im.loading="lazy";th.append(im);
+      th.append(el("span","ch",NAME[d.channel]));
+      const bd=el("div","bd");bd.append(el("div","tt",d.title));
+      const st=el("div","st");[[x.v,"tayangan"],[x.l,"suka"],[x.c,"komentar"]].forEach(([n,l])=>{const s=el("span");s.append(el("b",null,fmt(n)),document.createTextNode(" "+l));st.append(s)});
+      bd.append(st,el("div","dt","Tayang "+whenTxt(x.at)));
+      b.append(th,bd);b.onclick=()=>{sel=d.id;render();window.scrollTo({top:0,behavior:"smooth"})};g.append(b);
+    });
+    v.append(g);
+  }else{
+    const c=el("div","card wrapx"),t=el("table","tbl"),hr=el("tr");
+    ["Judul","Channel","Tayang pada","Status","Aksi"].forEach(x=>hr.append(el("th",null,x)));
+    const th=el("thead");th.append(hr);t.append(th);const tb=el("tbody");
+    shown.forEach(({d,x})=>{
+      const tr=el("tr"),a=el("td","t",d.title);tr.append(a);
+      const cc=el("td"),dt=el("span","dot");dt.style.setProperty("--c","var(--"+d.channel+")");cc.append(dt,document.createTextNode(NAME[d.channel]));tr.append(cc);
+      tr.append(el("td",null,x.at&&new Date(x.at)>new Date()?whenTxt(x.at):"Belum dijadwalkan"));
+      const st=el("td"),p=el("span","pill "+(x.p==="private"?"p-warn":"p-mute"),x.p==="private"?"Privat":"Tidak publik");st.append(p);tr.append(st);
+      const ac=el("td"),op=el("button","btn","Lihat detail");op.onclick=()=>{sel=d.id;render();window.scrollTo({top:0,behavior:"smooth"})};ac.append(op);tr.append(ac);tb.append(tr);
+    });
+    t.append(tb);c.append(t);v.append(c);
+  }
+}
+function renderNaskah(v,only){
+  if(only&&!(docs[sel]&&docs[sel].uploaded)){const f=list("drack").concat(list("kokoh")).filter(d=>d.uploaded).pop();if(f)sel=f.id}
+  const sp=el("div","split"),ls=el("div","card list");
+  ["drack","kokoh"].forEach(ch=>{
+    ls.append(el("div","gh",NAME[ch]));
+    list(ch).filter(d=>!only||d.uploaded).slice().reverse().forEach(d=>{
+      const b=el("button");b.style.setProperty("--c","var(--"+ch+")");
+      if(d.id===sel)b.setAttribute("aria-current","true");
+      const vx=only&&vidOf(d);b.append(document.createTextNode(d.title),el("span","s",vx?fmt(vx.v)+" tayangan · "+fmt(vx.l)+" suka":state(d)[0]+" · "+fmt(d.chars)+" kar."));
+      b.onclick=()=>{sel=d.id;render()};ls.append(b);
+    });
+  });
+  const doc=docCard(docs[sel]);
   sp.append(ls,doc);v.append(sp);
 }
 
@@ -431,7 +484,7 @@ function render(){
   $("#ttl").textContent=(TABS.find(x=>x[0]===tab)||[])[1]||"";
   const v=$("#view");v.textContent="";
   if(!ready){v.append(el("div","empty","Memuat data."));return}
-  ({tayang:v=>renderNaskah(v,true),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan})[tab](v);
+  ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan})[tab](v);
 }
 async function load(){
   try{
