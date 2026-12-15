@@ -3,7 +3,11 @@
 // (login dijaga functions/_middleware.js), GITHUB_REPO (default kelvinc997z-tech/funfact-shorts), GITHUB_BRANCH (default main).
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost(ctx) {
+  try { return await handle(ctx); } catch (e) { return json({ error: "Kesalahan server: " + (e && e.message || e) }, 500); }
+}
+
+async function handle({ request, env }) {
   const who = "admin";
   let b; try { b = await request.json(); } catch { return json({ error: "Body tidak valid" }, 400); }
   const id = String(b.id || ""), dec = String(b.decision || "");
@@ -26,7 +30,9 @@ export async function onRequestPost({ request, env }) {
   txt = txt.replace(/"approved":\s*(true|false)/, `"approved": ${approved}`);
   txt = txt.replace(/\n\s*"rejected":\s*(true|false),?/, "");
   if (dec === "deny") txt = txt.replace(/"approved": false/, '"approved": false,\n  "rejected": true');
-  const enc = btoa(String.fromCharCode(...new TextEncoder().encode(txt)));
+  const bytes = new TextEncoder().encode(txt); let bin = "";
+  for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  const enc = btoa(bin);
   const msg = { approve: "Setujui", deny: "Tolak", clear: "Batalkan keputusan" }[dec] + ` ${id} dari dasbor (${who})`;
   const put = await api(path, { method: "PUT", body: JSON.stringify({ message: msg, content: enc, sha: f.sha, branch: br }) });
   if (!put.ok) return json({ error: "GitHub menolak: " + put.status }, 502);
