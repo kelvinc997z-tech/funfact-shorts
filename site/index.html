@@ -389,6 +389,53 @@ aside{position:relative;z-index:30}
   .tbl .t{flex:1 0 100%;min-width:0;max-width:none;font-size:14px}
   .tabs2,.seg{overflow-x:auto;max-width:100%}
 }
+/* ---- Ringkasan gaya dasbor sosial ---- */
+.rv{gap:16px;align-items:stretch}
+.rv .card{border:1px solid var(--line);border-radius:22px}
+.rv .card.c3{grid-column:span 4}
+.rv .hd h2{font-size:16px}
+.rv .seg{border-radius:999px;padding:3px}.rv .seg button{border-radius:999px}
+.pc .pch{display:flex;align-items:center;gap:10px}.pc .pch b{font-size:15px}.pc .pch .lv{margin-left:auto}
+.plg{width:34px;height:34px;flex:none}
+.pc .pcn{display:flex;justify-content:space-between;gap:12px;margin-top:12px}
+.pc .big{font-size:30px;font-weight:700;line-height:1.1;margin:2px 0 6px}.pc .big.sm{font-size:22px}
+.dchip{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px}
+.dchip.up{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.dchip.dn{background:color-mix(in srgb,#e53935 16%,transparent);color:#e53935}
+.dchip.flat{background:var(--card2);color:var(--mute)}
+.gw{margin-top:4px}.gs{position:relative}
+.gchart{width:100%;height:230px;display:block}
+.gy{position:absolute;left:0;font-size:11px;color:var(--mute)}.gy.hi{top:6px}.gy.lo{bottom:28px}
+.gx{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:4px}
+.gdot{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--lav);transform:translate(-50%,-50%);pointer-events:none}
+.gtip{position:absolute;top:0;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:6px 10px;border-radius:12px;font-size:12px;pointer-events:none;white-space:nowrap;display:flex;flex-direction:column}
+.gtip small{opacity:.7}
+.feed{display:flex;flex-direction:column;gap:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.feed{min-width:0}.fi{min-width:0;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.fi img{width:42px;height:42px;border-radius:12px;object-fit:cover;flex:none;background:var(--card2)}
+.fi .ft{min-width:0;flex:1;display:flex;flex-direction:column}
+.fi .ft b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fi .ft span{font-size:11.5px;color:var(--mute)}
+.fi .ft b{display:block}.fi em{flex:none;font-style:normal;font-size:11px;color:var(--mute);white-space:nowrap}
+.tp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tpi{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.tpimg{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--card2)}
+.tpimg img{width:100%;height:100%;object-fit:cover;display:block}
+.tpv{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.62);color:#fff;font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px}
+.tpm{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px}
+.tpm b{display:block;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.tpm span{font-size:11px;color:var(--mute)}
+.tpm>div{min-width:0}
+.arw{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--card2);display:grid;place-items:center;font-weight:700}
+.heat{display:flex;flex-direction:column;gap:5px}
+.hr{display:grid;grid-template-columns:34px repeat(8,minmax(0,1fr));gap:5px;align-items:center}
+.hh span{font-size:10.5px;color:var(--mute);text-align:left}
+.hd2{font-size:11px;color:var(--mute)}
+.hc{height:24px;border-radius:7px;background:var(--card2)}
+.hc.on{background:color-mix(in srgb,#d65b93 var(--a),#f3c969)}
+.hlg{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--mute);margin-top:4px}
+.hlg i{width:90px;height:8px;border-radius:99px;background:linear-gradient(90deg,#f3c969,#d65b93)}
+.pie{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.pie .leg{flex:1;min-width:120px;font-size:12.5px}
+@media(max-width:1000px){.rv .c4,.rv .c8,.rv .card.c3{grid-column:span 12}}
+@media(max-width:700px){.tp{grid-template-columns:repeat(2,minmax(0,1fr))}.hr{grid-template-columns:28px repeat(8,minmax(0,1fr));gap:3px}.pc .big{font-size:26px}}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -597,9 +644,111 @@ function Rows(){
           RE("button",{className:"btn",onClick:()=>{sel=d.id;tab="naskah";render()}},"Baca"),
           d.channel==="drack"&&!d.approved&&!d.rejected&&RE("button",{className:"btn "+(armedId===d.id?"arm":"go"),disabled:!!busy[d.id],onClick:()=>{if(armedId===d.id){setArmed("");decide(d,"approve")}else setArmed(d.id)}},armedId===d.id?"Yakin? Tekan lagi":"Setujui terbit"))));})))));
 }
+/* ---- Ringkasan gaya baru: kartu platform, pertumbuhan, aktivitas, pos teratas ---- */
+const YTI=id=>"https://i.ytimg.com/vi/"+id+"/mqdefault.jpg";
+const PAL=["var(--lav)","var(--org)","#d65b93","#5b8dd6","#f3c969","#9aa0aa"];
+function wibStr(t){return new Date(new Date(t).getTime()+7*36e5)}
+function growthSeries(k){
+  if(k==="ig")return((NEWS&&NEWS.hist)||[]).map(x=>({l:x.d,v:x.f}));
+  const key=k==="kokoh"?"ks":"ds",m={};
+  hist.forEach(x=>{if(x[key]!=null)m[wibStr(x.t).toISOString().slice(0,10)]=x[key]});
+  const days=Object.entries(m).sort().map(([l,v])=>({l,v}));
+  if(days.length>=2)return days;
+  return hist.filter(x=>x[key]!=null).map(x=>({l:wibStr(x.t).toISOString().slice(0,10),v:x[key]}));
+}
+function dayLbl(l){const p=l.split("-");return +p[2]+" "+MON[+p[1]-1]}
+function agoTxt(t){const m=Math.max(0,(Date.now()-new Date(t).getTime())/6e4);return m<60?Math.round(m)+" mnt lalu":m<1440?Math.round(m/60)+" jam lalu":Math.round(m/1440)+" hari lalu"}
+function Chip({v,set,opts}){return RE("div",{className:"seg",role:"group"},opts.map(([k,n])=>RE("button",{key:k,"aria-pressed":v===k,onClick:()=>set(k)},n)))}
+function DeltaChip({d,suffix}){if(d==null)return RE("span",{className:"dchip flat"},"baru");return RE("span",{className:"dchip "+(d>0?"up":d<0?"dn":"flat")},(d>0?"▲ +":d<0?"▼ ":"● ")+d+(suffix||""))}
+const LOGO={
+  kokoh:RE("svg",{viewBox:"0 0 24 24",className:"plg"},RE("rect",{width:24,height:24,rx:7,fill:"#e53935"}),RE("path",{d:"M10 8l6 4-6 4z",fill:"#fff"})),
+  drack:RE("svg",{viewBox:"0 0 24 24",className:"plg"},RE("rect",{width:24,height:24,rx:7,fill:"#8a63d2"}),RE("path",{d:"M10 8l6 4-6 4z",fill:"#fff"})),
+  ig:RE("svg",{viewBox:"0 0 24 24",className:"plg"},RE("defs",null,RE("linearGradient",{id:"igg",x1:0,y1:1,x2:1,y2:0},RE("stop",{offset:0,stopColor:"#f9a03f"}),RE("stop",{offset:.5,stopColor:"#d65b93"}),RE("stop",{offset:1,stopColor:"#6a5bd6"}))),RE("rect",{width:24,height:24,rx:7,fill:"url(#igg)"}),RE("rect",{x:6,y:6,width:12,height:12,rx:3.5,fill:"none",stroke:"#fff",strokeWidth:1.6}),RE("circle",{cx:12,cy:12,r:2.8,fill:"none",stroke:"#fff",strokeWidth:1.6}))
+};
+function PlatCard({k}){
+  let fol=null,sub="",vw=null,vwl="Tayangan 7 hari",live=false;
+  if(k==="ig"){live=!!IGL;fol=live?IGL.followers:NEWS&&NEWS.followers;vw=igSum("views");vwl="Tayangan 12 post";sub="@drack.news"}
+  else{const c=chanLive(k);if(c){fol=c.subs;vw=c.wk;live=c.live}sub=k==="kokoh"?"Fakta Seram":"Kisah Para Nabi"}
+  const s=growthSeries(k);let d=null;if(s.length>=2)d=s[s.length-1].v-s[Math.max(0,s.length-8)].v;
+  return RE("section",{className:"card pc rise c4",style:{"--i":+({kokoh:0,drack:1,ig:2}[k])}},
+    RE("div",{className:"pch"},LOGO[k],RE("div",null,RE("b",null,NAME[k]),RE("div",{className:"sub"},sub)),live&&RE("span",{className:"lv on"},"LIVE")),
+    RE("div",{className:"pcn"},
+      RE("div",null,RE("div",{className:"sub"},k==="ig"?"Follower":"Subscriber"),RE("div",{className:"big"},fol==null?"-":(k!=="ig"&&fol>=1000?"≈ ":""),fol==null?null:RE(Num,{v:fol})),RE(DeltaChip,{d,suffix:" 7h"})),
+      RE("div",null,RE("div",{className:"sub"},vwl),RE("div",{className:"big sm"},vw==null?"-":RE(Num,{v:vw})))));
+}
+function Growth(){
+  const [pl,setPl]=useState("kokoh"),[mt,setMt]=useState("views"),[hv,setHv]=useState(-1),[,bump]=useState(0);
+  useEffect(()=>{if(!AN)loadAn().then(()=>bump(n=>n+1))},[]);
+  const vm=mt==="views"&&pl!=="ig",go=useGo(pl+mt);
+  const s=vm?(((AN&&AN.channels&&AN.channels[pl]&&AN.channels[pl].daily)||[]).slice(-30).map(x=>({l:x.d,v:x.views}))):growthSeries(pl),W=600,H=220,P=26;
+  const unit=vm?" tayangan":(pl==="ig"?" follower":" subscriber");
+  let body;
+  if(s.length<2)body=RE("div",{className:"empty"},"Grafik terbentuk setelah dua hari data. Sekarang: "+(s[0]?fmt(s[0].v):"belum ada")+".");
+  else{
+    const vs=s.map(x=>x.v),lo=Math.min(...vs),hi=Math.max(...vs),r=hi-lo||1;
+    const xy=s.map((x,i)=>[P+i/(s.length-1)*(W-2*P),H-P-((x.v-lo)/r)*(H-2*P)]);
+    const d=xy.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("");
+    const on=(e)=>{const b=e.currentTarget.getBoundingClientRect();const f=(e.clientX-b.left)/b.width;setHv(Math.max(0,Math.min(s.length-1,Math.round(((f*W)-P)/(W-2*P)*(s.length-1)))))};
+    const h=hv>=0?xy[hv]:null;
+    body=RE("div",{className:"gw",onMouseMove:on,onMouseLeave:()=>setHv(-1)},RE("div",{className:"gs"},
+      RE("svg",{viewBox:"0 0 "+W+" "+H,preserveAspectRatio:"none",className:"gchart",role:"img","aria-label":"Pertumbuhan "+NAME[pl]},
+        RE("defs",null,RE("linearGradient",{id:"gar",x1:0,y1:0,x2:0,y2:1},RE("stop",{offset:0,stopColor:"var(--lav)",stopOpacity:.35}),RE("stop",{offset:1,stopColor:"var(--lav)",stopOpacity:0}))),
+        [0,.5,1].map(f=>RE("line",{key:f,x1:P,x2:W-P,y1:P+f*(H-2*P),y2:P+f*(H-2*P),stroke:"var(--line)",strokeDasharray:"3 5"})),
+        RE("path",{d:d+"L"+xy[xy.length-1][0]+" "+(H-P)+"L"+xy[0][0]+" "+(H-P)+"Z",fill:"url(#gar)",className:"area"+(go?" on":"")}),
+        RE("path",{d,fill:"none",stroke:"var(--lav)",strokeWidth:3,pathLength:1,className:"ln"+(go?" on":""),vectorEffect:"non-scaling-stroke",strokeLinejoin:"round",strokeLinecap:"round"}),
+        h&&RE("line",{x1:h[0],x2:h[0],y1:P,y2:H-P,stroke:"var(--mute)",strokeDasharray:"3 4",vectorEffect:"non-scaling-stroke"})),
+      RE("span",{className:"gy hi"},fmt(hi)),RE("span",{className:"gy lo"},fmt(lo)),
+      h&&RE("span",{className:"gdot",style:{left:(h[0]/W*100)+"%",top:(h[1]/H*100)+"%"}}),
+      h&&RE("div",{className:"gtip",style:{left:Math.min(82,Math.max(8,h[0]/W*100))+"%"}},RE("small",null,dayLbl(s[hv].l)),RE("b",null,fmt(s[hv].v)+unit))),
+      RE("div",{className:"gx"},RE("span",null,dayLbl(s[0].l)),RE("span",null,dayLbl(s[s.length-1].l))));
+  }
+  return RE("section",{className:"card c8 rise",style:{"--i":3}},RE(Hd,{t:"Pertumbuhan",s:vm?"Tayangan harian, 30 hari (YouTube Analytics, tertunda 2-3 hari)":"Total per hari, dibaca tiap jam",r:RE("div",{className:"chips"},RE(Chip,{v:mt,set:setMt,opts:[["views","Tayangan"],["subs","Pengikut"]]}),RE(Chip,{v:pl,set:setPl,opts:[["kokoh","Kokoh"],["drack","Drack"],["ig","Instagram"]]}))}),body);
+}
+function Activity(){
+  const rows=Object.entries(VID).filter(([i,x])=>x.p==="public"&&docs[x.sid]).sort((a,b)=>new Date(b[1].at)-new Date(a[1].at)).slice(0,6);
+  return RE("section",{className:"card c4 rise act",style:{"--i":4}},RE(Hd,{t:"Aktivitas terbaru",s:"Video yang baru tayang"}),
+    !rows.length?RE("div",{className:"empty"},"Belum ada video tayang."):
+    RE("div",{className:"feed"},rows.map(([id,x])=>{const d=docs[x.sid];return RE("a",{key:id,className:"fi",href:"https://youtube.com/shorts/"+id,target:"_blank",rel:"noopener"},
+      RE("img",{src:YTI(id),alt:"",loading:"lazy"}),
+      RE("div",{className:"ft"},RE("b",null,clean(d.title)),RE("span",null,NAME[d.channel]+" · "+fmt(x.v)+" tayangan")),
+      RE("em",null,agoTxt(x.at)))})));
+}
+function TopPosts(){
+  const rows=Object.entries(VID).filter(([i,x])=>x.p==="public"&&docs[x.sid]).sort((a,b)=>b[1].v-a[1].v).slice(0,6);
+  return RE("section",{className:"card c8 rise",style:{"--i":5}},RE(Hd,{t:"Video berkinerja terbaik",s:"Diurutkan dari tayangan terbanyak"}),
+    !rows.length?RE("div",{className:"empty"},"Belum ada data."):
+    RE("div",{className:"tp"},rows.map(([id,x])=>{const d=docs[x.sid],w=wibStr(x.at);return RE("a",{key:id,className:"tpi",href:"https://youtube.com/shorts/"+id,target:"_blank",rel:"noopener",title:clean(d.title)},
+      RE("div",{className:"tpimg"},RE("img",{src:YTI(id),alt:"",loading:"lazy"}),RE("span",{className:"tpv"},fmt(x.v)+" tayangan")),
+      RE("div",{className:"tpm"},RE("div",null,RE("b",null,clean(d.title)),RE("span",null,w.getUTCDate()+" "+MON[w.getUTCMonth()]+" · "+x.l+" suka")),RE("i",{className:"arw"},"↗")))})));
+}
+function Heat(){
+  const g=Array.from({length:7},()=>Array(8).fill(0));
+  Object.values(VID).forEach(x=>{if(x.p!=="public")return;const w=wibStr(x.at);g[(w.getUTCDay()+6)%7][Math.floor(w.getUTCHours()/3)]+=x.v});
+  const mx=Math.max(1,...g.flat()),dn=["Sen","Sel","Rab","Kam","Jum","Sab","Min"];
+  let best=[0,0,-1];g.forEach((r,i)=>r.forEach((v,j)=>{if(v>best[2])best=[i,j,v]}));
+  return RE("section",{className:"card c8 rise",style:{"--i":6}},RE(Hd,{t:"Waktu tayang terbaik",s:best[2]>0?"Tayangan menurut hari dan jam tayang (WIB). Terbaik: "+dn[best[0]]+", "+String(best[1]*3).padStart(2,"0")+"-"+String(best[1]*3+3).padStart(2,"0")+" WIB":"Belum ada data"}),
+    RE("div",{className:"heat"},
+      RE("div",{className:"hr hh"},RE("span"),[0,3,6,9,12,15,18,21].map(h=>RE("span",{key:h},String(h).padStart(2,"0")))),
+      g.map((r,i)=>RE("div",{className:"hr",key:i},RE("span",{className:"hd2"},dn[i]),r.map((v,j)=>RE("span",{key:j,className:"hc"+(v?" on":""),style:v?{"--a":Math.round(18+v/mx*82)+"%"}:null,title:dn[i]+" "+String(j*3).padStart(2,"0")+":00, "+fmt(v)+" tayangan"})))),
+      RE("div",{className:"hlg"},"Sedikit",RE("i"),"Banyak")));
+}
+function Traffic(){
+  const [ch,setCh]=useState("kokoh"),[,bump]=useState(0);
+  useEffect(()=>{if(!AN)loadAn().then(()=>bump(n=>n+1))},[]);
+  const r=AN&&AN.channels&&AN.channels[ch]&&AN.channels[ch].ranges["28"],t=r?(r.traffic||[]):[];
+  const tot=t.reduce((a,x)=>a+x[1],0);
+  let top=t.slice(0,4).map(([k,v])=>[TRAF[k]||k,v]);const rest=t.slice(4).reduce((a,x)=>a+x[1],0);if(rest)top.push(["Lainnya",rest]);
+  const R=48,C=2*Math.PI*R;let off=0;
+  return RE("section",{className:"card c4 rise",style:{"--i":6}},RE(Hd,{t:"Sumber penonton",s:"28 hari, dari YouTube Analytics",r:RE(Chip,{v:ch,set:setCh,opts:[["kokoh","Kokoh"],["drack","Drack"]]})}),
+    !tot?RE("div",{className:"empty"},AN?"Belum ada data sumber untuk channel ini.":"Memuat..."):
+    RE("div",{className:"pie"},RE("svg",{viewBox:"0 0 120 120",width:120,height:120},RE("circle",{cx:60,cy:60,r:R,fill:"none",stroke:"var(--card2)",strokeWidth:16}),
+      top.map(([n,v],i)=>{const len=v/tot*C,o=off;off+=len;return RE("circle",{key:n,cx:60,cy:60,r:R,fill:"none",stroke:PAL[i],strokeWidth:16,strokeDasharray:len+" "+C,strokeDashoffset:-o,transform:"rotate(-90 60 60)"})}),
+      RE("text",{x:60,y:64,textAnchor:"middle",fontSize:16,fontWeight:700,fill:"var(--ink)"},fmt(tot))),
+      RE("div",{className:"leg"},top.map(([n,v],i)=>RE("div",{key:n},RE("span",{className:"dot",style:{"--c":PAL[i]}}),n,RE("b",null,Math.round(v/tot*100)+"%"))))));
+}
 function Ringkasan(){
   const [ch,setCh]=useState("kokoh");
-  return RE("div",{className:"grid"},RE(Hero),RE(Views),RE(Bars,{ch,set:setCh}),RE(Line,{ch,set:setCh}),RE(Rows),RE(Donut));
+  return RE("div",{className:"grid rv"},RE(PlatCard,{k:"kokoh"}),RE(PlatCard,{k:"drack"}),RE(PlatCard,{k:"ig"}),RE(Growth),RE(Activity),RE(TopPosts),RE(Traffic),RE(Heat),RE(Donut),RE(Rows),RE(Bars,{ch,set:setCh}));
 }
 let rk=null,tk=0;
 function renderRingkasan(v){
@@ -1170,7 +1319,7 @@ function render(){
   renderTabs();$("#stamp").textContent=stats&&stats.at?"Data YouTube: "+stats.at:"Data belum dimuat";
   $("#ttl").textContent=(TABS.find(x=>x[0]===tab)||[])[1]||"";
   const v=$("#view");
-  v.classList.toggle("fit",tab==="ringkasan");v.classList.toggle("fitcal",tab==="jadwal"&&!docs[sel]);
+  v.classList.remove("fit");v.classList.toggle("fitcal",tab==="jadwal"&&!docs[sel]);
   if(tab==="ringkasan"&&ready){renderRingkasan(v);return}
   if(rk){rk.root.unmount();rk=null}
   v.textContent="";
