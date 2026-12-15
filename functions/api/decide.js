@@ -1,11 +1,10 @@
 // Cloudflare Pages Function: Setujui/Tolak naskah Drack -> ubah content-drack/<id>.json di GitHub.
 // Env (secret/variable di Cloudflare Pages): GITHUB_TOKEN (fine-grained, Contents: write, repo ini saja),
-// ADMIN_EMAIL (email yang boleh), GITHUB_REPO (default kelvinc997z-tech/funfact-shorts), GITHUB_BRANCH (default main).
+// (login dijaga functions/_middleware.js), GITHUB_REPO (default kelvinc997z-tech/funfact-shorts), GITHUB_BRANCH (default main).
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
 
 export async function onRequestPost({ request, env }) {
-  const who = (request.headers.get("cf-access-authenticated-user-email") || "").toLowerCase();
-  if (!who || !env.ADMIN_EMAIL || who !== env.ADMIN_EMAIL.toLowerCase()) return json({ error: "Bukan admin (login Cloudflare Access diperlukan)" }, 403);
+  const who = "admin";
   let b; try { b = await request.json(); } catch { return json({ error: "Body tidak valid" }, 400); }
   const id = String(b.id || ""), dec = String(b.decision || "");
   if (!/^drack-[a-z0-9-]+$/.test(id) || !["approve", "deny", "clear"].includes(dec)) return json({ error: "Input tidak valid" }, 400);
