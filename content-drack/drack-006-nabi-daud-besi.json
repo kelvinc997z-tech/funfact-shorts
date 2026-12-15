@@ -1,0 +1,173 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-006-nabi-daud-besi",
+ "kind": "sains",
+ "series": "Ilmu di Zaman Nabi",
+ "playlist": "Ilmu di Zaman Nabi",
+ "subject": "nabi daud",
+ "title": "Nabi Daud dan Besi yang Dilunakkan: Ilmu di Zaman Nabi #shorts",
+ "hook": "BESI DILUNAKKAN",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Besi dilunakkan... di tangan seorang nabi.",
+   "show": "Besi dilunakkan... di tangan seorang nabi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a glowing red-hot piece of iron on an anvil in a dark ancient forge with sparks flying, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Daud ‘alaihissalam diberi kemampuan mengolah besi.",
+   "show": "Nabi Daud ‘alaihissalam diberi kemampuan mengolah besi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient stone forge with glowing coals and bellows in warm firelight, no people",
+    "iron ingots glowing orange in a charcoal fire, sparks"
+   ],
+   "caption": "QS. SABA : 10"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: buatlah baju besi yang luas, dan ukurlah anyamannya.",
+   "show": "Allah berfirman: buatlah baju besi yang luas, dan ukurlah anyamannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a pile of small iron rings forming a chain mail shirt on a wooden table, warm light"
+   ],
+   "caption": "QS. SABA : 11"
+  },
+  {
+   "speaker": "n",
+   "say": "Besi biasanya keras. Ia baru mudah ditempa saat dipanaskan hingga membara.",
+   "show": "Besi biasanya keras. Ia baru mudah ditempa saat dipanaskan hingga membara.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "white hot iron being hammered on an anvil with a shower of sparks, dark forge, no people",
+    "a hammer and glowing iron bar on an anvil in orange light"
+   ],
+   "caption": "BESI MEMBARA · >1.000 °C"
+  },
+  {
+   "speaker": "n",
+   "say": "Para pandai besi menempa, lalu menganyamnya menjadi baju zirah.",
+   "show": "Para pandai besi menempa, lalu menganyamnya menjadi baju zirah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "hand-forged iron rings linked together closeup, glowing orange edges"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tujuannya: melindungi kalian dalam peperangan.",
+   "show": "Tujuannya: melindungi kalian dalam peperangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an iron chain mail armor on a wooden stand in soft morning light, no people",
+    "an ancient iron helmet and shield resting on a stone floor, warm light"
+   ],
+   "caption": "QS. AL-ANBIYA : 80"
+  },
+  {
+   "speaker": "n",
+   "say": "Zaman itu disebut Zaman Besi, dimulai sekitar 1200 SM di Timur Tengah.",
+   "show": "Zaman itu disebut Zaman Besi, dimulai sekitar 1200 SM di Timur Tengah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient Near Eastern hill town at sunrise with smoke rising from workshop chimneys, golden haze, no people"
+   ],
+   "caption": "ZAMAN BESI · ±1200 SM"
+  },
+  {
+   "speaker": "n",
+   "say": "Ilmu yang bermanfaat... bisa melindungi banyak orang.",
+   "show": "Ilmu yang bermanfaat... bisa melindungi banyak orang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over desert hills with a thin line of smoke from a distant forge"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk ilmu berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk ilmu berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Ilmu berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/34/10-13",
+  "https://quran.com/21/80",
+  "https://en.wikipedia.org/wiki/Iron_Age",
+  "https://en.wikipedia.org/wiki/Blacksmith",
+  "https://en.wikipedia.org/wiki/Chain_mail"
+ ],
+ "description": "Nabi Daud dan besi yang dilunakkan: ilmu pengetahuan di zaman para nabi. Al-Qur'an menyebut Allah melunakkan besi bagi Nabi Daud untuk membuat baju besi, sementara arkeologi mencatat awal Zaman Besi di Timur Tengah sekitar 1200 SM.\nIlmu di zaman nabi, kisah para nabi, teknologi kuno, pengetahuan dalam Al-Qur'an.\n\nBesi biasanya keras dan baru mudah ditempa saat dipanaskan hingga membara. Dengan kemampuan ini manusia membuat alat dan baju zirah. Allah berfirman agar Daud membuat baju besi yang luas dan mengukur anyamannya.\n\nPelajaran: ilmu yang bermanfaat adalah nikmat untuk melindungi dan menolong.\n\nSumber (Al-Qur'an):\n- QS. Saba 34:10–13 https://quran.com/34/10-13\n- QS. Al-Anbiya 21:80 https://quran.com/21/80\nSumber (sains):\n- https://en.wikipedia.org/wiki/Iron_Age\n- https://en.wikipedia.org/wiki/Blacksmith\n- https://en.wikipedia.org/wiki/Chain_mail\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuzamannabi #nabidaud #ilmupengetahuan #kisahparanabi #shorts",
+ "tags": [
+  "nabi daud",
+  "nabi daud dan besi",
+  "besi dilunakkan",
+  "zaman besi",
+  "ilmu di zaman nabi",
+  "ilmu pengetahuan zaman nabi",
+  "teknologi zaman nabi",
+  "kisah nabi daud",
+  "kisah para nabi",
+  "pengetahuan dalam al quran",
+  "kisah islami",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Berapa panas besi melunak? 🔥",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#120804",
+  "bg2": "#7a3a14",
+  "accent": "#ff9a52",
+  "hl": "#ffd98a"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "ILMU DI ZAMAN NABI",
+  "big": "NABI DAUD"
+ },
+ "comment": "Menurutmu, ilmu apa lagi di zaman nabi yang menarik? 🔥",
+ "en": {
+  "title": "Prophet Dawud and Softened Iron: Knowledge in the Age of the Prophets #shorts",
+  "description": "The Qur'an says Allah softened iron for Prophet Dawud (David) so he could make coats of mail. A look at ironworking in the Iron Age."
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-008-nabi-nuh-kapal",
+ "kind": "sains",
+ "series": "Ilmu di Zaman Nabi",
+ "playlist": "Ilmu di Zaman Nabi",
+ "subject": "nabi nuh",
+ "title": "Kapal Zaman Kuno: Teknologi di Zaman Nabi Nuh #shorts",
+ "hook": "KAPAL ZAMAN KUNO",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Kapal besar dari kayu... sudah dibuat sejak ribuan tahun lalu.",
+   "show": "Kapal besar dari kayu... sudah dibuat sejak ribuan tahun lalu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge ancient wooden ship made of cedar planks on a desert sand at golden hour, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Nuh ‘alaihissalam diperintah: buatlah kapal di bawah pengawasan Kami.",
+   "show": "Nabi Nuh ‘alaihissalam diperintah: buatlah kapal di bawah pengawasan Kami.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast wooden ship frame under construction in a valley at dusk, timber, golden light, no people",
+    "stacked cedar logs and wooden planks in a shipyard at sunset"
+   ],
+   "caption": "QS. HUD : 37"
+  },
+  {
+   "speaker": "n",
+   "say": "Zaman itu belum ada mesin, apalagi baja.",
+   "show": "Zaman itu belum ada mesin, apalagi baja.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient wooden hand saw and rope tools on timber planks in warm light, macro"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bukti arkeologi: Kapal Khufu di Mesir, ditemukan tahun 1954.",
+   "show": "Bukti arkeologi: Kapal Khufu di Mesir, ditemukan tahun 1954.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a reconstructed ancient Egyptian wooden ship in a museum hall lit by warm lights, no people",
+    "ancient egyptian ship hull with curved planks, warm light"
+   ],
+   "caption": "KAPAL KHUFU · 1954"
+  },
+  {
+   "speaker": "n",
+   "say": "Panjangnya sekitar 43 meter. Usianya sekitar 4.500 tahun.",
+   "show": "Panjangnya sekitar 43 meter. Usianya sekitar 4.500 tahun.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a long elegant wooden ship hull seen from the side in warm light, no people",
+    "wooden ship planks tightly joined with ropes, close-up"
+   ],
+   "caption": "±43 METER · ±4.500 TAHUN"
+  },
+  {
+   "speaker": "n",
+   "say": "Papan kayu cedarnya disusun rapi, lalu diikat dengan tali.",
+   "show": "Papan kayu cedarnya disusun rapi, lalu diikat dengan tali.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "close-up of wooden planks lashed together with thick ropes, warm light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Itu bukan kapal Nabi Nuh. Tapi bukti manusia kuno pandai membuat kapal.",
+   "show": "Itu bukan kapal Nabi Nuh. Tapi bukti manusia kuno pandai membuat kapal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm golden sea at sunrise with an old wooden ship far in the distance"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Al-Qur'an menyebut kapal Nabi Nuh sebagai pelajaran bagi alam semesta.",
+   "show": "Al-Qur'an menyebut kapal Nabi Nuh sebagai pelajaran bagi alam semesta.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over calm water with soft light rays, hopeful"
+   ],
+   "caption": "QS. AL-'ANKABUT : 15"
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk ilmu berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk ilmu berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Ilmu berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/11/37-38",
+  "https://quran.com/29/15",
+  "https://quran.com/23/27",
+  "https://en.wikipedia.org/wiki/Khufu_ship",
+  "https://en.wikipedia.org/wiki/Boat"
+ ],
+ "description": "Teknologi kapal di zaman kuno, dan perintah Allah kepada Nabi Nuh untuk membuat kapal. Ilmu pengetahuan di era para nabi.\nIlmu di zaman nabi, kisah Nabi Nuh, arkeologi kapal kuno, pengetahuan dalam Al-Qur'an.\n\nAl-Qur'an mencatat perintah kepada Nabi Nuh untuk membuat kapal. Arkeologi menunjukkan manusia kuno mampu membuat kapal besar dari kayu: Kapal Khufu di Mesir, sekitar 43 meter dan berusia sekitar 4.500 tahun, dibuat dari papan kayu cedar yang diikat dengan tali. Kapal Khufu bukan kapal Nabi Nuh, tetapi menjadi bukti kemampuan teknologi masa itu.\n\nSumber (Al-Qur'an):\n- QS. Hud 11:37–38 https://quran.com/11/37-38\n- QS. Al-'Ankabut 29:15 https://quran.com/29/15\n- QS. Al-Mu'minun 23:27 https://quran.com/23/27\nSumber (sains):\n- https://en.wikipedia.org/wiki/Khufu_ship\n- https://en.wikipedia.org/wiki/Boat\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuzamannabi #nabinuh #ilmupengetahuan #kisahparanabi #shorts",
+ "tags": [
+  "kapal nabi nuh",
+  "teknologi kapal kuno",
+  "kapal khufu",
+  "ilmu di zaman nabi",
+  "ilmu pengetahuan zaman nabi",
+  "teknologi zaman nabi",
+  "kisah nabi nuh",
+  "kisah para nabi",
+  "pengetahuan dalam al quran",
+  "arkeologi kapal",
+  "kisah islami",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Dari kayu apa kapalnya? ⛵",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "ILMU DI ZAMAN NABI",
+  "big": "TEKNOLOGI KAPAL"
+ },
+ "comment": "Menurutmu, bagaimana manusia kuno membuat kapal sebesar itu? ⛵",
+ "en": {
+  "title": "Ancient Ships: Technology in the Age of Prophet Nuh #shorts",
+  "description": "The Qur'an says Nuh was told to build a ship. Archaeology shows ancient people could build large wooden ships, such as the 43-metre Khufu ship, about 4,500 years old."
+ }
+}

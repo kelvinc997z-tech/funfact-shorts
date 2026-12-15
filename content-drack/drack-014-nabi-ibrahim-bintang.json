@@ -1,0 +1,171 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-014-nabi-ibrahim-bintang",
+ "kind": "sains",
+ "series": "Ilmu di Zaman Nabi",
+ "playlist": "Ilmu di Zaman Nabi",
+ "subject": "nabi ibrahim",
+ "title": "Nabi Ibrahim Mengamati Bintang, Bulan, dan Matahari #shorts",
+ "hook": "MENCARI TUHAN DI LANGIT",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia mencari Tuhan... lewat langit malam.",
+   "show": "Ia mencari Tuhan... lewat langit malam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast desert night sky filled with stars and the milky way over quiet dunes, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Ibrahim ‘alaihissalam melihat sebuah bintang bersinar di malam hari.",
+   "show": "Nabi Ibrahim ‘alaihissalam melihat sebuah bintang bersinar di malam hari.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single bright star shining above a dark desert horizon at dusk, no people"
+   ],
+   "caption": "QS. AL-AN'AM : 76"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia berkata: inikah Tuhanku? Lalu bintang itu tenggelam.",
+   "show": "Ia berkata: inikah Tuhanku? Lalu bintang itu tenggelam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a bright star sinking toward the horizon of a dark desert at twilight, quiet"
+   ],
+   "caption": "QS. AL-AN'AM : 76"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia melihat bulan terbit. Lalu bulan pun tenggelam.",
+   "show": "Ia melihat bulan terbit. Lalu bulan pun tenggelam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a large full moon rising over desert dunes then setting, silver light, no people",
+    "a silver moon low on the horizon over still sand dunes"
+   ],
+   "caption": "QS. AL-AN'AM : 77"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia melihat matahari yang besar. Lalu matahari pun terbenam.",
+   "show": "Ia melihat matahari yang besar. Lalu matahari pun terbenam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a huge golden sun setting over desert dunes, orange sky, no people"
+   ],
+   "caption": "QS. AL-AN'AM : 78"
+  },
+  {
+   "speaker": "n",
+   "say": "Kini kita tahu: semua itu tampak terbit dan tenggelam karena Bumi berputar sekali dalam sekitar 24 jam.",
+   "show": "Kini kita tahu: semua itu tampak terbit dan tenggelam karena Bumi berputar sekali dalam sekitar 24 jam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the earth rotating slowly in black space with a thin line of sunrise, stylized",
+    "a time-lapse like sky with star trails over a desert, long exposure feel"
+   ],
+   "caption": "BUMI BERPUTAR ±24 JAM"
+  },
+  {
+   "speaker": "n",
+   "say": "Ibrahim menyimpulkan: yang tenggelam tak layak disembah.",
+   "show": "Ibrahim menyimpulkan: yang tenggelam tak layak disembah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm sunrise over the desert with golden light, hopeful"
+   ],
+   "caption": "QS. AL-AN'AM : 76–79"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia bernalar dari apa yang ia amati... sampai kepada Tuhan Pencipta langit dan bumi.",
+   "show": "Ia bernalar dari apa yang ia amati... sampai kepada Tuhan Pencipta langit dan bumi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast starry sky above a quiet desert with a crescent moon, serene"
+   ],
+   "caption": "QS. AL-AN'AM : 79"
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk ilmu berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk ilmu berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Ilmu berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/6/75-79",
+  "https://en.wikipedia.org/wiki/Earth%27s_rotation"
+ ],
+ "description": "Nabi Ibrahim mengamati bintang, bulan, dan matahari dalam Al-Qur'an, lalu menyimpulkan bahwa yang tenggelam tak layak disembah. Ilmu pengetahuan di era para nabi, astronomi dan penalaran.\nIlmu di zaman nabi, kisah Nabi Ibrahim, pengetahuan dalam Al-Qur'an.\n\nDalam Al-Qur'an, Ibrahim melihat bintang, bulan, dan matahari yang terbit lalu tenggelam, kemudian menghadapkan wajahnya kepada Yang menciptakan langit dan bumi. Menurut sains, benda langit tampak terbit dan tenggelam karena Bumi berputar sekali dalam sekitar 24 jam. Penjelasan ini dari ilmu astronomi modern, bukan bagian dari ayat.\n\nPelajaran: mengamati alam bisa menuntun kita merenung.\n\nSumber (Al-Qur'an):\n- QS. Al-An'am 6:75–79 https://quran.com/6/75-79\nSumber (sains):\n- https://en.wikipedia.org/wiki/Earth%27s_rotation\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuzamannabi #nabiibrahim #astronomi #kisahparanabi #shorts",
+ "tags": [
+  "nabi ibrahim",
+  "nabi ibrahim dan bintang",
+  "kisah nabi ibrahim",
+  "astronomi zaman nabi",
+  "ilmu di zaman nabi",
+  "ilmu pengetahuan zaman nabi",
+  "bumi berputar",
+  "surat al anam",
+  "kisah para nabi",
+  "pengetahuan dalam al quran",
+  "kisah islami",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Kenapa bintang 'tenggelam'? 🌙",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#050814",
+  "bg2": "#2a2a6a",
+  "accent": "#9fb4ff",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "ILMU DI ZAMAN NABI",
+  "big": "NABI IBRAHIM"
+ },
+ "comment": "Pernah merenung seperti Nabi Ibrahim saat melihat langit? 🌙",
+ "en": {
+  "title": "Prophet Ibrahim Observes the Star, Moon and Sun #shorts",
+  "description": "In the Qur'an, Ibrahim reasoned from the star, moon and sun that set. Today we know they set because Earth rotates about once every 24 hours."
+ }
+}

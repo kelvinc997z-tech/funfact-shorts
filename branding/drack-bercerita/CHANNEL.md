@@ -50,21 +50,14 @@ Kurang dari 500 karakter. Tempel apa adanya:
 "drack bercerita" "kisah nabi" "kisah para nabi" "kisah rasul" "kisah nabi dan rasul" "cerita islami" "kisah islami" "kisah dalam al quran" "ilmu pengetahuan" "fakta sains" "fakta ilmiah" "alam semesta" "luar angkasa" "tubuh manusia" "sejarah peradaban" "sains dan al quran" "edukasi" "cerita anak muslim" "fakta unik" "shorts edukasi"
 ```
 
-## Rencana konten campuran
+## Rencana konten
 
-### Kategori (rotasi mingguan)
+Dua jalur, tayang 12.00 dan 17.40 WIB:
 
-| Hari | Kategori | Contoh topik |
-|---|---|---|
-| Sen | Kisah Nabi | Nabi Nuh & bahtera; Nabi Yunus di perut ikan |
-| Sel | Alam Semesta | Seberapa besar matahari; lubang hitam pertama yang difoto (EHT 2019) |
-| Rab | Kisah Nabi | Nabi Musa & laut terbelah; Nabi Sulaiman & semut |
-| Kam | Tubuh Manusia | Kenapa jantung tak pernah lelah; berapa sel yang mati tiap detik |
-| Jum | Kisah Nabi / Kisah Al-Qur'an | Ashabul Kahfi; Nabi Ibrahim & api |
-| Sab | Bumi & Alam | Palung Mariana; bagaimana mutiara terbentuk |
-| Min | Sejarah Peradaban / Ilmuwan Muslim | Al-Khawarizmi & aljabar; Ibnu al-Haytham & optik |
-
-Kalau satu kategori jelas lebih banyak ditonton (cek analytics setelah 2–3 minggu), porsinya ditambah.
+1. **Kisah Para Nabi** (playlist "Kisah Para Nabi"): kisah nabi dan rasul dari Al-Qur'an.
+2. **Ilmu di Zaman Nabi** (playlist "Ilmu di Zaman Nabi"): ilmu pengetahuan dan teknologi pada masa para nabi, dikaitkan dengan ayat yang relevan.
+   - Contoh: besi yang dilunakkan untuk Nabi Daud, teknologi kapal di zaman Nabi Nuh, strategi pangan Nabi Yusuf, logam di zaman Nabi Sulaiman, pengamatan langit Nabi Ibrahim, madu dalam Al-Qur'an.
+   - Ide berikutnya: pertanian dan irigasi Mesir kuno, kalender dan bintang untuk navigasi, kedokteran dan herbal kuno, bangunan batu kuno, tulisan dan tinta.
 
 ### Aturan naskah: Kisah Nabi
 
@@ -76,18 +69,15 @@ Kalau satu kategori jelas lebih banyak ditonton (cek analytics setelah 2–3 min
 - **Kata:**
   - Pakai "Nabi …" / "Nabi … ‘alaihissalam" di penyebutan pertama.
   - Tidak boleh mengarang dialog yang tidak ada di sumber.
-  - Tidak boleh ada tulisan Arab di gambar. Kalau perlu teks ayat, ketik sebagai teks Latin atau terjemahan di subtitle.
-- **Review:** naskah kisah nabi WAJIB dibaca pemilik (atau ustadz) sebelum diunggah, jadi tidak lewat upload otomatis tanpa cek.
+  - Tidak boleh ada tulisan Arab di gambar.
+- **Review:** naskah WAJIB disetujui pemilik sebelum tayang (`"approved": true`).
 
-### Aturan naskah: Sains
+### Aturan naskah: Ilmu di Zaman Nabi
 
-- Minimal **2 sumber kredibel** per video, dicantumkan di deskripsi:
-  - lembaga: NASA, ESA, BRIN/LAPAN, NOAA, USGS, WHO, NIH;
-  - jurnal: Nature, Science, PNAS, The Lancet;
-  - universitas atau ensiklopedia: Britannica.
-- **Angka:** tulis sumbernya di file konten (`sources`), dan bulatkan dengan jujur ("sekitar", "lebih dari").
-- **Klaim yang masih diteliti** disebut "menurut penelitian tahun …" atau "ilmuwan menduga …". Jangan disajikan sebagai fakta pasti.
-- **Sains + Al-Qur'an:** boleh menyebut ayat yang relevan sebagai renungan. Jangan mengklaim "Al-Qur'an sudah membuktikan X" kalau para ulama atau ilmuwan masih berbeda pendapat.
+- Satu topik = satu nabi atau satu peristiwa dalam Al-Qur'an, lalu penjelasan ilmunya (arkeologi, fisika, biologi).
+- Minimal **2 sumber kredibel** untuk bagian ilmiah (Wikipedia hanya sebagai penunjuk, lebih baik NASA, NIH, jurnal, museum, universitas) ditambah ayat yang dirujuk.
+- Pisahkan jelas: apa yang **dikatakan ayat** dan apa yang **ditemukan sains**. Jangan mengklaim "Al-Qur'an membuktikan sains modern" dan jangan menyebut temuan arkeologi sebagai bukti kisah nabi tertentu (contoh: Kapal Khufu bukan kapal Nabi Nuh).
+- Angka dibulatkan jujur ("sekitar", "lebih dari").
 
 ### Format video
 

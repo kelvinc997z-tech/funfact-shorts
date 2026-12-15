@@ -1,0 +1,173 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-010-nabi-yusuf-pangan",
+ "kind": "sains",
+ "series": "Ilmu di Zaman Nabi",
+ "playlist": "Ilmu di Zaman Nabi",
+ "subject": "nabi yusuf",
+ "title": "Strategi Pangan Nabi Yusuf: Menyimpan Gandum 7 Tahun #shorts",
+ "hook": "RENCANA 14 TAHUN",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu rencana menyelamatkan sebuah negeri dari kelaparan.",
+   "show": "Satu rencana menyelamatkan sebuah negeri dari kelaparan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "huge ancient mud brick granaries filled with golden wheat in a desert city, golden light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Yusuf ‘alaihissalam menafsirkan mimpi sang raja: tujuh tahun subur, lalu tujuh tahun paceklik.",
+   "show": "Nabi Yusuf ‘alaihissalam menafsirkan mimpi sang raja: tujuh tahun subur, lalu tujuh tahun paceklik.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "seven plump golden ears of wheat and seven thin ears, dreamlike golden light",
+    "a great green and golden field of wheat along a river at sunrise"
+   ],
+   "caption": "QS. YUSUF : 47–48"
+  },
+  {
+   "speaker": "n",
+   "say": "Strateginya: simpan hasil panen, dan makan hanya sedikit.",
+   "show": "Strateginya: simpan hasil panen, dan makan hanya sedikit.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "baskets of freshly harvested golden wheat stacked beside a storehouse, warm light, no people",
+    "sacks of grain stacked in a cool stone storehouse, dust rays"
+   ],
+   "caption": "QS. YUSUF : 47"
+  },
+  {
+   "speaker": "n",
+   "say": "Lumbung gandum Mesir kuno tergambar di lukisan dan model makam.",
+   "show": "Lumbung gandum Mesir kuno tergambar di lukisan dan model makam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small ancient clay model of a granary with little steps and a roof, museum light, no people",
+    "an ancient painted tomb wall with wheat fields and storehouses, warm light, no people"
+   ],
+   "caption": "LUMBUNG MESIR KUNO"
+  },
+  {
+   "speaker": "n",
+   "say": "Sungai Nil membuat tanahnya subur, jadi panen bisa melimpah di tahun baik.",
+   "show": "Sungai Nil membuat tanahnya subur, jadi panen bisa melimpah di tahun baik.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the Nile river at sunrise with green banks and golden fields and palm trees, wide shot"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu paceklik datang. Persediaan itu menolong banyak orang.",
+   "show": "Lalu paceklik datang. Persediaan itu menolong banyak orang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dry cracked golden land under a pale sky, withered plants, golden haze, no people",
+    "a storehouse door open with golden grain shining inside, soft light"
+   ],
+   "caption": "QS. YUSUF : 48"
+  },
+  {
+   "speaker": "n",
+   "say": "Orang dari negeri sekitar pun datang membeli bahan pangan.",
+   "show": "Orang dari negeri sekitar pun datang membeli bahan pangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long caravan of tiny silhouettes crossing the desert toward an ancient city at sunrise"
+   ],
+   "caption": "QS. YUSUF : 58"
+  },
+  {
+   "speaker": "n",
+   "say": "Perencanaan yang matang... bisa menyelamatkan banyak nyawa.",
+   "show": "Perencanaan yang matang... bisa menyelamatkan banyak nyawa.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over a lush green field beside a river, calm and hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk ilmu berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk ilmu berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Ilmu berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/12/47-49",
+  "https://quran.com/12/54-56",
+  "https://en.wikipedia.org/wiki/Granary",
+  "https://en.wikipedia.org/wiki/Agriculture_in_ancient_Egypt"
+ ],
+ "description": "Strategi pangan Nabi Yusuf: menyimpan hasil panen selama tujuh tahun subur untuk menghadapi tujuh tahun paceklik. Ilmu pengetahuan di zaman para nabi, manajemen pangan dan lumbung gandum Mesir kuno.\nIlmu di zaman nabi, kisah Nabi Yusuf, pengetahuan dalam Al-Qur'an.\n\nDalam Al-Qur'an, Yusuf menyarankan agar hasil panen disimpan dan hanya sedikit yang dimakan. Lumbung gandum sudah dikenal di Mesir kuno dan tergambar di lukisan serta model makam. Persediaan itu kemudian menolong orang banyak saat paceklik.\n\nPelajaran: perencanaan yang matang adalah bagian dari ikhtiar.\n\nSumber (Al-Qur'an):\n- QS. Yusuf 12:47–49 https://quran.com/12/47-49\n- QS. Yusuf 12:54–56 https://quran.com/12/54-56\nSumber (sains):\n- https://en.wikipedia.org/wiki/Granary\n- https://en.wikipedia.org/wiki/Agriculture_in_ancient_Egypt\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuzamannabi #nabiyusuf #ilmupengetahuan #kisahparanabi #shorts",
+ "tags": [
+  "strategi pangan nabi yusuf",
+  "nabi yusuf",
+  "lumbung mesir kuno",
+  "tujuh tahun paceklik",
+  "ilmu di zaman nabi",
+  "ilmu pengetahuan zaman nabi",
+  "manajemen pangan",
+  "kisah nabi yusuf",
+  "kisah para nabi",
+  "pengetahuan dalam al quran",
+  "kisah islami",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa kata Yusuf soal bulir? 🌾",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "ILMU DI ZAMAN NABI",
+  "big": "STRATEGI PANGAN"
+ },
+ "comment": "Menurutmu, pelajaran apa dari manajemen pangan Nabi Yusuf? 🌾",
+ "en": {
+  "title": "Prophet Yusuf's Food Strategy: Storing Grain for Seven Years #shorts",
+  "description": "In the Qur'an, Yusuf told the king to store grain during seven fertile years to face seven hard years. A look at ancient Egyptian granaries."
+ }
+}

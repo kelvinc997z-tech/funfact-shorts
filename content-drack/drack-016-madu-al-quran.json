@@ -1,0 +1,169 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-016-madu-al-quran",
+ "kind": "sains",
+ "series": "Ilmu di Zaman Nabi",
+ "playlist": "Ilmu di Zaman Nabi",
+ "subject": "madu",
+ "title": "Madu dalam Al-Qur'an dan Sains: Obat Bagi Manusia #shorts",
+ "hook": "MADU: OBAT BAGI MANUSIA",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Allah menyebut lebah... dan madu sebagai penyembuh.",
+   "show": "Allah menyebut lebah... dan madu sebagai penyembuh.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a honeybee on a flower in golden macro light, shallow depth of field"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Surah An-Nahl menyebut: dari perut lebah keluar minuman beraneka warna.",
+   "show": "Surah An-Nahl menyebut: dari perut lebah keluar minuman beraneka warna.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden honey dripping from a wooden dipper into a jar, warm light, macro",
+    "a wild beehive hanging on a branch in golden evening light"
+   ],
+   "caption": "QS. AN-NAHL : 69"
+  },
+  {
+   "speaker": "n",
+   "say": "Di dalamnya terdapat obat bagi manusia.",
+   "show": "Di dalamnya terdapat obat bagi manusia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a jar of golden honey glowing in morning light beside a spoon, wooden table"
+   ],
+   "caption": "QS. AN-NAHL : 69"
+  },
+  {
+   "speaker": "n",
+   "say": "Lukisan gua di Spanyol berusia sedikitnya 8.000 tahun menggambarkan pengumpul madu.",
+   "show": "Lukisan gua di Spanyol berusia sedikitnya 8.000 tahun menggambarkan pengumpul madu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an ancient cave wall painting of tiny figures collecting honey, torch light, no faces",
+    "cave wall with simple red ochre paintings of bees nest, warm torch glow"
+   ],
+   "caption": "≥ 8.000 TAHUN"
+  },
+  {
+   "speaker": "n",
+   "say": "Sisa madu tertua yang ditemukan di Georgia berusia sekitar 5.000 tahun.",
+   "show": "Sisa madu tertua yang ditemukan di Georgia berusia sekitar 5.000 tahun.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient clay pot with dried golden residue in museum light, no people"
+   ],
+   "caption": "±5.000 TAHUN · GEORGIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Penelitian menunjukkan madu punya sifat antibakteri.",
+   "show": "Penelitian menunjukkan madu punya sifat antibakteri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a glass petri-dish-like glowing amber droplet on dark background, scientific macro, golden light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Salah satu penyebabnya: enzim lebah menghasilkan hidrogen peroksida.",
+   "show": "Salah satu penyebabnya: enzim lebah menghasilkan hidrogen peroksida.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden honey with tiny bubbles in macro light, amber glow"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tetap ingat: ini informasi umum, bukan pengganti dokter.",
+   "show": "Tetap ingat: ini informasi umum, bukan pengganti dokter.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm light on a jar of honey on a wooden table at sunrise, calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk ilmu berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk ilmu berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Ilmu berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/16/68-69",
+  "https://en.wikipedia.org/wiki/Honey",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6963415/"
+ ],
+ "description": "Madu dalam Al-Qur'an dan sains: Surah An-Nahl menyebut di dalam madu ada obat bagi manusia, dan penelitian menunjukkan madu memiliki sifat antibakteri. Ilmu pengetahuan di era para nabi.\nIlmu di zaman nabi, madu dan kesehatan, pengetahuan dalam Al-Qur'an.\n\nSisa madu tertua yang ditemukan di Georgia berusia sekitar 4.700 hingga 5.500 tahun. Salah satu penyebab sifat antibakterinya adalah hidrogen peroksida yang dihasilkan enzim lebah. Informasi ini bersifat edukasi umum dan bukan pengganti nasihat dokter.\n\nSumber (Al-Qur'an):\n- QS. An-Nahl 16:68–69 https://quran.com/16/68-69\nSumber (sains):\n- https://en.wikipedia.org/wiki/Honey\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC6963415/\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuzamannabi #madu #ilmupengetahuan #alquran #shorts",
+ "tags": [
+  "madu dalam al quran",
+  "khasiat madu",
+  "madu dan sains",
+  "manfaat madu",
+  "surat an nahl",
+  "ilmu di zaman nabi",
+  "ilmu pengetahuan zaman nabi",
+  "madu antibakteri",
+  "kisah para nabi",
+  "pengetahuan dalam al quran",
+  "kisah islami",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Berapa tua madu tertua? 🍯",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#120c04",
+  "bg2": "#8a5a14",
+  "accent": "#ffcc6a",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "ILMU DI ZAMAN NABI",
+  "big": "MADU"
+ },
+ "comment": "Kamu suka madu? Tulis cara kamu menikmatinya 🍯",
+ "en": {
+  "title": "Honey in the Qur'an and Science #shorts",
+  "description": "Surah An-Nahl says honey contains healing for people. Studies show honey has antibacterial properties, and the oldest honey found is about 4,700-5,500 years old."
+ }
+}
