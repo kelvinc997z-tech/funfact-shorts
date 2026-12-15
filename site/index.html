@@ -298,7 +298,7 @@ const SLOTS=[["drack","12:00"],["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-let VID={},fltCh="all",NEWS=null;
+let VID={},fltCh="all",NEWS=null,IGL=null,igErr="";
 let tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -474,7 +474,7 @@ function renderTabs(){
     const b=el("button");b.setAttribute("role","tab");b.setAttribute("aria-selected",String(k===tab));
     b.innerHTML='<svg viewBox="0 0 24 24">'+(IC[k==="ringkasan"?"ring":k])+'</svg>';b.append(document.createTextNode(n));
     if(k==="keputusan"&&w)b.append(el("span","n",String(w)));
-    b.onclick=()=>{tab=k;render()};t.append(b);
+    b.onclick=()=>{tab=k;render();if(k==="ig")pollIg()};t.append(b);
   });
 }
 /* ---- jadwal ---- */
@@ -685,7 +685,34 @@ function renderUsulan(v){
   v.append(g);
 }
 
+async function pollIg(){
+  if(document.hidden||!ready||tab!=="ig")return;
+  try{
+    const r=await fetch("/api/ig",{method:"POST"});const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
+    IGL=j;igErr="";
+  }catch(e){igErr=String(e.message||e);IGL=null}
+  if(tab==="ig")render();
+}
+function igLive(v){
+  const bx=el("div","card"),hd=el("div","hd"),l=el("div");l.append(el("h2",null,"Live dari Instagram"));
+  l.append(el("div","sub",IGL?"Terhubung ke Instagram, diperbarui "+new Date(IGL.at).toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB":igErr?"Live belum tersambung: "+igErr:"Menghubungkan ke Instagram."));hd.append(l);bx.append(hd);
+  if(IGL){
+    const sum=k=>IGL.media.reduce((a,m)=>a+(m[k]||0),0);
+    const tl=el("div","tiles");
+    [[IGL.followers,"follower"],[IGL.posts,"post"],[sum("views"),"tayangan (12 post terakhir)"],[sum("likes"),"suka"],[sum("reach"),"jangkauan"],[sum("saved"),"simpan"],[sum("shares"),"bagikan"]].forEach(([n,t])=>{const e=el("div","tile");e.append(el("b",null,fmt(n)),el("span",null,t));tl.append(e)});
+    bx.append(tl);
+    const w=el("div","wrapx"),t=el("table","tbl"),hr=el("tr");
+    ["Post","Tayang","Tayangan","Jangkauan","Suka","Komentar","Simpan","Bagikan"].forEach(x=>hr.append(el("th",null,x)));
+    const th=el("thead");th.append(hr);t.append(th);const tb=el("tbody");
+    IGL.media.forEach(m=>{const tr=el("tr"),a=el("td","t");const ln=el("a",null,m.cap||m.id);ln.href=m.url;ln.target="_blank";ln.rel="noopener";a.append(ln);tr.append(a,el("td",null,whenTxt(m.at)));
+      [m.views,m.reach,m.likes,m.comments,m.saved,m.shares].forEach(n=>tr.append(el("td",null,n==null?"-":fmt(n))));tb.append(tr)});
+    t.append(tb);w.append(t);bx.append(w);
+  }
+  v.append(bx);
+}
 function renderInstagram(v){
+  igLive(v);
   if(!NEWS||!NEWS.items){v.append(el("div","card empty","Data Drack News belum dimuat."));return}
   const it=NEWS.items,pub=it.filter(x=>x.status==="published"),now=Date.now(),q=it.filter(x=>x.status!=="published"&&new Date(x.at)>now-3600e3),lost=it.filter(x=>x.status!=="published"&&new Date(x.at)<=now-3600e3);
   const hs=NEWS.hist||[],f0=hs.length?hs[0].f:null,d0=hs.length?hs[0].d:"";
@@ -758,7 +785,7 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
-render();load().then(pollLive);setInterval(pollLive,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
+render();load().then(pollLive);setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>
