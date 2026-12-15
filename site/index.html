@@ -31,20 +31,20 @@ h1,h2,h3{text-wrap:balance;margin:0}
 a{color:var(--drack)}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--lav);outline-offset:2px}
-.app{max-width:1240px;margin:0 auto;background:var(--app);border-radius:26px;display:grid;grid-template-columns:200px 1fr;min-height:calc(100vh - 40px);overflow:hidden}
+.app{max-width:1240px;margin:0 auto;background:var(--app);border-radius:26px;display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr;min-height:calc(100vh - 40px);overflow:hidden}
 @media(max-width:900px){.app{grid-template-columns:1fr;border-radius:0;min-height:100vh}}
-aside{padding:22px 14px;display:flex;flex-direction:column;gap:6px}
-.brand{font-weight:700;letter-spacing:.14em;font-size:13px;padding:2px 10px 20px;display:flex;gap:8px;align-items:center}
+aside{padding:14px 22px;display:flex;flex-direction:row;align-items:center;gap:14px;overflow-x:auto;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;letter-spacing:.14em;font-size:13px;padding:0 8px 0 0;display:flex;gap:8px;align-items:center}
 .brand i{width:18px;height:18px;border-radius:6px;background:var(--lav);display:inline-block}
-nav{display:flex;flex-direction:column;gap:2px}
-nav button{display:flex;align-items:center;gap:10px;background:none;border:0;border-radius:10px;padding:9px 12px;cursor:pointer;color:var(--mute);text-align:left}
+nav{display:flex;flex-direction:row;gap:4px}
+nav button{display:flex;align-items:center;gap:8px;white-space:nowrap;background:none;border:0;border-radius:10px;padding:9px 14px;cursor:pointer;color:var(--mute);text-align:left}
 nav button:hover{color:var(--ink)}
 nav button[aria-selected="true"]{background:var(--card);color:var(--ink);font-weight:600}
 nav svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav .n{margin-left:auto;font-size:11px;font-weight:700;background:var(--org);color:#2a1408;border-radius:9px;padding:0 7px}
-.side-foot{margin-top:auto;padding:10px 12px;color:var(--mute);font-size:12px}
-@media(max-width:900px){aside{flex-direction:row;align-items:center;padding:12px;overflow-x:auto;gap:6px}.brand{padding:0 8px 0 4px}nav{flex-direction:row}nav button{white-space:nowrap}.side-foot{display:none}}
-main{padding:22px 22px 28px 8px;min-width:0}
+.side-foot{display:none}
+@media(max-width:900px){aside{padding:12px}}
+main{padding:22px 22px 28px;min-width:0}
 @media(max-width:900px){main{padding:4px 14px 24px}}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .top h1{font:700 26px/1.2 var(--sans)}
@@ -147,6 +147,11 @@ tr.rise{animation-duration:.4s}
 .chart .dotp{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .4s 1.2s cubic-bezier(.3,1.6,.5,1)}.chart .dotp.on{transform:scale(1)}
 .arc{transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1)}
 .hero .big{font-variant-numeric:tabular-nums}
+.hero .big small{font-size:13px;font-weight:600;opacity:.7;letter-spacing:0}
+.lv{margin-left:8px;font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:7px;background:#2a285822}
+.lv.on{background:#2a2858;color:#fff}
+.lv.on:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#7cf0b0;margin-right:6px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.rise,.pg>*,.pg .vgrid>*,.pg .cal>*{animation:none!important}.bcol .bar,.chart .ln,.chart .area,.chart .dotp,.arc{transition:none!important}}
 .reqfab{position:fixed;right:18px;bottom:18px;z-index:20;border:0;border-radius:24px;background:var(--lav);color:var(--lavink);font:700 14px var(--sans);padding:12px 20px;cursor:pointer;box-shadow:0 8px 26px #0005;transition:transform .2s}
 .reqfab:hover{transform:translateY(-2px)}
@@ -278,10 +283,10 @@ function cardHd(title,sub,right){const hd=el("div","hd"),l=el("div");l.append(el
 const RE=React.createElement,{useState,useEffect,useRef}=React;
 const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function useCount(to,ms){
-  const [n,setN]=useState(REDUCED?to:0);
+  const [n,setN]=useState(REDUCED?to:0),from=useRef(0);
   useEffect(()=>{
     if(REDUCED){setN(to);return}
-    let raf,t0;const f=t=>{t0=t0||t;const p=Math.min(1,(t-t0)/(ms||1000));setN(Math.round(to*(1-Math.pow(1-p,4))));if(p<1)raf=requestAnimationFrame(f)};
+    let raf,t0;const a=from.current;const f=t=>{t0=t0||t;const p=Math.min(1,(t-t0)/(ms||1000));const v=Math.round(a+(to-a)*(1-Math.pow(1-p,4)));setN(v);from.current=v;if(p<1)raf=requestAnimationFrame(f)};
     raf=requestAnimationFrame(f);return()=>cancelAnimationFrame(raf);
   },[to]);
   return n;
@@ -290,13 +295,24 @@ function useGo(dep){const [go,setGo]=useState(REDUCED);useEffect(()=>{if(REDUCED
 const Num=({v})=>RE("span",null,fmt(useCount(v)));
 function Seg({v,set}){return RE("div",{className:"seg",role:"group"},[["kokoh","Kokoh"],["drack","Drack"]].map(([k,n])=>RE("button",{key:k,"aria-pressed":v===k,onClick:()=>set(k)},n)))}
 const Hd=({t,s,r})=>RE("div",{className:"hd"},RE("div",null,RE("h2",null,t),s&&RE("div",{className:"sub"},s)),r);
+let LIVE=null,liveErr="";
+function chanLive(k){
+  const base=stats&&stats[k];if(!base)return null;
+  const ids=Object.entries(VID).filter(([i,x])=>docs[x.sid]&&docs[x.sid].channel===k);
+  const cut=Date.now()-7*864e5;
+  const tot=ids.reduce((a,[i,x])=>a+x.v,0),wk=ids.filter(([i,x])=>new Date(x.at).getTime()>=cut).reduce((a,[i,x])=>a+x.v,0);
+  const lv=LIVE&&LIVE[k];
+  return{subs:lv?lv.subs:base.subs,total:Math.max(tot,lv?0:0),wk:LIVE?wk:views(base),live:!!lv};
+}
 function Hero(){
   return RE("section",{className:"card hero c4 rise",style:{"--i":0}},
     RE("h2",null,RE("span",{className:"ico"},RE("svg",{viewBox:"0 0 24 24"},RE("path",{d:"M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M21 20v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"}))),"Subscriber dan tayangan 7 hari"),
     !stats?RE("div",{className:"empty"},"Belum ada data."):["kokoh","drack"].map(k=>{
-      const s=stats[k],d=deltaOf(k==="kokoh"?"ks":"ds");
-      return RE("div",{className:"ch",key:k},RE("div",{className:"nm"},NAME[k]),RE("div",{className:"big"},RE(Num,{v:s.subs})),
-        RE("div",{className:"row"},RE("span",{className:"mini"},RE(Num,{v:views(s)})," tayangan, 7 hari"),d&&RE("span",{className:"dl"},d)));
+      const s=chanLive(k),d=deltaOf(k==="kokoh"?"ks":"ds");
+      return RE("div",{className:"ch",key:k},
+        RE("div",{className:"nm"},NAME[k],RE("span",{className:"lv"+(s.live?" on":""),title:s.live?"Dibaca langsung dari YouTube tiap menit":"Dibaca tiap jam"},s.live?"LIVE":"per jam")),
+        RE("div",{className:"big"},RE(Num,{v:s.subs}),RE("small",null," subscriber")),
+        RE("div",{className:"row"},RE("span",{className:"mini"},RE(Num,{v:s.total})," tayangan total"),RE("span",{className:"mini"},RE(Num,{v:s.wk})," dalam 7 hari"),d&&RE("span",{className:"dl"},d)));
     }));
 }
 function Bars({ch,set}){
@@ -585,6 +601,19 @@ function render(){
   v.classList.remove("pg");void v.offsetWidth;v.classList.add("pg");
   ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan})[tab](v);
 }
+async function pollLive(){
+  if(document.hidden||!ready)return;
+  const ids={kokoh:[],drack:[]};
+  Object.entries(VID).forEach(([i,x])=>{const d=docs[x.sid];if(d&&ids[d.channel])ids[d.channel].push(i)});
+  try{
+    const r=await fetch("/api/live",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(ids)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
+    LIVE=j;liveErr="";
+    Object.entries(j.vids||{}).forEach(([i,x])=>{if(VID[i]){VID[i].v=x.v;VID[i].l=x.l;VID[i].c=x.c}});
+    render();
+  }catch(e){liveErr=String(e.message||e);LIVE=null}
+}
 async function load(){
   try{
     const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -608,7 +637,7 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
-render();load();setInterval(load,300000);
+render();load().then(pollLive);setInterval(pollLive,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>
