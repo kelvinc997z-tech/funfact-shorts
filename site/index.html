@@ -393,6 +393,21 @@ function chanLive(k){
   const lv=LIVE&&LIVE[k];
   return{subs:lv?lv.subs:base.subs,total:Math.max(tot,lv?0:0),wk:LIVE?wk:views(base),live:!!lv};
 }
+function igSum(k){return IGL&&IGL.media?IGL.media.reduce((a,m)=>a+(m[k]||0),0):null}
+function IgHero(){
+  const live=!!IGL,f=live?IGL.followers:NEWS&&NEWS.followers;if(f==null)return null;
+  return RE("div",{className:"ch",key:"ig"},
+    RE("div",{className:"nm"},"Drack News (IG)",RE("span",{className:"lv"+(live?" on":""),title:live?"Dibaca langsung dari Instagram tiap menit":"Dari laporan harian repo"},live?"LIVE":"per hari")),
+    RE("div",{className:"big"},RE(Num,{v:f}),RE("small",null," follower")),
+    RE("div",{className:"row"},RE("span",{className:"dl"},"akun Instagram")));
+}
+function IgViews(){
+  const live=!!IGL,v=igSum("views");if(!live&&!NEWS)return null;
+  return RE("div",{className:"ch",key:"ig"},
+    RE("div",{className:"nm"},"Drack News (IG)",RE("span",{className:"lv"+(live?" on":""),title:live?"Dibaca langsung dari Instagram tiap menit":"Butuh token Instagram"},live?"LIVE":"belum tersambung")),
+    RE("div",{className:"big"},v==null?"-":RE(Num,{v}),RE("small",null," total")),
+    RE("div",{className:"row"},RE("span",{className:"mini"},live?RE(Num,{v:igSum("likes")||0}):"-"," suka, 12 post terakhir")));
+}
 function Hero(){
   return RE("section",{className:"card hero c3 rise",style:{"--i":0}},
     RE("h2",null,RE("span",{className:"ico"},RE("svg",{viewBox:"0 0 24 24"},RE("path",{d:"M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M21 20v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"}))),"Subscriber"),
@@ -402,7 +417,8 @@ function Hero(){
         RE("div",{className:"nm"},NAME[k],RE("span",{className:"lv"+(s.live?" on":""),title:s.live?"Dibaca langsung dari YouTube tiap menit":"Dibaca tiap jam"},s.live?"LIVE":"per jam")),
         RE("div",{className:"big",title:s.subs>=1000?"YouTube membulatkan subscriber di atas 1.000 ke tiga angka penting. Angka pastinya ada di YouTube Studio.":""},s.subs>=1000?"\u2248 ":null,RE(Num,{v:s.subs}),RE("small",null," subscriber")),
         RE("div",{className:"row"},d?RE("span",{className:"dl"},d):RE("span",{className:"dl"},"total channel")));
-    }));
+    }),
+    IgHero());
 }
 function Views(){
   return RE("section",{className:"card vw c3 rise",style:{"--i":1}},
@@ -414,6 +430,7 @@ function Views(){
         RE("div",{className:"big"},RE(Num,{v:s.total}),RE("small",null," total")),
         RE("div",{className:"row"},RE("span",{className:"mini"},RE(Num,{v:s.wk})," dalam 7 hari")));
     }),
+    IgViews(),
     RE("div",{className:"livest"},LIVE?"Terhubung ke YouTube, diperbarui "+new Date(LIVE.at).toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB":(liveErr?"Live belum tersambung: "+liveErr:"Menghubungkan ke YouTube...")));
 }
 function Bars({ch,set}){
@@ -698,13 +715,13 @@ function renderUsulan(v){
 }
 
 async function pollIg(){
-  if(document.hidden||!ready||tab!=="ig")return;
+  if(document.hidden||!ready||(tab!=="ig"&&tab!=="ringkasan"))return;
   try{
     const r=await fetch("/api/ig",{method:"POST"});const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
     IGL=j;igErr="";
   }catch(e){igErr=String(e.message||e);IGL=null}
-  if(tab==="ig")render();
+  if(tab==="ig"||tab==="ringkasan")render();
 }
 function igLive(v){
   const bx=el("div","card"),hd=el("div","hd"),l=el("div");l.append(el("h2",null,"Live dari Instagram"));
@@ -797,7 +814,7 @@ $("#reqform").onsubmit=async e=>{
   }catch(x){toast("Gagal mengirim: "+(x.message||x))}
   finally{b.disabled=false}
 };
-render();load().then(pollLive);setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
+render();load().then(()=>{pollLive();pollIg()});setInterval(pollLive,60000);setInterval(pollIg,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>
