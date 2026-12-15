@@ -335,7 +335,7 @@ function Hero(){
       const s=chanLive(k),d=deltaOf(k==="kokoh"?"ks":"ds");
       return RE("div",{className:"ch",key:k},
         RE("div",{className:"nm"},NAME[k],RE("span",{className:"lv"+(s.live?" on":""),title:s.live?"Dibaca langsung dari YouTube tiap menit":"Dibaca tiap jam"},s.live?"LIVE":"per jam")),
-        RE("div",{className:"big"},RE(Num,{v:s.subs}),RE("small",null," subscriber")),
+        RE("div",{className:"big",title:s.subs>=1000?"YouTube membulatkan subscriber di atas 1.000 ke tiga angka penting. Angka pastinya ada di YouTube Studio.":""},s.subs>=1000?"\u2248 ":null,RE(Num,{v:s.subs}),RE("small",null," subscriber")),
         RE("div",{className:"row"},RE("span",{className:"mini"},RE(Num,{v:s.total})," tayangan total"),RE("span",{className:"mini"},RE(Num,{v:s.wk})," dalam 7 hari"),d&&RE("span",{className:"dl"},d)));
     }),
     RE("div",{className:"livest"},LIVE?"Terhubung ke YouTube, diperbarui "+new Date(LIVE.at).toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB":(liveErr?"Live belum tersambung: "+liveErr:"Menghubungkan ke YouTube...")));
