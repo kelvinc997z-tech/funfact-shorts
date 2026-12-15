@@ -79,6 +79,35 @@ Dua jalur, tayang 12.00 dan 17.40 WIB:
 - Pisahkan jelas: apa yang **dikatakan ayat** dan apa yang **ditemukan sains**. Jangan mengklaim "Al-Qur'an membuktikan sains modern" dan jangan menyebut temuan arkeologi sebagai bukti kisah nabi tertentu (contoh: Kapal Khufu bukan kapal Nabi Nuh).
 - Angka dibulatkan jujur ("sekitar", "lebih dari").
 
+### Aturan DALIL (wajib, semua konten Drack tentang nabi)
+
+Berlaku untuk kisah nabi, gaya hidup nabi, dan bab thaharah.
+
+- Setiap klaim tentang nabi, kisahnya, atau gaya hidup/ibadahnya **harus ada dalil**.
+  - **Al-Qur'an:** nama surah + nomor ayat (`QS Al-Ma'idah 5:6`), tautan quran.com di `sources`.
+  - **Hadis:** perawi + kitab + nomor (`HR Muslim no. 223`), derajat **sahih atau hasan saja**.
+  - Tidak boleh memakai hadis daif/maudhu, riwayat Israiliyat tanpa label, atau "katanya".
+- Dalil disebut singkat di narasi ("HR Bukhari") dan lengkap di deskripsi blok "Dalil".
+- Nomor hadis **harus diverifikasi** sebelum naskah ditulis. Catatan: sunnah.com memblokir akses otomatis (403), jadi verifikasi dilakukan pemilik/ustadz atau lewat sumber lain yang bisa dibuka. Naskah tidak boleh `approved: true` sebelum dalilnya dicek.
+- Tidak ada fatwa/hukum fikih buatan sendiri. Kalau ada khilaf ulama, sebutkan "ulama berbeda pendapat".
+
+### Jalur baru: Gaya Hidup Nabi — Bab Thaharah (bersuci)
+
+Status: **rencana, naskah belum ditulis** (menunggu perintah pemilik).
+
+Playlist: "Gaya Hidup Nabi". Usulan topik, semua dalil di bawah masih **perlu diverifikasi** (dari ingatan, belum dicek):
+
+1. Kebersihan sebagian dari iman (HR Muslim no. 223) + QS Al-Baqarah 2:222.
+2. Tata cara wudu Nabi ﷺ (HR Bukhari no. 159, Muslim no. 226) + QS Al-Ma'idah 5:6.
+3. Siwak (HR Bukhari no. 887, Muslim no. 252).
+4. Fitrah: potong kuku, cukur bulu kemaluan, dll. (HR Bukhari no. 5891, Muslim no. 257).
+5. Air itu suci (HR Abu Dawud no. 66, Tirmidzi no. 66; dinilai sahih).
+6. Cahaya wajah dan anggota wudu di hari kiamat (HR Bukhari no. 136, Muslim no. 246).
+7. Masjid Quba yang mencintai orang bersuci (QS At-Taubah 9:108).
+8. Hujan sebagai penyuci (QS Al-Anfal 8:11, Al-Furqan 25:48).
+
+Aturan tambahan: tanpa menampilkan sosok nabi, hanya tangan/air/siluet generik tanpa wajah; narasi menjelaskan, bukan memberi fatwa.
+
 ### Format video
 
 - Shorts 35–45 detik dengan gaya FILM (format yang sama dengan channel horor).
