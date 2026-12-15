@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Horor Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-28-pasar-setan-lawu",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Di tengah hutan, terdengar suara orang berdagang.",
+   "show": "Di tengah hutan, terdengar suara orang berdagang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark misty mountain trail at night with faint warm lights far between trees"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gunung Lawu. Sekitar 3.265 meter di atas laut.",
+   "show": "Gunung Lawu. Sekitar 3.265 meter di atas laut.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a cloud-covered volcanic mountain at dusk in Java, mist",
+    "a narrow mountain trail with fog and pine trees at night"
+   ],
+   "caption": "GUNUNG LAWU · ±3.265 MDPL"
+  },
+  {
+   "speaker": "n",
+   "say": "Gunung ini berada di perbatasan Jawa Tengah dan Jawa Timur.",
+   "show": "Gunung ini berada di perbatasan Jawa Tengah dan Jawa Timur.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide misty mountain range at dawn with layers of fog, quiet"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Cerita pendaki menyebut \"Pasar Setan\" di jalur pendakian.",
+   "show": "Cerita pendaki menyebut \"Pasar Setan\" di jalur pendakian.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "faint warm lantern glows far away among trees in a night forest, mist"
+   ],
+   "caption": "KONON, DI JALUR PENDAKIAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Katanya, pasar itu ramai pada malam tertentu.",
+   "show": "Katanya, pasar itu ramai pada malam tertentu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "empty wooden stalls on a misty mountain clearing at night, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pendaki diingatkan: jangan membeli, jangan menoleh.",
+   "show": "Pendaki diingatkan: jangan membeli, jangan menoleh.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dark trail with a signpost half hidden in fog at night"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bagi pendaki, aturan itu soal sopan santun di gunung.",
+   "show": "Bagi pendaki, aturan itu soal sopan santun di gunung.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a tent glowing softly in a misty mountain camp at night"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rasa takut, dingin, dan lelah bisa membuat telinga menipu.",
+   "show": "Rasa takut, dingin, dan lelah bisa membuat telinga menipu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "wind through pine branches on a cold misty mountain at night"
+   ],
+   "caption": "KEMUNGKINAN SAINTIFIK"
+  },
+  {
+   "speaker": "n",
+   "say": "Pasar itu tak pernah terbukti nyata. Itu legenda.",
+   "show": "Pasar itu tak pernah terbukti nyata. Itu legenda.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear sunrise over the mountain with a quiet trail, calm"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi kabut itu masih turun... saat malam datang. Follow!",
+   "show": "Tapi kabut itu masih turun... saat malam datang. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "mist rolling down a dark mountain trail at night, a faint glow far away"
+   ],
+   "caption": "GUNUNG LAWU · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gunung_Lawu",
+  "https://en.wikipedia.org/wiki/Mount_Lawu",
+  "https://id.wikipedia.org/wiki/Hantu_di_Indonesia"
+ ],
+ "title": "Pasar Setan Gunung Lawu: Konon Ada Pasar di Jalur Pendakian 😨 #shorts",
+ "hook": "PASAR DI TENGAH HUTAN",
+ "description": "Pasar Setan adalah cerita yang beredar di kalangan pendaki Gunung Lawu. Kisah horor Nusantara, legenda dan cerita pendaki yang tidak terbukti.\n\nCerita rakyat ini bukan fakta yang terbukti; dituturkan turun-temurun. Gunung Lawu setinggi sekitar 3.265 meter di perbatasan Jawa Tengah dan Jawa Timur.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Lawu\n- https://en.wikipedia.org/wiki/Mount_Lawu\n- https://id.wikipedia.org/wiki/Hantu_di_Indonesia\n\n#faktaseram #misteri #pasarsetanlawu #shorts",
+ "tags": [
+  "pasar setan lawu",
+  "gunung lawu",
+  "horor nusantara",
+  "cerita pendaki",
+  "mitos jawa",
+  "hantu indonesia",
+  "kisah horor",
+  "fakta seram",
+  "legenda indonesia",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Pendaki diingatkan jangan menoleh 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#050708",
+  "bg2": "#2a3a4a",
+  "accent": "#9fc4e8",
+  "hl": "#cde3f5"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "HOROR NUSANTARA · GUNUNG LAWU",
+  "big": "PASAR DI TENGAH HUTAN",
+  "emoji": "⛰️"
+ },
+ "comment": "Ada yang pernah naik Lawu dan mendengar cerita ini? ⛰️ Tulis di bawah 👇",
+ "en": {
+  "title": "Pasar Setan on Mount Lawu: A Market Said to Appear Near the Trail 😨 #shorts",
+  "description": "Hikers on Mount Lawu tell of a market that appears at night. It is a legend, not a proven fact."
+ }
+}

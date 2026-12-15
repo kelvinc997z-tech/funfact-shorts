@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-31-mary-celeste",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Sebuah kapal ditemukan terapung, tanpa seorang pun di dalamnya.",
+   "show": "Sebuah kapal ditemukan terapung, tanpa seorang pun di dalamnya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old sailing ship drifting alone on a calm grey sea at dawn, mist, no people on deck"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Samudera Atlantik, 4 Desember 1872.",
+   "show": "Samudera Atlantik, 4 Desember 1872.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "an empty sailing brigantine on a grey ocean at dawn, sails set, fog",
+    "the ship deck from afar at dawn, empty, a rope swinging in the wind"
+   ],
+   "caption": "ATLANTIK · 4 DESEMBER 1872"
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal dagang Mary Celeste berangkat dari New York bulan November.",
+   "show": "Kapal dagang Mary Celeste berangkat dari New York bulan November.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old harbour in New York at dusk with tall ship masts, mist, quiet"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tujuannya: Genoa, Italia, membawa ribuan barel alkohol.",
+   "show": "Tujuannya: Genoa, Italia, membawa ribuan barel alkohol.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "wooden barrels stacked in a ship hold in dim lantern light, no people"
+   ],
+   "caption": "±1.700 BAREL ALKOHOL"
+  },
+  {
+   "speaker": "n",
+   "say": "Di kapal ada kapten, istrinya, putri kecilnya, dan awak kapal.",
+   "show": "Di kapal ada kapten, istrinya, putri kecilnya, dan awak kapal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty ship cabin with a table and a lantern, personal items, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal lain menemukannya terapung. Tak ada satu orang pun.",
+   "show": "Kapal lain menemukannya terapung. Tak ada satu orang pun.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty ship deck at dawn under pale light with a loose rope, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Muatannya hampir utuh. Perahu penyelamat hilang.",
+   "show": "Muatannya hampir utuh. Perahu penyelamat hilang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an empty davit on the side of a ship with ropes hanging, grey sea"
+   ],
+   "caption": "PERAHU PENYELAMAT HILANG"
+  },
+  {
+   "speaker": "n",
+   "say": "Dugaan: takut ledakan uap alkohol, badai, atau bajak laut.",
+   "show": "Dugaan: takut ledakan uap alkohol, badai, atau bajak laut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rough grey waves around a lone ship under dark storm clouds"
+   ],
+   "caption": "BELUM TERBUKTI"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada satu teori pun yang terbukti.",
+   "show": "Tak ada satu teori pun yang terbukti.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old ship logbook on a wooden table under lantern light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Awaknya tak pernah ditemukan... dan lautan tetap diam. Follow!",
+   "show": "Awaknya tak pernah ditemukan... dan lautan tetap diam. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone sailing ship drifting on a quiet grey sea at dawn, fog, empty deck"
+   ],
+   "caption": "MARY CELESTE · 1872"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mary_Celeste",
+  "https://www.britannica.com/topic/Mary-Celeste",
+  "https://www.history.com/topics/folklore/mary-celeste"
+ ],
+ "title": "Mary Celeste: Kapal Ditemukan Kosong, Awaknya Menghilang 😨 #shorts",
+ "hook": "KAPAL KOSONG, MAKANAN MASIH ADA",
+ "description": "Mary Celeste ditemukan terapung tanpa awak pada Desember 1872. Kisah nyata terdokumentasi dan misteri laut yang penyebabnya belum diketahui pasti.\n\nKapal dagang ini berangkat dari New York pada November 1872 dan ditemukan pada 4 Desember 1872 tanpa seorang pun di dalamnya. Penyebab pastinya tak pernah terbukti.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Mary_Celeste\n- https://www.britannica.com/topic/Mary-Celeste\n- https://www.history.com/topics/folklore/mary-celeste\n\n#faktaseram #misteri #maryceleste #shorts",
+ "tags": [
+  "mary celeste",
+  "kapal hantu",
+  "misteri laut",
+  "kisah nyata",
+  "1872",
+  "kapal tanpa awak",
+  "misteri sejarah",
+  "fakta seram",
+  "misteri dunia",
+  "kisah horor"
+ ],
+ "teaser": {
+  "text": "Muatannya hampir utuh 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#040809",
+  "bg2": "#2a4a5a",
+  "accent": "#9ad0e0",
+  "hl": "#c6e8f1"
+ },
+ "atmos": "rain",
+ "thumbnail": {
+  "top": "KISAH NYATA · SAMUDERA 1872",
+  "big": "KAPAL KOSONG",
+  "emoji": "⚓"
+ },
+ "comment": "Menurutmu, apa yang terjadi pada awak Mary Celeste? ⚓ Tulis teorimu 👇",
+ "en": {
+  "title": "Mary Celeste: The Ship Found Empty and Its Crew Vanished 😨 #shorts",
+  "description": "The Mary Celeste was found drifting without her crew on 4 December 1872. The cause has never been proven."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Horor Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-30-sundel-bolong",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia berdiri membelakangi, rambutnya panjang... dan di punggungnya ada lubang.",
+   "show": "Ia berdiri membelakangi, rambutnya panjang... dan di punggungnya ada lubang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a long empty road at night under a single streetlight, mist, a far silhouette from behind"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sundel Bolong. Hantu perempuan paling dikenal di Indonesia.",
+   "show": "Sundel Bolong. Hantu perempuan paling dikenal di Indonesia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark empty rural road at night with fog and a dim lamp",
+    "a moonlit cemetery gate in Indonesia with mist, no people"
+   ],
+   "caption": "SUNDEL BOLONG · CERITA RAKYAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam ceritanya, ia berambut panjang dan bergaun putih.",
+   "show": "Dalam ceritanya, ia berambut panjang dan bergaun putih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "white cloth moving in the night wind on a tree branch, far away, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Konon, lubang di punggungnya terlihat dari belakang.",
+   "show": "Konon, lubang di punggungnya terlihat dari belakang.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a dark silhouette from behind far down a foggy road at night, no details"
+   ],
+   "caption": "KONON, PUNGGUNG BERLUBANG"
+  },
+  {
+   "speaker": "n",
+   "say": "Kisahnya biasanya tentang perempuan yang meninggal secara tragis.",
+   "show": "Kisahnya biasanya tentang perempuan yang meninggal secara tragis.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a candle burning beside a quiet roadside at night, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Orang percaya ia muncul di jalan sepi saat malam.",
+   "show": "Orang percaya ia muncul di jalan sepi saat malam.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a long quiet road at night with fog and one flickering streetlight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ceritanya begitu populer sampai sering diangkat ke layar lebar.",
+   "show": "Ceritanya begitu populer sampai sering diangkat ke layar lebar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old empty cinema hall with red seats and dust, a single light on the screen"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi tak ada bukti nyata. Itu cerita rakyat.",
+   "show": "Tapi tak ada bukti nyata. Itu cerita rakyat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet empty street at dawn with soft light, calm"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia lahir dari rasa takut, dan terus hidup lewat cerita.",
+   "show": "Ia lahir dari rasa takut, dan terus hidup lewat cerita.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet village at dawn with a thin mist, calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Jalan sepi itu masih ada... dan malam masih datang. Follow!",
+   "show": "Jalan sepi itu masih ada... dan malam masih datang. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a long empty road at night with a faint mist and a single streetlight"
+   ],
+   "caption": "SUNDEL BOLONG · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Sundel_bolong",
+  "https://en.wikipedia.org/wiki/Sundel_bolong",
+  "https://id.wikipedia.org/wiki/Hantu_di_Indonesia"
+ ],
+ "title": "Sundel Bolong: Hantu Perempuan yang Paling Dikenal Indonesia 😨 #shorts",
+ "hook": "SOSOK DENGAN PUNGGUNG BERLUBANG",
+ "description": "Sundel Bolong adalah sosok hantu perempuan dalam cerita rakyat Indonesia. Kisah horor Nusantara, legenda turun-temurun yang bukan fakta terbukti.\n\nCerita rakyat ini bukan fakta yang terbukti; dituturkan turun-temurun. Disebut berambut panjang, bergaun putih, dengan punggung berlubang.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Sundel_bolong\n- https://en.wikipedia.org/wiki/Sundel_bolong\n- https://id.wikipedia.org/wiki/Hantu_di_Indonesia\n\n#faktaseram #misteri #sundelbolong #shorts",
+ "tags": [
+  "sundel bolong",
+  "hantu perempuan",
+  "horor nusantara",
+  "cerita rakyat",
+  "mitos indonesia",
+  "hantu indonesia",
+  "kisah horor",
+  "fakta seram",
+  "legenda indonesia",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Kenapa ceritanya begitu terkenal? 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#060606",
+  "bg2": "#3a1e1e",
+  "accent": "#e0a0a0",
+  "hl": "#f4c6c6"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "HOROR NUSANTARA",
+  "big": "PUNGGUNG BERLUBANG",
+  "emoji": "🌙"
+ },
+ "comment": "Kamu pernah mendengar cerita Sundel Bolong dari tempatmu? 🌙 Tulis di bawah 👇",
+ "en": {
+  "title": "Sundel Bolong: Indonesia’s Best-Known Female Ghost 😨 #shorts",
+  "description": "Sundel Bolong is a female ghost in Indonesian folklore. It is a legend, not a proven fact."
+ }
+}

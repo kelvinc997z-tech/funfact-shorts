@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Horor Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-24-genderuwo",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Konon, ia menyamar jadi orang yang paling kamu percaya.",
+   "show": "Konon, ia menyamar jadi orang yang paling kamu percaya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge old banyan tree at night in a Javanese village, hanging roots, mist, a faint lantern glow"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Genderuwo. Cerita rakyat dari tanah Jawa.",
+   "show": "Genderuwo. Cerita rakyat dari tanah Jawa.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark rural Javanese village at night with palm trees, fog, a single oil lamp",
+    "a giant banyan tree silhouette under a moonlit sky, mist"
+   ],
+   "caption": "GENDERUWO · CERITA RAKYAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam kisahnya, ia sosok tinggi besar dan berbulu lebat.",
+   "show": "Dalam kisahnya, ia sosok tinggi besar dan berbulu lebat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a tall dark shadow shape between trees at night, far away, mist, no details"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ia dikatakan tinggal di pohon besar yang tua dan rimbun.",
+   "show": "Ia dikatakan tinggal di pohon besar yang tua dan rimbun.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an enormous old tree with twisting roots in a dark forest at night, fireflies"
+   ],
+   "caption": "KONON, DI POHON TUA"
+  },
+  {
+   "speaker": "n",
+   "say": "Orang tua dulu melarang anak-anak bermain di bawahnya saat magrib.",
+   "show": "Orang tua dulu melarang anak-anak bermain di bawahnya saat magrib.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty village yard under a large tree at dusk, a swing, long shadows"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ada cerita ia meniru suami atau anggota keluarga.",
+   "show": "Ada cerita ia meniru suami atau anggota keluarga.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dim doorway of a wooden house at night with a lamp glow, empty"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam kisahnya, ia dikatakan suka mengusik dan membuat takut manusia.",
+   "show": "Dalam kisahnya, ia dikatakan suka mengusik dan membuat takut manusia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a creaking wooden window shutter moving in the night wind, dim moon"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penjelasannya? Cerita rakyat untuk menjaga anak tidak keluar malam.",
+   "show": "Penjelasannya? Cerita rakyat untuk menjaga anak tidak keluar malam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a traditional Javanese house at night with a warm window, quiet, fog"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Bukti nyata keberadaannya tak pernah ada.",
+   "show": "Bukti nyata keberadaannya tak pernah ada.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a silent moonlit forest path in Java, empty, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tetap saja, pohon besar itu masih berdiri... dan masih diam. Follow!",
+   "show": "Tetap saja, pohon besar itu masih berdiri... dan masih diam. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge old banyan tree under moonlight with hanging roots, mist, still"
+   ],
+   "caption": "GENDERUWO · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Genderuwo",
+  "https://en.wikipedia.org/wiki/Genderuwo",
+  "https://id.wikipedia.org/wiki/Hantu_di_Indonesia"
+ ],
+ "title": "Genderuwo: Sosok Tinggi Berbulu dari Pohon Besar Jawa 😨 #shorts",
+ "hook": "SOSOK TINGGI BERBULU",
+ "description": "Genderuwo adalah makhluk halus dalam cerita rakyat Jawa. Kisah horor Nusantara, legenda yang dituturkan turun-temurun, bukan fakta terbukti.\n\nCerita rakyat ini bukan fakta yang terbukti; dituturkan turun-temurun. Disebut tinggi, berbulu, dan tinggal di pohon besar.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Genderuwo\n- https://en.wikipedia.org/wiki/Genderuwo\n- https://id.wikipedia.org/wiki/Hantu_di_Indonesia\n\n#faktaseram #misteri #genderuwo #shorts",
+ "tags": [
+  "genderuwo",
+  "hantu jawa",
+  "horor nusantara",
+  "cerita rakyat",
+  "mitos jawa",
+  "hantu indonesia",
+  "kisah horor",
+  "fakta seram",
+  "legenda indonesia",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Konon, ia bisa menyamar jadi orang dekat 😨",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#060805",
+  "bg2": "#3a2a1e",
+  "accent": "#d6a06a",
+  "hl": "#f0c394"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "HOROR NUSANTARA · JAWA",
+  "big": "SOSOK TINGGI BERBULU",
+  "emoji": "👁️"
+ },
+ "comment": "Kamu pernah dengar cerita genderuwo dari orang tua? 👁️ Ceritakan di bawah 👇",
+ "en": {
+  "title": "Genderuwo: The Tall Hairy Spirit of Javanese Folklore 😨 #shorts",
+  "description": "Genderuwo is a spirit in Javanese folklore, said to live in large old trees. It is a legend, not a proven fact."
+ }
+}

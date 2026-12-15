@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Horor Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-27-wewe-gombel",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Dulu, anak-anak dilarang main saat magrib. Ini alasannya.",
+   "show": "Dulu, anak-anak dilarang main saat magrib. Ini alasannya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a quiet village lane at dusk with a faint orange sky, an empty swing, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wewe Gombel. Cerita rakyat dari Jawa Tengah.",
+   "show": "Wewe Gombel. Cerita rakyat dari Jawa Tengah.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a hilly Javanese village at dusk with palm trees and fog, lantern glow",
+    "an empty wooden house porch at dusk with a lantern"
+   ],
+   "caption": "WEWE GOMBEL · CERITA RAKYAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Konon, ia hantu perempuan yang sangat menginginkan anak.",
+   "show": "Konon, ia hantu perempuan yang sangat menginginkan anak.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a silhouette shape of a long dark tree branch moving in the dusk wind, far away"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam kisahnya, ia membawa anak yang sering ditelantarkan atau dimarahi.",
+   "show": "Dalam kisahnya, ia membawa anak yang sering ditelantarkan atau dimarahi.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a lonely small swing moving gently in the twilight, a deserted yard"
+   ],
+   "caption": "KONON, ANAK DITELANTARKAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Anak itu tidak disakiti. Ia dibawa dan dirawat.",
+   "show": "Anak itu tidak disakiti. Ia dibawa dan dirawat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet old tree at dusk with soft warm light between leaves, calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah ini dikaitkan dengan daerah Gombel, Semarang.",
+   "show": "Kisah ini dikaitkan dengan daerah Gombel, Semarang.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an old hillside road in Semarang at dusk with fog, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bagi orang tua zaman dulu, ceritanya jadi peringatan.",
+   "show": "Bagi orang tua zaman dulu, ceritanya jadi peringatan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a traditional Javanese house with a warm window at dusk, quiet"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Jaga anak, jangan telantarkan.",
+   "show": "Jaga anak, jangan telantarkan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a mother and child shadow-free scene: a pair of small shoes and larger shoes at a doorstep at dusk"
+   ],
+   "caption": "PESAN DARI CERITA"
+  },
+  {
+   "speaker": "n",
+   "say": "Keberadaan hantunya tak pernah terbukti. Itu legenda.",
+   "show": "Keberadaan hantunya tak pernah terbukti. Itu legenda.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm empty village road at night under a crescent moon, mist"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi pesannya... masih terus dituturkan. Follow!",
+   "show": "Tapi pesannya... masih terus dituturkan. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone lantern glowing at a village doorway at dusk, mist, quiet"
+   ],
+   "caption": "WEWE GOMBEL · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Wewe_Gombel",
+  "https://en.wikipedia.org/wiki/Wewe_Gombel",
+  "https://id.wikipedia.org/wiki/Hantu_di_Indonesia"
+ ],
+ "title": "Wewe Gombel: Hantu yang Konon Menculik Anak yang Ditelantarkan 😨 #shorts",
+ "hook": "PENCULIK ANAK DITELANTARKAN",
+ "description": "Wewe Gombel adalah sosok hantu dalam cerita rakyat Jawa Tengah. Kisah horor Nusantara, legenda turun-temurun yang bukan fakta terbukti.\n\nCerita rakyat ini bukan fakta yang terbukti; dituturkan turun-temurun. Dalam kisahnya, ia membawa anak yang sering ditelantarkan atau dimarahi.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Wewe_Gombel\n- https://en.wikipedia.org/wiki/Wewe_Gombel\n- https://id.wikipedia.org/wiki/Hantu_di_Indonesia\n\n#faktaseram #misteri #wewegombel #shorts",
+ "tags": [
+  "wewe gombel",
+  "hantu jawa tengah",
+  "horor nusantara",
+  "cerita rakyat",
+  "mitos jawa",
+  "hantu indonesia",
+  "kisah horor",
+  "fakta seram",
+  "legenda semarang",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Pesannya ternyata untuk orang tua 😨",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#070607",
+  "bg2": "#4a2e3a",
+  "accent": "#e0a0b8",
+  "hl": "#f4c6d6"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "HOROR NUSANTARA · SEMARANG",
+  "big": "PENCULIK ANAK DITELANTARKAN",
+  "emoji": "🌙"
+ },
+ "comment": "Kamu pernah ditakut-takuti pakai cerita ini waktu kecil? 🌙 Jawab di bawah 👇",
+ "en": {
+  "title": "Wewe Gombel: The Ghost Said to Take Neglected Children 😨 #shorts",
+  "description": "Wewe Gombel is a figure in Javanese folklore, said to take children who are neglected. It is a legend, not a proven fact."
+ }
+}

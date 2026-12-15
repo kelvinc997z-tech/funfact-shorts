@@ -1,0 +1,167 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2027-01-01-segitiga-bermuda",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Lima pesawat lepas landas... dan tak pernah kembali.",
+   "show": "Lima pesawat lepas landas... dan tak pernah kembali.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "five vintage bomber airplanes silhouette flying over a stormy ocean at dusk, far away"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Samudra Atlantik, antara Miami, Bermuda, dan Puerto Riko.",
+   "show": "Samudra Atlantik, antara Miami, Bermuda, dan Puerto Riko.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a vast dark ocean with storm clouds at dusk, mist",
+    "a stormy sea with heavy waves under a dark sky"
+   ],
+   "caption": "SEGITIGA BERMUDA"
+  },
+  {
+   "speaker": "n",
+   "say": "5 Desember 1945, lima pesawat Angkatan Laut AS terbang latihan.",
+   "show": "5 Desember 1945, lima pesawat Angkatan Laut AS terbang latihan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old naval airfield runway at dusk with vintage planes, mist, no people"
+   ],
+   "caption": "FLIGHT 19 · 1945"
+  },
+  {
+   "speaker": "n",
+   "say": "Pemimpinnya melapor kehilangan arah. Radio terputus.",
+   "show": "Pemimpinnya melapor kehilangan arah. Radio terputus.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old cockpit radio dial glowing in the dark, static, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Satu pesawat pencari ikut hilang.",
+   "show": "Satu pesawat pencari ikut hilang.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a vintage seaplane silhouette far away over a dark ocean at night"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak itu, kisah kapal dan pesawat hilang beredar luas.",
+   "show": "Sejak itu, kisah kapal dan pesawat hilang beredar luas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old ship silhouette in a stormy ocean at night, far away"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nama \"Segitiga Bermuda\" dipopulerkan tahun 1964.",
+   "show": "Nama \"Segitiga Bermuda\" dipopulerkan tahun 1964.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old magazine on a wooden desk under lamp light, no people"
+   ],
+   "caption": "DIPOPULERKAN 1964"
+  },
+  {
+   "speaker": "n",
+   "say": "Lembaga resmi: tak ada bukti wilayah ini lebih berbahaya.",
+   "show": "Lembaga resmi: tak ada bukti wilayah ini lebih berbahaya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a calm blue ocean in clear daylight with a ship far away, bright and calm"
+   ],
+   "caption": "TAK ADA BUKTI KEANEHAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Cuaca buruk, arus kuat, dan kesalahan manusia bisa menjelaskan banyak kasus.",
+   "show": "Cuaca buruk, arus kuat, dan kesalahan manusia bisa menjelaskan banyak kasus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stormy sea with strong waves and dark clouds at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mitosnya kuat... tapi lautnya hanya laut. Follow!",
+   "show": "Mitosnya kuat... tapi lautnya hanya laut. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a calm ocean horizon at dusk with a thin mist, still"
+   ],
+   "caption": "SEGITIGA BERMUDA"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+  "https://en.wikipedia.org/wiki/Flight_19",
+  "https://oceanservice.noaa.gov/facts/bermudatri.html"
+ ],
+ "title": "Segitiga Bermuda: Mitos, Fakta, dan Hilangnya Flight 19 😨 #shorts",
+ "hook": "SEGITIGA YANG MENELAN",
+ "description": "Segitiga Bermuda di Samudra Atlantik terkenal karena hilangnya pesawat dan kapal. Fakta seram, misteri sains, dan penjelasan resmi tentang mitos ini.\n\nFlight 19 hilang pada 5 Desember 1945. Namun lembaga resmi menyatakan tak ada bukti wilayah ini lebih berbahaya dari laut lain.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Bermuda_Triangle\n- https://en.wikipedia.org/wiki/Flight_19\n- https://oceanservice.noaa.gov/facts/bermudatri.html\n\n#faktaseram #misteri #segitigabermuda #shorts",
+ "tags": [
+  "segitiga bermuda",
+  "bermuda triangle",
+  "flight 19",
+  "misteri laut",
+  "mitos segitiga bermuda",
+  "fakta seram",
+  "misteri dunia",
+  "fakta unik",
+  "fakta menarik",
+  "1945"
+ ],
+ "teaser": {
+  "text": "Sains tidak menemukan keanehan itu 😨",
+  "segment": 6
+ },
+ "theme": {
+  "bg1": "#040809",
+  "bg2": "#1f4a6a",
+  "accent": "#7ac0e8",
+  "hl": "#bfe2f6"
+ },
+ "atmos": "rain",
+ "thumbnail": {
+  "top": "FAKTA SERAM · ATLANTIK",
+  "big": "SEGITIGA YANG MENELAN",
+  "emoji": "🔺"
+ },
+ "comment": "Menurutmu, mitos atau ada yang aneh di sana? 🔺 Tulis di bawah 👇",
+ "en": {
+  "title": "The Bermuda Triangle: Myth, Fact, and the Loss of Flight 19 😨 #shorts",
+  "description": "The Bermuda Triangle is famous for vanished ships and planes. Official sources say there is no evidence it is more dangerous than other seas."
+ }
+}
