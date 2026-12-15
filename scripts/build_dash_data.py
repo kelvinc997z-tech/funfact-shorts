@@ -1,6 +1,6 @@
 """Bangun data dasbor: site/data/scripts.json (dari content/ dan content-drack/) dan
 site/data/stats.json (statistik YouTube, bila env token tersedia)."""
-import glob, json, os, re, urllib.parse, urllib.request, datetime
+import shutil, glob, json, os, re, urllib.parse, urllib.request, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *p: os.path.join(ROOT, *p)
 WIB = datetime.timezone(datetime.timedelta(hours=7))
@@ -26,8 +26,22 @@ def build_scripts():
                 if not cap and s.get("show") and s["show"] != s["say"] and re.match(r"^(QS|HR)", s["show"]):
                     cap = s["show"]
                 nar.append({"say": s["say"], "cap": cap})
+            ay = []
+            for s in d.get("segments", []):
+                a = s.get("ayah")
+                if not a: continue
+                refs = a if isinstance(a, list) else [a]
+                tr = (s.get("say") or "").strip()
+                for r in refs:
+                    sr, ayn = [int(x) for x in str(r).split(":")]
+                    src = J("assets", "ayah", "cfs", "%03d%03d.mp3" % (sr, ayn))
+                    if not os.path.exists(src): continue
+                    os.makedirs(J("site", "audio"), exist_ok=True)
+                    dst = J("site", "audio", "%03d%03d.mp3" % (sr, ayn))
+                    if not os.path.exists(dst): shutil.copyfile(src, dst)
+                    ay.append({"ref": "%d:%d" % (sr, ayn), "file": "audio/%03d%03d.mp3" % (sr, ayn)})
             out.append({
-                "id": cid, "channel": ch, "order": i, "title": d.get("title", cid),
+                "id": cid, "channel": ch, "ayah": ay, "order": i, "title": d.get("title", cid),
                 "series": d.get("series", ""), "kind": d.get("kind", ""),
                 "chars": sum(len(n["say"]) for n in nar),
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
