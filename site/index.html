@@ -485,7 +485,15 @@ function useGo(dep){const [go,setGo]=useState(REDUCED);useEffect(()=>{if(REDUCED
 const Num=({v})=>RE("span",null,fmt(useCount(v)));
 function Seg({v,set}){return RE("div",{className:"seg",role:"group"},[["kokoh","Kokoh"],["drack","Drack"]].map(([k,n])=>RE("button",{key:k,"aria-pressed":v===k,onClick:()=>set(k)},n)))}
 const Hd=({t,s,r})=>RE("div",{className:"hd"},RE("div",null,RE("h2",null,t),s&&RE("div",{className:"sub"},s)),r);
-let LIVE=null,liveErr="";
+let LIVE=null,liveErr="",refreshing=false,lastRef="";
+async function refreshAll(){
+  if(refreshing)return;refreshing=true;render();
+  try{await Promise.all([load(),loadMarks()]);await Promise.all([pollLive(true),pollIg(true)]);loadRs();loadNf();
+    lastRef=new Date().toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",second:"2-digit"});
+    toast(liveErr?"Sebagian data gagal ditarik: "+liveErr:"Data aktual sudah ditarik.");
+  }catch(e){toast("Gagal menarik data: "+String(e.message||e))}
+  finally{refreshing=false;render()}
+}
 function chanLive(k){
   const base=stats&&stats[k];if(!base)return null;
   const ids=Object.entries(VID).filter(([i,x])=>docs[x.sid]&&docs[x.sid].channel===k);
@@ -849,7 +857,13 @@ function renderTayang(v,live){
   const igq=!live&&NEWS&&NEWS.items?NEWS.items.filter(x=>x.status!=="published"&&new Date(x.at)>Date.now()-3600e3).sort((a,b)=>new Date(a.at)-new Date(b.at)):[];
   if(fltCh==="ig"&&live)fltCh="all";
   const sg=el("div","seg");[["all","Semua"],["drack","Drack"],["kokoh","Kokoh"]].concat(live?[]:[["ig","Instagram"]]).forEach(([k,n])=>{const b=el("button",null,n);b.setAttribute("aria-pressed",String(fltCh===k));b.onclick=()=>{fltCh=k;render()};sg.append(b)});
-  top.append(sg);v.append(top);
+  top.append(sg);
+  if(live){
+    const rf=el("button","btn go",refreshing?"Menarik data":"Segarkan data");rf.disabled=refreshing;rf.title="Tarik data aktual dari YouTube dan Instagram";
+    rf.onclick=refreshAll;top.append(rf);
+    if(lastRef)top.append(el("span","hint","Diperbarui "+lastRef+" WIB"));
+  }
+  v.append(top);
   const igShown=!live&&(fltCh==="all"||fltCh==="ig")?igq:[];
   const shown=fltCh==="ig"?[]:items.filter(o=>fltCh==="all"||o.d.channel===fltCh);
   const cur=shown.find(o=>o.d.id===sel);
@@ -943,14 +957,14 @@ function renderUsulan(v){
   v.append(g);
 }
 
-async function pollIg(){
-  if(document.hidden||!ready||!["ig","ringkasan","jadwal","sched","naskah"].includes(tab))return;
+async function pollIg(force){
+  if(!ready||(!force&&(document.hidden||!["ig","ringkasan","jadwal","sched","naskah","live"].includes(tab))))return;
   try{
     const r=await fetch("/api/ig",{method:"POST"});const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
     IGL=j;igErr="";applyMarks();
   }catch(e){igErr=String(e.message||e);IGL=null}
-  if(["ig","ringkasan","jadwal","sched","naskah"].includes(tab))render();
+  if(["ig","ringkasan","jadwal","sched","naskah","live"].includes(tab))render();
 }
 function igLive(v){
   const bx=el("div","card"),hd=el("div","hd"),l=el("div");l.append(el("h2",null,"Live dari Instagram"));
@@ -1071,8 +1085,8 @@ function render(){
   lastSel=sel;
   ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan,ig:renderInstagram})[tab](v);
 }
-async function pollLive(){
-  if(document.hidden||!ready)return;
+async function pollLive(force){
+  if((document.hidden&&!force)||!ready)return;
   const ids={kokoh:[],drack:[]};
   Object.entries(VID).forEach(([i,x])=>{const d=docs[x.sid];if(d&&ids[d.channel])ids[d.channel].push(i)});
   try{
@@ -1081,6 +1095,11 @@ async function pollLive(){
     if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
     LIVE=j;liveErr="";
     Object.entries(j.vids||{}).forEach(([i,x])=>{if(VID[i]){VID[i].v=x.v;VID[i].l=x.l;VID[i].c=x.c}});
+    Object.entries(j.recent||{}).forEach(([ch,arr])=>arr.forEach(x=>{
+      let e=VID[x.id];
+      if(!e){const d=Object.values(docs).find(d=>d.channel===ch&&clean(d.title)===clean(x.title));if(!d)return;e=VID[x.id]={sid:d.id,dur:""};d.uploaded=true}
+      e.v=x.v;e.l=x.l;e.c=x.c;e.p=x.p;e.at=x.at;
+    }));
     render();
   }catch(e){liveErr=String(e.message||e);LIVE=null;render()}
 }

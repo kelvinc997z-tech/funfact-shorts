@@ -26,6 +26,13 @@ export async function onRequestPost({ request, env }) {
       const tok = await token(env, env[rtn]);
       const ch = (await yt(tok, "channels?part=statistics&mine=true")).items[0].statistics;
       out[k] = { subs: +ch.subscriberCount, views: +ch.viewCount, videos: +ch.videoCount };
+      // 15 unggahan terbaru channel, supaya video baru langsung terbaca tanpa menunggu sinkron tiap jam
+      try {
+        const up = (await yt(tok, "channels?part=contentDetails&mine=true")).items[0].contentDetails.relatedPlaylists.uploads;
+        const pl = (await yt(tok, "playlistItems?part=contentDetails&maxResults=15&playlistId=" + up)).items.map(i => i.contentDetails.videoId);
+        const rv = (await yt(tok, "videos?part=snippet,status,statistics&id=" + pl.join(","))).items;
+        (out.recent = out.recent || {})[k] = rv.map(v => ({ id: v.id, title: v.snippet.title, p: v.status.privacyStatus, at: v.status.publishAt || v.snippet.publishedAt, v: +(v.statistics.viewCount || 0), l: +(v.statistics.likeCount || 0), c: +(v.statistics.commentCount || 0) }));
+      } catch {}
       const ids = (Array.isArray(b[k]) ? b[k] : []).filter(i => /^[\w-]{11}$/.test(i)).slice(0, 50);
       if (ids.length) {
         const vs = await yt(tok, "videos?part=statistics&id=" + ids.join(","));
