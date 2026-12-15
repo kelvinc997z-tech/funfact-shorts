@@ -145,7 +145,7 @@ def find_playlist(youtube, name="Fakta Seram"):
 
 def enrich(c, youtube=None):
     """Kembalikan (description, tags) yang sudah diperkuat."""
-    pl = find_playlist(youtube, c.get("playlist") or c.get("series") or "Fakta Seram") if youtube else None
+    pl = find_playlist(youtube, c.get("playlist") or "Fakta Seram") if youtube else None
     return build_description(c, pl), build_tags(c, research(c))
 
 
