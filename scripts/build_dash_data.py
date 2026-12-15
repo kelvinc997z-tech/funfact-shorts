@@ -14,7 +14,7 @@ def marker(folder, cid):
 
 def build_scripts():
     out = []
-    for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("kokoh", "content", "uploaded")):
+    for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("drack", "content-long", "uploaded-drack"), ("kokoh", "content", "uploaded")):
         for i, f in enumerate(sorted(glob.glob(J(folder, "*.json")))):
             d = json.load(open(f, encoding="utf-8"))
             cid = d.get("id") or os.path.basename(f)[:-5]
@@ -47,7 +47,7 @@ def build_scripts():
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
                 "uploaded": up, "url": url, "narration": nar,
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
-                "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []),
+                "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []) + (["video panjang 16:9"] if d.get("format") == "long" else []),
             })
     json.dump(out, open(J("site", "data", "scripts.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("scripts", len(out))
