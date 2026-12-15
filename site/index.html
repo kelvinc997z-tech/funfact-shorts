@@ -292,13 +292,13 @@ nav button[aria-selected="true"]{background:color-mix(in srgb,var(--card) 70%,tr
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script>
-const IC={sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
-const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","\u2713 Sudah tayang"],["sched","Terjadwal"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
+const IC={ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/>',sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
+const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","\u2713 Sudah tayang"],["sched","Terjadwal"],["ig","Instagram"],["naskah","Naskah"],["analitik","Analitik"],["usulan","Usulan"]];
 const SLOTS=[["drack","12:00"],["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-let VID={},fltCh="all";
+let VID={},fltCh="all",NEWS=null;
 let tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -685,6 +685,31 @@ function renderUsulan(v){
   v.append(g);
 }
 
+function renderInstagram(v){
+  if(!NEWS||!NEWS.items){v.append(el("div","card empty","Data Drack News belum dimuat."));return}
+  const it=NEWS.items,pub=it.filter(x=>x.status==="published"),now=Date.now(),q=it.filter(x=>x.status!=="published"&&new Date(x.at)>now-3600e3),lost=it.filter(x=>x.status!=="published"&&new Date(x.at)<=now-3600e3);
+  const hs=NEWS.hist||[],f0=hs.length?hs[0].f:null,d0=hs.length?hs[0].d:"";
+  const tl=el("div","tiles");
+  [[NEWS.followers,"follower @drack.news"],[NEWS.posts,"post di akun"],[pub.length,"Reel dari repo, sudah tayang"],[q.length,"antre / belum tayang"]].forEach(([n,l])=>{const t=el("div","tile");t.append(el("b",null,n==null?"-":fmt(n)),el("span",null,l));tl.append(t)});
+  v.append(tl);
+  if(f0!=null&&NEWS.followers!=null)v.append(el("p","hint","Follower naik "+(NEWS.followers-f0)+" sejak laporan "+d0+" ("+f0+" menjadi "+NEWS.followers+"). Sumber: laporan harian repo Drack News, bukan live."));
+  const mk=(x,live)=>{
+    const b=el("div","vcard"),th=el("div","th");
+    if(x.cover){const im=el("img");im.src=x.cover;im.alt="Cover "+x.title;im.loading="lazy";th.append(im)}
+    th.append(el("span","ch",x.format||"Reel"));
+    const bd=el("div","bd");bd.append(el("div","tt",x.title));
+    const st=el("div","st");
+    [live&&x.score!=null?[x.score,"skor 24 jam"]:null,x.dur?[Math.round(x.dur),"detik"]:null].filter(Boolean).forEach(([n,l])=>{const s=el("span");s.append(el("b",null,fmt(n)),document.createTextNode(" "+l));st.append(s)});
+    bd.append(st,el("div","dt",(live?"Tayang ":"Jadwal ")+whenTxt(x.at)));
+    if(x.keyword)bd.append(el("div","dt","Kata kunci: "+x.keyword));
+    b.append(th,bd);b.onclick=()=>{if(x.video)window.open(x.video,"_blank","noopener")};return b;
+  };
+  const sec=(t,arr,live)=>{if(!arr.length)return;const h2=el("h2",null,t);h2.style.margin="18px 0 8px";v.append(h2);const g=el("div","vgrid");arr.forEach(x=>g.append(mk(x,live)));v.append(g)};
+  sec("Antre dan terjadwal",q.slice().reverse(),false);
+  sec("Sudah tayang",pub,true);
+  if(lost.length)v.append(el("p","hint",lost.length+" naskah di antrean sudah lewat jadwalnya tanpa tayang (kemungkinan diganti slot khusus): "+lost.map(x=>x.title+" ("+x.date+")").join(", ")+"."));
+  v.append(el("p","hint","Skor 24 jam adalah skor interaksi dari laporan Drack News. Klik kartu untuk membuka videonya."));
+}
 function render(){
   renderTabs();$("#stamp").textContent=stats&&stats.at?"Data YouTube: "+stats.at:"Data belum dimuat";
   $("#ttl").textContent=(TABS.find(x=>x[0]===tab)||[])[1]||"";
@@ -695,7 +720,7 @@ function render(){
   v.textContent="";
   if(!ready){v.append(el("div","empty","Memuat data."));return}
   v.classList.remove("pg");void v.offsetWidth;v.classList.add("pg");
-  ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan})[tab](v);
+  ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan,ig:renderInstagram})[tab](v);
 }
 async function pollLive(){
   if(document.hidden||!ready)return;
@@ -713,7 +738,7 @@ async function pollLive(){
 async function load(){
   try{
     const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [s,t,h,vd]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json")]);VID=vd||{};
+    const [s,t,h,vd,nw]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json")]);VID=vd||{};NEWS=nw;
     if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d})}
     stats=t&&t.kokoh?t:null;hist=h||[];
   }catch(e){}
