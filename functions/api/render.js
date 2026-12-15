@@ -19,7 +19,13 @@ export async function onRequestGet({ env }) {
       const r = await gh(env, `actions/workflows/${f}/runs?status=${st}&per_page=5`);
       if (r.ok) for (const x of (await r.json()).workflow_runs || []) running.push({ ch: k, status: st, at: x.created_at, url: x.html_url });
     }
-    return json({ at: new Date().toISOString(), artifacts: arts, running });
+    const last = {};
+    for (const [k, f] of Object.entries(WF)) {
+      const r = await gh(env, `actions/workflows/${f}/runs?status=completed&per_page=1`);
+      const x = r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
+      if (x) last[k] = { conclusion: x.conclusion, at: x.updated_at, url: x.html_url };
+    }
+    return json({ at: new Date().toISOString(), artifacts: arts, running, last });
   } catch (e) { return json({ error: String(e.message || e) }, 502); }
 }
 
