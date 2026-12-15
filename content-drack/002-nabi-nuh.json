@@ -1,0 +1,182 @@
+{
+ "id": "drack-002-nabi-nuh",
+ "kind": "kisah",
+ "style": "film",
+ "mood": "calm",
+ "series": "Kisah Para Nabi",
+ "title": "Kisah Nabi Nuh: 950 Tahun Berdakwah, Lalu Banjir Besar #shorts",
+ "description": "Kisah Nabi Nuh ‘alaihissalam: berdakwah 950 tahun, membuat kapal di daratan sambil ditertawakan kaumnya, lalu banjir besar dengan ombak setinggi gunung.\nKisah nabi, kisah para nabi, kisah Nabi Nuh dan kapalnya, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Nuh tinggal di tengah kaumnya seribu tahun kurang lima puluh tahun, menyeru mereka siang dan malam, tetapi mereka menutup telinga dengan jari. Allah memerintahkannya membuat kapal, dan setiap kali para pemuka kaumnya lewat, mereka mengejeknya. Ketika ketetapan Allah datang, air memancar dari bumi, hewan dinaikkan berpasangan, dan kapal berlayar di atas ombak setinggi gunung. Putra Nabi Nuh menolak ikut dan memilih berlindung ke gunung, lalu ombak memisahkan mereka. Setelah itu bumi menelan airnya, langit berhenti menurunkan hujan, dan kapal berlabuh di atas Bukit Judi.\n\nPelajaran: kesabaran dalam kebaikan tidak pernah sia-sia.\n\nSumber (Al-Qur'an):\n- QS. Al-'Ankabut 29:14 https://quran.com/29/14\n- QS. Nuh 71:5–9 https://quran.com/71/5-9\n- QS. Hud 11:36–48 https://quran.com/11/36-48\n- QS. Al-Mu'minun 23:27 https://quran.com/23/27\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#kisahnabi #nabinuh #kisahislami #kisahparanabi #shorts",
+ "tags": [
+  "kisah nabi nuh",
+  "nabi nuh",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "kapal nabi nuh",
+  "banjir nabi nuh",
+  "anak nabi nuh",
+  "bukit judi",
+  "kisah rasul",
+  "kisah nabi dan rasul",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "hook": "950 TAHUN",
+ "teaser": {
+  "text": "Putranya menolak naik 😢",
+  "segment": 4
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI NUH"
+ },
+ "comment": "Kalau kamu jadi kaum Nabi Nuh, kamu ikut naik kapal atau tidak? 🚢",
+ "en": {
+  "title": "The Story of Prophet Noah: 950 Years of Calling, Then the Great Flood #shorts",
+  "description": "The story of Prophet Nuh (Noah) from the Qur'an: he called his people for 950 years, built the ark on dry land while they mocked him, the flood came with waves like mountains, his son refused to board, and the ark came to rest on Mount Judi."
+ },
+ "sources": [
+  "https://quran.com/29/14",
+  "https://quran.com/71/5-9",
+  "https://quran.com/11/36-48",
+  "https://quran.com/23/27"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "950 tahun berdakwah... hanya sedikit yang beriman.",
+   "show": "950 tahun berdakwah... hanya sedikit yang beriman.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a gigantic wooden ark on a dark stormy sea under heavy clouds, a single ray of light, epic",
+    "an ancient village of mud brick houses at dusk, quiet, mountains behind"
+   ],
+   "caption": "QS. AL-'ANKABUT : 14"
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Nuh menyeru kaumnya siang dan malam. Mereka malah menutup telinga dengan jari.",
+   "show": "Nabi Nuh menyeru kaumnya siang dan malam. Mereka malah menutup telinga dengan jari.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient village of mud brick houses under a bright day sky, dusty streets, mountains",
+    "an ancient village under a starry night sky with an oil lamp glowing in one window"
+   ],
+   "caption": "QS. NUH : 5–7"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memerintahkannya membuat kapal besar. Setiap kaumnya lewat... mereka mengejeknya.",
+   "show": "Allah memerintahkannya membuat kapal besar. Setiap kaumnya lewat... mereka mengejeknya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a huge unfinished wooden ship frame on dry land in a desert valley far from any sea, timber planks, golden light",
+    "silhouettes of a crowd of people seen from far behind on a hill, looking down at a huge wooden ship on dry land, dusk"
+   ],
+   "caption": "QS. HUD : 37–38"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu air memancar dari bumi. Hewan-hewan dinaikkan, berpasang-pasangan.",
+   "show": "Lalu air memancar dari bumi. Hewan-hewan dinaikkan, berpasang-pasangan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "water bursting up from cracks in dry earth, dramatic storm clouds above",
+    "pairs of animals, elephants, giraffes, lions and birds, walking up a wooden ramp into a giant ark in the rain"
+   ],
+   "caption": "QS. HUD : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Ombak setinggi gunung. Putranya menolak naik: aku akan berlindung ke gunung.",
+   "show": "Ombak setinggi gunung. Putranya menolak naik: “Aku akan berlindung ke gunung.”",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "gigantic waves as tall as mountains in a violent storm at sea, lightning, a giant wooden ark riding the waves",
+    "a lone small silhouette standing on a rocky mountain peak surrounded by rising flood water and storm, far away"
+   ],
+   "caption": "QS. HUD : 42–43"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi hari itu, tak ada pelindung dari ketetapan Allah... kecuali yang dirahmati-Nya.",
+   "show": "Tapi hari itu, tak ada pelindung dari ketetapan Allah... kecuali yang dirahmati-Nya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a giant wave crashing over a rocky mountain peak in a storm, dramatic",
+    "heavy rain over a dark endless flood sea, a single beam of light through the clouds"
+   ],
+   "caption": "QS. HUD : 43"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu bumi menelan airnya, langit berhenti, dan kapal berlabuh di Bukit Judi.",
+   "show": "Lalu bumi menelan airnya, langit berhenti, dan kapal berlabuh di Bukit Judi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "storm clouds parting, sunlight breaking through over calm flood water, rainbow",
+    "a giant wooden ark resting on a green mountain top above receding waters, golden sunrise"
+   ],
+   "caption": "QS. HUD : 44"
+  },
+  {
+   "speaker": "n",
+   "say": "Kesabaran sembilan ratus lima puluh tahun... tidak pernah sia-sia.",
+   "show": "Kesabaran 950 tahun... tidak pernah sia-sia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "flocks of birds flying over calm water toward a golden sunrise",
+    "a fresh green valley with a river after the flood, morning mist, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "channel": "drack",
+ "subject": "nabi nuh",
+ "playlist": "Kisah Para Nabi",
+ "brand": "DRACK BERCERITA",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 17.40 WIB"
+ }
+}

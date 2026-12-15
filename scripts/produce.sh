@@ -27,6 +27,8 @@ npx remotion render src/index.ts $COMP "out/$ID.mp4" --props="public/$ID/props.j
 node scripts/thumbnail.js "$C" "out/$ID.jpg"
 if [[ "${2:-}" != "--no-upload" ]]; then
   ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --props "../public/$ID/props.json" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
-  PUB=$(jq -r '.publish_at // empty' "$C"); [[ -n "$PUB" ]] && ARGS+=(--publish-at "$PUB")
+  PUB=$(jq -r '.publish_at // empty' "$C")
+  [[ -z "$PUB" && -n "${PUBLISH_AT_TIME:-}" ]] && PUB="$(TZ=Asia/Jakarta date +%F)T${PUBLISH_AT_TIME}:00+07:00"  # jadwal tayang harian (Drack: 17:40)
+  [[ -n "$PUB" ]] && ARGS+=(--publish-at "$PUB")
   (cd scripts && $PY upload_short.py "../out/$ID.mp4" "${ARGS[@]}" --token "${YT_TOKEN:-../token.json}") | tee "out/$ID.upload.log"
 fi
