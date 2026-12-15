@@ -682,17 +682,25 @@ function docCard(d){
   else{
     doc.append(el("h2",null,d.title));
     const mt=el("div","mt",d.id+" · "+fmt(d.chars)+" karakter narasi"+(d.series?" · "+d.series:""));doc.append(mt);
-    const st=el("div");st.append(pill(d));(d.flags||[]).forEach(f=>{const p=el("span","pill p-warn",f);p.style.marginLeft="6px";st.append(p)});doc.append(st);
+    let bx=null;
+    if((d.ayah||[]).length){
+      bx=el("div","ayahbox");bx.append(el("h3",null,"Klip ayat penutup (CC0). Dengarkan dulu sebelum tayang."));
+      const aus=[];
+      d.ayah.forEach(a=>{const r=el("div","ayrow");r.append(el("b",null,"QS "+a.ref));const au=document.createElement("audio");au.controls=true;au.preload="none";au.src=a.file;aus.push(au);r.append(au);bx.append(r)});
+      const all=el("button","btn go","Putar semua berurutan");
+      all.onclick=()=>{aus.forEach(x=>{x.pause();x.currentTime=0});aus.forEach((x,i)=>{x.onended=()=>{if(aus[i+1])aus[i+1].play().catch(()=>{})}});aus[0].play().catch(e=>toast("Klip tidak bisa diputar: "+e.message))};
+      bx.append(all,el("p","hint","Urutan di video: ayat dibaca berurutan, jeda sebentar, lalu terjemahan."));
+    }
+    const st=el("div");st.append(pill(d));(d.flags||[]).forEach(f=>{
+      const clip=bx&&/klip/.test(f),p=el(clip?"button":"span","pill p-warn",f);p.style.marginLeft="6px";
+      if(clip){p.style.cursor="pointer";p.style.border="0";p.title="Klik untuk mendengarkan";p.onclick=()=>{bx.scrollIntoView({behavior:"smooth",block:"center"});const f1=bx.querySelector("audio");f1.play().catch(()=>{})}}
+      st.append(p)});doc.append(st);
+    if(bx)doc.append(bx);
     doc.append(actions(d));doc.append(renderBox(d));if(d.uploaded)doc.append(metrics(d));
     (d.narration||[]).forEach((n,i)=>{
       const b=el("div","beat");b.append(el("div","i",String(i+1).padStart(2,"0")));
       const x=el("div");if(n.cap)x.append(el("span","c",n.cap));x.append(el("p",null,n.say));b.append(x);doc.append(b);
     });
-    if((d.ayah||[]).length){
-      const bx=el("div","ayahbox");bx.append(el("h3",null,"Klip ayat penutup (CC0), dengarkan dulu sebelum tayang"));
-      d.ayah.forEach(a=>{const r=el("div","ayrow");r.append(el("b",null,"QS "+a.ref));const au=document.createElement("audio");au.controls=true;au.preload="none";au.src=a.file;r.append(au);bx.append(r)});
-      bx.append(el("p","hint","Urutan di video: ayat dibaca berurutan, jeda sebentar, lalu terjemahan."));doc.append(bx);
-    }
     const links=(d.dalil||[]).filter(u=>/^https:\/\//.test(u));
     if(links.length){const s=el("p","hint","Sumber: ");s.style.marginTop="14px";links.forEach(u=>{const a=el("a",null,u.replace("https://","").slice(0,42));a.href=u;a.target="_blank";a.rel="noopener";s.append(a,document.createTextNode("  "))});doc.append(s)}
     if(d.url&&/^https:\/\//.test(d.url)){const a=el("a",null,d.channel==="ig"?"Buka video":"Buka video di YouTube");a.href=d.url;a.target="_blank";a.rel="noopener";const p=el("p","hint");p.append(a);doc.append(p)}
