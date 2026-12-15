@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-15-gua-movile",
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "title": "Gua Movile: Tersegel 5 Juta Tahun, Ada Penghuninya 😨 #shorts",
+ "description": "Gua Movile di Rumania tersegel dari dunia luar sekitar 5 juta tahun, gelap total, udaranya beracun, tapi ternyata ada penghuninya. 😨\nFakta seram, misteri dunia, gua movile, tempat paling misterius di dunia.\n\nGua ini ditemukan pada 1986 di dekat Mangalia, Laut Hitam. Tanpa cahaya matahari, udaranya kaya hidrogen sulfida dengan oksigen yang sangat tipis. Puluhan jenis makhluk pucat dan buta hidup di sana, sebagian besar tidak ditemukan di tempat lain, dan rantai makanannya bermula dari bakteri yang memakan gas dari batu. Hanya segelintir peneliti yang diizinkan masuk.\n\nKamu berani masuk ke gua ini? Tulis di komentar! Follow untuk video horor baru setiap hari jam 23.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Movile_Cave\n- https://academic.oup.com/ismej/article/17/3/340/7474060\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC9938260\n- https://www.discoverwildlife.com/environment/movile-cave\n\n#faktaseram #misteri #guamovile #misteridunia #faktaunik #shorts",
+ "tags": [
+  "gua movile",
+  "movile cave",
+  "fakta seram",
+  "misteri dunia",
+  "gua misterius",
+  "tempat paling misterius di dunia",
+  "misteri",
+  "fakta unik",
+  "gua beracun",
+  "makhluk aneh",
+  "rumania",
+  "fakta menarik",
+  "horor",
+  "misteri gua",
+  "tempat terlarang di dunia",
+  "gua tersegel"
+ ],
+ "hook": "TERSEGEL 5 JUTA TAHUN",
+ "teaser": {
+  "text": "Penghuninya bikin merinding 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#060702",
+  "bg2": "#3a3a10",
+  "accent": "#e3dc7a",
+  "hl": "#f2e64a"
+ },
+ "thumbnail": {
+  "top": "FAKTA SERAM · RUMANIA",
+  "big": "GUA TERSEGEL?!",
+  "emoji": "🕳️"
+ },
+ "comment": "Kamu berani masuk ke gua ini? 🕳️ Jawab di bawah 👇",
+ "en": {
+  "title": "Movile Cave: Sealed for 5 Million Years, Yet Something Lives 😨 #shorts",
+  "description": "Romania's Movile Cave was cut off for about 5 million years, with toxic air and no sunlight, yet dozens of pale, blind species found nowhere else live there."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Movile_Cave",
+  "https://academic.oup.com/ismej/article/17/3/340/7474060",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9938260",
+  "https://www.discoverwildlife.com/environment/movile-cave"
+ ],
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Gua ini tersegel... selama 5 juta tahun.",
+   "show": "Gua ini tersegel... selama 5 juta tahun.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark narrow limestone cave passage deep underground, faint yellow sulfur mist, total darkness except one thin beam of light, ominous",
+    "a rusty metal hatch sealing a narrow concrete shaft in the ground at night, mist, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Gua Movile, dekat Laut Hitam, Rumania. Ditemukan tahun 1986.",
+   "show": "Namanya Gua Movile, dekat Laut Hitam, Rumania. Ditemukan tahun 1986.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a grey black sea coast at dusk near flat farmland, overcast sky, desolate",
+    "silhouette of a worker seen from behind shining a flashlight down into a deep borehole in the ground, 1980s, night"
+   ],
+   "caption": "MANGALIA, RUMANIA · 1986"
+  },
+  {
+   "speaker": "n",
+   "say": "Tanpa cahaya matahari. Udaranya berbau belerang... dan oksigennya sangat tipis.",
+   "show": "Tanpa cahaya matahari. Udaranya berbau belerang... dan oksigennya sangat tipis.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a pitch black cave chamber with a still underground lake, white film floating on the water, yellow sulfur haze, headlamp beam",
+    "close-up of wet cave walls covered with yellow sulfur crystals, steamy mist, dark"
+   ],
+   "caption": "OKSIGEN ±7%"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi di dalam gelap total itu... ada yang hidup.",
+   "show": "Tapi di dalam gelap total itu... ada yang hidup.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a headlamp beam revealing a narrow wet cave tunnel, tiny pale creatures crawling on the wall, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Puluhan jenis makhluk pucat dan buta. Sebagian besar tak ada di tempat lain di Bumi.",
+   "show": "Puluhan jenis makhluk pucat dan buta. Sebagian besar tak ada di tempat lain di Bumi.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "macro close-up of a pale translucent eyeless cave spider on wet dark rock",
+    "macro close-up of a pale white eyeless centipede crawling on dark wet cave stone"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka hidup... tanpa matahari.",
+   "show": "Mereka hidup... tanpa matahari.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "total darkness in a cave with faint pale shapes on the wall barely visible"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Makanannya? Bakteri yang memakan gas beracun dari batu.",
+   "show": "Makanannya? Bakteri yang memakan gas beracun dari batu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "macro of a white bacterial mat floating on dark underground water, faint glow, tiny sulfur bubbles",
+    "a pale cave creature feeding on white slime on a dark rock, macro, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Hanya segelintir ilmuwan boleh masuk tiap tahun. Karena gua ini... masih tersegel. Follow!",
+   "show": "Hanya segelintir ilmuwan boleh masuk tiap tahun. Karena gua ini... masih tersegel. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "silhouette of a scientist seen from behind wearing a gas mask and headlamp, descending a narrow cave shaft on a rope"
+   ],
+   "caption": "GUA MOVILE · HARI INI"
+  }
+ ]
+}
