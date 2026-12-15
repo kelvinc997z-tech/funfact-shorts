@@ -330,16 +330,17 @@ def calm_mix(c, voice, dur, timings, segs):
     mix = vox + (bed + fx) * (1 - 0.5 * np.clip(env * 3, 0, 1))
     return master(mix), []
 
-AYAH_DIR = os.path.join("assets", "ayah")
-AYAH_URL = "https://everyayah.com/data/Hudhaify_64kbps/{s:03d}{a:03d}.mp3"
+AYAH_DIR = os.path.join("assets", "ayah", "cfs")
 def ayah_clip(ref, trim=None):
-    """Bacaan Arab (Syaikh Ali Al-Hudzaifi) untuk 'surah:ayat'. Disimpan di assets/ayah, hanya klip yang dipakai."""
-    import subprocess, urllib.request
+    """Bacaan Arab per ayat dari rekaman CC0 Copyright Free Sadaqah (hanya surah 1 dan 93-114).
+    Klip dipotong oleh scripts/split_surah.py dan disimpan di assets/ayah/cfs."""
+    import subprocess, sys
     s, a = [int(x) for x in str(ref).split(":")]
-    os.makedirs(AYAH_DIR, exist_ok=True); f = os.path.join(AYAH_DIR, f"{s:03d}{a:03d}.mp3")
+    f = os.path.join(AYAH_DIR, f"{s:03d}{a:03d}.mp3")
     if not os.path.exists(f):
-        req = urllib.request.Request(AYAH_URL.format(s=s, a=a), headers={"User-Agent": "Mozilla/5.0"})
-        open(f, "wb").write(urllib.request.urlopen(req, timeout=60).read())
+        sys.path.insert(0, os.path.dirname(__file__)); import split_surah
+        if s not in split_surah.SURAH: raise SystemExit(f"ayat {ref}: surah {s} tidak tersedia di rekaman CC0 (hanya 1 dan 93-114)")
+        split_surah.split(s)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     y = np.frombuffer(raw, dtype=np.float32).copy()

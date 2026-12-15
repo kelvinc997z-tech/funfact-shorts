@@ -110,11 +110,12 @@ Aturan tambahan: tanpa menampilkan sosok nabi, hanya tangan/air/siluet generik t
 
 ### Bacaan ayat (audio asli)
 
-- Segmen naskah boleh punya `"ayah": "21:69"` (atau daftar `["21:69","21:70"]`). Video memutar bacaan Arab Syaikh Ali Al-Hudzaifi, jeda sebentar, lalu terjemahan Indonesia (TTS). Arab tidak pernah dibuat TTS.
-- Ayat panjang bisa dipotong dengan `"ayah_trim": [mulai, selesai]` (detik); potong di batas kata, dan jangan memotong makna. Ayat pendek (mis. 21:69 = 11 detik) lebih aman untuk Shorts.
-- Klip diunduh otomatis ke `assets/ayah/` (hanya yang dipakai) dari everyayah.com (rekaman Hudhaify).
-- Wajib di deskripsi: `Bacaan ayat: Syaikh Ali Al-Hudzaifi, rekaman Mujamma' Raja Fahd.`
-- STATUS LISENSI: halaman lisensi Mujamma' (qurancomplex.gov.sa/en/?p=3979) tidak bisa dibuka (404) saat dicek, jadi izin pakai belum terverifikasi. Pemilik yang menyetujui; sebelum dipakai di naskah tayang, cek ulang izinnya.
+- Sumber: rekaman CC0 dari Copyright Free Sadaqah (copyright-free-sadaqah.github.io). Syarat situs (dibaca 15 Des): CC0, boleh dimonetisasi, boleh dipotong per ayat, kredit tidak wajib (kami tulis tetap), tanpa musik latar atau konten tidak hormat.
+- Hanya surah 1 dan 93–114 yang tersedia. Pembaca bukan hafiz dan rekaman dari ponsel, jadi cek bacaan sebelum dipakai.
+- Segmen naskah: `"ayah": "105:1"` (atau daftar). Video memutar bacaan Arab, jeda, lalu terjemahan Indonesia (TTS). Arab tidak pernah TTS. `"ayah_trim": [mulai, selesai]` memotong ayat panjang.
+- Klip per ayat dibuat oleh `scripts/split_surah.py` (batas dari jeda terpanjang; batas manual terverifikasi di `assets/ayah/cfs_cuts.json`). Pemotongan otomatis belum andal untuk semua surah, jadi cek tiap surah baru sebelum dipakai.
+- Sudah dicek: Al-Fil (105:1–5) dan Al-Ikhlas (112:1–4).
+- Opsional di deskripsi: `Bacaan ayat: Copyright Free Sadaqah (CC0).`
 
 ### Format video
 
