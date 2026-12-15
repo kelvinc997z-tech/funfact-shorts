@@ -3,8 +3,8 @@ out/
 public/*/
 !public/fonts/
 client_secret*.json
-token.json
-.auth_state.json
+token*.json
+.auth_state*
 __pycache__/
 .venv/
 .tts_cache/
