@@ -10,8 +10,8 @@ export type FilmProps = {
   id: string; hook: string; duration: number; audio: string; series?: string;
   theme: {bg1: string; bg2: string; accent: string; hl: string};
   segments: Seg[]; timings: {start: number; end: number; words?: Word[]}[];
-  teaser?: {text: string; from: number; to: number}; events?: Ev[];
-  atmos?: 'dust' | 'embers' | 'snow' | 'rain' | 'spores' | 'none';
+  teaser?: {text: string; from: number; to: number}; events?: Ev[]; mood?: string; brand?: string; endcard?: {title: string; sub?: string};
+  atmos?: 'dust' | 'embers' | 'snow' | 'rain' | 'spores' | 'glow' | 'none';
 };
 
 const FONT = 'Inter, "Noto Color Emoji", sans-serif';
@@ -36,7 +36,7 @@ const buildShots = (p: FilmProps): Shot[] => {
 // Parallax 2.5D: piksel digeser sesuai peta kedalaman (dekat bergeser lebih jauh dari latar),
 // arah dan besar geseran beranimasi sepanjang shot -> terasa seperti kamera bergerak di ruang 3D.
 const PX = 46; // besar parallax (px)
-const ShotLayer: React.FC<{s: Shot; t: number; opacity: number}> = ({s, t, opacity}) => {
+const ShotLayer: React.FC<{s: Shot; t: number; opacity: number; calm?: boolean}> = ({s, t, opacity, calm}) => {
   const k = Math.min(1, Math.max(0, (t - s.a) / Math.max(0.5, s.b - s.a + XF)));
   const e = k * k * (3 - 2 * k); // gerak halus (ease)
   const mode = s.g % 4; // variasi gerak kamera
@@ -48,7 +48,7 @@ const ShotLayer: React.FC<{s: Shot; t: number; opacity: number}> = ({s, t, opaci
   const dir = mode === 2 || mode === 1 ? -1 : 1;
   const sc = dir * PX * (1 - 2 * e);
   const id = `dm${s.g}`;
-  const grade = 'contrast(1.12) saturate(0.82) brightness(0.92)';
+  const grade = calm ? 'contrast(1.04) saturate(1.06) brightness(1.0)' : 'contrast(1.12) saturate(0.82) brightness(0.92)';
   return (
     <AbsoluteFill style={{opacity}}>
       {s.depth && (
@@ -87,11 +87,11 @@ const Atmos: React.FC<{f: number; kind: string; tint: string}> = ({f, kind, tint
     const r1 = random(`a${i}`), r2 = random(`b${i}`), r3 = random(`c${i}`);
     const sz = kind === 'rain' ? 2 : kind === 'snow' ? 4 + r3 * 6 : kind === 'embers' ? 3 + r3 * 5 : 2 + r3 * 4;
     const sp = kind === 'rain' ? 1400 : kind === 'snow' ? 70 + r3 * 60 : kind === 'embers' ? 60 + r3 * 90 : 12 + r3 * 20;
-    const up = kind === 'embers' || kind === 'spores';
+    const up = kind === 'embers' || kind === 'spores' || kind === 'glow';
     let y = (r2 * 1920 + (up ? -1 : 1) * t * sp) % 1920; if (y < 0) y += 1920;
     const x = (r1 * 1080 + Math.sin(t * (0.4 + r3) + i) * (kind === 'rain' ? 0 : 30) + (kind === 'rain' ? t * 200 : 0)) % 1080;
     const tw = kind === 'embers' ? 0.5 + 0.5 * Math.sin(t * 6 + i) : 0.6 + 0.4 * Math.sin(t * 1.5 + i);
-    const col = kind === 'embers' ? '#ffb347' : kind === 'spores' ? tint : '#f4efe8';
+    const col = kind === 'embers' ? '#ffb347' : kind === 'spores' || kind === 'glow' ? tint : '#f4efe8';
     return <div key={i} style={{position: 'absolute', left: x, top: y, width: sz, height: kind === 'rain' ? 46 : sz, borderRadius: kind === 'rain' ? 1 : '50%',
       background: col, opacity: (kind === 'rain' ? 0.25 : kind === 'dust' ? 0.35 : 0.7) * tw,
       boxShadow: kind === 'embers' ? `0 0 ${sz * 3}px ${col}` : kind === 'dust' ? 'none' : `0 0 ${sz}px ${col}`,
@@ -129,7 +129,7 @@ const Subtitle: React.FC<{words: Word[]; t: number; hl: string}> = ({words, t, h
 
 export const Film: React.FC<FilmProps> = (p) => {
   const frame = useCurrentFrame(); const {fps, durationInFrames} = useVideoConfig();
-  const t = frame / fps; const ev = p.events || [];
+  const t = frame / fps; const ev = p.events || []; const calm = p.mood === 'calm';
   const shots = React.useMemo(() => buildShots(p), [p]);
   let si = p.timings.findIndex((x, i) => t < (p.timings[i + 1]?.start ?? Infinity)); if (si < 0) si = p.segments.length - 1;
   const seg = p.segments[si]; const tm = p.timings[si];
@@ -149,7 +149,7 @@ export const Film: React.FC<FilmProps> = (p) => {
   const hx = Math.sin(frame / 31) * 3 + Math.sin(frame * 1.9) * shake; const hy = Math.cos(frame / 37) * 3 + Math.cos(frame * 1.4) * shake * 0.7;
   const blackout = ev.find((e) => e.kind === 'blackout' && t >= e.t - 0.1 && t < (e.until ?? e.t));
   const flash = ev.filter((e) => e.kind === 'scare').reduce((m, e) => Math.max(m, t >= e.t ? interpolate(t - e.t, [0, 0.15], [0.55, 0], {extrapolateRight: 'clamp'}) : 0), 0);
-  const flicker = random(`ff${Math.floor(frame / 5)}`) > 0.95 && frame % 5 < 2 ? 0.25 : 0;
+  const flicker = calm ? 0 : random(`ff${Math.floor(frame / 5)}`) > 0.95 && frame % 5 < 2 ? 0.25 : 0;
   const dim = Math.max(blackout ? 0.94 : 0, flicker, interpolate(frame, [0, 10], [1, 0], {extrapolateRight: 'clamp'}),
     interpolate(frame, [durationInFrames - 12, durationInFrames], [0, 1], {extrapolateLeft: 'clamp'}));
 
@@ -164,20 +164,21 @@ export const Film: React.FC<FilmProps> = (p) => {
     <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
       <Audio src={staticFile(p.audio)} />
       <AbsoluteFill style={{transform: `translate(${hx}px, ${hy}px) scale(${1 + punch})`}}>
-        {prev && !hardCut && fadeIn < 1 && <ShotLayer s={prev} t={t} opacity={1} />}
-        {cur && <ShotLayer s={cur} t={t} opacity={hardCut ? 1 : fadeIn} />}
+        {prev && !hardCut && fadeIn < 1 && <ShotLayer s={prev} t={t} opacity={1} calm={calm} />}
+        {cur && <ShotLayer s={cur} t={t} opacity={hardCut ? 1 : fadeIn} calm={calm} />}
       </AbsoluteFill>
       <Atmos f={frame} kind={p.atmos || 'dust'} tint={p.theme.accent} />
       {/* grading: bayangan biru-hijau dingin + vignette */}
       <AbsoluteFill style={{background: `linear-gradient(180deg, ${p.theme.bg1}cc 0%, transparent 28%, transparent 62%, ${p.theme.bg1}ee 100%)`}} />
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0,0,0,0.75) 100%)'}} />
+      <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, transparent ${calm ? 50 : 40}%, rgba(0,0,0,${calm ? 0.5 : 0.75}) 100%)`}} />
       <AbsoluteFill style={{background: p.theme.bg2, mixBlendMode: 'soft-light', opacity: 0.35}} />
-      <Grain f={frame} />
+      {!calm && <Grain f={frame} />}
 
       {/* kartu judul */}
       {titleA > 0 && (
         <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: titleA}}>
           <div style={{textAlign: 'center', transform: `scale(${1 + 0.04 * t})`}}>
+            {p.brand && <div style={{fontFamily: 'Georgia, serif', color: '#fff3d6', fontSize: 40, fontWeight: 700, letterSpacing: 12, marginBottom: 10, textShadow: `0 0 24px ${p.theme.hl}`}}>{p.brand}</div>}
             <div style={{fontFamily: FONT, color: p.theme.hl, fontSize: 30, fontWeight: 800, letterSpacing: 14, marginBottom: 18}}>{(p.series || 'KISAH HOROR').toUpperCase()}</div>
             <div style={{fontFamily: FONT, color: '#f4efe8', fontSize: Math.min(110, Math.floor(1900 / p.hook.length)), fontWeight: 900, letterSpacing: 4, lineHeight: 1.05, maxWidth: 940,
               textShadow: '0 6px 30px rgba(0,0,0,0.9)'}}>{p.hook}</div>
@@ -204,6 +205,19 @@ export const Film: React.FC<FilmProps> = (p) => {
         </div>
       ) : null}
 
+      {/* kartu penutup (segmen dengan endcard: true) */}
+      {p.endcard && (seg as any).endcard && (() => {
+        const a = interpolate(t - tm.start, [0, 0.6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        return (
+          <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: a}}>
+            <div style={{textAlign: 'center', marginTop: -260}}>
+              <div style={{fontFamily: 'Georgia, serif', color: p.theme.hl, fontSize: 86, fontWeight: 700, letterSpacing: 6, textShadow: `0 0 40px ${p.theme.hl}aa, 0 6px 24px #000`}}>{p.endcard!.title}</div>
+              <div style={{width: 520, height: 3, background: p.theme.hl, margin: '22px auto', opacity: 0.8}} />
+              {p.endcard!.sub && <div style={{fontFamily: FONT, color: '#fff8e7', fontSize: 38, fontWeight: 600, textShadow: '0 4px 14px #000'}}>{p.endcard!.sub}</div>}
+            </div>
+          </AbsoluteFill>
+        );
+      })()}
       <AbsoluteFill style={{background: '#000', opacity: dim}} />
       <AbsoluteFill style={{background: '#fff', opacity: flash}} />
       {/* letterbox + progres */}

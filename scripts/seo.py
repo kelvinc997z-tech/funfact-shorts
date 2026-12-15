@@ -15,6 +15,24 @@ BLOCK = ("the last of us", "minecraft", "roblox", "spongebob", "upin", "anime", 
          "cinta", "dong", "sejarah indonesia")
 MAX_TAGS = 480
 
+# Profil per channel. Konten memilih lewat field "channel" (default: kokoh = Kokoh Klepon).
+PROFILES = {
+    "kokoh": {"channel_id": CHANNEL_ID, "niche": NICHE, "hashtags": "#faktaseram #misteri #shorts",
+              "playlist_label": "Semua video horor", "content_dir": "content", "uploaded_dir": "uploaded",
+              "query": ["{s}", "{s} adalah", "fakta {s}", "misteri {s}", "{s} di"], "recent_style": "horror"},
+    "drack": {"channel_id": "UCxQpoLT-tHXdXhsB86zvozQ",
+              "niche": ["kisah nabi", "kisah para nabi", "kisah islami", "cerita islami", "kisah nabi dan rasul",
+                        "kisah dalam al quran", "ilmu pengetahuan", "fakta sains", "edukasi islami", "shorts"],
+              "hashtags": "#kisahnabi #kisahislami #shorts", "playlist_label": "Semua kisah",
+              "content_dir": "content-drack", "uploaded_dir": "uploaded-drack",
+              "query": ["{s}", "kisah {s}", "cerita {s}", "{s} adalah", "{s} dalam al quran"], "recent_style": None},
+}
+GENERIC |= set("kisah nabi para rasul islami cerita al quran quran sains ilmu pengetahuan edukasi singkat lengkap".split())
+
+
+def profile(c):
+    return PROFILES.get(c.get("channel", "kokoh"), PROFILES["kokoh"])
+
 
 def _words(s):
     return re.findall(r"[a-z0-9]+", s.lower())
@@ -27,11 +45,11 @@ def content_text(c):
 
 
 def subjects(c):
-    slug = c["id"].split("-", 3)[-1].replace("-", " ")
+    slug = c.get("subject") or c["id"].split("-", 3)[-1].replace("-", " ")
     subs = [slug] + [t for t in c.get("tags", [])[:6] if len(t) > 3]
     seen, out = set(), []
     for s in subs:
-        if s.lower() not in seen and not any(g == s.lower() for g in NICHE):
+        if s.lower() not in seen and not any(g == s.lower() for g in profile(c)["niche"]):
             seen.add(s.lower()); out.append(s)
     return out[:3]
 
@@ -45,7 +63,7 @@ def research(c):
     text = set(_words(content_text(c)))
     score = {}
     for s in subjects(c):
-        for q in [s, f"{s} adalah", f"fakta {s}", f"misteri {s}", f"{s} di"]:
+        for q in [t.format(s=s) for t in profile(c)["query"]]:
             for rank, sug in enumerate(suggest(q)):
                 k = sug.lower().strip()
                 if any(b in k for b in BLOCK):
@@ -58,7 +76,7 @@ def research(c):
 
 def build_tags(c, extra=None):
     tags, total = [], 0
-    for t in list(c.get("tags", [])) + list(extra or []) + NICHE:
+    for t in list(c.get("tags", [])) + list(extra or []) + profile(c)["niche"]:
         t = t.strip().lower()
         if not t or t in tags or any(b in t for b in BLOCK) or len(t) > 60:
             continue
@@ -69,17 +87,20 @@ def build_tags(c, extra=None):
     return tags
 
 
-def recent_videos(cur_id, n=3):
+def recent_videos(cur_id, n=3, pr=None):
+    pr = pr or PROFILES["kokoh"]
     root = os.path.join(os.path.dirname(__file__), "..")
     out = []
-    for f in sorted(glob.glob(os.path.join(root, "uploaded", "*.txt")), reverse=True):
+    for f in sorted(glob.glob(os.path.join(root, pr["uploaded_dir"], "*.txt")), reverse=True):
         vid = os.path.basename(f)[:-4]
-        cf = os.path.join(root, "content", vid + ".json")
+        cf = os.path.join(root, pr["content_dir"], vid + ".json")
         if vid == cur_id or not os.path.exists(cf):
             continue
         url = open(f).read().split()[0]
         c = json.load(open(cf))
-        if c.get("style") != "horror":
+        if pr["recent_style"] and c.get("style") != pr["recent_style"]:
+            continue
+        if not open(f).read().startswith("http"):
             continue
         out.append((re.sub(r"\s*#\w+", "", c["title"]).strip(), url))
         if len(out) >= n:
@@ -97,16 +118,17 @@ def build_description(c, playlist_id=None):
                 lines[i] = lines[i].rstrip() + " #shorts"
             break
     else:
-        lines.append("#faktaseram #misteri #shorts")
+        lines.append(profile(c)["hashtags"])
     tags_line = lines.pop(i) if lines and lines[i].strip().startswith("#") else ""
     body = "\n".join(lines).rstrip()
     extra = []
-    rv = recent_videos(c["id"])
+    pr = profile(c)
+    rv = recent_videos(c["id"], pr=pr)
     if rv:
         extra.append("▶️ Tonton juga:\n" + "\n".join(f"• {t}: {u}" for t, u in rv))
     if playlist_id:
-        extra.append(f"📺 Semua video horor: https://www.youtube.com/playlist?list={playlist_id}")
-    extra.append(f"🔔 Subscribe biar nggak ketinggalan: https://www.youtube.com/channel/{CHANNEL_ID}?sub_confirmation=1")
+        extra.append(f"📺 {pr['playlist_label']}: https://www.youtube.com/playlist?list={playlist_id}")
+    extra.append(f"🔔 Subscribe biar nggak ketinggalan: https://www.youtube.com/channel/{pr['channel_id']}?sub_confirmation=1")
     out = body + "\n\n" + "\n\n".join(extra) + ("\n\n" + tags_line if tags_line else "")
     return out[:4900]
 
@@ -123,7 +145,7 @@ def find_playlist(youtube, name="Fakta Seram"):
 
 def enrich(c, youtube=None):
     """Kembalikan (description, tags) yang sudah diperkuat."""
-    pl = find_playlist(youtube) if youtube else None
+    pl = find_playlist(youtube, c.get("playlist") or c.get("series") or "Fakta Seram") if youtube else None
     return build_description(c, pl), build_tags(c, research(c))
 
 

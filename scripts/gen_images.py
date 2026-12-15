@@ -8,6 +8,9 @@ STYLE = ("stylized 3d cartoon render, animated feature film style, big expressiv
          "cinematic rim light, eerie horror mood, ")
 FILM_STYLE = ("cinematic horror film still, stylized 3d animated feature film, realistic moody lighting, "
               "deep shadows, volumetric fog, cold color grade, vertical composition, ")
+CALM_STYLE = ("cinematic film still, stylized 3d animated feature film, warm golden light, soft volumetric light rays, "
+              "serene peaceful atmosphere, rich warm colors, vertical composition, ")
+CALM_EMPTY = "empty scene without people, "  # kecuali prompt sengaja meminta siluet
 NEG_WORDS = ("blood", "gore", "corpse", "dead body", "skeleton", "wound")
 
 
@@ -15,6 +18,7 @@ def main(path):
     c = json.load(open(path))
     out = os.path.join("public", c["id"]); os.makedirs(out, exist_ok=True)
     film = c.get("style") == "film"
+    calm = c.get("mood") == "calm"
     todo = []
     for i, s in enumerate(c["segments"]):
         if film:  # gaya film: beberapa shot potret per segmen -> img_<i>_<k>.jpg
@@ -36,7 +40,7 @@ def main(path):
     for i, pr in todo:
         seed = int(hashlib.sha1(f"{c['id']}{i}{pr}".encode()).hexdigest()[:8], 16)
         w, h = (576, 1024) if film else (768, 448)
-        im = pipe(prompt=(FILM_STYLE if film else STYLE) + pr, num_inference_steps=3, guidance_scale=0.0, width=w, height=h,
+        im = pipe(prompt=(CALM_STYLE + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr, num_inference_steps=3, guidance_scale=0.0, width=w, height=h,
                   generator=torch.Generator().manual_seed(seed)).images[0]
         im.save(os.path.join(out, f"img_{i}.jpg"), quality=90)
         print(f"Gambar {i}: OK")

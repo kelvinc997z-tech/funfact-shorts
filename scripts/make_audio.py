@@ -280,6 +280,56 @@ def master(x):
         x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.2
     return 0.89 * np.tanh(x)  # limiter lunak, puncak ≤ -1 dBFS
 
+# ---------------- TENANG (kisah nabi / sains) ----------------
+def music_calm(dur, seed):
+    """Pad hangat berlapis (akor D - Bm - G - A), drone rendah, petikan arpeggio lembut, gema panjang."""
+    n = int(dur * SR); t = np.arange(n) / SR; out = np.zeros(n)
+    chords = [(146.8, 185.0, 220.0, 293.7), (123.5, 146.8, 185.0, 246.9), (98.0, 146.8, 196.0, 246.9), (110.0, 146.8, 164.8, 220.0)]
+    L = 4.0  # detik per akor
+    for ci in range(int(dur / L) + 2):
+        ch = chords[ci % 4]; s0 = int(ci * L * SR); m = int((L + 2.0) * SR)
+        if s0 >= n: break
+        tt = np.arange(m) / SR; e = np.minimum(1, tt / 1.6) * np.minimum(1, np.maximum(0, (L + 2.0 - tt) / 2.0))
+        y = sum(np.sin(2*np.pi*f*tt) + 0.5*np.sin(2*np.pi*f*1.003*tt) + 0.15*np.sin(2*np.pi*f*2*tt) for f in ch) / 4
+        e2 = min(m, n - s0); out[s0:s0+e2] += 0.07 * (y * e)[:e2]
+        for j in range(8):  # arpeggio lembut, seperti harpa
+            a = s0 + int(j * L / 8 * SR); f = ch[(j * 3) % 4] * (2 if j % 2 else 4)
+            k = int(1.6 * SR); u = np.arange(k) / SR
+            pl = (np.sin(2*np.pi*f*u) + 0.3*np.sin(2*np.pi*2*f*u)) * np.exp(-u * 3.2) * np.minimum(1, u / 0.004)
+            if a + k < n: out[a:a+k] += 0.022 * pl
+    out += 0.05 * np.sin(2*np.pi*73.4*t) * (0.8 + 0.2*np.sin(2*np.pi*0.1*t))
+    out = _reverb(out, 3.5, 0.5, seed)
+    return out * np.minimum(1, np.minimum(t / 1.5, (dur - t) / 2.0))
+
+def soft_hit(seed=0):
+    """Pukulan timpani lembut untuk momen penting."""
+    n = int(2.5 * SR); t = np.arange(n) / SR
+    return 0.5 * np.sin(2*np.pi*np.cumsum(62 + 20*np.exp(-t*8)) / SR) * np.exp(-t / 0.6) * np.minimum(1, t / 0.01)
+
+def chime(seed=0):
+    """Lonceng lembut (pembuka/penutup)."""
+    n = int(3.0 * SR); t = np.arange(n) / SR; y = np.zeros(n)
+    for k, f in enumerate((587.3, 880.0, 1174.7)):
+        d = int(k * 0.12 * SR); u = t[: n - d]
+        y[d:] += (np.sin(2*np.pi*f*u) + 0.25*np.sin(2*np.pi*f*2.76*u)) * np.exp(-u * 1.8) * np.minimum(1, u / 0.003) / 3
+    return 0.5 * y
+
+def calm_mix(c, voice, dur, timings, segs):
+    bed = music_calm(dur, sum(map(ord, c["id"])))
+    vox = _reverb(voice, 1.2, 0.08, 3)
+    env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 4) / (SR // 4), "same")
+    fx = np.zeros(len(vox))
+    def put(y, at, g=1.0):
+        s0 = max(0, int(at * SR)); e = min(len(fx), s0 + len(y)); fx[s0:e] += g * y[: e - s0]
+    put(soft_hit(0), 0.0, 0.6); put(chime(0), 0.05, 0.5)   # pembuka bermerek
+    for i, (sg, tm) in enumerate(zip(segs, timings)):
+        if i > 0: put(swell(1.4, i) * 0.5, tm["start"] - 1.4, 1.0)
+        if "boom" in sg.get("sfx", "").lower() and i > 0: put(soft_hit(i), tm["start"], 0.5)
+        if sg.get("endcard"): put(chime(i), tm["start"] + 0.1, 0.45)
+    fx = _reverb(fx, 2.5, 0.35, 5)
+    mix = vox + (bed + fx) * (1 - 0.5 * np.clip(env * 3, 0, 1))
+    return master(mix), []
+
 def main(path):
     c = json.load(open(path)); out_dir = os.path.join("public", c["id"]); os.makedirs(out_dir, exist_ok=True)
     use_eleven = os.environ.get("TTS", "eleven") == "eleven"
@@ -305,7 +355,9 @@ def main(path):
     env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
     mix = voice + bed * (1 - 0.55 * np.clip(env * 3, 0, 1))
     events = []
-    if c.get("style") == "film":
+    if c.get("style") == "film" and c.get("mood") == "calm":
+        mix, events = calm_mix(c, voice, dur, timings, segs); horror = True
+    elif c.get("style") == "film":
         mix, events = film_mix(c, voice, dur, timings, segs); horror = True
     elif horror:
         mix = voice + bed * (1 - 0.6 * np.clip(env * 3, 0, 1))

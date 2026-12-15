@@ -12,7 +12,7 @@ Workflow upload otomatis BELUM diubah.
 | `src/` | — | Gambar mentah dari AI, untuk diedit nanti |
 
 Aturan visual:
-- tidak ada nabi, malaikat, atau sosok, wajah, maupun siluet manusia;
+- tidak ada nabi atau malaikat dalam bentuk apa pun (termasuk siluet); siluet manusia umum boleh (keputusan pemilik), wajah tetap dihindari;
 - tidak ada tulisan Arab buatan AI.
 
 Font judul memakai Cinzel (lisensi SIL OFL, bebas dipakai komersial). Teks kecil memakai Inter.
@@ -72,7 +72,7 @@ Kalau satu kategori jelas lebih banyak ditonton (cek analytics setelah 2–3 min
   - Utama: ayat Al-Qur'an dengan nomor surah dan ayat, misal QS. Al-Anbiya 21:87.
   - Pendukung: tafsir atau kisah yang dikenal, misal Tafsir Ibnu Katsir atau Qashashul Anbiya.
   - Detail yang hanya ada di riwayat lemah atau israiliyat wajib disebut "menurut sebagian riwayat", atau dihapus saja.
-- **Visual:** pemandangan, benda, dan alam saja (bahtera di badai, laut, gua, api, padang pasir, semut). Tidak boleh ada sosok nabi, sahabat, malaikat, siluet manusia, atau wajah.
+- **Visual:** pemandangan, benda, dan alam (bahtera di badai, laut, gua, api, padang pasir, semut). Siluet manusia umum boleh (misal umat, kaum, keluarga dari jauh), tapi BUKAN untuk menggambarkan nabi, sahabat, atau malaikat. Wajah tidak ditampilkan.
 - **Kata:**
   - Pakai "Nabi …" / "Nabi … ‘alaihissalam" di penyebutan pertama.
   - Tidak boleh mengarang dialog yang tidak ada di sumber.
