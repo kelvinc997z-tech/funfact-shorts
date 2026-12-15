@@ -348,6 +348,44 @@ a.nf:hover{background:var(--card2)}
 aside{position:relative;z-index:30}
 .nfpanel{background:color-mix(in srgb,var(--card) 97%,transparent)}
 #theme{margin-left:auto}.bellwrap{margin-left:0}
+
+/* tampilan HP dan layar sempit */
+@media(max-width:900px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  aside{flex-wrap:wrap;gap:6px 8px;padding:10px 12px 6px;overflow:visible;position:sticky;top:0;z-index:30}
+  .brand{flex:1 1 auto;min-width:0;padding:0}
+  .brand .bt small{display:none}
+  nav{order:3;flex:1 0 100%;justify-content:flex-start;overflow-x:auto;gap:4px;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav button{flex:none;padding:8px 14px;font-size:14px}
+  #theme{margin-left:0}
+  .nfpanel{position:fixed;left:8px;right:8px;top:58px;width:auto;max-width:none;max-height:70vh;overflow:auto;background:var(--app);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .dethd{flex-wrap:wrap}.seg{flex-wrap:wrap}
+  main{padding:4px 12px 84px}
+  .top{margin-bottom:10px}
+  .reqfab{right:12px;bottom:12px;padding:10px 16px;font-size:13px}
+  .reqbox form,#reqform{width:calc(100vw - 24px);max-width:none}
+  .btn,button.btn{min-height:40px}
+  .split,.docgrid{grid-template-columns:1fr}
+  .calnav{flex-wrap:wrap}
+  .calnav h2{min-width:0;flex:1 0 100%;order:-1;margin:0 0 6px}
+}
+@media(max-width:700px){
+  /* kalender menjadi daftar harian: hanya hari yang berisi jadwal */
+  .cal{display:flex;flex-direction:column;min-width:0;gap:8px}
+  .calh,.calc.off,.calc:not(:has(.chip2)){display:none}
+  .calc{min-height:0;padding:10px;gap:6px}
+  .calc .cn{font:700 15px var(--sans);color:var(--ink)}
+  .calc .chip2{white-space:normal;font-size:12.5px;padding:6px 8px}
+  /* tabel menjadi kartu per baris */
+  .tbl,.tbl tbody{display:block;width:100%}
+  .tbl thead{display:none}
+  .tbl tr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 2px;border-bottom:1px solid var(--line)}
+  .tbl tr:last-child{border-bottom:0}
+  .tbl td{border:0;padding:0}
+  .tbl .t{flex:1 0 100%;min-width:0;max-width:none;font-size:14px}
+  .tabs2,.seg{overflow-x:auto;max-width:100%}
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -373,7 +411,7 @@ const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon",ig:"Drack News (IG)"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
 let VID={},fltCh="all",NEWS=null,IGL=null,igErr="",RS=null,rsErr="",NF=null,nfErr="";
-let tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
+let lastSel="",tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 const fmt=n=>Number(n).toLocaleString("id-ID");
@@ -566,6 +604,7 @@ function renderTabs(){
     if(k==="keputusan"&&w)b.append(el("span","n",String(w)));
     b.onclick=()=>{tab=k;render();if(k==="ig")pollIg()};t.append(b);
   });
+  const ac=t.querySelector('[aria-selected="true"]');if(ac&&t.scrollWidth>t.clientWidth)t.scrollLeft=ac.offsetLeft-(t.clientWidth-ac.offsetWidth)/2;
 }
 /* ---- jadwal ---- */
 function wib(){return new Date(Date.now()+7*36e5)}
@@ -988,6 +1027,8 @@ function render(){
   v.textContent="";
   if(!ready){v.append(el("div","empty","Memuat data."));return}
   v.classList.remove("pg");void v.offsetWidth;v.classList.add("pg");
+  if(sel&&sel!==lastSel&&innerWidth<1000){setTimeout(()=>{const d=document.querySelector("#view .card.doc");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})},60)}
+  lastSel=sel;
   ({live:v=>renderTayang(v,true),sched:v=>renderTayang(v,false),ringkasan:renderRingkasan,jadwal:renderJadwal,keputusan:renderKeputusan,naskah:renderNaskah,analitik:renderAnalitik,usulan:renderUsulan,ig:renderInstagram})[tab](v);
 }
 async function pollLive(){
