@@ -1,0 +1,149 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-024-thaharah-hujan",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "air hujan",
+ "title": "Hujan: Air Penyuci dari Langit #shorts",
+ "hook": "AIR PENYUCI",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Air jatuh dari langit... dan membersihkan.",
+   "show": "Air jatuh dari langit... dan membersihkan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "rain falling over desert hills at dawn, soft mist, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menurunkan air dari langit untuk menyucikan kalian.",
+   "show": "Allah menurunkan air dari langit untuk menyucikan kalian.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "raindrops on green leaves in soft golden light, macro",
+    "a rain cloud over distant hills, sun rays"
+   ],
+   "caption": "QS. AL-ANFAL : 11"
+  },
+  {
+   "speaker": "n",
+   "say": "Dan Kami turunkan dari langit air yang amat bersih.",
+   "show": "Dan Kami turunkan dari langit air yang amat bersih.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "clear rainwater collecting in a stone basin, golden light, no people"
+   ],
+   "caption": "QS. AL-FURQAN : 48"
+  },
+  {
+   "speaker": "n",
+   "say": "Itulah sebabnya air hujan menjadi salah satu sumber air untuk bersuci.",
+   "show": "Itulah sebabnya air hujan menjadi salah satu sumber air untuk bersuci.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a pool of clear water reflecting the clouds in the desert"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Air itu juga menghidupkan tanah yang mati.",
+   "show": "Air itu juga menghidupkan tanah yang mati.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "green shoots rising from dry cracked earth after rain, golden light"
+   ],
+   "caption": "QS. AL-FURQAN : 49"
+  },
+  {
+   "speaker": "n",
+   "say": "Satu tetes air... penuh nikmat dan pelajaran.",
+   "show": "Satu tetes air... penuh nikmat dan pelajaran.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over a green valley after rain, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/8/11",
+  "https://quran.com/25/48-49"
+ ],
+ "description": "Hujan sebagai air penyuci dari langit. Dalil dari Surah Al-Anfal 11 dan Al-Furqan 48.\nSunnah nabi, thaharah, air hujan.\n\nAl-Qur'an menyebut air yang diturunkan dari langit untuk menyucikan.\n\nSumber (Al-Qur'an):\n- QS. Al-Anfal 8:11 https://quran.com/8/11\n- QS. Al-Furqan 25:48–49 https://quran.com/25/48-49\n\nSumber (Al-Qur'an):\n- QS. Al-Anfal 8:11 https://quran.com/8/11\n- QS. Al-Furqan 25:48–49 https://quran.com/25/48-49\n\nDalil hadis:\n- QS. Al-Anfal 8:11\n- QS. Al-Furqan 25:48–49\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "air hujan",
+  "air penyuci",
+  "al anfal 11",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa kata ayatnya? 🌧️",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "HUJAN PENYUCI"
+ },
+ "comment": "Apa hal sederhana yang paling kamu syukuri dari air? 🌧️",
+ "en": {
+  "title": "Rain: Purifying Water from the Sky #shorts",
+  "description": "The Qur'an describes rain sent down to purify, in Al-Anfal 11 and Al-Furqan 48."
+ },
+ "needs_verification": [
+  "QS. Al-Anfal 8:11",
+  "QS. Al-Furqan 25:48–49"
+ ]
+}

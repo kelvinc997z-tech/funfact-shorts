@@ -1,0 +1,151 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-021-thaharah-air-suci",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "air suci",
+ "title": "Air Itu Suci: Hadis Sumur Budha'ah #shorts",
+ "hook": "AIR ITU SUCI",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Apakah air bisa dengan mudah menjadi najis?",
+   "show": "Apakah air bisa dengan mudah menjadi najis?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a stone well in the desert at sunrise, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Seseorang bertanya kepada Rasulullah ﷺ tentang sumur Budha'ah.",
+   "show": "Seseorang bertanya kepada Rasulullah ﷺ tentang sumur Budha'ah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old stone well with a rope and bucket in warm light, no people",
+    "a quiet date palm oasis at dawn"
+   ],
+   "caption": "HR. ABU DAWUD NO. 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau menjawab: air itu suci, tidak ada yang membuatnya najis.",
+   "show": "Beliau menjawab: air itu suci, tidak ada yang membuatnya najis.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "clear spring water over smooth stones in golden light",
+    "a calm pond reflecting the sky"
+   ],
+   "caption": "HR. ABU DAWUD NO. 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Hadis ini dinilai sahih oleh banyak ulama, dan juga diriwayatkan At-Tirmidzi.",
+   "show": "Hadis ini dinilai sahih oleh banyak ulama, dan juga diriwayatkan At-Tirmidzi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open ancient book resting by a water jug in warm light, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 66"
+  },
+  {
+   "speaker": "n",
+   "say": "Ulama menjelaskan: air tetap suci selama sifatnya tidak berubah.",
+   "show": "Ulama menjelaskan: air tetap suci selama sifatnya tidak berubah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "clear water in a glass bowl with golden light refracting, macro"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Karena itu air adalah alat utama bersuci.",
+   "show": "Karena itu air adalah alat utama bersuci.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rain falling over green hills at dawn, soft mist"
+   ],
+   "caption": "QS. AL-FURQAN : 48"
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/25/48"
+ ],
+ "description": "Hadis sumur Budha'ah: air itu suci. Dalil dari hadis sahih dan Al-Qur'an Surah Al-Furqan 48.\nSunnah nabi, thaharah, fikih air.\n\nRasulullah ﷺ ditanya tentang sumur Budha'ah dan bersabda bahwa air itu suci dan tidak dinajisi apa pun. Ulama menjelaskan air tetap suci selama sifatnya tidak berubah.\n\nSumber (Al-Qur'an):\n- QS. Al-Furqan 25:48 https://quran.com/25/48\n\nSumber (Al-Qur'an):\n- QS. Al-Furqan 25:48 https://quran.com/25/48\n\nDalil hadis:\n- HR. Abu Dawud no. 66\n- HR. Tirmidzi no. 66\n- QS. Al-Furqan 25:48\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "air suci",
+  "hadis air",
+  "sumur budhaah",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Air apa yang tetap suci? 💧",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "AIR ITU SUCI"
+ },
+ "comment": "Pelajaran fikih apa dari hadis ini yang baru kamu tahu? 💧",
+ "en": {
+  "title": "Water Is Pure: The Hadith of the Well of Budha'ah #shorts",
+  "description": "Asked about the well of Budha'ah, the Prophet said water is pure and nothing makes it impure."
+ },
+ "needs_verification": [
+  "HR. Abu Dawud no. 66",
+  "HR. Tirmidzi no. 66",
+  "QS. Al-Furqan 25:48"
+ ]
+}

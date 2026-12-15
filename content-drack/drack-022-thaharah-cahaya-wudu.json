@@ -1,0 +1,146 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-022-thaharah-cahaya-wudu",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "cahaya wudu",
+ "title": "Cahaya Wudu di Hari Kiamat #shorts",
+ "hook": "CAHAYA WUDU",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ada tanda khusus bagi umat Nabi Muhammad ﷺ di hari kiamat.",
+   "show": "Ada tanda khusus bagi umat Nabi Muhammad ﷺ di hari kiamat.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "golden light rays through clouds over a dark horizon, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah ﷺ bersabda: umatku akan datang dengan wajah dan anggota tubuh bercahaya.",
+   "show": "Rasulullah ﷺ bersabda: umatku akan datang dengan wajah dan anggota tubuh bercahaya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "glowing hands of light reflected in still water, no faces",
+    "warm golden light spreading over calm water at dusk"
+   ],
+   "caption": "HR. BUKHARI NO. 136"
+  },
+  {
+   "speaker": "n",
+   "say": "Cahaya itu berasal dari bekas wudu di dunia.",
+   "show": "Cahaya itu berasal dari bekas wudu di dunia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "water dripping from fingertips with golden glow, macro, no faces"
+   ],
+   "caption": "HR. MUSLIM NO. 246"
+  },
+  {
+   "speaker": "n",
+   "say": "Siapa yang mampu memperpanjang cahayanya, hendaklah ia melakukannya.",
+   "show": "Siapa yang mampu memperpanjang cahayanya, hendaklah ia melakukannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden stars above a quiet mosque dome at night, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 246"
+  },
+  {
+   "speaker": "n",
+   "say": "Maknanya: jaga wudu dan lakukan dengan sempurna.",
+   "show": "Maknanya: jaga wudu dan lakukan dengan sempurna.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm fountain in a courtyard under starlight, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wudu yang kita lakukan hari ini, ada cahayanya kelak.",
+   "show": "Wudu yang kita lakukan hari ini, ada cahayanya kelak.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over calm water, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [],
+ "description": "Cahaya wudu di hari kiamat dari hadis sahih. Gaya hidup Nabi tentang wudu.\nSunnah nabi, wudu, hadis sahih.\n\nRasulullah ﷺ bersabda bahwa umatnya akan datang di hari kiamat dengan wajah dan anggota wudu yang bercahaya karena bekas wudu.\n\n\nDalil hadis:\n- HR. Bukhari no. 136\n- HR. Muslim no. 246\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "cahaya wudu",
+  "hadis wudu",
+  "keutamaan wudu",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Bagaimana cirinya? ✨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#050814",
+  "bg2": "#2a2a6a",
+  "accent": "#9fb4ff",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "CAHAYA WUDU"
+ },
+ "comment": "Sudah siap berwudu sebelum salat berikutnya? ✨",
+ "en": {
+  "title": "The Light of Wudu on the Day of Judgment #shorts",
+  "description": "The Prophet said his ummah will be called with bright limbs from the traces of wudu on the Day of Judgment."
+ },
+ "needs_verification": [
+  "HR. Bukhari no. 136",
+  "HR. Muslim no. 246"
+ ]
+}

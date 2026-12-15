@@ -1,0 +1,146 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-020-thaharah-fitrah",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "fitrah",
+ "title": "5 Sunnah Fitrah yang Diajarkan Rasulullah ﷺ #shorts",
+ "hook": "5 SUNNAH FITRAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ada lima kebiasaan yang disebut fitrah oleh Rasulullah ﷺ.",
+   "show": "Ada lima kebiasaan yang disebut fitrah oleh Rasulullah ﷺ.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "five small objects arranged on a white cloth in warm light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau bersabda: fitrah itu ada lima.",
+   "show": "Beliau bersabda: fitrah itu ada lima.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a neatly folded white cloth on a wooden table in golden light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5891"
+  },
+  {
+   "speaker": "n",
+   "say": "Khitan, mencukur bulu kemaluan, memotong kumis, memotong kuku, dan mencabut bulu ketiak.",
+   "show": "Khitan, mencukur bulu kemaluan, memotong kumis, memotong kuku, dan mencabut bulu ketiak.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small pair of scissors and nail clippers on a clean cloth in warm light, macro, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 257"
+  },
+  {
+   "speaker": "n",
+   "say": "Semuanya soal kebersihan dan kerapian badan.",
+   "show": "Semuanya soal kebersihan dan kerapian badan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "clean towels stacked in warm light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam riwayat Muslim, ada batas waktu agar tidak dibiarkan lebih dari empat puluh hari.",
+   "show": "Dalam riwayat Muslim, ada batas waktu agar tidak dibiarkan lebih dari empat puluh hari.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calendar-like sundial casting a long shadow on sand at sunrise"
+   ],
+   "caption": "HR. MUSLIM NO. 258"
+  },
+  {
+   "speaker": "n",
+   "say": "Menjaga fitrah adalah bagian dari kebersihan yang diajarkan Nabi.",
+   "show": "Menjaga fitrah adalah bagian dari kebersihan yang diajarkan Nabi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over calm water, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [],
+ "description": "Lima sunnah fitrah dari hadis sahih tentang kebersihan badan.\nSunnah nabi, fitrah, thaharah.\n\nRasulullah ﷺ bersabda: fitrah itu lima, yaitu khitan, mencukur bulu kemaluan, memotong kumis, memotong kuku, dan mencabut bulu ketiak.\n\n\nDalil hadis:\n- HR. Bukhari no. 5891 (lima fitrah)\n- HR. Muslim no. 257 (lima fitrah)\n- HR. Muslim no. 258 (batas 40 hari)\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "sunnah fitrah",
+  "lima fitrah",
+  "hadis fitrah",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa saja yang lima itu? ✂️",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "5 FITRAH"
+ },
+ "comment": "Dari lima sunnah fitrah, mana yang paling sering terlewat? ✂️",
+ "en": {
+  "title": "Five Acts of Fitrah Taught by the Prophet #shorts",
+  "description": "The Prophet listed five acts of fitrah: circumcision, shaving pubic hair, trimming the moustache, clipping nails, and plucking underarm hair."
+ },
+ "needs_verification": [
+  "HR. Bukhari no. 5891 (lima fitrah)",
+  "HR. Muslim no. 257 (lima fitrah)",
+  "HR. Muslim no. 258 (batas 40 hari)"
+ ]
+}
