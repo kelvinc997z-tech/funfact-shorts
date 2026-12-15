@@ -1,161 +1,162 @@
 {
- "style": "film",
- "mood": "calm",
- "brand": "DRACK BERCERITA",
- "cast": {
-  "n": {
-   "name": "Narator",
-   "color": "#ffd98a",
-   "voice": {
-    "pitch": 1.0,
-    "speed": 0.9,
-    "stability": 0.7,
-    "style": 0.25
-   }
-  }
- },
- "channel": "drack",
- "id": "drack-018-thaharah-wudu-nabi",
- "kind": "gayahidup",
- "series": "Gaya Hidup Nabi",
- "playlist": "Gaya Hidup Nabi",
- "subject": "wudu",
- "title": "Cara Wudu Rasulullah ﷺ Sesuai Hadis Utsman #shorts",
- "hook": "WUDU NABI",
- "segments": [
-  {
-   "speaker": "n",
-   "say": "Wudu bukan sekadar membasuh. Ada urutannya.",
-   "show": "Wudu bukan sekadar membasuh. Ada urutannya.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "hands under flowing water from a copper jug in warm light, no faces"
-   ]
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1.0,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
   },
-  {
-   "speaker": "n",
-   "say": "Allah memerintahkan membasuh wajah, tangan sampai siku, mengusap kepala, dan membasuh kaki.",
-   "show": "Allah memerintahkan membasuh wajah, tangan sampai siku, mengusap kepala, dan membasuh kaki.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "water pouring onto cupped hands in golden light, closeup, no faces",
-    "a wooden water bucket and basin at dawn, mist"
-   ],
-   "caption": "QS. AL-MA'IDAH : 6"
+  "channel": "drack",
+  "id": "drack-018-thaharah-wudu-nabi",
+  "kind": "gayahidup",
+  "series": "Gaya Hidup Nabi",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "wudu",
+  "title": "Cara Wudu Rasulullah ﷺ Sesuai Hadis Utsman #shorts",
+  "hook": "WUDU NABI",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Wudu bukan sekadar membasuh. Ada urutannya.",
+      "show": "Wudu bukan sekadar membasuh. Ada urutannya.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "hands under flowing water from a copper jug in warm light, no faces"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Allah memerintahkan membasuh wajah, tangan sampai siku, mengusap kepala, dan membasuh kaki.",
+      "show": "Allah memerintahkan membasuh wajah, tangan sampai siku, mengusap kepala, dan membasuh kaki.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "water pouring onto cupped hands in golden light, closeup, no faces",
+        "a wooden water bucket and basin at dawn, mist"
+      ],
+      "caption": "QS. AL-MA'IDAH : 6"
+    },
+    {
+      "speaker": "n",
+      "say": "Utsman radhiyallahu 'anhu memperagakan wudu Rasulullah ﷺ.",
+      "show": "Utsman radhiyallahu 'anhu memperagakan wudu Rasulullah ﷺ.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet courtyard with a water jug at dawn, no people",
+        "water dripping from fingertips, macro, warm light"
+      ],
+      "caption": "HR. BUKHARI NO. 159"
+    },
+    {
+      "speaker": "n",
+      "say": "Mulai dari telapak tangan, lalu berkumur dan menghirup air ke hidung.",
+      "show": "Mulai dari telapak tangan, lalu berkumur dan menghirup air ke hidung.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "cupped hands holding clear water, macro, warm light, no faces"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu wajah, kedua tangan sampai siku, mengusap kepala, dan membasuh kedua kaki.",
+      "show": "Lalu wajah, kedua tangan sampai siku, mengusap kepala, dan membasuh kedua kaki.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "water flowing over bare feet on a stone floor in golden light, no faces",
+        "wet stone steps beside a basin in soft light"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Setelah itu, beliau menyebut bahwa siapa yang berwudu seperti itu lalu salat dengan khusyuk, dosa-dosanya yang lalu diampuni.",
+      "show": "Setelah itu, beliau menyebut bahwa siapa yang berwudu seperti itu lalu salat dengan khusyuk, dosa-dosanya yang lalu diampuni.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a peaceful mosque courtyard at sunrise with a fountain, no people"
+      ],
+      "caption": "HR. BUKHARI NO. 159"
+    },
+    {
+      "speaker": "n",
+      "say": "Wudu yang benar adalah pintu menuju salat yang khusyuk.",
+      "show": "Wudu yang benar adalah pintu menuju salat yang khusyuk.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "golden light through a mosque window onto a prayer rug, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+      "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+      "label": "",
+      "sfx": "boom",
+      "endcard": true,
+      "shots": [
+        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
   },
-  {
-   "speaker": "n",
-   "say": "Utsman radhiyallahu 'anhu memperagakan wudu Rasulullah ﷺ.",
-   "show": "Utsman radhiyallahu 'anhu memperagakan wudu Rasulullah ﷺ.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a quiet courtyard with a water jug at dawn, no people",
-    "water dripping from fingertips, macro, warm light"
-   ],
-   "caption": "HR. BUKHARI NO. 159"
+  "sources": [
+    "https://quran.com/5/6"
+  ],
+  "description": "Cara wudu Rasulullah ﷺ sesuai hadis Utsman bin Affan dan ayat tentang wudu.\nSunnah nabi, tata cara wudu, thaharah.\n\nAllah memerintahkan wudu dalam Surah Al-Ma'idah ayat 6, dan Utsman radhiyallahu 'anhu menjelaskan cara wudu Nabi ﷺ.\n\nSumber (Al-Qur'an):\n- QS. Al-Ma'idah 5:6 https://quran.com/5/6\n\nSumber (Al-Qur'an):\n- QS. Al-Ma'idah 5:6 https://quran.com/5/6\n\nDalil hadis:\n- HR. Bukhari no. 159 (wudu Utsman)\n- HR. Muslim no. 226 (wudu Utsman)\n- QS. Al-Ma'idah 5:6\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+  "tags": [
+    "gaya hidup nabi",
+    "sunnah nabi",
+    "thaharah",
+    "bersuci",
+    "fiqih thaharah",
+    "kajian islam singkat",
+    "kisah islami",
+    "edukasi islami",
+    "cara wudu",
+    "tata cara wudu nabi",
+    "wudu sesuai sunnah",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Mulai dari anggota mana? 💧",
+    "segment": 3
   },
-  {
-   "speaker": "n",
-   "say": "Mulai dari telapak tangan, lalu berkumur dan menghirup air ke hidung.",
-   "show": "Mulai dari telapak tangan, lalu berkumur dan menghirup air ke hidung.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "cupped hands holding clear water, macro, warm light, no faces"
-   ]
+  "theme": {
+    "bg1": "#08121a",
+    "bg2": "#7a5420",
+    "accent": "#f0c46e",
+    "hl": "#f3c969"
   },
-  {
-   "speaker": "n",
-   "say": "Lalu wajah, kedua tangan sampai siku, mengusap kepala, dan membasuh kedua kaki.",
-   "show": "Lalu wajah, kedua tangan sampai siku, mengusap kepala, dan membasuh kedua kaki.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "water flowing over bare feet on a stone floor in golden light, no faces",
-    "wet stone steps beside a basin in soft light"
-   ]
+  "atmos": "dust",
+  "thumbnail": {
+    "top": "GAYA HIDUP NABI",
+    "big": "CARA WUDU"
   },
-  {
-   "speaker": "n",
-   "say": "Setelah itu, beliau menyebut bahwa siapa yang berwudu seperti itu lalu salat dengan khusyuk, dosa-dosanya yang lalu diampuni.",
-   "show": "Setelah itu, beliau menyebut bahwa siapa yang berwudu seperti itu lalu salat dengan khusyuk, dosa-dosanya yang lalu diampuni.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a peaceful mosque courtyard at sunrise with a fountain, no people"
-   ],
-   "caption": "HR. BUKHARI NO. 159"
+  "comment": "Urutan wudu mana yang paling sering terbalik? 💧",
+  "en": {
+    "title": "How the Prophet Performed Wudu #shorts",
+    "description": "The wudu of the Prophet as narrated by Uthman, together with the command in Surah Al-Ma'idah 6."
   },
-  {
-   "speaker": "n",
-   "say": "Wudu yang benar adalah pintu menuju salat yang khusyuk.",
-   "show": "Wudu yang benar adalah pintu menuju salat yang khusyuk.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "golden light through a mosque window onto a prayer rug, no people"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
-   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
-   "label": "",
-   "sfx": "boom",
-   "endcard": true,
-   "shots": [
-    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-   ]
-  }
- ],
- "endcard": {
-  "title": "DRACK BERCERITA",
-  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
- },
- "sources": [
-  "https://quran.com/5/6"
- ],
- "description": "Cara wudu Rasulullah ﷺ sesuai hadis Utsman bin Affan dan ayat tentang wudu.\nSunnah nabi, tata cara wudu, thaharah.\n\nAllah memerintahkan wudu dalam Surah Al-Ma'idah ayat 6, dan Utsman radhiyallahu 'anhu menjelaskan cara wudu Nabi ﷺ.\n\nSumber (Al-Qur'an):\n- QS. Al-Ma'idah 5:6 https://quran.com/5/6\n\nSumber (Al-Qur'an):\n- QS. Al-Ma'idah 5:6 https://quran.com/5/6\n\nDalil hadis:\n- HR. Bukhari no. 159 (wudu Utsman)\n- HR. Muslim no. 226 (wudu Utsman)\n- QS. Al-Ma'idah 5:6\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
- "tags": [
-  "gaya hidup nabi",
-  "sunnah nabi",
-  "thaharah",
-  "bersuci",
-  "fiqih thaharah",
-  "kajian islam singkat",
-  "kisah islami",
-  "edukasi islami",
-  "cara wudu",
-  "tata cara wudu nabi",
-  "wudu sesuai sunnah",
-  "drack bercerita"
- ],
- "teaser": {
-  "text": "Mulai dari anggota mana? 💧",
-  "segment": 3
- },
- "theme": {
-  "bg1": "#08121a",
-  "bg2": "#7a5420",
-  "accent": "#f0c46e",
-  "hl": "#f3c969"
- },
- "atmos": "dust",
- "thumbnail": {
-  "top": "GAYA HIDUP NABI",
-  "big": "CARA WUDU"
- },
- "comment": "Urutan wudu mana yang paling sering terbalik? 💧",
- "en": {
-  "title": "How the Prophet Performed Wudu #shorts",
-  "description": "The wudu of the Prophet as narrated by Uthman, together with the command in Surah Al-Ma'idah 6."
- },
- "needs_verification": [
-  "HR. Bukhari no. 159 (wudu Utsman)",
-  "HR. Muslim no. 226 (wudu Utsman)",
-  "QS. Al-Ma'idah 5:6"
- ]
+  "needs_verification": [
+    "HR. Bukhari no. 159 (wudu Utsman)",
+    "HR. Muslim no. 226 (wudu Utsman)",
+    "QS. Al-Ma'idah 5:6"
+  ],
+  "approved": true
 }

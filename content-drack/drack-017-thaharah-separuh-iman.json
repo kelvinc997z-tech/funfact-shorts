@@ -1,157 +1,158 @@
 {
- "style": "film",
- "mood": "calm",
- "brand": "DRACK BERCERITA",
- "cast": {
-  "n": {
-   "name": "Narator",
-   "color": "#ffd98a",
-   "voice": {
-    "pitch": 1.0,
-    "speed": 0.9,
-    "stability": 0.7,
-    "style": 0.25
-   }
-  }
- },
- "channel": "drack",
- "id": "drack-017-thaharah-separuh-iman",
- "kind": "gayahidup",
- "series": "Gaya Hidup Nabi",
- "playlist": "Gaya Hidup Nabi",
- "subject": "thaharah",
- "title": "Kebersihan Itu Separuh Iman: Dalil Thaharah #shorts",
- "hook": "SEPARUH IMAN",
- "segments": [
-  {
-   "speaker": "n",
-   "say": "Kebersihan itu... separuh dari iman.",
-   "show": "Kebersihan itu... separuh dari iman.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "clear water flowing from a stone fountain into a basin in soft golden morning light, no people"
-   ]
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1.0,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
   },
-  {
-   "speaker": "n",
-   "say": "Dalam Islam, bersuci disebut thaharah.",
-   "show": "Dalam Islam, bersuci disebut thaharah.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a clean water jug and basin on a wooden floor in warm light, no people"
-   ]
+  "channel": "drack",
+  "id": "drack-017-thaharah-separuh-iman",
+  "kind": "gayahidup",
+  "series": "Gaya Hidup Nabi",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "thaharah",
+  "title": "Kebersihan Itu Separuh Iman: Dalil Thaharah #shorts",
+  "hook": "SEPARUH IMAN",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kebersihan itu... separuh dari iman.",
+      "show": "Kebersihan itu... separuh dari iman.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "clear water flowing from a stone fountain into a basin in soft golden morning light, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Dalam Islam, bersuci disebut thaharah.",
+      "show": "Dalam Islam, bersuci disebut thaharah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a clean water jug and basin on a wooden floor in warm light, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ bersabda: bersuci adalah separuh dari iman.",
+      "show": "Rasulullah ﷺ bersabda: bersuci adalah separuh dari iman.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "water drops falling into still water making soft ripples, golden light",
+        "a glowing lantern beside a clean white cloth, warm light, no people"
+      ],
+      "caption": "HR. MUSLIM NO. 223"
+    },
+    {
+      "speaker": "n",
+      "say": "Allah juga menyukai orang yang menyucikan diri.",
+      "show": "Allah juga menyukai orang yang menyucikan diri.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "sunrise light falling on a clean stone courtyard with a water basin, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 222"
+    },
+    {
+      "speaker": "n",
+      "say": "Ayat itu menyebut dua golongan yang dicintai: yang bertobat dan yang bersuci.",
+      "show": "Ayat itu menyebut dua golongan yang dicintai: yang bertobat dan yang bersuci.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two clear glass bowls of water side by side in golden light, no people"
+      ],
+      "caption": "QS. AL-BAQARAH : 222"
+    },
+    {
+      "speaker": "n",
+      "say": "Bersuci bukan hanya soal badan, tapi juga persiapan untuk menghadap Allah.",
+      "show": "Bersuci bukan hanya soal badan, tapi juga persiapan untuk menghadap Allah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a clean prayer rug rolled out in a quiet room with warm window light, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Pelajarannya: iman dan kebersihan berjalan bersama.",
+      "show": "Pelajarannya: iman dan kebersihan berjalan bersama.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "golden sunrise over a calm clean water pond, hopeful"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+      "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+      "label": "",
+      "sfx": "boom",
+      "endcard": true,
+      "shots": [
+        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
   },
-  {
-   "speaker": "n",
-   "say": "Rasulullah ﷺ bersabda: bersuci adalah separuh dari iman.",
-   "show": "Rasulullah ﷺ bersabda: bersuci adalah separuh dari iman.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "water drops falling into still water making soft ripples, golden light",
-    "a glowing lantern beside a clean white cloth, warm light, no people"
-   ],
-   "caption": "HR. MUSLIM NO. 223"
+  "sources": [
+    "https://quran.com/2/222"
+  ],
+  "description": "Kebersihan separuh iman: dalil thaharah dari Al-Qur'an dan hadis sahih. Gaya hidup Nabi tentang bersuci.\nSunnah nabi, thaharah, kajian islam singkat.\n\nRasulullah ﷺ bersabda bahwa bersuci adalah separuh dari iman, dan Allah menyukai orang yang menyucikan diri.\n\nSumber (Al-Qur'an):\n- QS. Al-Baqarah 2:222 https://quran.com/2/222\n\nSumber (Al-Qur'an):\n- QS. Al-Baqarah 2:222 https://quran.com/2/222\n\nDalil hadis:\n- HR. Muslim no. 223 (bersuci separuh iman)\n- QS. Al-Baqarah 2:222\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+  "tags": [
+    "gaya hidup nabi",
+    "sunnah nabi",
+    "thaharah",
+    "bersuci",
+    "fiqih thaharah",
+    "kajian islam singkat",
+    "kisah islami",
+    "edukasi islami",
+    "kebersihan separuh iman",
+    "hadis kebersihan",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Separuh dari apa? 💧",
+    "segment": 3
   },
-  {
-   "speaker": "n",
-   "say": "Allah juga menyukai orang yang menyucikan diri.",
-   "show": "Allah juga menyukai orang yang menyucikan diri.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "sunrise light falling on a clean stone courtyard with a water basin, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 222"
+  "theme": {
+    "bg1": "#08121a",
+    "bg2": "#7a5420",
+    "accent": "#f0c46e",
+    "hl": "#f3c969"
   },
-  {
-   "speaker": "n",
-   "say": "Ayat itu menyebut dua golongan yang dicintai: yang bertobat dan yang bersuci.",
-   "show": "Ayat itu menyebut dua golongan yang dicintai: yang bertobat dan yang bersuci.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "two clear glass bowls of water side by side in golden light, no people"
-   ],
-   "caption": "QS. AL-BAQARAH : 222"
+  "atmos": "dust",
+  "thumbnail": {
+    "top": "GAYA HIDUP NABI",
+    "big": "KEBERSIHAN"
   },
-  {
-   "speaker": "n",
-   "say": "Bersuci bukan hanya soal badan, tapi juga persiapan untuk menghadap Allah.",
-   "show": "Bersuci bukan hanya soal badan, tapi juga persiapan untuk menghadap Allah.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a clean prayer rug rolled out in a quiet room with warm window light, no people"
-   ]
+  "comment": "Bagian thaharah mana yang paling sering kamu lupakan? 💧",
+  "en": {
+    "title": "Cleanliness Is Half of Faith: The Evidence for Purification #shorts",
+    "description": "The Prophet taught that purity is half of faith, and the Qur'an says Allah loves those who purify themselves."
   },
-  {
-   "speaker": "n",
-   "say": "Pelajarannya: iman dan kebersihan berjalan bersama.",
-   "show": "Pelajarannya: iman dan kebersihan berjalan bersama.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "golden sunrise over a calm clean water pond, hopeful"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
-   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
-   "label": "",
-   "sfx": "boom",
-   "endcard": true,
-   "shots": [
-    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-   ]
-  }
- ],
- "endcard": {
-  "title": "DRACK BERCERITA",
-  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
- },
- "sources": [
-  "https://quran.com/2/222"
- ],
- "description": "Kebersihan separuh iman: dalil thaharah dari Al-Qur'an dan hadis sahih. Gaya hidup Nabi tentang bersuci.\nSunnah nabi, thaharah, kajian islam singkat.\n\nRasulullah ﷺ bersabda bahwa bersuci adalah separuh dari iman, dan Allah menyukai orang yang menyucikan diri.\n\nSumber (Al-Qur'an):\n- QS. Al-Baqarah 2:222 https://quran.com/2/222\n\nSumber (Al-Qur'an):\n- QS. Al-Baqarah 2:222 https://quran.com/2/222\n\nDalil hadis:\n- HR. Muslim no. 223 (bersuci separuh iman)\n- QS. Al-Baqarah 2:222\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
- "tags": [
-  "gaya hidup nabi",
-  "sunnah nabi",
-  "thaharah",
-  "bersuci",
-  "fiqih thaharah",
-  "kajian islam singkat",
-  "kisah islami",
-  "edukasi islami",
-  "kebersihan separuh iman",
-  "hadis kebersihan",
-  "drack bercerita"
- ],
- "teaser": {
-  "text": "Separuh dari apa? 💧",
-  "segment": 3
- },
- "theme": {
-  "bg1": "#08121a",
-  "bg2": "#7a5420",
-  "accent": "#f0c46e",
-  "hl": "#f3c969"
- },
- "atmos": "dust",
- "thumbnail": {
-  "top": "GAYA HIDUP NABI",
-  "big": "KEBERSIHAN"
- },
- "comment": "Bagian thaharah mana yang paling sering kamu lupakan? 💧",
- "en": {
-  "title": "Cleanliness Is Half of Faith: The Evidence for Purification #shorts",
-  "description": "The Prophet taught that purity is half of faith, and the Qur'an says Allah loves those who purify themselves."
- },
- "needs_verification": [
-  "HR. Muslim no. 223 (bersuci separuh iman)",
-  "QS. Al-Baqarah 2:222"
- ]
+  "needs_verification": [
+    "HR. Muslim no. 223 (bersuci separuh iman)",
+    "QS. Al-Baqarah 2:222"
+  ],
+  "approved": true
 }
