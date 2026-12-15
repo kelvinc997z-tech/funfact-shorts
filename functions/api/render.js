@@ -5,6 +5,42 @@ const repoOf = env => env.GITHUB_REPO || "kelvinc997z-tech/funfact-shorts";
 const hdr = env => ({ authorization: "Bearer " + env.GITHUB_TOKEN, "user-agent": "dash", accept: "application/vnd.github+json" });
 const gh = (env, p, o = {}) => fetch(`https://api.github.com/repos/${repoOf(env)}/${p}`, { ...o, headers: { ...hdr(env), ...(o.headers || {}) } });
 const WF = { drack: "drack-upload.yml", kokoh: "daily-upload.yml" };
+const IGREPO = "kelvinc997z-tech/Drack-News";
+const ghIg = (env, p, o = {}) => fetch(`https://api.github.com/repos/${IGREPO}/${p}`, { ...o, headers: { ...hdr(env), ...(o.headers || {}) } });
+const IGPOST = { news: { phase: "morning", recover_morning: "true" }, faq: { phase: "faq", recover_faq: "true" }, extra: { phase: "extra" }, "extra-followup": { phase: "extra-followup" } };
+const wibDate = () => new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);
+
+async function igAction(env, b) {
+  const act = String(b.action || ""), key = String(b.key || ""), story = String(b.story || "");
+  if (!["render", "post"].includes(act)) return json({ error: "Input tidak valid" }, 400);
+  if (act === "render") {
+    if (!/^[a-z0-9][a-z0-9-]{1,90}$/.test(story)) return json({ error: "Nama episode tidak valid" }, 400);
+    const ref = await ghIg(env, `git/ref/heads/production/${story}`);
+    if (ref.status !== 200) return json({ error: "Cabang produksi episode ini tidak ditemukan" }, 404);
+    const d = await ghIg(env, "actions/workflows/drack-render.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "production/" + story, inputs: { episode: story, mode: "cached" } }) });
+    if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo Drack-News" }, 403);
+    if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);
+    return json({ ok: true, ig: true, action: act });
+  }
+  const m = /^(\d{4}-\d{2}-\d{2}):(news|faq|extra|extra-followup)$/.exec(key);
+  if (!m) return json({ error: "Kunci antrean tidak valid" }, 400);
+  if (m[1] !== wibDate()) return json({ error: "Hanya naskah berjadwal hari ini yang bisa diposting dari dasbor" }, 409);
+  const mf = await ghIg(env, `contents/growth/queue/${m[1]}-${m[2]}.json`);
+  if (mf.status !== 200) return json({ error: "Manifest antrean hari ini tidak ditemukan" }, 404);
+  const st = await ghIg(env, "contents/state.json?ref=drack-v2-state");
+  if (st.status === 200) {
+    const j = await st.json();
+    try {
+      const state = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g, "")), c => c.charCodeAt(0))));
+      const p = (state.posts || {})[key];
+      if (p && ["published", "pending"].includes(p.status)) return json({ error: "Slot ini sudah " + (p.status === "published" ? "tayang" : "dalam proses publikasi (pending)") }, 409);
+    } catch {}
+  }
+  const d = await ghIg(env, "actions/workflows/drack-master.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: IGPOST[m[2]] }) });
+  if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo Drack-News" }, 403);
+  if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);
+  return json({ ok: true, ig: true, action: act, key });
+}
 
 export async function onRequestGet({ env }) {
   try {
@@ -19,7 +55,20 @@ export async function onRequestGet({ env }) {
       const r = await gh(env, `actions/workflows/${f}/runs?status=${st}&per_page=5`);
       if (r.ok) for (const x of (await r.json()).workflow_runs || []) running.push({ ch: k, status: st, at: x.created_at, url: x.html_url });
     }
+    for (const f of ["drack-render.yml", "drack-master.yml"]) for (const st of ["in_progress", "queued"]) {
+      const r = await ghIg(env, `actions/workflows/${f}/runs?status=${st}&per_page=5`);
+      if (r.ok) for (const x of (await r.json()).workflow_runs || []) running.push({ ch: "ig", status: st, at: x.created_at, url: x.html_url });
+    }
     const last = {};
+    {
+      const rs = [];
+      for (const f of ["drack-render.yml", "drack-master.yml"]) {
+        const r = await ghIg(env, `actions/workflows/${f}/runs?status=completed&per_page=1`);
+        const x = r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
+        if (x) rs.push({ conclusion: x.conclusion, at: x.updated_at, url: x.html_url });
+      }
+      rs.sort((a, b) => new Date(b.at) - new Date(a.at)); if (rs[0]) last.ig = rs[0];
+    }
     for (const [k, f] of Object.entries(WF)) {
       const r = await gh(env, `actions/workflows/${f}/runs?status=completed&per_page=1`);
       const x = r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
@@ -33,6 +82,7 @@ export async function onRequestPost({ request, env }) {
   try {
     if (!env.GITHUB_TOKEN) return json({ error: "GITHUB_TOKEN belum diatur di Cloudflare" }, 501);
     let b; try { b = await request.json(); } catch { return json({ error: "Body tidak valid" }, 400); }
+    if (b.channel === "ig") return await igAction(env, b);
     const id = String(b.id || ""), act = String(b.action || "");
     const isDrack = /^drack-[a-z0-9-]+$/.test(id), isKokoh = /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(id);
     if ((!isDrack && !isKokoh) || !["render", "post"].includes(act)) return json({ error: "Input tidak valid" }, 400);

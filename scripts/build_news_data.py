@@ -48,7 +48,7 @@ for f in sorted(glob.glob(os.path.join(repo, "growth", "queue", "*.json"))):
     at = d.get("publish_after") or (f"{date}T07:45:00+07:00" if slot == "news" else f"{date}T19:00:00+07:00")
     nar, links = episode(d.get("story_id", ""))
     items.append({
-        "narration": nar, "links": links, "key": key, "date": date, "slot": slot, "at": at, "title": nice(d.get("story_id")),
+        "narration": nar, "links": links, "story": d.get("story_id", ""), "key": key, "date": date, "slot": slot, "at": at, "title": nice(d.get("story_id")),
         "format": d.get("format", ""), "status": p.get("status", "antre"),
         "keyword": d.get("keyword", ""), "caption": d.get("caption", ""),
         "sources": d.get("source_domains", []), "dur": d.get("duration_seconds"),
