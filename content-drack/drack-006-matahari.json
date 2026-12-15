@@ -1,0 +1,170 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-006-matahari",
+ "kind": "sains",
+ "series": "Sains & Alam Semesta",
+ "playlist": "Sains & Alam Semesta",
+ "subject": "matahari",
+ "title": "Seberapa Besar Matahari? 1,3 Juta Bumi Muat di Dalamnya #shorts",
+ "hook": "1,3 JUTA BUMI",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu bintang ini... muat 1,3 juta Bumi.",
+   "show": "Satu bintang ini... muat 1,3 juta Bumi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a gigantic glowing sun filling the whole frame with solar flares, deep orange and gold, space"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Matahari. Lebarnya sekitar 109 kali Bumi.",
+   "show": "Namanya Matahari. Lebarnya sekitar 109 kali Bumi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a tiny blue earth next to a huge glowing sun for scale, black space, dramatic",
+    "the sun's glowing surface close-up with fiery granules, orange"
+   ],
+   "caption": "MATAHARI · ±1,39 JUTA KM"
+  },
+  {
+   "speaker": "n",
+   "say": "Intinya sepanas sekitar 15 juta derajat Celsius.",
+   "show": "Intinya sepanas sekitar 15 juta derajat Celsius.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "cutaway-like glowing white-hot core inside a sun with orange layers, stylized",
+    "swirling plasma loops on the sun surface, solar prominence, orange black"
+   ],
+   "caption": "INTI ±15 JUTA °C"
+  },
+  {
+   "speaker": "n",
+   "say": "Cahayanya butuh sekitar 8 menit 20 detik untuk sampai ke Bumi.",
+   "show": "Cahayanya butuh sekitar 8 menit 20 detik untuk sampai ke Bumi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a beam of golden light travelling across black space from the sun toward a small blue earth",
+    "earth glowing at sunrise seen from space"
+   ],
+   "caption": "±8 MENIT 20 DETIK"
+  },
+  {
+   "speaker": "n",
+   "say": "Matahari menyimpan hampir semua massa tata surya: sekitar 99,8 persen.",
+   "show": "Matahari menyimpan hampir semua massa tata surya: sekitar 99,8 persen.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the sun at the center with small planets lined up in orbits in black space, stylized"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Planet-planet hanya sisanya.",
+   "show": "Planet-planet hanya sisanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "tiny planets drifting near a huge golden sun, space, serene"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dan kehangatan pagi yang kamu rasakan... berasal dari sana.",
+   "show": "Dan kehangatan pagi yang kamu rasakan... berasal dari sana.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a golden sunrise over a quiet green valley with warm light rays",
+    "warm morning light through trees, dust particles glowing"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bintang sebesar itu... hanyalah satu dari miliaran bintang.",
+   "show": "Bintang sebesar itu... hanyalah satu dari miliaran bintang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast starry night sky with the milky way glowing, serene"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ikuti Drack Bercerita, untuk fakta sains berikutnya.",
+   "show": "Ikuti Drack Bercerita untuk fakta sains berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Fakta sains berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://science.nasa.gov/sun/facts/",
+  "https://science.nasa.gov/sun/",
+  "https://en.wikipedia.org/wiki/Sun"
+ ],
+ "description": "Seberapa besar Matahari? Menurut NASA, lebar Matahari sekitar 109 kali Bumi dan volumenya cukup untuk sekitar 1,3 juta Bumi. Fakta sains tentang bintang terdekat kita.\n\nInti Matahari sekitar 15 juta derajat Celsius, cahayanya butuh sekitar 8 menit 20 detik untuk sampai ke Bumi, dan Matahari memuat sekitar 99,8 persen massa seluruh tata surya.\n\nIlmu pengetahuan selalu mengajak kita merenungi besarnya alam semesta.\n\nSumber (sains):\n- https://science.nasa.gov/sun/facts/\n- https://science.nasa.gov/sun/\n- https://en.wikipedia.org/wiki/Sun\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#faktasains #matahari #ilmupengetahuan #alamsemesta #shorts",
+ "tags": [
+  "seberapa besar matahari",
+  "fakta matahari",
+  "ukuran matahari",
+  "matahari dan bumi",
+  "fakta sains",
+  "ilmu pengetahuan",
+  "alam semesta",
+  "fakta unik",
+  "nasa",
+  "tata surya",
+  "sains untuk semua",
+  "edukasi",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Berapa lama cahayanya sampai? ☀️",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#050814",
+  "bg2": "#2a2a6a",
+  "accent": "#9fb4ff",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SAINS & ALAM SEMESTA",
+  "big": "MATAHARI"
+ },
+ "comment": "Fakta tentang Matahari mana yang paling bikin kamu takjub? ☀️",
+ "en": {
+  "title": "How Big Is the Sun? 1.3 Million Earths Could Fit Inside #shorts",
+  "description": "NASA facts about the Sun: about 109 Earths wide, room for around 1.3 million Earths, a core near 15 million degrees Celsius, and light that takes about 8 minutes 20 seconds to reach us."
+ }
+}

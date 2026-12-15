@@ -1,0 +1,152 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-22-pripyat",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seluruh kota dikosongkan... hanya dalam tiga jam.",
+   "show": "Seluruh kota dikosongkan... hanya dalam tiga jam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a long line of old buses on an empty Soviet city street at dawn, grey sky, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pripyat, Ukraina. 27 April 1986.",
+   "show": "Pripyat, Ukraina. 27 April 1986.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a Soviet planned city with grey apartment blocks next to a nuclear power plant in the distance, hazy morning",
+    "Soviet apartment blocks at sunrise, quiet streets, haze"
+   ],
+   "caption": "PRIPYAT · UKRAINA · 1986"
+  },
+  {
+   "speaker": "n",
+   "say": "Warga diminta membawa barang secukupnya. Katanya hanya tiga hari.",
+   "show": "Warga diminta membawa barang secukupnya. Katanya hanya tiga hari.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a Soviet-era school classroom with small desks and a suitcase left on the floor, dust light",
+    "an apartment hallway with coats on hooks and a packed bag, dusty light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sekitar 49 ribu orang naik bus. Mereka tak pernah kembali.",
+   "show": "Sekitar 49 ribu orang naik bus. Mereka tak pernah kembali.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a row of old Soviet buses waiting on an empty square, dawn fog",
+    "an old Soviet bus driving away from a grey city at dawn, dust"
+   ],
+   "caption": "±49.000 WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Ayunan, kincir ria, boneka... semuanya ditinggal.",
+   "show": "Ayunan, kincir ria, boneka... semuanya ditinggal.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a rusty Ferris wheel in an abandoned amusement park overgrown with trees, grey sky",
+    "an old playground swing moving in the wind in an abandoned yard, autumn leaves"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Hening... kota itu menunggu.",
+   "show": "Hening... kota itu menunggu.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an empty overgrown city square with trees growing through asphalt, fog, silence"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Radiasi dari reaktor Chernobyl membuat tempat itu tak layak huni.",
+   "show": "Radiasi dari reaktor Chernobyl membuat tempat itu tak layak huni.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a distant nuclear power plant with a tall chimney in grey haze behind a forest",
+    "a faded Soviet mosaic on an apartment wall covered in moss"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Empat puluh tahun kemudian... tiga hari itu belum berakhir. Follow!",
+   "show": "Empat puluh tahun kemudian... tiga hari itu belum berakhir. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone abandoned apartment block with trees growing in the windows at dawn, mist"
+   ],
+   "caption": "PRIPYAT · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pripyat",
+  "https://en.wikipedia.org/wiki/Pripyat",
+  "https://www.history.com/topics/russia/chernobyl",
+  "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+ ],
+ "title": "Pripyat: Satu Kota Dikosongkan dalam 3 Jam 😨 #shorts",
+ "hook": "KOTA DIKOSONGKAN",
+ "description": "Pripyat, Ukraina, dikosongkan dalam beberapa jam pada 27 April 1986 setelah kecelakaan reaktor Chernobyl. Kisah nyata, kota hantu, misteri dan sejarah.\n\nSekitar 49 ribu warga naik bus dengan pesan bahwa mereka hanya pergi tiga hari. Mereka tak pernah kembali, dan kota itu kini dibiarkan kosong karena radiasi.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Pripyat\n- https://en.wikipedia.org/wiki/Pripyat\n- https://www.history.com/topics/russia/chernobyl\n- https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident\n\n#kisahnyata #pripyat #chernobyl #kotahantu #shorts",
+ "tags": [
+  "pripyat",
+  "chernobyl",
+  "kota hantu pripyat",
+  "kota hantu",
+  "kisah nyata",
+  "misteri dunia",
+  "kisah horor",
+  "ukraina",
+  "tempat terlarang di dunia",
+  "fakta seram",
+  "kisah misteri",
+  "1986"
+ ],
+ "teaser": {
+  "text": "Mereka bilang hanya 3 hari 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#060707",
+  "bg2": "#3a4a46",
+  "accent": "#b4cfc8",
+  "hl": "#d6efe8"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH NYATA · UKRAINA 1986",
+  "big": "KOTA 3 JAM",
+  "emoji": "🏚️"
+ },
+ "comment": "Kalau kamu warga Pripyat, apa yang kamu bawa? 🏚️ Jawab di bawah 👇",
+ "en": {
+  "title": "Pripyat: A Whole City Emptied in Three Hours 😨 #shorts",
+  "description": "On 27 April 1986 about 49,000 people were evacuated from Pripyat, told it would be three days. They never returned."
+ }
+}

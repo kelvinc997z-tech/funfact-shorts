@@ -1,0 +1,177 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-009-nabi-yusuf",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi yusuf",
+ "title": "Kisah Nabi Yusuf: Dari Dasar Sumur Jadi Pembesar Mesir #shorts",
+ "hook": "DARI SUMUR KE ISTANA",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia dibuang ke sumur... lalu menjadi pembesar Mesir.",
+   "show": "Ia dibuang ke sumur... lalu menjadi pembesar Mesir.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a deep ancient stone well in a desert at dusk with a rope, golden light, eerie but calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Yusuf ‘alaihissalam bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
+   "show": "Nabi Yusuf ‘alaihissalam bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a night sky with eleven bright stars, a golden sun and a silver moon in a row, glowing",
+    "a calm desert night with brilliant stars, serene"
+   ],
+   "caption": "QS. YUSUF : 4"
+  },
+  {
+   "speaker": "n",
+   "say": "Saudara-saudaranya iri. Mereka melemparkannya ke sumur.",
+   "show": "Saudara-saudaranya iri. Mereka melemparkannya ke sumur.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the dark mouth of an old stone well in the desert with a dropped rope, dusk",
+    "wide desert at dusk with long shadows, empty"
+   ],
+   "caption": "QS. YUSUF : 15"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia dijual di Mesir. Lalu difitnah, dan dipenjara.",
+   "show": "Ia dijual di Mesir. Lalu difitnah, dan dipenjara.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient Egyptian market street at dusk with baskets, lanterns, empty",
+    "a small dark prison window with a single ray of light, stone wall"
+   ],
+   "caption": "QS. YUSUF : 20, 35"
+  },
+  {
+   "speaker": "n",
+   "say": "Di penjara, ia menafsirkan mimpi sang raja: tujuh sapi gemuk dimakan tujuh sapi kurus.",
+   "show": "Di penjara, ia menafsirkan mimpi sang raja: tujuh sapi gemuk dimakan tujuh sapi kurus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "seven plump golden cows walking by a river followed by seven thin cows, dreamlike, golden light",
+    "a great field of golden wheat and dry withered wheat, dreamlike"
+   ],
+   "caption": "QS. YUSUF : 43–49"
+  },
+  {
+   "speaker": "n",
+   "say": "Yusuf pun diangkat mengurus persediaan pangan Mesir.",
+   "show": "Yusuf pun diangkat mengurus persediaan pangan Mesir.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "huge ancient granaries filled with golden grain in a desert city, warm light, no people",
+    "a vast field of golden wheat at sunset with a distant ancient palace"
+   ],
+   "caption": "QS. YUSUF : 54–56"
+  },
+  {
+   "speaker": "n",
+   "say": "Bertahun-tahun kemudian, saudara-saudaranya datang meminta bantuan.",
+   "show": "Bertahun-tahun kemudian, saudara-saudaranya datang meminta bantuan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long caravan of tiny silhouettes crossing the desert toward an ancient city at sunrise"
+   ],
+   "caption": "QS. YUSUF : 58–88"
+  },
+  {
+   "speaker": "n",
+   "say": "Yusuf berkata: Tidak ada cercaan atas kalian hari ini. Semoga Allah mengampuni.",
+   "show": "Yusuf berkata: Tidak ada cercaan atas kalian hari ini. Semoga Allah mengampuni.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over a peaceful ancient city with palm trees, warm hope",
+    "a stone well with flowers growing around it in soft morning light"
+   ],
+   "caption": "QS. YUSUF : 92"
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/12/4-6",
+  "https://quran.com/12/15-20",
+  "https://quran.com/12/43-56",
+  "https://quran.com/12/92"
+ ],
+ "description": "Kisah Nabi Yusuf ‘alaihissalam: bermimpi sebelas bintang, dibuang ke sumur, dipenjara, lalu menjadi pembesar Mesir dan memaafkan saudara-saudaranya.\nKisah nabi, kisah para nabi, kisah Nabi Yusuf, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nYusuf bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya. Saudara-saudaranya iri dan melemparkannya ke sumur. Ia dijual di Mesir, difitnah, dan dipenjara. Ia menafsirkan mimpi sang raja tentang tujuh sapi gemuk dan tujuh sapi kurus, lalu diangkat mengurus persediaan pangan. Saat saudara-saudaranya datang, ia berkata: “Pada hari ini tidak ada cercaan terhadap kamu, semoga Allah mengampuni kamu.”\n\nPelajaran: kesabaran dan memaafkan membawa kemuliaan.\n\nSumber (Al-Qur'an):\n- QS. Yusuf 12:4–6 https://quran.com/12/4-6\n- QS. Yusuf 12:15–20 https://quran.com/12/15-20\n- QS. Yusuf 12:43–56 https://quran.com/12/43-56\n- QS. Yusuf 12:92 https://quran.com/12/92\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyusuf #kisahislami #kisahparanabi #shorts",
+ "tags": [
+  "kisah nabi yusuf",
+  "nabi yusuf",
+  "nabi yusuf dan saudaranya",
+  "nabi yusuf dibuang ke sumur",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "kisah rasul",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa kata Yusuf saat memaafkan? 🤲",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI YUSUF"
+ },
+ "comment": "Menurutmu, bagian mana kisah Yusuf yang paling menyentuh? 🤲",
+ "en": {
+  "title": "The Story of Prophet Yusuf: From the Bottom of a Well to Egypt's Treasury #shorts",
+  "description": "The story of Prophet Yusuf (Joseph) from the Qur'an: the dream of eleven stars, the well, prison, interpreting the king's dream, and forgiving his brothers."
+ }
+}

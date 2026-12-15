@@ -1,0 +1,150 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-20-koloni-roanoke",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seratus lebih orang lenyap... hanya meninggalkan satu kata.",
+   "show": "Seratus lebih orang lenyap... hanya meninggalkan satu kata.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a wooden post at the edge of a dark forest at dusk with a single carved word, fog, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau Roanoke, Amerika, tahun 1590.",
+   "show": "Pulau Roanoke, Amerika, tahun 1590.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a forested island shore with a small ship anchored offshore, grey sky, 1590",
+    "an old wooden sailing ship on a calm grey bay near a forested coast at dusk"
+   ],
+   "caption": "PULAU ROANOKE · 1590"
+  },
+  {
+   "speaker": "n",
+   "say": "John White kembali setelah tiga tahun. Kampungnya kosong.",
+   "show": "John White kembali setelah tiga tahun. Kampungnya kosong.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an abandoned wooden palisade settlement in a forest clearing, overgrown with weeds, fog",
+    "empty wooden houses with broken doors in a forest village at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rumah-rumah dibongkar. Tak ada jejak pertempuran.",
+   "show": "Rumah-rumah dibongkar. Tak ada jejak pertempuran.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a dismantled wooden fort with fallen logs and grass, no one there, dim light",
+    "an abandoned campfire ring with cold ashes in a forest clearing"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Di sebuah tiang terukir satu kata: CROATOAN.",
+   "show": "Di sebuah tiang terukir satu kata: CROATOAN.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a close-up of a rough wooden post with carved letters, moss, forest background, eerie light"
+   ],
+   "caption": "TIANG · CROATOAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka berjanji menggambar salib jika dalam bahaya. Salib itu tak ada.",
+   "show": "Mereka berjanji menggambar salib jika dalam bahaya. Salib itu tak ada.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a bare wooden fort post with no marking, forest fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bayi pertama Inggris di Amerika... ikut menghilang.",
+   "show": "Bayi pertama Inggris di Amerika... ikut menghilang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small empty wooden cradle on the ground in an abandoned forest village, dusk",
+    "fog-covered forest path leading away from a deserted settlement"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mungkin mereka pindah ke pulau lain... tapi satu kata itu masih menggantung. Follow!",
+   "show": "Mungkin mereka pindah ke pulau lain... tapi satu kata itu masih menggantung. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone wooden post with carved letters at dawn, forest behind, mist"
+   ],
+   "caption": "ROANOKE · MISTERI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Roanoke_Colony",
+  "https://www.britannica.com/topic/Roanoke-Colony",
+  "https://en.wikipedia.org/wiki/Virginia_Dare"
+ ],
+ "title": "Koloni Roanoke: 100+ Orang Lenyap, Tersisa 1 Kata 😨 #shorts",
+ "hook": "HILANG, TERSISA 1 KATA",
+ "description": "Koloni Roanoke, Amerika, tahun 1590: lebih dari seratus orang lenyap dan hanya meninggalkan satu kata, CROATOAN. Kisah nyata, misteri sejarah, koloni yang hilang.\n\nJohn White kembali setelah tiga tahun dan menemukan kampung kosong tanpa tanda pertempuran. Kata CROATOAN terukir di sebuah tiang, dan tanda salib bahaya yang disepakati tidak ada. Nasib para koloni tak pernah dipastikan.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Roanoke_Colony\n- https://www.britannica.com/topic/Roanoke-Colony\n- https://en.wikipedia.org/wiki/Virginia_Dare\n\n#kisahnyata #roanoke #misteri #misterisejarah #shorts",
+ "tags": [
+  "koloni roanoke",
+  "the lost colony",
+  "croatoan",
+  "koloni yang hilang",
+  "misteri sejarah",
+  "kisah nyata",
+  "kisah horor",
+  "misteri dunia",
+  "hilang tanpa jejak",
+  "fakta seram",
+  "kisah misteri",
+  "1590"
+ ],
+ "teaser": {
+  "text": "Apa arti kata itu? 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#050805",
+  "bg2": "#2f4a2a",
+  "accent": "#a8c98a",
+  "hl": "#d4f0a8"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "KISAH NYATA · 1590",
+  "big": "SATU KATA TERSISA",
+  "emoji": "🌲"
+ },
+ "comment": "Menurutmu ke mana para koloni itu pergi? 🌲 Jawab di bawah 👇",
+ "en": {
+  "title": "Roanoke Colony: 100+ People Vanished, One Word Left 😨 #shorts",
+  "description": "In 1590 John White found the Roanoke colony deserted with the word CROATOAN carved on a post. The settlers' fate was never confirmed."
+ }
+}

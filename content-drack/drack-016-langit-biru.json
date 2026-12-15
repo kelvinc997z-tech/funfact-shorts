@@ -1,0 +1,168 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-016-langit-biru",
+ "kind": "sains",
+ "series": "Sains & Alam Semesta",
+ "playlist": "Sains & Alam Semesta",
+ "subject": "langit biru",
+ "title": "Kenapa Langit Biru, tapi Senja Jadi Merah? #shorts",
+ "hook": "KENAPA LANGIT BIRU?",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Langit biru... bukan karena memantulkan laut.",
+   "show": "Langit biru... bukan karena memantulkan laut.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a deep clear blue sky with soft white clouds over a calm green field, bright, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Cahaya Matahari sebenarnya berisi semua warna.",
+   "show": "Cahaya Matahari sebenarnya berisi semua warna.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a prism splitting white light into a rainbow of colors on a dark background, beautiful",
+    "a golden sun beam through clouds with a faint rainbow"
+   ],
+   "caption": "CAHAYA = SEMUA WARNA"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat masuk atmosfer, cahaya bertabrakan dengan molekul udara.",
+   "show": "Saat masuk atmosfer, cahaya bertabrakan dengan molekul udara.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "glowing light rays scattering in a blue atmosphere layer above the earth, stylized from space"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Cahaya biru paling mudah tersebar ke segala arah.",
+   "show": "Cahaya biru paling mudah tersebar ke segala arah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "blue light scattering in all directions in the sky, soft blue glow, stylized",
+    "a clear blue sky gradient from deep blue to pale blue near the horizon"
+   ],
+   "caption": "HAMBURAN RAYLEIGH"
+  },
+  {
+   "speaker": "n",
+   "say": "Itulah sebabnya langit tampak biru bagi kita.",
+   "show": "Itulah sebabnya langit tampak biru bagi kita.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a field of grass under a vivid blue sky with a few soft clouds"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu kenapa bukan ungu? Matahari memancarkan lebih sedikit ungu, dan mata kita kurang peka padanya.",
+   "show": "Lalu kenapa bukan ungu? Matahari memancarkan lebih sedikit ungu, dan mata kita kurang peka padanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a gradient from violet to blue to cyan in the sky at dusk, abstract"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Saat senja, cahaya menempuh jalur atmosfer yang jauh lebih panjang. Birunya habis tersebar... tinggal merah dan jingga.",
+   "show": "Saat senja, cahaya menempuh jalur atmosfer yang jauh lebih panjang. Birunya habis tersebar... tinggal merah dan jingga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a fiery red and orange sunset over the sea with golden light, cinematic",
+    "the sun low on the horizon through thick orange haze over mountains"
+   ],
+   "caption": "SENJA · MERAH & JINGGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Pemandangan indah itu... ternyata fisika.",
+   "show": "Pemandangan indah itu... ternyata fisika.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a warm orange sunset sky above a quiet green valley, peaceful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ikuti Drack Bercerita, untuk fakta sains berikutnya.",
+   "show": "Ikuti Drack Bercerita untuk fakta sains berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Fakta sains berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://spaceplace.nasa.gov/blue-sky/en/",
+  "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+ ],
+ "description": "Kenapa langit biru tapi senja jadi merah? Jawabannya ada pada hamburan cahaya oleh molekul udara. Fakta sains sehari-hari yang sering dipertanyakan.\n\nCahaya Matahari berisi semua warna. Cahaya biru paling mudah tersebar oleh molekul udara sehingga langit tampak biru. Saat senja, cahaya menempuh jalur atmosfer yang lebih panjang sehingga biru tersebar habis dan tinggal merah dan jingga.\n\nSumber (sains):\n- https://spaceplace.nasa.gov/blue-sky/en/\n- https://en.wikipedia.org/wiki/Rayleigh_scattering\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#faktasains #langitbiru #senja #ilmupengetahuan #shorts",
+ "tags": [
+  "kenapa langit biru",
+  "kenapa langit berwarna biru",
+  "kenapa senja merah",
+  "hamburan rayleigh",
+  "fakta langit",
+  "fakta sains",
+  "ilmu pengetahuan",
+  "sains sehari hari",
+  "atmosfer bumi",
+  "sains untuk semua",
+  "edukasi",
+  "fakta unik",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Kenapa bukan ungu? 🌅",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#b86a2a",
+  "accent": "#ffb36a",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SAINS & ALAM SEMESTA",
+  "big": "LANGIT BIRU"
+ },
+ "comment": "Kamu sempat penasaran dengan fakta langit ini? 🌅",
+ "en": {
+  "title": "Why Is the Sky Blue but Sunsets Red? #shorts",
+  "description": "Sunlight scatters off air molecules; blue light scatters most, so the sky looks blue. At sunset the light travels through more atmosphere, leaving the reds and oranges."
+ }
+}

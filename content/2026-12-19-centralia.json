@@ -1,0 +1,151 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-19-centralia",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Kota ini terbakar... sejak 1962.",
+   "show": "Kota ini terbakar... sejak 1962.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a quiet empty small town road with thin smoke rising from cracks in the asphalt, grey winter day, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Centralia, Pennsylvania, Amerika Serikat.",
+   "show": "Centralia, Pennsylvania, Amerika Serikat.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of an almost empty small American town with wide empty streets and grass, hazy sky",
+    "a deserted old road with a faded street sign and white steam rising from the ground"
+   ],
+   "caption": "CENTRALIA · PENNSYLVANIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Api menyala dari tambang batu bara di bawah tanah.",
+   "show": "Api menyala dari tambang batu bara di bawah tanah.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "dark underground coal mine tunnel with glowing orange cracks and smoke, timber supports",
+    "glowing orange embers deep in black rock underground, smoke"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Asap keluar dari retakan jalan. Tanahnya panas.",
+   "show": "Asap keluar dari retakan jalan. Tanahnya panas.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "close-up of steam and smoke escaping from a cracked road surface, winter",
+    "bare dead trees and white steam rising from the ground in a hillside, grey sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Warganya dipindahkan. Rumah-rumah dirobohkan.",
+   "show": "Warganya dipindahkan. Rumah-rumah dirobohkan.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "an empty lot where houses used to be, only a concrete stair and grass, haze",
+    "a lonely old church on a hill beside empty land, misty morning"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Hening... tinggal jalan kosong.",
+   "show": "Hening... tinggal jalan kosong.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a long empty cracked road in fog stretching into the distance, steam in the air"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kini hanya segelintir orang tinggal. Sensus 2020: lima penduduk.",
+   "show": "Kini hanya segelintir orang tinggal. Sensus 2020: lima penduduk.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "one single small house alone at the end of an empty street at dusk, fog",
+    "an empty graffiti-covered old road at dusk, steam rising, trees"
+   ],
+   "caption": "SENSUS 2020 · 5 PENDUDUK"
+  },
+  {
+   "speaker": "n",
+   "say": "Api di bawahnya... bisa menyala ratusan tahun. Follow!",
+   "show": "Api di bawahnya... bisa menyala ratusan tahun. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "glowing orange cracks in the earth under a dark night sky, smoke, an empty road above"
+   ],
+   "caption": "CENTRALIA · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+  "https://www.britannica.com/place/Centralia-Pennsylvania",
+  "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania"
+ ],
+ "title": "Centralia: Kota yang Terbakar Sejak 1962 😨 #shorts",
+ "hook": "KOTA TERBAKAR",
+ "description": "Centralia, Pennsylvania, kota di Amerika Serikat yang tanahnya terbakar sejak 1962. Fakta seram, kota hantu, misteri dunia yang nyata.\n\nKebakaran bermula dari tambang batu bara di bawah kota dan tak pernah padam. Asap keluar dari retakan jalan, warga dipindahkan dan rumah-rumah dirobohkan. Sensus 2020 mencatat hanya lima penduduk. Api di bawahnya diperkirakan bisa menyala ratusan tahun lagi.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Centralia_mine_fire\n- https://www.britannica.com/place/Centralia-Pennsylvania\n- https://en.wikipedia.org/wiki/Centralia,_Pennsylvania\n\n#faktaseram #centralia #kotahantu #misteridunia #shorts",
+ "tags": [
+  "centralia",
+  "centralia pennsylvania",
+  "kota yang terbakar",
+  "kota hantu",
+  "api bawah tanah",
+  "kebakaran tambang batu bara",
+  "fakta seram",
+  "misteri dunia",
+  "tempat terlarang di dunia",
+  "fakta unik",
+  "amerika serikat",
+  "fakta menarik"
+ ],
+ "teaser": {
+  "text": "Berapa penduduknya sekarang? 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#0a0604",
+  "bg2": "#5a2c14",
+  "accent": "#ff9a52",
+  "hl": "#ffb067"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "FAKTA SERAM · AMERIKA",
+  "big": "KOTA TERBAKAR?!",
+  "emoji": "🔥"
+ },
+ "comment": "Berani tinggal di kota ini? 🔥 Jawab di bawah 👇",
+ "en": {
+  "title": "Centralia: The Town That Has Been Burning Since 1962 😨 #shorts",
+  "description": "Centralia, Pennsylvania has had a coal mine fire burning underground since 1962. Its 2020 census counted five residents."
+ }
+}

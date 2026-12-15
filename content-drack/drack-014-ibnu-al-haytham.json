@@ -1,0 +1,170 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-014-ibnu-al-haytham",
+ "kind": "sains",
+ "series": "Sains & Alam Semesta",
+ "playlist": "Sains & Alam Semesta",
+ "subject": "ibnu al haytham",
+ "title": "Ibnu al-Haytham: Ilmuwan Muslim yang Menjelaskan Cara Kita Melihat #shorts",
+ "hook": "CARA KITA MELIHAT",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Dulu orang mengira mata memancarkan sinar... sampai ia membuktikan sebaliknya.",
+   "show": "Dulu orang mengira mata memancarkan sinar... sampai ia membuktikan sebaliknya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a bright golden beam of light entering a dark room through a tiny hole in a wall, dust glowing, camera obscura style, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Ibnu al-Haytham, ilmuwan Muslim kelahiran Basra, sekitar tahun 965.",
+   "show": "Namanya Ibnu al-Haytham, ilmuwan Muslim kelahiran Basra, sekitar tahun 965.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient Islamic city with domes and minarets at golden hour, no people",
+    "an old library room with stacked manuscripts and a window of light, no people"
+   ],
+   "caption": "BASRA · ±965"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menulis Kitab al-Manazir, atau Kitab Optik, sekitar tahun 1011 sampai 1021.",
+   "show": "Ia menulis Kitab al-Manazir, atau Kitab Optik, sekitar tahun 1011 sampai 1021.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old open manuscript with geometric light diagrams on a wooden desk, candle light",
+    "parchment pages with circles and lines of light rays, warm light"
+   ],
+   "caption": "KITAB AL-MANAZIR"
+  },
+  {
+   "speaker": "n",
+   "say": "Menurutnya, kita melihat karena cahaya memantul dari benda ke mata.",
+   "show": "Menurutnya, kita melihat karena cahaya memantul dari benda ke mata.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a ray of light bouncing off an apple into a glowing eye-shaped lens shape, stylized, dark background",
+    "a golden light ray hitting an object and entering a lens, stylized diagram feel"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ia juga mempelajari kamar gelap: cahaya lewat lubang kecil membentuk gambar terbalik.",
+   "show": "Ia juga mempelajari kamar gelap: cahaya lewat lubang kecil membentuk gambar terbalik.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an upside down image of a sunny landscape projected on a dark wall through a small hole, golden",
+    "a dark room with a tiny pinhole beam of light projecting a glowing picture on the wall"
+   ],
+   "caption": "CAMERA OBSCURA"
+  },
+  {
+   "speaker": "n",
+   "say": "Yang terpenting: ia menguji gagasan lewat percobaan, bukan hanya mengira-ngira.",
+   "show": "Yang terpenting: ia menguji gagasan lewat percobaan, bukan hanya mengira-ngira.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "glass lenses and mirrors on a wooden table with light beams refracting, warm candle light, no people",
+    "an old scientific instrument with brass and glass on a desk, light beam"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Karena itu ia sering disebut bapak optik modern.",
+   "show": "Karena itu ia sering disebut bapak optik modern.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a stylized glowing eye-like lens made of golden light on a dark background"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 2015, PBB memperingati 1.000 tahun karya optiknya.",
+   "show": "Tahun 2015, PBB memperingati 1.000 tahun karya optiknya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a starry night over an ancient city with beams of light across the sky, warm and calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ikuti Drack Bercerita, untuk fakta sains berikutnya.",
+   "show": "Ikuti Drack Bercerita untuk fakta sains berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Fakta sains berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+  "https://en.wikipedia.org/wiki/Book_of_Optics"
+ ],
+ "description": "Ibnu al-Haytham (Alhazen), ilmuwan Muslim abad ke-10 hingga ke-11, menjelaskan bahwa kita melihat karena cahaya masuk ke mata, bukan karena mata memancarkan sinar. Sejarah sains dan ilmuwan Muslim.\n\nKarya utamanya, Kitab al-Manazir (Kitab Optik), ditulis sekitar 1011–1021. Ia menekankan percobaan untuk menguji gagasan dan mempelajari prinsip kamar gelap. Pada 2015, Tahun Cahaya Internasional memperingati 1.000 tahun karya optiknya.\n\nSumber (sains):\n- https://en.wikipedia.org/wiki/Ibn_al-Haytham\n- https://en.wikipedia.org/wiki/Book_of_Optics\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#ilmuwanmuslim #ibnualhaytham #sejarahsains #ilmupengetahuan #shorts",
+ "tags": [
+  "ibnu al haytham",
+  "alhazen",
+  "ilmuwan muslim",
+  "penemu optik",
+  "kitab al manazir",
+  "sejarah sains islam",
+  "cara kita melihat",
+  "fakta sains",
+  "ilmu pengetahuan",
+  "tokoh muslim",
+  "edukasi",
+  "sains dan islam",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa teori lama yang ia patahkan? 👁️",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SAINS & ALAM SEMESTA",
+  "big": "IBNU AL-HAYTHAM"
+ },
+ "comment": "Ilmuwan Muslim mana lagi yang ingin kamu ketahui? 👁️",
+ "en": {
+  "title": "Ibn al-Haytham: The Muslim Scientist Who Explained How We See #shorts",
+  "description": "Ibn al-Haytham (Alhazen, c. 965-1040) showed in his Book of Optics that vision works by light entering the eye, and championed experiments."
+ }
+}

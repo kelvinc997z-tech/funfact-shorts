@@ -1,0 +1,150 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Kisah Nyata",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-16-mercusuar-flannan",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Tiga penjaga mercusuar... lenyap tanpa jejak.",
+   "show": "Tiga penjaga mercusuar... lenyap tanpa jejak.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone stone lighthouse on a remote rocky island under a violent stormy dusk sky, huge waves"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau Flannan, Skotlandia. 26 Desember 1900.",
+   "show": "Pulau Flannan, Skotlandia. 26 Desember 1900.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a small old steamship approaching a remote Scottish island in grey rough sea",
+    "aerial view of a tiny rocky island with a white lighthouse on top, grey sea, mist"
+   ],
+   "caption": "PULAU FLANNAN · 1900"
+  },
+  {
+   "speaker": "n",
+   "say": "Kapal pengganti tiba. Tak ada yang menyambut.",
+   "show": "Kapal pengganti tiba. Tak ada yang menyambut.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "empty stone landing steps and iron railings at the base of a sea cliff, crashing waves",
+    "a lighthouse door slightly open at dusk, nobody in sight, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pintu tertutup. Lampu padam. Dua dari tiga mantel hujan hilang.",
+   "show": "Pintu tertutup. Lampu padam. Dua dari tiga mantel hujan hilang.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "an old lighthouse kitchen with a wooden table and one oilskin coat hanging on a hook, dim lamp, empty room",
+    "a cold dark lighthouse lamp room with a huge glass lens, no light, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Catatan terakhir hanya soal cuaca buruk.",
+   "show": "Catatan terakhir hanya soal cuaca buruk.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "an old handwritten logbook lying open on a wooden desk in a dim lighthouse room, storm outside the window"
+   ],
+   "caption": "LOG HARIAN · DESEMBER 1900"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada yang tahu... ke mana mereka pergi.",
+   "show": "Tak ada yang tahu... ke mana mereka pergi.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a foggy rocky coast at night with a thin beam of lighthouse light disappearing into the dark sea"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
+   "show": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "gigantic wave crashing over a stone jetty on a rocky island in a storm, spray, dramatic",
+    "stormy sea seen from the top of a cliff, white foam, dark clouds"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi tiga nama itu... masih lenyap sampai kini. Follow!",
+   "show": "Tapi tiga nama itu... masih lenyap sampai kini. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "the lighthouse silhouette against a calm grey sunrise, empty island, mist"
+   ],
+   "caption": "FLANNAN ISLES · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
+  "https://en.wikipedia.org/wiki/Flannan_Isles"
+ ],
+ "title": "Mercusuar Flannan: 3 Penjaga Lenyap Tanpa Jejak 😨 #shorts",
+ "hook": "3 PENJAGA LENYAP",
+ "description": "Tiga penjaga Mercusuar Pulau Flannan, Skotlandia, lenyap tanpa jejak pada Desember 1900. Kisah nyata, misteri sejarah, kisah horor, mercusuar berhantu.\n\nKapal pengganti tiba pada 26 Desember 1900 dan menemukan mercusuar kosong: pintu tertutup, lampu padam, dua dari tiga mantel hujan hilang. Tak ada penjaga yang ditemukan. Dugaan paling kuat adalah ombak besar menyapu mereka dari dermaga saat badai.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse\n- https://en.wikipedia.org/wiki/Flannan_Isles\n\n#kisahnyata #misteri #mercusuar #flannan #shorts",
+ "tags": [
+  "mercusuar flannan",
+  "flannan isles",
+  "misteri mercusuar",
+  "tiga penjaga mercusuar",
+  "kisah nyata",
+  "misteri dunia",
+  "kisah horor",
+  "hilang tanpa jejak",
+  "skotlandia",
+  "fakta seram",
+  "misteri sejarah",
+  "kisah misteri",
+  "1900"
+ ],
+ "teaser": {
+  "text": "Apa yang mereka tinggalkan? 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#050a10",
+  "bg2": "#243b50",
+  "accent": "#9fc3dd",
+  "hl": "#cfe8ff"
+ },
+ "atmos": "rain",
+ "thumbnail": {
+  "top": "KISAH NYATA · SKOTLANDIA 1900",
+  "big": "3 PENJAGA LENYAP?!",
+  "emoji": "🗼"
+ },
+ "comment": "Menurutmu ke mana ketiga penjaga itu pergi? 🗼 Jawab di bawah 👇",
+ "en": {
+  "title": "Flannan Isles Lighthouse: 3 Keepers Vanished Without a Trace 😨 #shorts",
+  "description": "In December 1900 three lighthouse keepers vanished from Scotland's Flannan Isles. The relief ship found an empty lighthouse; the likeliest explanation is a giant wave."
+ }
+}

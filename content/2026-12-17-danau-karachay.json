@@ -1,0 +1,150 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-17-danau-karachay",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Danau ini... bisa membunuh dalam satu jam.",
+   "show": "Danau ini... bisa membunuh dalam satu jam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a still grey lake under a heavy overcast sky in a barren industrial landscape, no life, eerie"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Danau Karachay, Rusia. Dekat pabrik nuklir Mayak.",
+   "show": "Danau Karachay, Rusia. Dekat pabrik nuklir Mayak.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "aerial view of a bleak grey lake near a huge Soviet-era industrial complex with chimneys, mist",
+    "barbed wire fence and a faded warning sign at the shore of a lake, overcast"
+   ],
+   "caption": "DANAU KARACHAY · RUSIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak 1951, limbah radioaktif dibuang ke dalamnya.",
+   "show": "Sejak 1951, limbah radioaktif dibuang ke dalamnya.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "rusty industrial pipes discharging into a dark lake at dusk, steam"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 1990-an, radiasi di tepinya dilaporkan mematikan dalam sekitar satu jam.",
+   "show": "Tahun 1990-an, radiasi di tepinya dilaporkan mematikan dalam sekitar satu jam.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "a lone dead tree on a bare muddy lake shore, grey sky, desolate",
+    "close-up of cracked dry mud at a lake shore with a rusty warning sign"
+   ],
+   "caption": "RADIASI TEPI DANAU"
+  },
+  {
+   "speaker": "n",
+   "say": "Kemarau 1967 membuka dasarnya. Debu radioaktif tersebar ke desa-desa.",
+   "show": "Kemarau 1967 membuka dasarnya. Debu radioaktif tersebar ke desa-desa.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "dust storm blowing across a dry lake bed toward a distant village, ominous sky",
+    "dry cracked lake bed stretching to the horizon, wind, dust"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu pemerintah memutuskan... menimbunnya.",
+   "show": "Lalu pemerintah memutuskan... menimbunnya.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a line of heavy dump trucks pouring rocks into a grey lake at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ribuan ton batu dan tanah menutupnya. Selesai tahun 2015.",
+   "show": "Ribuan ton batu dan tanah menutupnya. Selesai tahun 2015.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge field of grey gravel and rocks where a lake used to be, bulldozer, overcast",
+    "aerial view of a flat gravel plain with a few dark pools of water, grey sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Danaunya hilang. Tapi tanah di bawahnya... masih berbahaya. Follow!",
+   "show": "Danaunya hilang. Tapi tanah di bawahnya... masih berbahaya. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an empty grey gravel plain under a cold dawn sky, one lonely warning sign"
+   ],
+   "caption": "DANAU KARACHAY · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Karachay",
+  "https://en.wikipedia.org/wiki/Mayak",
+  "https://en.wikipedia.org/wiki/Mayak"
+ ],
+ "title": "Danau Karachay: Berdiri di Tepinya Bisa Mematikan 😨 #shorts",
+ "hook": "DANAU PEMBUNUH",
+ "description": "Danau Karachay di Rusia, dekat pabrik nuklir Mayak, pernah dijuluki salah satu tempat paling tercemar di Bumi. Fakta seram, tempat terlarang, danau paling berbahaya di dunia.\n\nSejak 1951 limbah radioaktif dibuang ke danau ini. Pada 1990-an radiasi di tepinya dilaporkan bisa mematikan dalam sekitar satu jam. Kemarau 1967 membuka dasar danau dan debu radioaktif tersebar ke desa sekitar. Danau ini kemudian ditimbun batu dan tanah hingga selesai pada 2015.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Lake_Karachay\n- https://en.wikipedia.org/wiki/Mayak\n- https://en.wikipedia.org/wiki/Mayak\n\n#faktaseram #danaukarachay #misteridunia #faktaunik #shorts",
+ "tags": [
+  "danau karachay",
+  "lake karachay",
+  "tempat paling berbahaya di dunia",
+  "danau paling tercemar",
+  "mayak",
+  "fakta seram",
+  "misteri dunia",
+  "rusia",
+  "limbah nuklir",
+  "tempat terlarang di dunia",
+  "fakta unik",
+  "fakta menarik"
+ ],
+ "teaser": {
+  "text": "Apa yang terjadi tahun 1967? 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#060806",
+  "bg2": "#3b4a30",
+  "accent": "#b8d98a",
+  "hl": "#d8f26a"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "FAKTA SERAM · RUSIA",
+  "big": "DANAU PEMBUNUH?!",
+  "emoji": "☢️"
+ },
+ "comment": "Berani berdiri di tepi danau ini? ☢️ Jawab di bawah 👇",
+ "en": {
+  "title": "Lake Karachay: Standing on the Shore Could Be Deadly 😨 #shorts",
+  "description": "Russia's Lake Karachay received radioactive waste from 1951; its shore was once reported lethal within about an hour. It was filled in by 2015."
+ }
+}

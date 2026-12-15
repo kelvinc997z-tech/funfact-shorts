@@ -1,0 +1,171 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-012-palung-mariana",
+ "kind": "sains",
+ "series": "Sains & Alam Semesta",
+ "playlist": "Sains & Alam Semesta",
+ "subject": "palung mariana",
+ "title": "Palung Mariana: Tekanan Lebih dari 1.000 Kali di Dasar Laut #shorts",
+ "hook": "10.900 METER DI BAWAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Titik terdalam di laut... lebih dalam daripada tingginya Gunung Everest.",
+   "show": "Titik terdalam di laut... lebih dalam daripada tingginya Gunung Everest.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a deep dark blue ocean abyss with a single beam of light descending, cinematic"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya Challenger Deep, di Palung Mariana.",
+   "show": "Namanya Challenger Deep, di Palung Mariana.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "aerial view of a deep blue ocean trench dark line under the pacific, stylized",
+    "a cutaway-like deep ocean canyon with layers of blue light, stylized"
+   ],
+   "caption": "PALUNG MARIANA · PASIFIK"
+  },
+  {
+   "speaker": "n",
+   "say": "Kedalamannya sekitar 10.900 meter.",
+   "show": "Kedalamannya sekitar 10.900 meter.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vertical depth scale of the ocean fading from turquoise to black, stylized",
+    "dark blue water getting darker, tiny glowing particles"
+   ],
+   "caption": "±10.900 METER"
+  },
+  {
+   "speaker": "n",
+   "say": "Tekanan di sana lebih dari 1.000 kali tekanan di permukaan laut.",
+   "show": "Tekanan di sana lebih dari 1.000 kali tekanan di permukaan laut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small steel submersible capsule glowing in the deep dark water, lamps, no people visible",
+    "dark blue water with bubbles under extreme pressure, stylized"
+   ],
+   "caption": "> 1.000 × TEKANAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 1960, dua orang turun ke sana dengan kapal selam Trieste.",
+   "show": "Tahun 1960, dua orang turun ke sana dengan kapal selam Trieste.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old red-orange bathyscaphe descending in dark water with lamp light",
+    "a research ship on a calm pacific ocean at dawn"
+   ],
+   "caption": "1960 · TRIESTE"
+  },
+  {
+   "speaker": "n",
+   "say": "Dasar yang gelap total, tanpa sinar matahari.",
+   "show": "Dasar yang gelap total, tanpa sinar matahari.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "pitch dark deep ocean floor with soft glowing sediment, a faint light",
+    "tiny glowing deep sea particles drifting in black water"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Meski begitu, kehidupan ditemukan di sana.",
+   "show": "Meski begitu, kehidupan ditemukan di sana.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "small pale glowing deep sea creatures like jellyfish drifting in dark water, bioluminescence"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bumi masih menyimpan dunia yang belum kita kenal.",
+   "show": "Bumi masih menyimpan dunia yang belum kita kenal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm turquoise ocean at sunrise with golden light on the waves"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ikuti Drack Bercerita, untuk fakta sains berikutnya.",
+   "show": "Ikuti Drack Bercerita untuk fakta sains berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Fakta sains berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Challenger_Deep",
+  "https://en.wikipedia.org/wiki/Mariana_Trench"
+ ],
+ "description": "Palung Mariana menyimpan titik terdalam di lautan, Challenger Deep, sekitar 10.900 meter di bawah permukaan. Fakta sains tentang laut dalam.\n\nTekanan di dasarnya lebih dari 1.000 kali tekanan di permukaan laut. Pada 1960 dua orang mencapainya dengan kapal selam Trieste. Meski gelap total dan bertekanan sangat tinggi, kehidupan tetap ditemukan di sana.\n\nSumber (sains):\n- https://en.wikipedia.org/wiki/Challenger_Deep\n- https://en.wikipedia.org/wiki/Mariana_Trench\n\nAda yang keliru atau mau ditambahkan? Tulis di komentar, kami koreksi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#faktasains #palungmariana #lautdalam #ilmupengetahuan #shorts",
+ "tags": [
+  "palung mariana",
+  "challenger deep",
+  "laut terdalam",
+  "dasar laut terdalam",
+  "kedalaman laut",
+  "fakta laut dalam",
+  "fakta sains",
+  "ilmu pengetahuan",
+  "samudra pasifik",
+  "sains untuk semua",
+  "edukasi",
+  "fakta unik",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Siapa yang pertama sampai ke sana? 🌊",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#03101c",
+  "bg2": "#0f3f60",
+  "accent": "#7fc4e6",
+  "hl": "#ffd98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SAINS & ALAM SEMESTA",
+  "big": "PALUNG MARIANA"
+ },
+ "comment": "Menurutmu, makhluk apa yang hidup di dasar laut itu? 🌊",
+ "en": {
+  "title": "Mariana Trench: Over 1,000 Times the Pressure at the Ocean Floor #shorts",
+  "description": "Challenger Deep in the Mariana Trench is about 10,900 metres deep, with pressure more than 1,000 times that at sea level. Two men reached it in 1960."
+ }
+}

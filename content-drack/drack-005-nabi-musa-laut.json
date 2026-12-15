@@ -1,0 +1,172 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-005-nabi-musa-laut",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi musa",
+ "title": "Kisah Nabi Musa: Laut Terbelah, Firaun Tenggelam #shorts",
+ "hook": "LAUT TERBELAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Laut terbelah... dan jalan kering terbentang.",
+   "show": "Laut terbelah... dan jalan kering terbentang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast sea parted into two towering walls of water with a dry path between them, golden light from above, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Musa ‘alaihissalam memimpin Bani Israil keluar dari Mesir pada malam hari.",
+   "show": "Nabi Musa ‘alaihissalam memimpin Bani Israil keluar dari Mesir pada malam hari.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long caravan trail of tiny silhouettes far away crossing a moonlit desert, stars",
+    "a vast moonlit desert with an ancient pyramid far behind, night"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 52"
+  },
+  {
+   "speaker": "n",
+   "say": "Di belakang, pasukan Firaun mengejar.",
+   "show": "Di belakang, pasukan Firaun mengejar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a huge dust cloud rising on the horizon of a desert at dawn, ominous"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 60"
+  },
+  {
+   "speaker": "n",
+   "say": "Di depan, laut. Mereka panik: kita pasti tersusul!",
+   "show": "Di depan, laut. Mereka panik: kita pasti tersusul!",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide stormy sea blocking a desert shore at dawn, grey waves"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 61"
+  },
+  {
+   "speaker": "n",
+   "say": "Musa menjawab tenang: Tidak! Tuhanku bersamaku, Dia akan memberi petunjuk.",
+   "show": "Musa menjawab tenang: Tidak! Tuhanku bersamaku, Dia akan memberi petunjuk.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lone wooden staff standing upright on the sand by the sea at sunrise, golden light"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 62"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memerintahkan: pukullah laut dengan tongkatmu.",
+   "show": "Allah memerintahkan: pukullah laut dengan tongkatmu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a wooden staff striking the water with a ring of glowing light spreading, sea waves rising"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 63"
+  },
+  {
+   "speaker": "n",
+   "say": "Laut terbelah. Setiap belahannya bagaikan gunung besar.",
+   "show": "Laut terbelah. Setiap belahannya bagaikan gunung besar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "two enormous mountain-like walls of water standing on both sides of a dry sandy path, sun rays",
+    "aerial view of a dry seabed path between giant walls of water, golden glow"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 63"
+  },
+  {
+   "speaker": "n",
+   "say": "Bani Israil selamat. Firaun dan pasukannya tenggelam.",
+   "show": "Bani Israil selamat. Firaun dan pasukannya tenggelam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm sea at sunrise with floating wooden debris after a storm, quiet golden light",
+    "far shore with tiny silhouettes standing in the sunrise"
+   ],
+   "caption": "QS. ASY-SYU'ARA : 65–66"
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/26/52-67",
+  "https://quran.com/20/77-78"
+ ],
+ "description": "Kisah Nabi Musa ‘alaihissalam: memimpin Bani Israil keluar dari Mesir, dikejar pasukan Firaun, lalu laut terbelah atas perintah Allah.\nKisah nabi, kisah para nabi, kisah Nabi Musa dan laut terbelah, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nDi depan laut, di belakang pasukan Firaun. Pengikut Musa panik, tetapi Musa menjawab tenang: “Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku, Dia akan memberi petunjuk kepadaku.” Allah memerintahkannya memukul laut dengan tongkat. Laut terbelah, setiap belahan bagaikan gunung besar. Bani Israil selamat, Firaun dan pasukannya tenggelam.\n\nPelajaran: pertolongan Allah datang saat kita tidak menyangka.\n\nSumber (Al-Qur'an):\n- QS. Asy-Syu'ara 26:52–67 https://quran.com/26/52-67\n- QS. Thaha 20:77–78 https://quran.com/20/77-78\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabimusa #kisahislami #kisahparanabi #shorts",
+ "tags": [
+  "kisah nabi musa",
+  "nabi musa",
+  "laut terbelah",
+  "nabi musa dan firaun",
+  "mukjizat nabi musa",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "kisah rasul",
+  "cerita nabi",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa kata Musa saat terdesak? 🌊",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUSA"
+ },
+ "comment": "Menurutmu, mukjizat apa yang paling luar biasa? 🌊",
+ "en": {
+  "title": "The Story of Prophet Musa: The Sea Parts and Pharaoh Drowns #shorts",
+  "description": "The story of Prophet Musa (Moses) from the Qur'an: led his people out of Egypt, the sea split at Allah's command, and Pharaoh's army drowned."
+ }
+}

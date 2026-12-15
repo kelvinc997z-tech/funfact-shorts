@@ -1,0 +1,149 @@
+{
+ "kind": "fakta",
+ "style": "film",
+ "series": "Fakta Seram",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-21-gua-kristal-naica",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Gua ini terlalu panas untuk manusia.",
+   "show": "Gua ini terlalu panas untuk manusia.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge dark underground cave with gigantic translucent white crystal beams as big as tree trunks, hot haze, eerie glow"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gua Kristal Naica, Meksiko. Ditemukan tahun 2000.",
+   "show": "Gua Kristal Naica, Meksiko. Ditemukan tahun 2000.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "entrance of a mine shaft in a dry desert mountain in Mexico at dusk",
+    "a mine elevator cage descending into a dark shaft with a lamp"
+   ],
+   "caption": "NAICA · MEKSIKO · 2000"
+  },
+  {
+   "speaker": "n",
+   "say": "Kristal raksasanya sepanjang lebih dari sepuluh meter.",
+   "show": "Kristal raksasanya sepanjang lebih dari sepuluh meter.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "giant white selenite crystal beams crossing a cave chamber, dramatic lighting, small ladder for scale",
+    "a forest of enormous crystal columns in a dark cavern with warm lamp light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Suhunya sekitar 58 derajat. Kelembapannya hampir 100 persen.",
+   "show": "Suhunya sekitar 58 derajat. Kelembapannya hampir 100 persen.",
+   "label": "",
+   "sfx": "heartbeat",
+   "shots": [
+    "thick hot steam and haze inside a crystal cave, orange lamp glow",
+    "a thermometer-like heat shimmer in a humid cave with glowing crystals"
+   ],
+   "caption": "SUHU ±58°C"
+  },
+  {
+   "speaker": "n",
+   "say": "Tanpa baju pendingin, manusia hanya tahan sekitar sepuluh menit.",
+   "show": "Tanpa baju pendingin, manusia hanya tahan sekitar sepuluh menit.",
+   "label": "",
+   "sfx": "creak",
+   "shots": [
+    "a rugged white cooling suit with ice packs lying on a rock inside a crystal cave, lamp light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kristal itu tumbuh... selama ratusan ribu tahun, dalam gelap.",
+   "show": "Kristal itu tumbuh... selama ratusan ribu tahun, dalam gelap.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dark cave with crystals slowly glowing in warm water, drops falling, time passing feeling"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sejak 2015, pompa dimatikan. Gua itu terendam air lagi.",
+   "show": "Sejak 2015, pompa dimatikan. Gua itu terendam air lagi.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a water pump machine abandoned in a dark mine tunnel with rising water",
+    "rising dark water flooding a mine tunnel with crystal cave glow beneath"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kristal-kristal itu kini tertidur... di bawah air gelap. Follow!",
+   "show": "Kristal-kristal itu kini tertidur... di bawah air gelap. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "giant crystals half submerged under still dark water in a cave, mist, eerie glow"
+   ],
+   "caption": "NAICA · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "https://en.wikipedia.org/wiki/Naica_Mine"
+ ],
+ "title": "Gua Kristal Naica: Terlalu Panas untuk Manusia 😨 #shorts",
+ "hook": "GUA TERLALU PANAS",
+ "description": "Gua Kristal Naica di Meksiko menyimpan kristal raksasa sepanjang lebih dari sepuluh meter, tetapi suhunya sekitar 58 derajat dengan kelembapan hampir 100 persen. Fakta seram, tempat paling ekstrem di dunia.\n\nGua ini ditemukan tahun 2000. Tanpa baju pendingin manusia hanya tahan sekitar sepuluh menit. Kristalnya tumbuh selama ratusan ribu tahun. Sejak pompa air dimatikan pada 2015, gua kembali terendam.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Cave_of_the_Crystals\n- https://en.wikipedia.org/wiki/Naica_Mine\n\n#faktaseram #guakristal #naica #misteridunia #shorts",
+ "tags": [
+  "gua kristal naica",
+  "naica",
+  "cave of the crystals",
+  "gua kristal raksasa",
+  "tempat paling ekstrem di dunia",
+  "gua terpanas",
+  "fakta seram",
+  "misteri dunia",
+  "meksiko",
+  "fakta unik",
+  "fakta menarik",
+  "gua misterius"
+ ],
+ "teaser": {
+  "text": "Berapa lama manusia tahan? 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#080606",
+  "bg2": "#6a4a2a",
+  "accent": "#ffd9a0",
+  "hl": "#ffe6b8"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "FAKTA SERAM · MEKSIKO",
+  "big": "GUA TERPANAS?!",
+  "emoji": "💎"
+ },
+ "comment": "Berani masuk gua kristal ini? 💎 Jawab di bawah 👇",
+ "en": {
+  "title": "Naica Crystal Cave: Too Hot for Humans 😨 #shorts",
+  "description": "Mexico's Naica cave holds giant crystals over ten metres long, at about 58 C and near 100% humidity. Pumps stopped in 2015 and the cave flooded again."
+ }
+}

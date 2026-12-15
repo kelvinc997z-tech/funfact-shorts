@@ -1,0 +1,174 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-004-nabi-yunus",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi yunus",
+ "title": "Kisah Nabi Yunus: Ditelan Ikan Besar, Lalu Berdoa #shorts",
+ "hook": "DITELAN IKAN BESAR",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ia ditelan ikan besar... di tengah kegelapan.",
+   "show": "Ia ditelan ikan besar... di tengah kegelapan.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast dark ocean at night with a huge whale shape beneath the surface, moonlight rays",
+    "an underwater deep dark blue scene with faint rays of light from above"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Yunus ‘alaihissalam pergi meninggalkan kaumnya dalam keadaan marah.",
+   "show": "Nabi Yunus ‘alaihissalam pergi meninggalkan kaumnya dalam keadaan marah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lonely dusty road leaving an ancient city at dusk, warm light",
+    "an ancient seaside port at sunset, small wooden ships"
+   ],
+   "caption": "QS. AL-ANBIYA : 87"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menaiki kapal yang penuh muatan. Undian dilakukan, dan ia yang kalah.",
+   "show": "Ia menaiki kapal yang penuh muatan. Undian dilakukan, dan ia yang kalah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old wooden ship overloaded with cargo sailing at dusk, orange sky",
+    "a wooden ship on a stormy sea at dusk, waves, rain"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 140–141"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia dilempar ke laut. Seekor ikan besar menelannya.",
+   "show": "Ia dilempar ke laut. Seekor ikan besar menelannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a gigantic whale rising from a dark stormy sea at night, dramatic"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 142"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
+   "show": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a tiny glowing light in the dark depths of the sea, rays of gold, serene",
+    "a quiet starry sky reflected on calm night water, peaceful"
+   ],
+   "caption": "QS. AL-ANBIYA : 87"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menyelamatkannya, dan melemparkannya ke daratan dalam keadaan lemah.",
+   "show": "Allah menyelamatkannya, dan melemparkannya ke daratan dalam keadaan lemah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a barren sandy beach at dawn, a single sprouting gourd plant, soft golden light",
+    "gentle waves on an empty shore at sunrise"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 145"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia kembali diutus kepada seratus ribu orang atau lebih. Mereka beriman.",
+   "show": "Ia kembali diutus kepada seratus ribu orang atau lebih. Mereka beriman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide golden plain with a distant ancient city at sunrise, light rays"
+   ],
+   "caption": "QS. ASH-SHAFFAT : 147–148"
+  },
+  {
+   "speaker": "n",
+   "say": "Doa itu masih kita baca... saat kita merasa terjepit.",
+   "show": "Doa itu masih kita baca... saat kita merasa terjepit.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm light breaking through clouds over calm sea at sunrise",
+    "a glowing oil lamp on a wooden table at night, warm and calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk kisah nabi berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk kisah nabi berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/21/87-88",
+  "https://quran.com/37/139-148"
+ ],
+ "description": "Kisah Nabi Yunus ‘alaihissalam: meninggalkan kaumnya dalam keadaan marah, ditelan ikan besar, lalu berdoa dalam kegelapan dan Allah menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Yunus dan ikan besar, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Yunus pergi dalam keadaan marah, menaiki kapal, lalu dilempar ke laut dan ditelan ikan besar. Dalam gelap berlapis ia berdoa: “Tiada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.” Allah menyelamatkannya dan kemudian ia diutus kepada seratus ribu orang atau lebih, yang akhirnya beriman.\n\nPelajaran: kembali kepada Allah dengan doa, bahkan di saat tersulit.\n\nSumber (Al-Qur'an):\n- QS. Al-Anbiya 21:87–88 https://quran.com/21/87-88\n- QS. Ash-Shaffat 37:139–148 https://quran.com/37/139-148\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyunus #kisahislami #kisahparanabi #shorts",
+ "tags": [
+  "kisah nabi yunus",
+  "nabi yunus",
+  "nabi yunus ditelan ikan paus",
+  "doa nabi yunus",
+  "kisah nabi",
+  "kisah para nabi",
+  "kisah islami",
+  "cerita islami",
+  "kisah dalam al quran",
+  "kisah rasul",
+  "cerita nabi",
+  "kisah nabi singkat",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa doa yang ia ucapkan? 🐋",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI YUNUS"
+ },
+ "comment": "Doa Nabi Yunus mana yang paling kamu ingat? 🤲",
+ "en": {
+  "title": "The Story of Prophet Yunus: Swallowed by a Great Fish, Then He Prayed #shorts",
+  "description": "The story of Prophet Yunus (Jonah) from the Qur'an: he left his people in anger, was swallowed by a great fish, called out in the darkness, and was saved by Allah."
+ }
+}
