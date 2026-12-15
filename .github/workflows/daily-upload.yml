@@ -1,8 +1,8 @@
-name: Daily Short (23:00 WIB)
+name: Daily Short (21:00 WIB)
 
 on:
   schedule:
-    - cron: "40 15 * * *"   # 22:40 WIB: render ±15 menit, upload sebelum/di sekitar 23:00 WIB
+    - cron: "40 13 * * *"   # 20:40 WIB: render ±15 menit, upload sebelum/di sekitar 21:00 WIB
   workflow_dispatch:
     inputs:
       id:

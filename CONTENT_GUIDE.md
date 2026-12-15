@@ -1,7 +1,7 @@
 # Panduan Produksi Harian: Fakta Seram Shorts (Kokoh Klepon)
 
 Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 30–45 detik.
-Tayang otomatis **23.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
+Tayang otomatis **21.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
 Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
 
 **Aturan horor aman monetisasi:** fakta nyata dengan ≥2 sumber tepercaya; tanpa gore/kekerasan/korban nyata yang dieksploitasi; legenda disebut sebagai legenda lalu diluruskan dengan sains; emoji terlarang: 🩸 🔪 🪓 🔫 💉 🧟 ⚰️.
