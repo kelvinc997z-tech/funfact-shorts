@@ -126,7 +126,7 @@ div.chip2{cursor:default}
 .chip2.live{background:color-mix(in srgb,var(--ok) 12%,var(--card))}
 .chip2.kosong{background:none;border-style:dotted;color:var(--mute)}
 .chip2.live{background:var(--card)}
-@media(min-width:1000px) and (min-height:620px){
+@media(min-width:1000px) and (min-height:420px){
   .app{height:100vh;min-height:0}
   aside{padding:10px 20px}
   main{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:14px 20px 16px}
@@ -254,6 +254,23 @@ nav button[aria-selected="true"]{background:color-mix(in srgb,var(--card) 70%,tr
 .chip2{background:color-mix(in srgb,var(--card) 60%,transparent)}
 .reqbox{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 @supports not (backdrop-filter:blur(1px)){.card,.vcard{background:var(--card)}.hero{background:var(--lav)}.vw{background:var(--org)}}
+
+@media(min-width:1000px) and (max-height:700px){
+  .top{margin-bottom:4px}.top h1{font-size:18px}
+  main{padding:8px 16px 10px!important}
+  #view.fit .grid{gap:8px}
+  #view.fit .card{padding:9px 12px}
+  .hero .big,.vw .big{font-size:26px!important}
+  #view.fit .hero,#view.fit .vw{gap:2px}
+  #view.fit .hero .ch,#view.fit .vw .ch{padding-top:2px}
+  #view.fit .card .sub,#view.fit .card .hd p,#view.fit .card .hd small{display:none}
+  #view.fit .donutwrap svg{width:76px;height:76px}#view.fit .donutwrap .mid b{font-size:15px}
+  #view.fit .leg{gap:1px;font-size:11px;padding-right:96px}
+  .reqfab{padding:7px 14px;font-size:12px;right:12px;bottom:10px}
+  #view.fit .tbl td,#view.fit .tbl th{padding:3px 8px;font-size:12px}
+  #view.fit .tbl .btn,#view.fit .tbl button{padding:2px 8px}
+  #view.fit .grid{grid-template-rows:minmax(0,1.15fr) minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
