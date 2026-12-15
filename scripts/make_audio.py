@@ -161,6 +161,107 @@ def sfx_horror(kind, seed=0):
         n = int(1.8 * SR); t = np.arange(n) / SR; return 0.03 * np.sin(2*np.pi*7000*t) * np.exp(-t * 1.5)
     return np.zeros(1)
 
+
+# ---------------- FILM (sinematik, lebih mencekam) ----------------
+def _lp(x, hz, order=2):
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(order, hz, btype="low", fs=SR, output="sos"), x)
+
+def _reverb(x, rt=2.2, wet=0.3, seed=9):
+    """Gema ruang besar: konvolusi dengan derau yang meluruh (stereo-less, cepat)."""
+    from scipy.signal import oaconvolve
+    n = int(rt * SR); t = np.arange(n) / SR
+    ir = _noise(n, seed) * np.exp(-6.9 * t / rt); ir = _lp(ir, 5000); ir /= np.sqrt(np.sum(ir ** 2)) + 1e-9
+    w = oaconvolve(x, ir)[: len(x)]
+    return (1 - wet) * x + wet * w
+
+def _saw(f, t, harm=8):
+    return sum(np.sin(2*np.pi*f*k*t) / k for k in range(1, harm + 1))
+
+def braam(seed=0, dur=3.2):
+    """Hantaman bass sinematik (orisinal, sintetis)."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    env = np.minimum(1, t / 0.03) * np.exp(-t / 1.1)
+    x = _saw(36.7, t, 12) + 0.8 * _saw(55.0 * 2 ** (-0.15 / 12), t, 10) + 0.5 * _saw(73.4, t, 8)
+    cut = 120 + 1400 * np.exp(-t * 2.2)  # filter menutup perlahan
+    y = np.zeros(n); blk = 2400
+    from scipy.signal import butter, sosfilt
+    for s0 in range(0, n, blk):
+        y[s0:s0+blk] = sosfilt(butter(2, max(60, cut[s0]), btype="low", fs=SR, output="sos"), x[s0:s0+blk])
+    sub = np.sin(2*np.pi*np.cumsum(30 + 25 * np.exp(-t * 6)) / SR)
+    return 0.55 * np.tanh(1.8 * y * env) + 0.5 * sub * env
+
+def swell(dur=1.3, seed=0):
+    """Desis menanjak (seperti simbal terbalik) untuk pergantian adegan."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = _band(_noise(n, seed), 2500, 11000); x /= np.abs(x).max() + 1e-9
+    return 0.22 * x * (t / t[-1]) ** 3
+
+def music_film(dur, seed, timings, scare_t):
+    """Lapisan latar: sub-drone, rumble, string disonan bergetar, nada tinggi menusuk,
+    denyut yang makin cepat menuju momen hening, dan suara logam jauh. Semua makin tegang menuju scare."""
+    n = int(dur * SR); t = np.arange(n) / SR; rng = np.random.default_rng(seed)
+    peak = scare_t if scare_t else dur * 0.75
+    ramp = np.clip(t / peak, 0, 1) ** 1.6                        # tegangan naik sampai scare
+    after = np.clip((t - peak) / 1.0, 0, 1)                        # setelah scare: tetap tinggi lalu turun
+    tens = np.where(t < peak, ramp, 1.0 - 0.45 * after)
+    drone = np.sin(2*np.pi*36.7*t) + 0.7*np.sin(2*np.pi*36.9*t) + 0.35*np.sin(2*np.pi*73.4*t + 0.5*np.sin(0.2*t))
+    rumble = _lp(_noise(n, seed + 1), 90, 4); rumble /= np.abs(rumble).max() + 1e-9
+    trem = 0.55 + 0.45 * np.sin(2*np.pi*(6 + 3 * tens) * t)       # tremolo makin cepat
+    strings = sum(_saw(f * (1 + 0.002 * np.sin(2*np.pi*0.3*t + k)), t, 6) for k, f in enumerate((293.7, 311.1, 440.0, 466.2)))
+    strings = _lp(strings / 4, 1800) * trem
+    high = np.sin(2*np.pi*(1661 + 6 * np.sin(2*np.pi*5*t)) * t) + 0.6*np.sin(2*np.pi*1760*t)  # dua nada beradu (menusuk)
+    out = 0.16 * drone * (0.7 + 0.3 * tens) + 0.10 * rumble + 0.050 * strings * (0.25 + tens) + 0.012 * high * tens ** 2
+    # denyut sub (seperti jantung) dari 30% durasi, makin rapat menuju scare
+    tp = peak * 0.3
+    while tp < peak - 0.3:
+        m = int(0.22 * SR); s0 = int(tp * SR); tt = np.arange(m) / SR
+        if s0 + m < n: out[s0:s0+m] += 0.22 * (0.5 + tens[s0]) * np.sin(2*np.pi*48*tt) * np.exp(-tt / 0.05)
+        tp += 1.15 - 0.65 * np.clip((tp - peak * 0.3) / (peak * 0.7), 0, 1)
+    # suara logam/derit jauh, acak
+    for _ in range(int(dur / 9)):
+        s0 = int(rng.uniform(2, max(3, dur - 3)) * SR); m = int(1.6 * SR); tt = np.arange(m) / SR
+        f = rng.uniform(380, 900)
+        y = (np.sin(2*np.pi*f*tt) + 0.5*np.sin(2*np.pi*f*2.71*tt) + 0.3*np.sin(2*np.pi*f*4.13*tt)) * np.exp(-tt * 2.2)
+        if s0 + m < n: out[s0:s0+m] += 0.03 * y
+    out = _reverb(out, 3.0, 0.45, seed)
+    fade = np.minimum(1, np.minimum(t / 0.05, (dur - t) / 1.5)); return out * fade
+
+def film_mix(c, voice, bed_dur, timings, segs):
+    dur = bed_dur; n = len(voice); events = []
+    sil = [i for i, s in enumerate(segs) if "silence" in s.get("sfx", "").lower()]
+    scare_t = timings[sil[0]]["end"] + 0.85 if sil and sil[0] + 1 < len(timings) else None
+    bed = music_film(dur, sum(map(ord, c["id"])), timings, scare_t)
+    vox = _reverb(voice, 0.9, 0.07, 3)                               # sedikit gema ruang pada narasi
+    env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
+    mix = vox + bed * (1 - 0.5 * np.clip(env * 3, 0, 1))
+    fx = np.zeros(n)
+    def put(y, at, gain=1.0):
+        s0 = max(0, int(at * SR)); e = min(n, s0 + len(y)); fx[s0:e] += gain * y[: e - s0]
+    put(braam(1), 0.0, 0.55); put(sfx_horror("static", 2), 0.0, 0.35); events.append({"t": 0.0, "kind": "punch"})
+    for i, (sg, tm) in enumerate(zip(segs, timings)):
+        txt = sg.get("sfx", "").lower()
+        if i > 0: put(swell(1.2, 70 + i), tm["start"] - 1.2, 0.8)     # desis menanjak sebelum adegan baru
+        if "silence" in txt:
+            a, b = int(tm["end"] * SR), int((tm["end"] + 0.8) * SR)
+            mix[a:b] -= bed[a:b] * 0.97                                # hening total
+            put(sfx_horror("riser", i), tm["end"] - 1.6, 0.9)
+            if scare_t:
+                put(braam(i), scare_t, 1.0); put(sfx_horror("boom", i), scare_t, 0.6); put(sfx_horror("ring", i), scare_t + 0.3, 1.0)
+                events.append({"t": scare_t, "kind": "scare"})
+            events.append({"t": tm["end"], "kind": "blackout", "until": tm["end"] + 0.8})
+        for j, k in enumerate(sfx_kinds(txt)):
+            if k == "boom" and i == 0: continue
+            at = tm["start"] + (0.1 if k in ("boom", "static", "ping") else 0.4 + j * 0.3)
+            if k == "boom":
+                put(braam(i * 10 + j, 2.2), at, 0.6); events.append({"t": at, "kind": "punch"})
+            else:
+                put(sfx_horror(k, i * 10 + j), at, 0.8)
+    duck = 1 - 0.45 * np.clip(env * 3, 0, 1)                         # efek mengecil saat narator bicara
+    if scare_t: a = int(scare_t * SR); duck[a:a + int(1.2 * SR)] = 1.0   # kecuali hantaman kaget
+    mix = mix + _reverb(fx, 2.4, 0.35, 5) * duck
+    return master(mix), events
+
 SFX_WORDS = [("silence", None), ("boom", "boom"), ("hit", "boom"), ("crack", "boom"), ("heartbeat", "heartbeat"),
              ("whisper", "whisper"), ("static", "static"), ("buzz", "static"), ("creak", "creak"), ("scrape", "creak"),
              ("sonar", "ping"), ("ping", "ping"), ("beep", "ping"), ("tick", "tick"), ("typewriter", "tick"),
@@ -204,7 +305,9 @@ def main(path):
     env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
     mix = voice + bed * (1 - 0.55 * np.clip(env * 3, 0, 1))
     events = []
-    if horror:
+    if c.get("style") == "film":
+        mix, events = film_mix(c, voice, dur, timings, segs); horror = True
+    elif horror:
         mix = voice + bed * (1 - 0.6 * np.clip(env * 3, 0, 1))
         def put(y, at, gain=1.0):
             s0 = max(0, int(at * SR)); e = min(len(mix), s0 + len(y)); mix[s0:e] += gain * y[: e - s0]
