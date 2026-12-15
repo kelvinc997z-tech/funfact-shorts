@@ -1,148 +1,146 @@
 {
-  "style": "film",
-  "mood": "calm",
-  "brand": "DRACK BERCERITA",
-  "cast": {
-    "n": {
-      "name": "Narator",
-      "color": "#ffd98a",
-      "voice": {
-        "pitch": 1.0,
-        "speed": 0.9,
-        "stability": 0.7,
-        "style": 0.25
-      }
-    }
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-023-thaharah-quba",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "masjid quba",
+ "title": "Masjid Quba: Tempat Orang yang Mencintai Bersuci #shorts",
+ "hook": "MASJID QUBA",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Ada masjid yang disebut Allah dalam Al-Qur'an.",
+   "show": "Ada masjid yang disebut Allah dalam Al-Qur'an.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a white mosque with a small dome among date palms in early morning light, no people"
+   ]
   },
-  "channel": "drack",
-  "id": "drack-023-thaharah-quba",
-  "kind": "gayahidup",
-  "series": "Gaya Hidup Nabi",
-  "playlist": "Gaya Hidup Nabi",
-  "subject": "masjid quba",
-  "title": "Masjid Quba: Tempat Orang yang Mencintai Bersuci #shorts",
-  "hook": "MASJID QUBA",
-  "segments": [
-    {
-      "speaker": "n",
-      "say": "Ada masjid yang disebut Allah dalam Al-Qur'an.",
-      "show": "Ada masjid yang disebut Allah dalam Al-Qur'an.",
-      "label": "",
-      "sfx": "boom",
-      "shots": [
-        "a white mosque with a small dome among date palms in early morning light, no people"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Allah berfirman: masjid yang didirikan atas dasar takwa sejak hari pertama lebih layak kamu salat di dalamnya.",
-      "show": "Allah berfirman: masjid yang didirikan atas dasar takwa sejak hari pertama lebih layak kamu salat di dalamnya.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "a simple stone mosque courtyard at sunrise, no people",
-        "golden light on a mosque archway, no people"
-      ],
-      "caption": "QS. AT-TAUBAH : 108"
-    },
-    {
-      "speaker": "n",
-      "say": "Di dalamnya ada orang-orang yang suka membersihkan diri.",
-      "show": "Di dalamnya ada orang-orang yang suka membersihkan diri.",
-      "label": "",
-      "sfx": "boom",
-      "shots": [
-        "a water basin beside a mosque entrance in soft light, no people"
-      ],
-      "caption": "QS. AT-TAUBAH : 108"
-    },
-    {
-      "speaker": "n",
-      "say": "Dan Allah mencintai orang-orang yang bersih.",
-      "show": "Dan Allah mencintai orang-orang yang bersih.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "clear water running through a stone channel in a garden at dawn"
-      ],
-      "caption": "QS. AT-TAUBAH : 108"
-    },
-    {
-      "speaker": "n",
-      "say": "Banyak ulama menyebut masjid itu adalah Masjid Quba.",
-      "show": "Banyak ulama menyebut masjid itu adalah Masjid Quba.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "a quiet palm garden outside a small mosque at sunrise, no people"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Bersuci adalah ciri orang yang Allah cintai.",
-      "show": "Bersuci adalah ciri orang yang Allah cintai.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "golden sunrise over date palms, calm"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
-      "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
-      "label": "",
-      "sfx": "boom",
-      "endcard": true,
-      "shots": [
-        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-      ]
-    }
-  ],
-  "endcard": {
-    "title": "DRACK BERCERITA",
-    "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: masjid yang didirikan atas dasar takwa sejak hari pertama lebih layak kamu salat di dalamnya.",
+   "show": "Allah berfirman: masjid yang didirikan atas dasar takwa sejak hari pertama lebih layak kamu salat di dalamnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple stone mosque courtyard at sunrise, no people",
+    "golden light on a mosque archway, no people"
+   ],
+   "caption": "QS. AT-TAUBAH : 108"
   },
-  "sources": [
-    "https://quran.com/9/108"
-  ],
-  "description": "Masjid Quba dan orang-orang yang menyukai bersuci. Dalil dari Surah At-Taubah ayat 108.\nSunnah nabi, thaharah, masjid Quba.\n\nAllah memuji orang-orang yang suka membersihkan diri di masjid yang didirikan atas dasar takwa.\n\nSumber (Al-Qur'an):\n- QS. At-Taubah 9:108 https://quran.com/9/108\n\nSumber (Al-Qur'an):\n- QS. At-Taubah 9:108 https://quran.com/9/108\n\nDalil hadis:\n- QS. At-Taubah 9:108 (tafsir: banyak ulama menyebut Masjid Quba; ada riwayat lain, perlu dicek)\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
-  "tags": [
-    "gaya hidup nabi",
-    "sunnah nabi",
-    "thaharah",
-    "bersuci",
-    "fiqih thaharah",
-    "kajian islam singkat",
-    "kisah islami",
-    "edukasi islami",
-    "masjid quba",
-    "at taubah 108",
-    "orang yang bersuci",
-    "drack bercerita"
-  ],
-  "teaser": {
-    "text": "Siapa yang Allah sukai? 🕌",
-    "segment": 3
+  {
+   "speaker": "n",
+   "say": "Di dalamnya ada orang-orang yang suka membersihkan diri.",
+   "show": "Di dalamnya ada orang-orang yang suka membersihkan diri.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a water basin beside a mosque entrance in soft light, no people"
+   ],
+   "caption": "QS. AT-TAUBAH : 108"
   },
-  "theme": {
-    "bg1": "#08121a",
-    "bg2": "#7a5420",
-    "accent": "#f0c46e",
-    "hl": "#f3c969"
+  {
+   "speaker": "n",
+   "say": "Dan Allah mencintai orang-orang yang bersih.",
+   "show": "Dan Allah mencintai orang-orang yang bersih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "clear water running through a stone channel in a garden at dawn"
+   ],
+   "caption": "QS. AT-TAUBAH : 108"
   },
-  "atmos": "dust",
-  "thumbnail": {
-    "top": "GAYA HIDUP NABI",
-    "big": "MASJID QUBA"
+  {
+   "speaker": "n",
+   "say": "Ayat ini turun tentang penduduk Quba, dan Nabi ﷺ juga menyebut masjid beliau di Madinah.",
+   "show": "Ayat ini turun tentang penduduk Quba, dan Nabi ﷺ juga menyebut masjid beliau di Madinah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet palm garden outside a small mosque at sunrise, no people"
+   ],
+   "caption": "HR. ABU DAWUD NO. 44"
   },
-  "comment": "Sudah pernah ke Masjid Quba? 🕌",
-  "en": {
-    "title": "Quba Mosque: A Place for Those Who Love to Purify Themselves #shorts",
-    "description": "Surah At-Tawbah 108 says Allah loves those who purify themselves, in a mosque founded on piety."
+  {
+   "speaker": "n",
+   "say": "Bersuci adalah ciri orang yang Allah cintai.",
+   "show": "Bersuci adalah ciri orang yang Allah cintai.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over date palms, calm"
+   ]
   },
-  "needs_verification": [
-    "QS. At-Taubah 9:108 (tafsir: banyak ulama menyebut Masjid Quba; ada riwayat lain, perlu dicek)"
-  ],
-  "approved": true
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/9/108"
+ ],
+ "description": "Masjid Quba dan orang-orang yang menyukai bersuci. Dalil dari Surah At-Taubah ayat 108.\nSunnah nabi, thaharah, masjid Quba.\n\nAllah memuji orang-orang yang suka membersihkan diri di masjid yang didirikan atas dasar takwa.\n\nDalil hadis:\n- HR. Abu Dawud no. 44\n- HR. Muslim no. 1398\n- QS. At-Taubah 9:108\n\nSumber (Al-Qur'an):\n- QS. At-Taubah 9:108 https://quran.com/9/108\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "masjid quba",
+  "at taubah 108",
+  "orang yang bersuci",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Siapa yang Allah sukai? 🕌",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "MASJID QUBA"
+ },
+ "comment": "Sudah pernah ke Masjid Quba? 🕌",
+ "en": {
+  "title": "Quba Mosque: A Place for Those Who Love to Purify Themselves #shorts",
+  "description": "Surah At-Tawbah 108 says Allah loves those who purify themselves, in a mosque founded on piety."
+ },
+ "approved": true
 }

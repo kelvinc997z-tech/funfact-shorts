@@ -1,147 +1,142 @@
 {
-  "style": "film",
-  "mood": "calm",
-  "brand": "DRACK BERCERITA",
-  "cast": {
-    "n": {
-      "name": "Narator",
-      "color": "#ffd98a",
-      "voice": {
-        "pitch": 1.0,
-        "speed": 0.9,
-        "stability": 0.7,
-        "style": 0.25
-      }
-    }
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-019-thaharah-siwak",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "siwak",
+ "title": "Sunnah Siwak: Kebiasaan Rasulullah ﷺ #shorts",
+ "hook": "SUNNAH SIWAK",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu kebiasaan kecil yang sangat dicintai Rasulullah ﷺ.",
+   "show": "Satu kebiasaan kecil yang sangat dicintai Rasulullah ﷺ.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small natural twig toothstick on a wooden table in warm morning light, macro, no people"
+   ]
   },
-  "channel": "drack",
-  "id": "drack-019-thaharah-siwak",
-  "kind": "gayahidup",
-  "series": "Gaya Hidup Nabi",
-  "playlist": "Gaya Hidup Nabi",
-  "subject": "siwak",
-  "title": "Sunnah Siwak: Kebiasaan Rasulullah ﷺ #shorts",
-  "hook": "SUNNAH SIWAK",
-  "segments": [
-    {
-      "speaker": "n",
-      "say": "Satu kebiasaan kecil yang sangat dicintai Rasulullah ﷺ.",
-      "show": "Satu kebiasaan kecil yang sangat dicintai Rasulullah ﷺ.",
-      "label": "",
-      "sfx": "boom",
-      "shots": [
-        "a small natural twig toothstick on a wooden table in warm morning light, macro, no people"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Namanya siwak, kayu alami untuk membersihkan gigi.",
-      "show": "Namanya siwak, kayu alami untuk membersihkan gigi.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "a bundle of Arak tree twigs beside a cloth in golden light, no people"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Beliau bersabda: andai tidak memberatkan umatku, akan kuperintahkan bersiwak setiap kali berwudu.",
-      "show": "Beliau bersabda: andai tidak memberatkan umatku, akan kuperintahkan bersiwak setiap kali berwudu.",
-      "label": "",
-      "sfx": "boom",
-      "shots": [
-        "a desert tree with green leaves at sunrise, quiet",
-        "a glass of water and a twig on a wooden surface in warm light"
-      ],
-      "caption": "HR. BUKHARI NO. 887"
-    },
-    {
-      "speaker": "n",
-      "say": "Dalam riwayat lain, siwak membersihkan mulut dan diridai Allah.",
-      "show": "Dalam riwayat lain, siwak membersihkan mulut dan diridai Allah.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "clean water in a glass beside a small twig, macro, soft glow, no people"
-      ],
-      "caption": "HR. NASA'I"
-    },
-    {
-      "speaker": "n",
-      "say": "Itu menunjukkan betapa pentingnya kebersihan mulut.",
-      "show": "Itu menunjukkan betapa pentingnya kebersihan mulut.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "a small plant growing from sand at sunrise"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Sekarang ada sikat gigi, tapi semangat sunnahnya tetap sama.",
-      "show": "Sekarang ada sikat gigi, tapi semangat sunnahnya tetap sama.",
-      "label": "",
-      "sfx": "",
-      "shots": [
-        "a clean white towel and a toothbrush on a wooden shelf in warm light, no people"
-      ]
-    },
-    {
-      "speaker": "n",
-      "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
-      "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
-      "label": "",
-      "sfx": "boom",
-      "endcard": true,
-      "shots": [
-        "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
-      ]
-    }
-  ],
-  "endcard": {
-    "title": "DRACK BERCERITA",
-    "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+  {
+   "speaker": "n",
+   "say": "Namanya siwak, kayu alami untuk membersihkan gigi.",
+   "show": "Namanya siwak, kayu alami untuk membersihkan gigi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bundle of Arak tree twigs beside a cloth in golden light, no people"
+   ]
   },
-  "sources": [],
-  "description": "Sunnah siwak dan dalilnya dari hadis sahih.\nSunnah nabi, siwak, kebersihan mulut.\n\nRasulullah ﷺ menganjurkan siwak; andai tidak memberatkan umat, beliau akan memerintahkannya setiap kali berwudu.\n\n\nDalil hadis:\n- HR. Bukhari no. 887 (andai tidak memberatkan...)\n- HR. Muslim no. 252\n- HR. An-Nasa'i (siwak membersihkan mulut; nomor dan derajat perlu dicek)\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
-  "tags": [
-    "gaya hidup nabi",
-    "sunnah nabi",
-    "thaharah",
-    "bersuci",
-    "fiqih thaharah",
-    "kajian islam singkat",
-    "kisah islami",
-    "edukasi islami",
-    "sunnah siwak",
-    "hadis siwak",
-    "cara bersiwak",
-    "drack bercerita"
-  ],
-  "teaser": {
-    "text": "Kapan siwak dianjurkan? 🌿",
-    "segment": 3
+  {
+   "speaker": "n",
+   "say": "Beliau bersabda: andai tidak memberatkan umatku, akan kuperintahkan bersiwak setiap kali hendak salat.",
+   "show": "Beliau bersabda: andai tidak memberatkan umatku, akan kuperintahkan bersiwak setiap kali hendak salat.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a desert tree with green leaves at sunrise, quiet",
+    "a glass of water and a twig on a wooden surface in warm light"
+   ],
+   "caption": "HR. BUKHARI NO. 887"
   },
-  "theme": {
-    "bg1": "#08121a",
-    "bg2": "#7a5420",
-    "accent": "#f0c46e",
-    "hl": "#f3c969"
+  {
+   "speaker": "n",
+   "say": "Dalam riwayat lain, siwak membersihkan mulut dan diridai Allah.",
+   "show": "Dalam riwayat lain, siwak membersihkan mulut dan diridai Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "clean water in a glass beside a small twig, macro, soft glow, no people"
+   ],
+   "caption": "HR. NASA'I NO. 5"
   },
-  "atmos": "dust",
-  "thumbnail": {
-    "top": "GAYA HIDUP NABI",
-    "big": "SIWAK"
+  {
+   "speaker": "n",
+   "say": "Itu menunjukkan betapa pentingnya kebersihan mulut.",
+   "show": "Itu menunjukkan betapa pentingnya kebersihan mulut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small plant growing from sand at sunrise"
+   ]
   },
-  "comment": "Kapan terakhir kamu bersiwak? 🌿",
-  "en": {
-    "title": "The Sunnah of Siwak #shorts",
-    "description": "The Prophet encouraged using siwak, as in the sahih narration: if it were not a burden, he would command it before every prayer."
+  {
+   "speaker": "n",
+   "say": "Sekarang ada sikat gigi, tapi semangat sunnahnya tetap sama.",
+   "show": "Sekarang ada sikat gigi, tapi semangat sunnahnya tetap sama.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clean white towel and a toothbrush on a wooden shelf in warm light, no people"
+   ]
   },
-  "needs_verification": [
-    "HR. Bukhari no. 887 (andai tidak memberatkan...)",
-    "HR. Muslim no. 252",
-    "HR. An-Nasa'i (siwak membersihkan mulut; nomor dan derajat perlu dicek)"
-  ],
-  "approved": true
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 12.00 & 17.40 WIB"
+ },
+ "sources": [],
+ "description": "Sunnah siwak dan dalilnya dari hadis sahih.\nSunnah nabi, siwak, kebersihan mulut.\n\nRasulullah ﷺ menganjurkan siwak; andai tidak memberatkan umat, beliau akan memerintahkannya setiap kali hendak salat.\n\nDalil hadis:\n- HR. Bukhari no. 887 (andai tidak memberatkan...)\n- HR. Muslim no. 252\n- HR. An-Nasa'i no. 5, sahih (siwak membersihkan mulut)\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#gayahidupnabi #thaharah #sunnah #bersuci #shorts",
+ "tags": [
+  "gaya hidup nabi",
+  "sunnah nabi",
+  "thaharah",
+  "bersuci",
+  "fiqih thaharah",
+  "kajian islam singkat",
+  "kisah islami",
+  "edukasi islami",
+  "sunnah siwak",
+  "hadis siwak",
+  "cara bersiwak",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Kapan siwak dianjurkan? 🌿",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#08121a",
+  "bg2": "#7a5420",
+  "accent": "#f0c46e",
+  "hl": "#f3c969"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "GAYA HIDUP NABI",
+  "big": "SIWAK"
+ },
+ "comment": "Kapan terakhir kamu bersiwak? 🌿",
+ "en": {
+  "title": "The Sunnah of Siwak #shorts",
+  "description": "The Prophet encouraged using siwak, as in the sahih narration: if it were not a burden, he would command it before every prayer."
+ },
+ "approved": true
 }
