@@ -38,6 +38,8 @@ def build_scripts():
     json.dump(out, open(J("site", "data", "scripts.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("scripts", len(out))
 
+VIDS = {}
+
 def yt(cid, secret, rt, label):
     d = urllib.parse.urlencode({"client_id": cid, "client_secret": secret, "refresh_token": rt, "grant_type": "refresh_token"}).encode()
     tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
@@ -54,6 +56,22 @@ def yt(cid, secret, rt, label):
     s = ch["statistics"]
     cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     wk = [v for v in vids if v["p"] >= cut]
+    # statistik per video untuk semua konten yang sudah diunggah
+    mine = {}
+    for d in json.load(open(J("site", "data", "scripts.json"), encoding="utf-8")):
+        m = re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{11})", d.get("url") or "")
+        if m and d["channel"] == label:
+            mine[m.group(1)] = d["id"]
+    per = {}
+    idl = list(mine)
+    for i in range(0, len(idl), 50):
+        for v in api("videos?part=snippet,statistics,status,contentDetails&id=" + ",".join(idl[i:i + 50]))["items"]:
+            s2 = v["statistics"]
+            per[v["id"]] = {"sid": mine[v["id"]], "v": int(s2.get("viewCount", 0)), "l": int(s2.get("likeCount", 0)),
+                            "c": int(s2.get("commentCount", 0)), "p": v["status"]["privacyStatus"],
+                            "at": v["status"].get("publishAt") or v["snippet"].get("publishedAt", ""),
+                            "dur": v["contentDetails"].get("duration", "")}
+    VIDS.update(per)
     return {"title": ch["snippet"]["title"], "subs": int(s["subscriberCount"]), "videos": int(s["videoCount"]),
             "wviews": sum(v["v"] for v in wk), "wvideos": len(wk), "wlikes": sum(v["l"] for v in wk), "top": wk[:6]}
 
@@ -66,6 +84,7 @@ def build_stats():
         if os.environ.get(env):
             st[k] = yt(cid, sec, os.environ[env], k)
     json.dump(st, open(J("site", "data", "stats.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(VIDS, open(J("site", "data", "videos.json"), "w", encoding="utf-8"))
     if "kokoh" in st and "drack" in st:
         hp = J("site", "data", "history.json")
         h = json.load(open(hp)) if os.path.exists(hp) else []
