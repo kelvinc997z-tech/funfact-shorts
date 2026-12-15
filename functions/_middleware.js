@@ -35,7 +35,7 @@ button:hover{filter:brightness(1.07)}
 .e{color:var(--bad);font-size:13px;min-height:20px;margin-bottom:4px}
 @media(max-width:700px){body{padding:0;place-items:stretch}.app{grid-template-columns:1fr;border-radius:0;min-height:100vh}.hero{min-height:0;padding:24px}.hero ul{display:none}form{padding:24px}}
 </style>
-<div class="app"><section class="hero"><div class="brand"><i></i>KONTEN</div><div><h1>Ruang kendali tayang</h1><p>Pantau Drack Bercerita dan Kokoh Klepon, setujui naskah, dan lihat jadwal tayang.</p></div><ul><li>Subscriber dan tayangan 7 hari</li><li>Antrean dan jadwal tayang</li><li>Setujui atau tolak naskah</li></ul></section>
+<div class="app"><section class="hero"><div class="brand"><i></i><span><b>Drack Media</b><br><small style="font-weight:500;opacity:.75">PT. Drack Things Indonesia</small></span></div><div><h1>Ruang kendali tayang</h1><p>Pantau Drack Bercerita dan Kokoh Klepon, setujui naskah, dan lihat jadwal tayang.</p></div><ul><li>Subscriber dan tayangan 7 hari</li><li>Antrean dan jadwal tayang</li><li>Setujui atau tolak naskah</li></ul></section>
 <form method="post" action="/login"><h2>Masuk</h2><p class="s">Khusus admin.</p><label for="pw">Password</label><input id="pw" type="password" name="password" autocomplete="current-password" autofocus required><div class="e" role="alert">${msg}</div><button>Masuk</button></form></div></html>`,
   { status: msg ? 401 : 200, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
 
