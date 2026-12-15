@@ -107,6 +107,23 @@ main{padding:22px 22px 28px 8px;min-width:0}
 .list button:hover{background:var(--card2)}
 .list button[aria-current="true"]{background:var(--card2);box-shadow:inset 3px 0 var(--c)}
 .list .s{display:block;font-size:11.5px;color:var(--mute)}
+.calnav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.calnav h2{font:700 20px var(--sans);margin:0 8px;min-width:170px}
+.callg{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-bottom:12px}
+.callg .sw{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line);background:var(--card2)}
+.sw.sched,.chip2.sched{border-color:var(--lav)}.sw.plan,.chip2.plan{border-style:dashed}.sw.kosong{border-style:dotted;background:none}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(104px,1fr));gap:6px;min-width:760px}
+.calh{font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:2px 6px}
+.calc{min-height:118px;background:var(--card2);border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.calc.off{background:none}
+.calc.today{box-shadow:inset 0 0 0 2px var(--lav)}
+.calc .cn{font:600 12px var(--sans);color:var(--mute);padding:0 2px}
+.calc.today .cn{color:var(--ink)}
+.chip2{display:block;width:100%;text-align:left;font:500 11px/1.3 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:7px;padding:3px 6px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+div.chip2{cursor:default}
+.chip2 .ct{color:var(--mute);margin-right:5px;font-weight:600}
+.chip2.kosong{background:none;border-style:dotted;color:var(--mute)}
+.chip2.live{background:var(--card)}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .vcard{background:var(--card);border-radius:20px;overflow:hidden;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;color:inherit}
 .vcard[aria-current="true"]{box-shadow:0 0 0 2px var(--lav)}
@@ -309,34 +326,64 @@ function renderTabs(){
 }
 /* ---- jadwal ---- */
 function wib(){return new Date(Date.now()+7*36e5)}
+const MONF=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+let calM=null;
+const key=(y,m,d)=>y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
 function renderJadwal(v){
-  v.append(el("p","hint","Naskah Drack yang disetujui naik berurutan menurut nama berkas, dua per hari. Kokoh tayang satu per hari pukul 21:00 WIB. Jam di bawah mengikuti jadwal otomatis."));
+  const now=wib();
+  if(!calM)calM={y:now.getUTCFullYear(),m:now.getUTCMonth()};
+  const ev={};const put=(k,o)=>{(ev[k]=ev[k]||[]).push(o)};
+  // 1) konten yang sudah diunggah (tayang atau terjadwal), tanggal dari YouTube
+  Object.values(docs).filter(d=>d.uploaded).forEach(d=>{
+    const x=vidOf(d);if(!x||!x.at)return;
+    const w=new Date(new Date(x.at).getTime()+7*36e5);
+    const live=x.p==="public"&&new Date(x.at)<=new Date();
+    put(key(w.getUTCFullYear(),w.getUTCMonth(),w.getUTCDate()),{ch:d.channel,tm:String(w.getUTCHours()).padStart(2,"0")+":"+String(w.getUTCMinutes()).padStart(2,"0"),d,kind:live?"live":"sched"});
+  });
+  // 2) proyeksi antrean mulai sekarang
   const qd=list("drack").filter(d=>!d.uploaded&&d.approved),qk=list("kokoh").filter(d=>!d.uploaded);
-  const now=wib();let di=0,ki=0;
-  const wrap=el("div","card wrapx"),tb=el("table","tbl"),hd=el("thead"),hr=el("tr");
-  ["Hari","Drack 12:00","Drack 17:40","Kokoh 21:00"].forEach(x=>hr.append(el("th",null,x)));hd.append(hr);tb.append(hd);
-  const body=el("tbody");
-  for(let i=0;i<8;i++){
+  let di=0,ki=0;
+  const last=new Date(Date.UTC(calM.y,calM.m+1,0));
+  const span=Math.max(0,Math.round((last-new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())))/864e5));
+  for(let i=0;i<=span;i++){
     const day=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+i));
-    const tr=el("tr",i===0?"today":"");
-    const td=el("td","day",i===0?"Hari ini":DAYS[day.getUTCDay()]);td.append(el("small",null,day.getUTCDate()+" "+MON[day.getUTCMonth()]));tr.append(td);
     SLOTS.forEach(([ch,tm])=>{
       const [H,M]=tm.split(":").map(Number);
-      const passed=i===0&&(now.getUTCHours()*60+now.getUTCMinutes())>=H*60+M;
-      const c=el("td"),b=el("span","cell");b.style.setProperty("--c","var(--"+ch+")");
-      if(passed){b.className+=" empty past";b.append(el("span","tm",tm+" WIB"),document.createTextNode("Sudah lewat"))}
-      else{
-        const d=ch==="drack"?qd[di++]:qk[ki++];
-        b.append(el("span","tm",tm+" WIB"));
-        if(d)b.append(document.createTextNode(d.title));else{b.className+=" empty";b.append(document.createTextNode(ch==="kokoh"?"Kosong. Perlu naskah baru.":"Kosong. Belum ada naskah disetujui."))}
-      }
-      c.append(b);tr.append(c);
+      if(i===0&&(now.getUTCHours()*60+now.getUTCMinutes())>=H*60+M)return;
+      const kk=key(day.getUTCFullYear(),day.getUTCMonth(),day.getUTCDate());
+      if((ev[kk]||[]).some(o=>o.ch===ch&&o.tm===tm))return;
+      const d=ch==="drack"?qd[di++]:qk[ki++];
+      put(kk,{ch,tm,d:d||null,kind:d?"plan":"kosong"});
     });
-    body.append(tr);
   }
-  tb.append(body);wrap.append(tb);v.append(wrap);
-  const rest=qd.length-di;
-  if(rest>0)v.append(el("p","hint","Masih ada "+rest+" naskah Drack di antrean setelah minggu ini."));
+  const nav=el("div","calnav");
+  const pv=el("button","btn","Sebelumnya");pv.onclick=()=>{calM=calM.m?{y:calM.y,m:calM.m-1}:{y:calM.y-1,m:11};render()};
+  const nx=el("button","btn","Berikutnya");nx.onclick=()=>{calM=calM.m<11?{y:calM.y,m:calM.m+1}:{y:calM.y+1,m:0};render()};
+  const td=el("button","btn","Bulan ini");td.onclick=()=>{calM={y:now.getUTCFullYear(),m:now.getUTCMonth()};render()};
+  nav.append(pv,el("h2",null,MONF[calM.m]+" "+calM.y),nx,td);v.append(nav);
+  const lg=el("div","callg");
+  [["live","Sudah tayang"],["sched","Terjadwal di YouTube"],["plan","Rencana antrean"],["kosong","Slot kosong"]].forEach(([k,n])=>{const s=el("span");const i=el("i","sw "+k);s.append(i,document.createTextNode(n));lg.append(s)});
+  v.append(lg);
+  const cur=docs[sel];
+  if(cur){const w=el("div");w.style.marginBottom="14px";const x=el("button","btn","Tutup detail");x.style.marginBottom="8px";x.onclick=()=>{sel="";render()};w.append(x,docCard(cur));v.append(w)}
+  const wrap=el("div","card wrapx"),g=el("div","cal");
+  ["Sen","Sel","Rab","Kam","Jum","Sab","Min"].forEach(n=>g.append(el("div","calh",n)));
+  const first=new Date(Date.UTC(calM.y,calM.m,1)),lead=(first.getUTCDay()+6)%7,dim=new Date(Date.UTC(calM.y,calM.m+1,0)).getUTCDate();
+  for(let i=0;i<lead;i++)g.append(el("div","calc off"));
+  const tk=key(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());
+  for(let d=1;d<=dim;d++){
+    const k=key(calM.y,calM.m,d),c=el("div","calc"+(k===tk?" today":""));
+    c.append(el("div","cn",String(d)));
+    (ev[k]||[]).sort((a,b)=>a.tm.localeCompare(b.tm)).forEach(o=>{
+      const b=o.d?el("button","chip2 "+o.kind):el("div","chip2 "+o.kind);b.style.setProperty("--c","var(--"+o.ch+")");
+      b.append(el("span","ct",o.tm));b.append(document.createTextNode(o.d?o.d.title:(o.ch==="kokoh"?"Kokoh kosong":"Drack kosong")));
+      if(o.d){b.title=o.d.title;b.onclick=()=>{sel=o.d.id;render();window.scrollTo({top:0,behavior:"smooth"})}}
+      c.append(b);
+    });
+    g.append(c);
+  }
+  wrap.append(g);v.append(wrap);
+  v.append(el("p","hint","Rencana antrean mengikuti jadwal otomatis: Drack 12:00 dan 17:40, Kokoh 21:00 (WIB). Naskah Drack yang belum disetujui tidak ikut dijadwalkan."));
 }
 
 /* ---- keputusan ---- */
