@@ -114,7 +114,7 @@ export async function onRequestPost({ request, env }) {
         inputs.publish_date = dt;
       }
       if (tm) {
-        if (!/^(12:00|17:40|21:00)$/.test(tm)) return json({ error: "Jam tayang tidak valid" }, 400);
+        if (!/^(06:30|12:00|17:40|21:00)$/.test(tm)) return json({ error: "Jam tayang tidak valid" }, 400);
         inputs.publish_time = tm;
       }
     }

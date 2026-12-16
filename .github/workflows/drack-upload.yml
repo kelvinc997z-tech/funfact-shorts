@@ -1,8 +1,8 @@
-name: Drack Bercerita (12:00 & 17:40 WIB)
+name: Drack Bercerita (06:30 & 17:40 WIB)
 
 on:
   schedule:
-    - cron: "20 4 * * *"   # 11:20 WIB: render ±20 menit, tayang 12:00 WIB (video 1)
+    - cron: "10 23 * * *"   # 06:10 WIB: render ±20 menit, tayang 06:30 WIB (video 1)
     - cron: "0 10 * * *"   # 17:00 WIB: render ±20 menit, tayang 17:40 WIB (video 2)
   workflow_dispatch:
     inputs:
@@ -24,7 +24,7 @@ on:
         description: "Jam tayang (HH:MM, WIB). Kosong = jadwal harian"
         required: false
       publish_now:
-        description: "Tayang sekarang (abaikan jadwal 12:00 / 17:40)"
+        description: "Tayang sekarang (abaikan jadwal 06:30 / 17:40)"
         type: boolean
         default: false
 
@@ -44,7 +44,7 @@ jobs:
         id: pick
         run: |
           ID="${{ github.event.inputs.id }}"
-          if [ "${{ github.event.schedule }}" = "20 4 * * *" ]; then SLOT=1; TIME=12:00; else SLOT=2; TIME=17:40; fi
+          if [ "${{ github.event.schedule }}" = "10 23 * * *" ]; then SLOT=1; TIME=06:30; else SLOT=2; TIME=17:40; fi
           echo "time=$TIME" >> $GITHUB_OUTPUT
           DONE=$(cat uploaded-drack/*.txt 2>/dev/null | grep -cx "$(TZ=Asia/Jakarta date +%F)" || true)
           LIST=$(for f in $(ls content-drack/*.json | sort); do jq -e '.approved == true' "$f" >/dev/null 2>&1 && echo "$f" || true; done)

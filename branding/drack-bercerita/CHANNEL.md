@@ -31,14 +31,14 @@ Drack Bercerita menghadirkan kisah para nabi dari Al-Qur'an dan fakta ilmu penge
 🔭 Sains & Alam Semesta — fakta dari NASA, jurnal ilmiah, dan universitas, selalu dengan sumber.
 🧠 Tubuh Manusia, Bumi & Sejarah — hal sehari-hari yang ternyata luar biasa.
 
-🗓️ Video baru: setiap hari pukul 12.00 dan 17.40 WIB
+🗓️ Video baru: setiap hari pukul 06.30 dan 17.40 WIB
 
 Sumber setiap video ada di deskripsinya. Kalau ada yang keliru, tulis di komentar — kami koreksi.
 
 #KisahNabi #IlmuPengetahuan #FaktaSains #KisahIslami #DrackBercerita
 ```
 
-(Jam tayang 12.00 dan 17.40 WIB; Kokoh Klepon 21.00 WIB — keputusan pemilik.)
+(Jam tayang 06.30 dan 17.40 WIB; Kokoh Klepon 21.00 WIB — keputusan pemilik.)
 
 (Kalimat pertama berisi kata kunci utama: kisah para nabi, Al-Qur'an, ilmu pengetahuan, alam semesta, tubuh manusia, sejarah.)
 
@@ -52,7 +52,7 @@ Kurang dari 500 karakter. Tempel apa adanya:
 
 ## Rencana konten
 
-Dua jalur, tayang 12.00 dan 17.40 WIB:
+Dua jalur, tayang 06.30 dan 17.40 WIB:
 
 1. **Kisah Para Nabi** (playlist "Kisah Para Nabi"): kisah nabi dan rasul dari Al-Qur'an.
 2. **Ilmu di Zaman Nabi** (playlist "Ilmu di Zaman Nabi"): ilmu pengetahuan dan teknologi pada masa para nabi, dikaitkan dengan ayat yang relevan.

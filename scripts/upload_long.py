@@ -37,7 +37,7 @@ if pl_name:  # playlist dengan deskripsi sesuai niche Drack Bercerita
         pl = next((i["id"] for i in pls if i["snippet"]["title"] == pl_name), None)
         if not pl:
             pl = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": pl_name, "defaultLanguage": "id",
-                 "description": "Kisah Nabi Muhammad dan para nabi dari Al-Qur'an dan hadis shahih. Video baru setiap hari jam 12.00 dan 17.40 WIB."},
+                 "description": "Kisah Nabi Muhammad dan para nabi dari Al-Qur'an dan hadis shahih. Video baru setiap hari jam 06.30 dan 17.40 WIB."},
                  "status": {"privacyStatus": "public"}}).execute()["id"]; time.sleep(5)
         yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
         print("Playlist:", pl_name, "OK")
