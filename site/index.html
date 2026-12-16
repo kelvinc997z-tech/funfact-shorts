@@ -8,7 +8,7 @@
 <title>Ruang kendali tayang</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Doto:wght@400..900&display=swap" rel="stylesheet">
 <style>
 /* Tata letak: bingkai aplikasi dengan sidebar kiri dan kartu gelap bersudut bulat. Satu kartu lavender sebagai sorotan, oranye untuk nilai tertinggi dan aksi. */
 :root{
@@ -520,6 +520,26 @@ a{color:var(--lav)}
   .top{align-items:flex-end;margin-bottom:22px}
 }
 @media(max-width:999px){.top h1{font-size:34px}body{background-attachment:scroll}}
+
+/* Layar penuh dan grafik titik (dot matrix) ala Nothing: titik monokrom, merah untuk nilai tertinggi */
+:root{--nred:#e5232b}
+@media(min-width:1000px){
+  body{padding:0}
+  .app{height:100vh;border-radius:0;box-shadow:none}
+  aside{scrollbar-width:none;gap:14px;padding:18px 0}
+  aside::-webkit-scrollbar{display:none}
+  main{scrollbar-width:thin}
+}
+@media(min-width:1000px) and (max-height:860px){nav button{width:42px;height:42px;border-radius:14px}nav{gap:4px}nav button svg{width:20px;height:20px}.brand i{width:34px;height:34px}}
+.bcol .bar{border-radius:0;background:var(--ink);opacity:1;-webkit-mask:radial-gradient(circle,#000 1.9px,transparent 2.4px) center bottom/7px 7px;mask:radial-gradient(circle,#000 1.9px,transparent 2.4px) center bottom/7px 7px}
+.bcol:hover .bar,.bcol .bar.hot{background:var(--nred)}
+.vr .b{height:9px;border-radius:0;background:transparent;-webkit-mask:radial-gradient(circle,#000 1.9px,transparent 2.4px) left center/6px 9px;mask:radial-gradient(circle,#000 1.9px,transparent 2.4px) left center/6px 9px;background-image:linear-gradient(var(--line),var(--line))}
+.vr .b i{border-radius:0;background:var(--ink)}
+.vr:first-of-type .b i{background:var(--nred)}
+.hc{border-radius:0;-webkit-mask:radial-gradient(circle,#000 2.3px,transparent 2.8px) center/8px 8px;mask:radial-gradient(circle,#000 2.3px,transparent 2.8px) center/8px 8px}
+.hc.on{background:color-mix(in srgb,var(--nred) var(--a),#8a8f9c)}
+.top h1,.hero .big,.vw .big,.tile b,.big{font-family:"Doto",var(--sans);font-weight:800;letter-spacing:.01em}
+.top h1{font-size:50px}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
