@@ -1,0 +1,167 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-043-istri-2-romantis-aisyah",
+ "kind": "gayahidup",
+ "series": "Keluarga Sakinah",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "sikap nabi kepada istri",
+ "title": "Romantisnya Rasulullah ﷺ kepada Aisyah Menurut Hadis Sahih | Seri Istri Nabi #2 #shorts",
+ "hook": "ROMANTISNYA NABI ﷺ",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Nabi ﷺ pernah lomba lari dengan istrinya.",
+   "show": "Nabi ﷺ pernah lomba lari dengan istrinya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an open desert path at golden hour with footprints in the sand, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Aisyah bercerita: dalam sebuah perjalanan, aku berlomba lari dengan beliau, dan aku menang.",
+   "show": "Aisyah bercerita: dalam sebuah perjalanan, aku berlomba lari dengan beliau, dan aku menang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a caravan camp in the desert at sunset, empty tents, no people"
+   ],
+   "caption": "HR. ABU DAWUD NO. 2578"
+  },
+  {
+   "speaker": "n",
+   "say": "Beberapa tahun kemudian, saat badanku lebih berisi, kami berlomba lagi, dan beliau menang.",
+   "show": "Beberapa tahun kemudian, saat badanku lebih berisi, kami berlomba lagi, dan beliau menang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "wind-swept sand dunes under soft evening light, no people"
+   ],
+   "caption": "HR. ABU DAWUD NO. 2578"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau tertawa dan berkata: yang ini untuk membalas yang dulu.",
+   "show": "Beliau tertawa dan berkata: yang ini untuk membalas yang dulu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "two sets of footprints side by side in desert sand, golden light"
+   ],
+   "caption": "HR. ABU DAWUD NO. 2578"
+  },
+  {
+   "speaker": "n",
+   "say": "Aisyah juga bercerita: bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
+   "show": "Aisyah juga bercerita: bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clay cup on a wooden tray with soft lamp light, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 300"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau bahkan bersandar di pangkuan Aisyah sambil membaca Al-Qur'an.",
+   "show": "Beliau bahkan bersandar di pangkuan Aisyah sambil membaca Al-Qur'an.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open Quran on a wooden stand beside a lamp at night, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 297"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau memanggilnya dengan panggilan sayang: Ya 'Aisy.",
+   "show": "Beliau memanggilnya dengan panggilan sayang: Ya 'Aisy.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm room with a curtain moving in a gentle breeze, warm light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3768"
+  },
+  {
+   "speaker": "n",
+   "say": "Romantis tidak harus mahal. Cukup hadir, bercanda, dan lembut.",
+   "show": "Romantis tidak harus mahal. Cukup hadir, bercanda, dan lembut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single lamp glowing beside a window at dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bagian berikutnya: kesetiaan beliau kepada Khadijah. Ikuti seri ini.",
+   "show": "Bagian berikutnya: kesetiaan beliau kepada Khadijah. Ikuti seri ini.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "soft golden light over a quiet valley at dusk, no people"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Seri Nabi ﷺ & Istri-istrinya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "sources": [
+  "https://sunnah.com/abudawud:2578",
+  "https://sunnah.com/muslim:300",
+  "https://sunnah.com/bukhari:297",
+  "https://sunnah.com/bukhari:3768"
+ ],
+ "description": "Romantisnya Rasulullah ﷺ kepada Aisyah dari hadis sahih: lomba lari, minum dari gelas yang sama, dan panggilan sayang. Seri Nabi ﷺ & Istri-istrinya, bagian 2.\n\nDalil hadis:\n- HR. Abu Dawud no. 2578 (lomba lari dengan Aisyah; dinilai sahih oleh Al-Albani) https://sunnah.com/abudawud:2578\n- HR. Muslim no. 300 (minum dari bekas mulut Aisyah) https://sunnah.com/muslim:300\n- HR. Bukhari no. 297 (bersandar di pangkuan Aisyah sambil membaca Al-Qur'an) https://sunnah.com/bukhari:297\n- HR. Bukhari no. 3768 (panggilan \"Ya 'Aisy\") https://sunnah.com/bukhari:3768\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi maupun para istri beliau.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#seriistrinabi #sunnahnabi #rumahtanggaislami #kisahislami #shorts",
+ "tags": [
+  "romantisnya nabi muhammad",
+  "nabi dan aisyah",
+  "nabi lomba lari dengan aisyah",
+  "suami romantis islam",
+  "kisah aisyah",
+  "sunnah nabi",
+  "kajian islam singkat",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Nabi ﷺ pernah lomba lari dengan istrinya 🏃",
+  "segment": 1
+ },
+ "theme": {
+  "bg1": "#140a12",
+  "bg2": "#4a2340",
+  "accent": "#e9a8c9",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SERI ISTRI NABI #2",
+  "big": "ROMANTISNYA NABI ﷺ"
+ },
+ "comment": "Hadis mana yang paling bikin kamu senyum? 🤍",
+ "en": {
+  "title": "The Romance of the Prophet ﷺ with Aisha in Authentic Hadith | Wives of the Prophet #2 #shorts",
+  "description": "How Prophet Muhammad ﷺ treated his wives, from authentic hadith. No depiction of the Prophet or his wives."
+ },
+ "approved": false,
+ "antre": 2
+}

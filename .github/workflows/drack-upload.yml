@@ -47,7 +47,8 @@ jobs:
           if [ "${{ github.event.schedule }}" = "10 23 * * *" ]; then SLOT=1; TIME=06:30; else SLOT=2; TIME=17:40; fi
           echo "time=$TIME" >> $GITHUB_OUTPUT
           DONE=$(cat uploaded-drack/*.txt 2>/dev/null | grep -cx "$(TZ=Asia/Jakarta date +%F)" || true)
-          LIST=$(for f in $(ls content-drack/*.json | sort); do jq -e '.approved == true' "$f" >/dev/null 2>&1 && echo "$f" || true; done)
+          # urutan antrean: kolom "antre" (angka kecil duluan), lalu nama file
+          LIST=$(for f in content-drack/*.json; do jq -e '.approved == true' "$f" >/dev/null 2>&1 && printf '%s\t%s\n' "$(jq -r '.antre // 9999' "$f")" "$f" || true; done | sort -t"$(printf '\t')" -k1,1n -k2,2 | cut -f2)
           TODAY=$(TZ=Asia/Jakarta date +%F)
           if [ -z "$ID" ] && [ "${{ github.event.inputs.upload }}" != "false" ] && [ "$DONE" -ge "$SLOT" ]; then
             echo "Slot $SLOT sudah terisi ($DONE video hari ini)."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0

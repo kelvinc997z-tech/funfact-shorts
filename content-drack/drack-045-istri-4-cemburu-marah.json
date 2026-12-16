@@ -1,0 +1,177 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-045-istri-4-cemburu-marah",
+ "kind": "gayahidup",
+ "series": "Keluarga Sakinah",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "sikap nabi kepada istri",
+ "title": "Cara Rasulullah ﷺ Menghadapi Istri yang Cemburu dan Marah | Seri Istri Nabi #4 #shorts",
+ "hook": "SAAT ISTRI CEMBURU",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Seorang istri memecahkan piring di depan Nabi ﷺ. Apa reaksi beliau?",
+   "show": "Seorang istri memecahkan piring di depan Nabi ﷺ. Apa reaksi beliau?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "pieces of a broken clay dish on a wooden floor, warm light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Saat beliau di rumah salah satu istrinya, istri yang lain mengirim makanan dalam sebuah piring.",
+   "show": "Saat beliau di rumah salah satu istrinya, istri yang lain mengirim makanan dalam sebuah piring.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clay dish of food on a tray near a doorway, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5225"
+  },
+  {
+   "speaker": "n",
+   "say": "Karena cemburu, istri tuan rumah memukul tangan pelayan, dan piring itu pecah.",
+   "show": "Karena cemburu, istri tuan rumah memukul tangan pelayan, dan piring itu pecah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a broken plate and spilled food on a mat, dim light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5225"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau mengumpulkan pecahannya dan makanannya, lalu berkata: ibu kalian sedang cemburu.",
+   "show": "Beliau mengumpulkan pecahannya dan makanannya, lalu berkata: ibu kalian sedang cemburu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "hands gathering broken pottery pieces, faces not shown, soft light"
+   ],
+   "caption": "HR. BUKHARI NO. 5225"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu piring yang utuh dikirim sebagai ganti, dan yang pecah disimpan di rumah yang memecahkannya.",
+   "show": "Lalu piring yang utuh dikirim sebagai ganti, dan yang pecah disimpan di rumah yang memecahkannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a whole clay plate on a shelf beside a broken one, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5225"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau juga tahu kapan Aisyah marah. Kalau senang, ia bersumpah: demi Rabb Muhammad. Kalau marah: tidak, demi Rabb Ibrahim.",
+   "show": "Beliau juga tahu kapan Aisyah marah. Kalau senang, ia bersumpah: demi Rabb Muhammad. Kalau marah: tidak, demi Rabb Ibrahim.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm room with a curtain and soft afternoon light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5228"
+  },
+  {
+   "speaker": "n",
+   "say": "Aisyah menjawab: aku hanya meninggalkan namamu, ya Rasulullah.",
+   "show": "Aisyah menjawab: aku hanya meninggalkan namamu, ya Rasulullah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an oil lamp and a folded cloth on a wooden chest, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 5228"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi saat Aisyah mengejek fisik Shafiyyah, beliau menegurnya: kata itu bisa mengotori lautan.",
+   "show": "Tapi saat Aisyah mengejek fisik Shafiyyah, beliau menegurnya: kata itu bisa mengotori lautan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vast calm sea at dusk, no people"
+   ],
+   "caption": "HR. ABU DAWUD NO. 4875"
+  },
+  {
+   "speaker": "n",
+   "say": "Lembut kepada yang cemburu, tegas kepada ucapan yang menyakiti.",
+   "show": "Lembut kepada yang cemburu, tegas kepada ucapan yang menyakiti.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single lamp glowing beside a window at dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bagian terakhir: adilnya Nabi ﷺ di antara istri-istrinya. Ikuti seri ini.",
+   "show": "Bagian terakhir: adilnya Nabi ﷺ di antara istri-istrinya. Ikuti seri ini.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "soft golden light over a quiet valley at dusk, no people"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Seri Nabi ﷺ & Istri-istrinya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "sources": [
+  "https://sunnah.com/bukhari:5225",
+  "https://sunnah.com/bukhari:5228",
+  "https://sunnah.com/abudawud:4875"
+ ],
+ "description": "Cara Rasulullah ﷺ menghadapi istri yang cemburu dan marah: kisah piring pecah, \"demi Rabb Ibrahim\", dan teguran saat ada ucapan yang menyakiti. Seri Nabi ﷺ & Istri-istrinya, bagian 4.\n\nDalil hadis:\n- HR. Bukhari no. 5225 (piring pecah, \"ibu kalian cemburu\", dari Anas) https://sunnah.com/bukhari:5225\n- HR. Bukhari no. 5228 (\"tidak, demi Rabb Ibrahim\", dari Aisyah) https://sunnah.com/bukhari:5228\n- HR. Abu Dawud no. 4875 (teguran tentang Shafiyyah; dinilai sahih oleh Al-Albani) https://sunnah.com/abudawud:4875\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi maupun para istri beliau.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#seriistrinabi #sunnahnabi #rumahtanggaislami #kisahislami #shorts",
+ "tags": [
+  "istri cemburu dalam islam",
+  "nabi menghadapi istri marah",
+  "kisah piring pecah",
+  "sabar dalam rumah tangga",
+  "akhlak nabi kepada istri",
+  "sunnah nabi",
+  "kajian islam singkat",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Piringnya pecah, tapi beliau tidak marah 😮",
+  "segment": 2
+ },
+ "theme": {
+  "bg1": "#140a12",
+  "bg2": "#4a2340",
+  "accent": "#e9a8c9",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SERI ISTRI NABI #4",
+  "big": "SAAT ISTRI CEMBURU"
+ },
+ "comment": "Bagaimana cara kamu meredakan suasana saat pasangan sedang kesal? 🤍",
+ "en": {
+  "title": "How the Prophet ﷺ Handled a Jealous or Upset Wife | Wives of the Prophet #4 #shorts",
+  "description": "How Prophet Muhammad ﷺ treated his wives, from authentic hadith. No depiction of the Prophet or his wives."
+ },
+ "approved": false,
+ "antre": 4
+}

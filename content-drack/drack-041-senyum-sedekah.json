@@ -152,5 +152,6 @@
   "top": "SENYUM ITU SEDEKAH",
   "big": "SEDEKAH TANPA UANG"
  },
- "approved": true
+ "approved": false,
+ "note": "Dibatalkan pemilik 16 Des (versi 3D jadi side project)"
 }

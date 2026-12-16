@@ -41,7 +41,7 @@ def build_scripts():
                     if not os.path.exists(dst): shutil.copyfile(src, dst)
                     ay.append({"ref": "%d:%d" % (sr, ayn), "file": "audio/%03d%03d.mp3" % (sr, ayn)})
             out.append({
-                "id": cid, "channel": ch, "ayah": ay, "order": i, "title": d.get("title", cid),
+                "id": cid, "channel": ch, "ayah": ay, "order": i, "_antre": d.get("antre", 9999), "_rank": 1 if folder == "content-long" else 0, "title": d.get("title", cid),
                 "series": d.get("series", ""), "kind": d.get("kind", ""),
                 "chars": sum(len(n["say"]) for n in nar),
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
@@ -49,6 +49,10 @@ def build_scripts():
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
                 "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []) + (["video panjang 16:9"] if d.get("format") == "long" else []),
             })
+    # Drack: urutan antrean global = kolom "antre" (angka kecil duluan), lalu Shorts sebelum video panjang, lalu nama
+    dr = sorted((o for o in out if o["channel"] == "drack"), key=lambda o: (o.pop("_antre"), o["_rank"], o["id"]))
+    for n, o in enumerate(dr): o["order"] = n
+    for o in out: o.pop("_antre", None); o.pop("_rank", None)
     json.dump(out, open(J("site", "data", "scripts.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("scripts", len(out))
 

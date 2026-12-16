@@ -1,0 +1,176 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-042-istri-1-suami-terbaik",
+ "kind": "gayahidup",
+ "series": "Keluarga Sakinah",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "sikap nabi kepada istri",
+ "title": "Cara Rasulullah ﷺ Memperlakukan Istri di Rumah | Seri Istri Nabi #1 #shorts",
+ "hook": "NABI ﷺ DI RUMAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Bagaimana Rasulullah ﷺ memperlakukan istrinya di rumah?",
+   "show": "Bagaimana Rasulullah ﷺ memperlakukan istrinya di rumah?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a warm simple mud-brick house doorway at dusk with an oil lamp, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau bersabda: mukmin yang paling sempurna imannya adalah yang paling baik akhlaknya.",
+   "show": "Beliau bersabda: mukmin yang paling sempurna imannya adalah yang paling baik akhlaknya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light through a wooden window into a quiet room, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 1162"
+  },
+  {
+   "speaker": "n",
+   "say": "Dan yang terbaik di antara kalian, adalah yang paling baik kepada istrinya.",
+   "show": "Dan yang terbaik di antara kalian, adalah yang paling baik kepada istrinya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "two cups of tea on a woven mat beside a lamp, warm light, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 1162"
+  },
+  {
+   "speaker": "n",
+   "say": "Aisyah pernah ditanya: apa yang dilakukan Nabi ﷺ di rumah?",
+   "show": "Aisyah pernah ditanya: apa yang dilakukan Nabi ﷺ di rumah?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple kitchen corner with clay pots and dates, morning light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ia menjawab: beliau selalu membantu pekerjaan keluarganya.",
+   "show": "Ia menjawab: beliau selalu membantu pekerjaan keluarganya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "hands kneading dough on a wooden board, faces not shown, warm light"
+   ],
+   "caption": "HR. BUKHARI NO. 676"
+  },
+  {
+   "speaker": "n",
+   "say": "Dan bila tiba waktu shalat, beliau keluar untuk shalat.",
+   "show": "Dan bila tiba waktu shalat, beliau keluar untuk shalat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small mosque doorway at dawn with soft light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 676"
+  },
+  {
+   "speaker": "n",
+   "say": "Aisyah juga bercerita: beliau tak pernah memukul siapa pun dengan tangannya. Tidak istri, tidak pula pembantu.",
+   "show": "Aisyah juga bercerita: beliau tak pernah memukul siapa pun dengan tangannya. Tidak istri, tidak pula pembantu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm empty courtyard with a palm tree in soft afternoon light, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 2328"
+  },
+  {
+   "speaker": "n",
+   "say": "Kecuali saat berjihad di jalan Allah.",
+   "show": "Kecuali saat berjihad di jalan Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a distant desert horizon at sunset, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 2328"
+  },
+  {
+   "speaker": "n",
+   "say": "Suami terbaik bukan yang paling ditakuti, tapi yang paling lembut di rumahnya.",
+   "show": "Suami terbaik bukan yang paling ditakuti, tapi yang paling lembut di rumahnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a warm lamp glowing in a tidy simple room at night, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sudahkah kita membantu di rumah hari ini? Ikuti seri ini, bagian berikutnya tentang romantisnya Nabi ﷺ.",
+   "show": "Sudahkah kita membantu di rumah hari ini? Ikuti seri ini, bagian berikutnya tentang romantisnya Nabi ﷺ.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "soft golden light over a quiet village at dusk, no people"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Seri Nabi ﷺ & Istri-istrinya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "sources": [
+  "https://sunnah.com/tirmidhi:1162",
+  "https://sunnah.com/bukhari:676",
+  "https://sunnah.com/muslim:2328"
+ ],
+ "description": "Bagaimana Rasulullah ﷺ memperlakukan istri di rumah? Beliau membantu pekerjaan keluarga dan tak pernah memukul istri. Seri Nabi ﷺ & Istri-istrinya, bagian 1.\n\nDalil hadis:\n- HR. Tirmidzi no. 1162 (mukmin paling sempurna imannya, terbaik kepada istrinya; dari Abu Hurairah; hasan sahih) https://sunnah.com/tirmidhi:1162\n- HR. Bukhari no. 676 (membantu pekerjaan keluarga, dari Aisyah) https://sunnah.com/bukhari:676\n- HR. Muslim no. 2328 (tidak pernah memukul istri dan pembantu, dari Aisyah) https://sunnah.com/muslim:2328\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi maupun para istri beliau.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#seriistrinabi #sunnahnabi #rumahtanggaislami #kisahislami #shorts",
+ "tags": [
+  "cara nabi memperlakukan istri",
+  "suami terbaik menurut islam",
+  "nabi membantu istri",
+  "akhlak nabi di rumah",
+  "rumah tangga islami",
+  "sunnah nabi",
+  "kajian islam singkat",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa yang Nabi ﷺ lakukan di rumah? 🏠",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#140a12",
+  "bg2": "#4a2340",
+  "accent": "#e9a8c9",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SERI ISTRI NABI #1",
+  "big": "SUAMI TERBAIK"
+ },
+ "comment": "Siapa yang paling sering bantu pekerjaan rumah di keluargamu? 🏠",
+ "en": {
+  "title": "How the Prophet ﷺ Treated His Wives at Home | Wives of the Prophet #1 #shorts",
+  "description": "How Prophet Muhammad ﷺ treated his wives, from authentic hadith. No depiction of the Prophet or his wives."
+ },
+ "approved": false,
+ "antre": 1
+}
