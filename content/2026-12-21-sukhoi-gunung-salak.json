@@ -50,6 +50,16 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Itu penerbangan promosi kedua hari itu dari Halim.",
+   "show": "Itu penerbangan promosi kedua hari itu dari Halim.",
+   "sfx": "",
+   "shots": [
+    "a modern passenger jet on an airport runway under cloudy sky, no people"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Sebelumnya, ia terbang di ketinggian 10.000 kaki.",
    "show": "Sebelumnya, ia terbang di ketinggian 10.000 kaki.",
    "label": "",
@@ -77,6 +87,16 @@
    "sfx": "",
    "shots": [
     "a rescue helicopter flying over a misty forested mountain"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Seluruh 45 orang di dalamnya meninggal dunia.",
+   "show": "Seluruh 45 orang di dalamnya meninggal dunia.",
+   "sfx": "",
+   "shots": [
+    "a misty forested mountain ridge with clouds, solemn mood"
    ]
   },
   {
@@ -155,7 +175,7 @@
  ],
  "teaser": {
   "text": "Pesawat itu lenyap dari radar 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#04060a",
