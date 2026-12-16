@@ -105,7 +105,7 @@ export async function onRequestPost({ request, env }) {
     }
     const inputs = { id, upload: act === "render" ? "false" : "true" };
     if (act === "post_ready" || act === "post_now") inputs.post_only = "true";
-    if (act === "post_now" && isDrack) inputs.publish_now = "true";  // Kokoh tayang langsung dari awal; hanya Drack punya jadwal tayang
+    if (act === "post_now") inputs.publish_now = "true";
     const d = await gh(env, `actions/workflows/${WF[ch]}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs }) });
     if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo ini" }, 403);
     if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);

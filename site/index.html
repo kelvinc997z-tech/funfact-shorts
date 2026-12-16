@@ -996,11 +996,11 @@ function renderBox(d){
   const mk=(key,txt,armTxt,act,cls)=>{const b=el("button","btn "+(armed===key?"arm":cls),armed===key?armTxt:txt);b.disabled=bu;b.onclick=()=>{if(armed===key)runWf(d,act);else{armed=key;render()}};return b};
   const bRe=el("button","btn",run?"Sedang berjalan":a?"Render ulang":"Render saja");bRe.disabled=bu;bRe.onclick=()=>runWf(d,"render");
   if(a){
-    const sch=d.channel==="drack"?"Posting sesuai jadwal":"Posting hasil render";
+    const sch="Posting sesuai jadwal";
     row.append(mk("pn:"+d.id,"Posting sekarang","Yakin? Tekan lagi: tayang di YouTube sekarang","post_now","go"),mk(k,sch,"Yakin? Tekan lagi: posting sesuai jadwal","post_ready",""),bRe);
-    bx.append(row,el("p","hint",d.channel==="drack"?"Video sudah dirender. Posting sekarang: tayang langsung. Posting sesuai jadwal: diunggah dan tayang 12:00 atau 17:40 WIB. Keduanya memakai video yang sama, tanpa render ulang. Render ulang membuat video baru dan mengganti berkas ini.":"Video sudah dirender. Posting memakai video yang sama, tanpa render ulang, dan tayang langsung. Render ulang membuat video baru dan mengganti berkas ini."));
+    bx.append(row,el("p","hint","Video sudah dirender. Posting sekarang: tayang langsung. Posting sesuai jadwal: diunggah dan tayang "+(d.channel==="drack"?"12:00 atau 17:40":"21:00")+" WIB (kalau jamnya sudah lewat, tayang langsung). Keduanya memakai video yang sama, tanpa render ulang. Render ulang membuat video baru dan mengganti berkas ini."));
   }else{
-    row.append(bRe,mk(k,d.channel==="drack"?"Render dan posting (sesuai jadwal)":"Render dan posting","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
+    row.append(bRe,mk(k,"Render dan posting (sesuai jadwal)","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
     bx.append(row,el("p","hint","Render saja membuat video tanpa mengunggah; setelah selesai muncul pilihan Posting sekarang. Render dan posting mengunggah otomatis dan tayang sesuai jadwal ("+(d.channel==="drack"?"Drack 12:00 atau 17:40 WIB":"Kokoh 21:00 WIB")+")."));
   }
   return bx;
