@@ -92,17 +92,6 @@
   },
   {
    "speaker": "n",
-   "say": "Pasukannya dikumpulkan dan diatur dalam barisan yang rapi.",
-   "show": "Pasukannya dikumpulkan dan diatur dalam barisan yang rapi.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a long orderly column of tiny silhouettes marching across a valley at golden hour, far away"
-   ],
-   "caption": "QS. AN-NAML : 17"
-  },
-  {
-   "speaker": "n",
    "say": "Suatu hari mereka tiba di lembah semut.",
    "show": "Suatu hari mereka tiba di lembah semut.",
    "label": "",
@@ -131,17 +120,6 @@
    "sfx": "",
    "shots": [
     "a giant shadow of a marching army falling over a tiny ant hill at sunset"
-   ],
-   "caption": "QS. AN-NAML : 18"
-  },
-  {
-   "speaker": "n",
-   "say": "Kalimat sang semut menunjukkan kepedulian: jangan sampai terinjak tanpa sengaja.",
-   "show": "Kalimat sang semut menunjukkan kepedulian: jangan sampai terinjak tanpa sengaja.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a single ant on a sunlit leaf carrying a seed, macro, warm light"
    ],
    "caption": "QS. AN-NAML : 18"
   },
@@ -198,13 +176,13 @@
  ],
  "endcard": {
   "title": "DRACK BERCERITA",
-  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+  "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
  },
  "sources": [
   "https://quran.com/27/15-19",
   "https://quran.com/21/81-82"
  ],
- "description": "Kisah Nabi Sulaiman ‘alaihissalam: memahami ucapan seekor semut, tersenyum, lalu berdoa agar selalu bersyukur.\nKisah nabi, kisah para nabi, kisah Nabi Sulaiman dan semut, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Sulaiman diberi kerajaan besar. Pasukannya terdiri dari jin, manusia, dan burung. Di sebuah lembah semut, seekor semut berseru agar semut-semut masuk ke sarang agar tidak terinjak. Sulaiman tersenyum, tertawa, lalu berdoa agar selalu pandai bersyukur.\n\nPelajaran: kekuasaan terbaik adalah yang membuat kita rendah hati dan bersyukur.\n\nSumber (Al-Qur'an):\n- QS. Al-Kautsar 108:1–2 https://quran.com/108/1-2 (ayat penutup)\n- QS. An-Naml 27:15–19 https://quran.com/27/15-19\n- QS. Al-Anbiya 21:81–82 https://quran.com/21/81-82\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabisulaiman #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Sulaiman ‘alaihissalam: memahami ucapan seekor semut, tersenyum, lalu berdoa agar selalu bersyukur.\nKisah nabi, kisah para nabi, kisah Nabi Sulaiman dan semut, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Sulaiman diberi kerajaan besar. Pasukannya terdiri dari jin, manusia, dan burung. Di sebuah lembah semut, seekor semut berseru agar semut-semut masuk ke sarang agar tidak terinjak. Sulaiman tersenyum, tertawa, lalu berdoa agar selalu pandai bersyukur.\n\nPelajaran: kekuasaan terbaik adalah yang membuat kita rendah hati dan bersyukur.\n\nSumber (Al-Qur'an):\n- QS. Al-Kautsar 108:1–2 https://quran.com/108/1-2 (ayat penutup)\n- QS. An-Naml 27:15–19 https://quran.com/27/15-19\n- QS. Al-Anbiya 21:81–82 https://quran.com/21/81-82\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#kisahnabi #nabisulaiman #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi sulaiman",
   "nabi sulaiman",
@@ -222,7 +200,7 @@
  ],
  "teaser": {
   "text": "Apa kata semut itu? 🐜",
-  "segment": 3
+  "segment": 7
  },
  "theme": {
   "bg1": "#08121a",
@@ -240,7 +218,8 @@
   "title": "The Story of Prophet Sulaiman: Hearing an Ant Speak #shorts",
   "description": "The story of Prophet Sulaiman (Solomon) from the Qur'an: he understood the speech of an ant, smiled, and prayed to always be grateful."
  },
- "approved": true,
+ "approved": false,
  "lengthened": true,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "rewrite": "2026-12-16: dipangkas dari naskah lama (<=~780 karakter), dalil tetap; menunggu persetujuan"
 }

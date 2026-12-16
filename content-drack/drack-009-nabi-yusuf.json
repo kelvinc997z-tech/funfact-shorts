@@ -35,8 +35,8 @@
   },
   {
    "speaker": "n",
-   "say": "Nabi Yusuf ‘alaihissalam bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
-   "show": "Nabi Yusuf ‘alaihissalam bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
+   "say": "Yusuf bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
+   "show": "Yusuf bermimpi: sebelas bintang, matahari, dan bulan bersujud kepadanya.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -44,17 +44,6 @@
     "a calm desert night with brilliant stars, serene"
    ],
    "caption": "QS. YUSUF : 4"
-  },
-  {
-   "speaker": "n",
-   "say": "Ayahnya, Nabi Ya'qub, berpesan: jangan ceritakan mimpimu kepada saudara-saudaramu.",
-   "show": "Ayahnya, Nabi Ya'qub, berpesan: jangan ceritakan mimpimu kepada saudara-saudaramu.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a quiet courtyard at dusk with an oil lamp and long shadows, no people"
-   ],
-   "caption": "QS. YUSUF : 5"
   },
   {
    "speaker": "n",
@@ -70,37 +59,14 @@
   },
   {
    "speaker": "n",
-   "say": "Mereka membawa baju Yusuf berlumur darah palsu. Ya'qub berkata: bersabarlah dengan sabar yang baik.",
-   "show": "Mereka membawa baju Yusuf berlumur darah palsu. Ya'qub berkata: bersabarlah dengan sabar yang baik.",
+   "say": "Mereka membawa baju Yusuf berlumur darah palsu.",
+   "show": "Mereka membawa baju Yusuf berlumur darah palsu.",
    "label": "",
    "sfx": "",
    "shots": [
     "a plain torn cloth lying on desert sand at dusk, quiet, no people"
    ],
    "caption": "QS. YUSUF : 18"
-  },
-  {
-   "speaker": "n",
-   "say": "Kafilah yang lewat menurunkan timba, dan menemukan Yusuf.",
-   "show": "Kafilah yang lewat menurunkan timba, dan menemukan Yusuf.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a rope and wooden bucket descending into a stone well in warm dusk light, no people"
-   ],
-   "caption": "QS. YUSUF : 19"
-  },
-  {
-   "speaker": "n",
-   "say": "Ia dijual di Mesir. Lalu difitnah, dan dipenjara.",
-   "show": "Ia dijual di Mesir. Lalu difitnah, dan dipenjara.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "an ancient Egyptian market street at dusk with baskets, lanterns, empty",
-    "a small dark prison window with a single ray of light, stone wall"
-   ],
-   "caption": "QS. YUSUF : 20, 35"
   },
   {
    "speaker": "n",
@@ -116,17 +82,6 @@
   },
   {
    "speaker": "n",
-   "say": "Sang raja berkata: bawa dia kepadaku.",
-   "show": "Sang raja berkata: bawa dia kepadaku.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a grand ancient hall with a golden throne in warm light, no people"
-   ],
-   "caption": "QS. YUSUF : 50, 54"
-  },
-  {
-   "speaker": "n",
    "say": "Yusuf pun diangkat mengurus persediaan pangan Mesir.",
    "show": "Yusuf pun diangkat mengurus persediaan pangan Mesir.",
    "label": "",
@@ -136,17 +91,6 @@
     "a vast field of golden wheat at sunset with a distant ancient palace"
    ],
    "caption": "QS. YUSUF : 54–56"
-  },
-  {
-   "speaker": "n",
-   "say": "Bertahun-tahun kemudian, saudara-saudaranya datang meminta bantuan.",
-   "show": "Bertahun-tahun kemudian, saudara-saudaranya datang meminta bantuan.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a long caravan of tiny silhouettes crossing the desert toward an ancient city at sunrise"
-   ],
-   "caption": "QS. YUSUF : 58–88"
   },
   {
    "speaker": "n",
@@ -200,7 +144,7 @@
  ],
  "endcard": {
   "title": "DRACK BERCERITA",
-  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+  "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
  },
  "sources": [
   "https://quran.com/12/4-6",
@@ -209,7 +153,7 @@
   "https://quran.com/12/92",
   "https://quran.com/12/90"
  ],
- "description": "Kisah Nabi Yusuf ‘alaihissalam: bermimpi sebelas bintang, dibuang ke sumur, dipenjara, lalu menjadi pembesar Mesir dan memaafkan saudara-saudaranya.\nKisah nabi, kisah para nabi, kisah Nabi Yusuf, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nYusuf bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya. Saudara-saudaranya iri dan melemparkannya ke sumur. Ia dijual di Mesir, difitnah, dan dipenjara. Ia menafsirkan mimpi sang raja tentang tujuh sapi gemuk dan tujuh sapi kurus, lalu diangkat mengurus persediaan pangan. Saat saudara-saudaranya datang, ia berkata: “Pada hari ini tidak ada cercaan terhadap kamu, semoga Allah mengampuni kamu.”\n\nPelajaran: kesabaran dan memaafkan membawa kemuliaan.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:4–5 https://quran.com/93/4-5 (ayat penutup)\n- QS. Yusuf 12:4–6 https://quran.com/12/4-6\n- QS. Yusuf 12:15–20 https://quran.com/12/15-20\n- QS. Yusuf 12:43–56 https://quran.com/12/43-56\n- QS. Yusuf 12:92 https://quran.com/12/92\nSumber tambahan: https://quran.com/12/90\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyusuf #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Yusuf ‘alaihissalam: bermimpi sebelas bintang, dibuang ke sumur, dipenjara, lalu menjadi pembesar Mesir dan memaafkan saudara-saudaranya.\nKisah nabi, kisah para nabi, kisah Nabi Yusuf, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nYusuf bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya. Saudara-saudaranya iri dan melemparkannya ke sumur. Ia dijual di Mesir, difitnah, dan dipenjara. Ia menafsirkan mimpi sang raja tentang tujuh sapi gemuk dan tujuh sapi kurus, lalu diangkat mengurus persediaan pangan. Saat saudara-saudaranya datang, ia berkata: “Pada hari ini tidak ada cercaan terhadap kamu, semoga Allah mengampuni kamu.”\n\nPelajaran: kesabaran dan memaafkan membawa kemuliaan.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:4–5 https://quran.com/93/4-5 (ayat penutup)\n- QS. Yusuf 12:4–6 https://quran.com/12/4-6\n- QS. Yusuf 12:15–20 https://quran.com/12/15-20\n- QS. Yusuf 12:43–56 https://quran.com/12/43-56\n- QS. Yusuf 12:92 https://quran.com/12/92\nSumber tambahan: https://quran.com/12/90\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#kisahnabi #nabiyusuf #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi yusuf",
   "nabi yusuf",
@@ -227,7 +171,7 @@
  ],
  "teaser": {
   "text": "Apa kata Yusuf saat memaafkan? 🤲",
-  "segment": 3
+  "segment": 7
  },
  "theme": {
   "bg1": "#08121a",
@@ -245,7 +189,8 @@
   "title": "The Story of Prophet Yusuf: From the Bottom of a Well to Egypt's Treasury #shorts",
   "description": "The story of Prophet Yusuf (Joseph) from the Qur'an: the dream of eleven stars, the well, prison, interpreting the king's dream, and forgiving his brothers."
  },
- "approved": true,
+ "approved": false,
  "lengthened": true,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "rewrite": "2026-12-16: dipangkas dari naskah lama (<=~780 karakter), dalil tetap; menunggu persetujuan"
 }

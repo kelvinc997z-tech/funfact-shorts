@@ -71,17 +71,6 @@
   },
   {
    "speaker": "n",
-   "say": "Ia dalam keadaan tercela, karena pergi tanpa menunggu izin Tuhannya.",
-   "show": "Ia dalam keadaan tercela, karena pergi tanpa menunggu izin Tuhannya.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "dark water with faint golden light far below the surface, deep sea, no people"
-   ],
-   "caption": "QS. ASH-SHAFFAT : 142"
-  },
-  {
-   "speaker": "n",
    "say": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
    "show": "Dalam gelap berlapis, ia berdoa: Tiada Tuhan selain Engkau, Maha Suci Engkau.",
    "label": "",
@@ -91,17 +80,6 @@
     "a quiet starry sky reflected on calm night water, peaceful"
    ],
    "caption": "QS. AL-ANBIYA : 87"
-  },
-  {
-   "speaker": "n",
-   "say": "Seandainya ia bukan termasuk orang yang bertasbih, ia akan tinggal di perutnya sampai hari kebangkitan.",
-   "show": "Seandainya ia bukan termasuk orang yang bertasbih, ia akan tinggal di perutnya sampai hari kebangkitan.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a faint golden glow spreading in dark water, calm, rays of light"
-   ],
-   "caption": "QS. ASH-SHAFFAT : 143–144"
   },
   {
    "speaker": "n",
@@ -125,17 +103,6 @@
     "gentle waves on an empty shore at sunrise"
    ],
    "caption": "QS. ASH-SHAFFAT : 145"
-  },
-  {
-   "speaker": "n",
-   "say": "Allah menumbuhkan pohon dari jenis labu untuknya, agar ia bernaung.",
-   "show": "Allah menumbuhkan pohon dari jenis labu untuknya, agar ia bernaung.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a large green gourd vine with broad leaves growing on a sandy shore at sunrise, no people"
-   ],
-   "caption": "QS. ASH-SHAFFAT : 146"
   },
   {
    "speaker": "n",
@@ -185,13 +152,13 @@
  ],
  "endcard": {
   "title": "DRACK BERCERITA",
-  "sub": "Kisah nabi berikutnya · setiap hari 12.00 & 17.40 WIB"
+  "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
  },
  "sources": [
   "https://quran.com/21/87-88",
   "https://quran.com/37/139-148"
  ],
- "description": "Kisah Nabi Yunus ‘alaihissalam: meninggalkan kaumnya dalam keadaan marah, ditelan ikan besar, lalu berdoa dalam kegelapan dan Allah menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Yunus dan ikan besar, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Yunus pergi dalam keadaan marah, menaiki kapal, lalu dilempar ke laut dan ditelan ikan besar. Dalam gelap berlapis ia berdoa: “Tiada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.” Allah menyelamatkannya dan kemudian ia diutus kepada seratus ribu orang atau lebih, yang akhirnya beriman.\n\nPelajaran: kembali kepada Allah dengan doa, bahkan di saat tersulit.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:3 https://quran.com/93/3 (ayat penutup)\n- QS. Al-Anbiya 21:87–88 https://quran.com/21/87-88\n- QS. Ash-Shaffat 37:139–148 https://quran.com/37/139-148\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 12.00 dan 17.40 WIB.\n\n#kisahnabi #nabiyunus #kisahislami #kisahparanabi #shorts",
+ "description": "Kisah Nabi Yunus ‘alaihissalam: meninggalkan kaumnya dalam keadaan marah, ditelan ikan besar, lalu berdoa dalam kegelapan dan Allah menyelamatkannya.\nKisah nabi, kisah para nabi, kisah Nabi Yunus dan ikan besar, cerita islami singkat dari Al-Qur'an untuk keluarga dan anak muslim.\n\nNabi Yunus pergi dalam keadaan marah, menaiki kapal, lalu dilempar ke laut dan ditelan ikan besar. Dalam gelap berlapis ia berdoa: “Tiada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.” Allah menyelamatkannya dan kemudian ia diutus kepada seratus ribu orang atau lebih, yang akhirnya beriman.\n\nPelajaran: kembali kepada Allah dengan doa, bahkan di saat tersulit.\n\nSumber (Al-Qur'an):\n- QS. Ad-Duha 93:3 https://quran.com/93/3 (ayat penutup)\n- QS. Al-Anbiya 21:87–88 https://quran.com/21/87-88\n- QS. Ash-Shaffat 37:139–148 https://quran.com/37/139-148\nRujukan: Tafsir Ibnu Katsir; Qashashul Anbiya (Ibnu Katsir).\n\nBacaan ayat: Copyright Free Sadaqah (CC0).\nVideo ini tidak menggambarkan sosok nabi maupun malaikat. Kalau ada yang keliru, tulis di komentar.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#kisahnabi #nabiyunus #kisahislami #kisahparanabi #shorts",
  "tags": [
   "kisah nabi yunus",
   "nabi yunus",
@@ -209,7 +176,7 @@
  ],
  "teaser": {
   "text": "Apa doa yang ia ucapkan? 🐋",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#06121c",
@@ -227,7 +194,8 @@
   "title": "The Story of Prophet Yunus: Swallowed by a Great Fish, Then He Prayed #shorts",
   "description": "The story of Prophet Yunus (Jonah) from the Qur'an: he left his people in anger, was swallowed by a great fish, called out in the darkness, and was saved by Allah."
  },
- "approved": true,
+ "approved": false,
  "lengthened": true,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "rewrite": "2026-12-16: dipangkas dari naskah lama (<=~780 karakter), dalil tetap; menunggu persetujuan"
 }
