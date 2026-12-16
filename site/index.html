@@ -637,6 +637,13 @@ function pill(d){const s=state(d);return el("span","pill "+s[1],s[0])}
 function views(c){return c.wviews||0}
 function toast(m){const t=el("div","toast",m);t.setAttribute("role","status");document.body.append(t);setTimeout(()=>t.remove(),5000)}
 
+/* keputusan yang sudah tersimpan di repo tapi belum masuk data/scripts.json (data dasbor diperbarui oleh workflow beberapa menit kemudian) */
+const PENDK="drack-pend-v1";
+function pendGet(){try{return JSON.parse(localStorage.getItem(PENDK)||"{}")}catch(e){return{}}}
+function pendSet(o){try{localStorage.setItem(PENDK,JSON.stringify(o))}catch(e){}}
+function applyPend(){const P=pendGet();let ch=false;Object.entries(P).forEach(([id,x])=>{const d=docs[id];
+  if(!d||Date.now()-x.at>6*36e5||(d.approved===x.approved&&!!d.rejected===x.rejected)){delete P[id];ch=true;return}
+  d.approved=x.approved;d.rejected=x.rejected});if(ch)pendSet(P)}
 async function decide(d,val){
   if(busy[d.id])return;busy[d.id]=1;armed="";
   const prev={approved:d.approved,rejected:d.rejected};
@@ -645,6 +652,7 @@ async function decide(d,val){
     const r=await fetch("/api/decide",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:d.id,decision:val})});
     const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
+    {const P=pendGet();P[d.id]={approved:val==="approve",rejected:val==="deny",at:Date.now()};pendSet(P)}
     toast(val==="approve"?"Disetujui dan dicatat di repo. Naskah masuk antrean tayang.":val==="deny"?"Ditolak dan dicatat di repo.":"Keputusan dibatalkan.");
   }catch(e){Object.assign(d,prev);toast("Gagal menyimpan: "+(e.message||e)+". Muat ulang halaman dan coba lagi.")}
   finally{delete busy[d.id];render()}
@@ -1631,7 +1639,7 @@ async function load(){
   try{
     const j=u=>dataJson(u);
     const [s,t,h,vd,nw]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json")]);VID=vd||{};NEWS=nw;
-    if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d})}
+    if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d});applyPend()}
     if(NEWS&&NEWS.items&&!Object.keys(busy).length)NEWS.items.slice().sort((a,b)=>new Date(a.at)-new Date(b.at)).forEach((x,i)=>{
       const nar=(x.narration||[]).map(n=>({say:n.say,cap:n.cap}));
       docs["ig:"+x.key]={id:"ig:"+x.key,channel:"ig",order:i,title:x.title,series:x.format+(x.keyword?" · "+x.keyword:""),chars:nar.reduce((a,n)=>a+n.say.length,0),approved:true,rejected:false,uploaded:x.status==="published",pub:x.status==="published",caption:x.caption||"",rendered:!!x.rendered,igkey:x.key,story:x.story,date:x.date,url:x.video,
