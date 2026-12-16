@@ -574,6 +574,29 @@ a{color:var(--lav)}
   nav#tabs button svg{width:23px;height:23px}
   nav#tabs .n{font-size:10px;top:3px;right:calc(50% - 20px);line-height:16px;height:16px;min-width:16px;text-align:center}
 }
+
+#mnav{display:none}
+@media(max-width:700px){
+  nav#tabs{display:none}
+  .reqbtn{display:none}
+  #mnav{display:block;position:fixed;left:0;right:0;bottom:0;z-index:70;pointer-events:none;padding:0 18px calc(14px + env(safe-area-inset-bottom))}
+  #mnav>*{pointer-events:auto}
+  .mbar{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 10px;border-radius:34px;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 30px rgba(13,19,48,.18)}
+  .mbar>button{position:relative;flex:1;height:48px;border:0;background:none;color:var(--mute);display:grid;place-items:center;cursor:pointer}
+  .mbar>button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .mbar>button[aria-current="true"]{color:var(--lav)}
+  .mbar>button[aria-current="true"]::after{content:"";position:absolute;bottom:2px;width:5px;height:5px;border-radius:50%;background:var(--lav)}
+  .mbar>.mcta{flex:none;width:58px;height:58px;margin:0 6px;border-radius:50%;background:var(--lav);color:#fff;box-shadow:0 8px 20px rgba(31,107,255,.45);transition:transform .2s}
+  .mbar>.mcta svg{width:28px;height:28px;stroke:#fff;stroke-width:2}
+  .mbar>.mcta.open{transform:rotate(45deg)}
+  .mbar .n{position:absolute;top:2px;right:calc(50% - 22px);min-width:16px;height:16px;border-radius:8px;background:var(--org);color:#2a1408;font:700 10px/16px var(--sans);text-align:center;padding:0 4px}
+  .mpop{margin-bottom:14px;border-radius:26px;background:var(--card);border:1px solid var(--line);box-shadow:0 16px 40px rgba(13,19,48,.22);padding:6px 0;overflow:hidden}
+  .mpop[hidden]{display:none}
+  .mrow{display:flex;align-items:center;gap:16px;width:100%;border:0;background:none;padding:15px 22px;font:500 17px var(--sans);color:var(--ink);cursor:pointer;text-align:left}
+  .mrow svg{width:24px;height:24px;stroke:var(--lav);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .mrow.on,.mrow:active{background:color-mix(in srgb,var(--lav) 10%,transparent)}
+  main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#1f6bff"><link rel="apple-touch-icon" href="icon-192.png">
 </head>
@@ -889,8 +912,27 @@ function renderRingkasan(v){
   if(rk&&rk.el.isConnected){rk.root.render(RE(Ringkasan,{tick:++tk}));return true}
   v.textContent="";const c=document.createElement("div");v.append(c);rk={el:c,root:ReactDOM.createRoot(c)};rk.root.render(RE(Ringkasan,{tick:++tk}));return true;
 }
+
+function renderMnav(){
+  let m=document.getElementById("mnav");if(!m){m=document.createElement("div");m.id="mnav";document.body.append(m)}
+  m.textContent="";
+  const go=k=>{tab=k;window.__calScrolled=0;closeM();render();if(k==="ig")pollIg();window.scrollTo(0,0)};
+  const pop=el("div","mpop");pop.hidden=true;pop.id="mpop";
+  const closeM=()=>{pop.hidden=true;cta.classList.remove("open")};
+  const ic=k=>'<svg viewBox="0 0 24 24">'+IC[k==="ringkasan"?"ring":k]+'</svg>';
+  const w=list("drack").filter(d=>!d.uploaded&&!d.approved&&!d.rejected).length;
+  const bar=el("div","mbar");
+  const item=k=>{const n=TABS.find(x=>x[0]===k)[1],b=el("button");b.title=n;b.setAttribute("aria-label",n);b.setAttribute("aria-current",String(k===tab));b.innerHTML=ic(k);if(k==="keputusan"&&w)b.append(el("span","n",String(w)));b.onclick=()=>go(k);return b};
+  const cta=el("button","mcta");cta.setAttribute("aria-label","Menu lainnya");cta.setAttribute("aria-haspopup","true");cta.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
+  cta.onclick=e=>{e.stopPropagation();const o=pop.hidden;pop.hidden=!o;cta.classList.toggle("open",o)};
+  ["sched","ig","naskah","analitik","komentar","usulan"].forEach(k=>{const n=TABS.find(x=>x[0]===k)[1],r=el("button","mrow"+(k===tab?" on":""));r.innerHTML=ic(k);r.append(el("span",null,n));r.onclick=()=>go(k);pop.append(r)});
+  const rq=el("button","mrow mreq");rq.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';rq.append(el("span",null,"Minta update ke Claude"));rq.onclick=()=>{closeM();document.getElementById("reqfab").click()};pop.append(rq);
+  bar.append(item("ringkasan"),item("jadwal"),cta,item("keputusan"),item("live"));
+  m.append(pop,bar);
+  if(!window.__mnavBound){window.__mnavBound=1;document.addEventListener("click",e=>{const p=document.getElementById("mpop");if(p&&!p.hidden&&!p.contains(e.target)){p.hidden=true;const c=document.querySelector(".mcta");c&&c.classList.remove("open")}})}
+}
 function renderTabs(){
-  const t=$("#tabs");t.textContent="";updateBell();
+  const t=$("#tabs");t.textContent="";updateBell();renderMnav();
   const w=list("drack").filter(d=>!d.uploaded&&!d.approved&&!d.rejected).length;
   TABS.forEach(([k,n])=>{
     const b=el("button");b.setAttribute("role","tab");b.setAttribute("aria-selected",String(k===tab));
