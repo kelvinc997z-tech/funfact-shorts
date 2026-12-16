@@ -51,12 +51,32 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Dalam bahasa setempat ia disebut uhang pandak.",
+   "show": "Dalam bahasa setempat ia disebut uhang pandak.",
+   "sfx": "",
+   "shots": [
+    "dense misty Sumatran rainforest with tall trees at dawn, no people"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Laporan tentangnya ada setidaknya seratus tahun.",
    "show": "Laporan tentangnya ada setidaknya seratus tahun.",
    "label": "",
    "sfx": "rising",
    "shots": [
     "an old forest map and a lantern on a wooden table"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Tahun 1923, seorang surveyor Belanda mengaku melihatnya di dahan pohon.",
+   "show": "Tahun 1923, seorang surveyor Belanda mengaku melihatnya di dahan pohon.",
+   "sfx": "",
+   "shots": [
+    "a dark shape on a high tree branch in a foggy jungle, silhouette, unclear"
    ]
   },
   {
@@ -71,12 +91,32 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Kawasan Taman Nasional Kerinci Seblat, di Bukit Barisan.",
+   "show": "Kawasan Taman Nasional Kerinci Seblat, di Bukit Barisan.",
+   "sfx": "",
+   "shots": [
+    "volcanic mountain peak above jungle clouds, Sumatra"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Tinggi yang dilaporkan sekitar 80 sampai 150 sentimeter.",
    "show": "Tinggi yang dilaporkan sekitar 80 sampai 150 sentimeter.",
    "label": "",
    "sfx": "",
    "shots": [
     "a camera trap strapped to a tree in a rainforest"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Saksi menyebut tubuhnya ditutupi bulu pendek.",
+   "show": "Saksi menyebut tubuhnya ditutupi bulu pendek.",
+   "sfx": "",
+   "shots": [
+    "blurry footprints on muddy jungle trail, mist"
    ]
   },
   {
@@ -144,7 +184,7 @@
  ],
  "teaser": {
   "text": "Banyak saksi, belum ada bukti 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#040a05",
