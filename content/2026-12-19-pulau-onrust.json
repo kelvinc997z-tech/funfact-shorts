@@ -50,6 +50,17 @@
   },
   {
    "speaker": "n",
+   "say": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
+   "show": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark jetty at night with fog and a single lantern"
+   ],
+   "caption": "SEJARAH NYATA"
+  },
+  {
+   "speaker": "n",
    "say": "Namanya berarti tak pernah tenang.",
    "show": "Namanya berarti tak pernah tenang.",
    "label": "",
@@ -57,7 +68,49 @@
    "shots": [
     "empty old brick barracks on a quiet island with palm trees"
    ],
+   "caption": "TAK PERNAH TENANG"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Tahun 1770, kapal penjelajah James Cook pun sempat singgah di sini.",
+   "show": "Tahun 1770, kapal penjelajah James Cook pun sempat singgah di sini.",
+   "sfx": "",
+   "shots": [
+    "an old sailing ship anchored near a small tropical island, dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Inggris menghancurkannya dua kali, tahun 1800 dan 1810.",
+   "show": "Inggris menghancurkannya dua kali, tahun 1800 dan 1810.",
+   "sfx": "",
+   "shots": [
+    "burnt ruins of a colonial fort on an island, smoke and mist, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dari 1911 sampai 1933, jemaah haji dikarantina di sini.",
+   "show": "Dari 1911 sampai 1933, jemaah haji dikarantina di sini.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rows of empty old barracks beds in a dim colonial building, no people"
+   ],
    "caption": "KARANTINA HAJI"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Saat Perang Dunia Kedua, pulau ini menjadi kamp tawanan.",
+   "show": "Saat Perang Dunia Kedua, pulau ini menjadi kamp tawanan.",
+   "sfx": "",
+   "shots": [
+    "rusty barbed wire fence on an empty island at dusk, no people"
+   ],
+   "caption": "KAMP TAWANAN"
   },
   {
    "speaker": "n",
@@ -82,17 +135,6 @@
   },
   {
    "speaker": "n",
-   "say": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
-   "show": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
-   "label": "",
-   "sfx": "whisper",
-   "shots": [
-    "a dark jetty at night with fog and a single lantern"
-   ],
-   "caption": "SEJARAH NYATA"
-  },
-  {
-   "speaker": "n",
    "say": "Kini ia menjadi taman purbakala yang dilindungi.",
    "show": "Kini ia menjadi taman purbakala yang dilindungi.",
    "label": "",
@@ -101,16 +143,6 @@
     "an island at calm daylight with clear water"
    ],
    "caption": "DILINDUNGI"
-  },
-  {
-   "speaker": "n",
-   "say": "Kini pulau ini dijaga sebagai cagar budaya.",
-   "show": "Kini pulau ini dijaga sebagai cagar budaya.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a tidy heritage island park with old ruins, morning light"
-   ]
   },
   {
    "speaker": "n",
@@ -145,7 +177,7 @@
  ],
  "teaser": {
   "text": "Namanya saja berarti tak pernah tenang 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#04060a",
