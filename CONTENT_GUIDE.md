@@ -11,7 +11,7 @@ Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `
 Setiap video = **film pendek horor penuh layar dengan satu narator**: adegan sinematik AI berganti-ganti dengan gerak kamera pelan, kartu judul, kartu lokasi terketik, letterbox, grain, subtitle di bawah. Format duo kartun Dr. Waru & Ucup **tidak dipakai lagi** (`style: "horror"` hanya untuk arsip). Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
 - `"style": "film"`, `"kind": "fakta"` atau `"kisah"`, `"series"` (judul seri di kartu judul: "Fakta Seram" atau "Kisah Horor Klasik Indonesia" / "Kisah Nyata"), `"hook"` (≤ 28 karakter HURUF BESAR, tampil di kartu judul).
 - Salin blok `"cast"` PERSIS dari contoh (satu narator `"n"`, suara berat dan pelan). Semua segmen `"speaker": "n"`.
-- **Naskah 450–760 karakter total** di semua `say` (narator pelan: ±450 karakter = 40 detik, ±750 karakter = 1 menit 15 detik; jangan lewat 760). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
+- **Naskah ±600–760 karakter total (target ±1 menit)** di semua `say` (narator pelan: ±450 karakter = 40 detik, ±750 karakter = 1 menit 15 detik; jangan lewat 760). Tiap `say` ≤ 15 kata, kalimat pendek, pakai "..." untuk jeda dramatis.
 - **Aturan retensi (wajib):**
   - **Detik pertama langsung mengejutkan**: segmen 0 ≤ 8 kata, langsung klaim/pertanyaan paling seram ("Kota ini... dinamai dari hantu."). Tanpa salam, tanpa "tahukah kamu", tanpa pengantar.
   - **Durasi 35–75 detik** (total `say` 450–760 karakter). Panjang hanya kalau tiap kalimat tetap membawa informasi baru; kalau mulai berputar, potong. Retensi lebih penting dari durasi.

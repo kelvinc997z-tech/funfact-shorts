@@ -60,6 +60,16 @@
    "caption": "SITUS MEGALITIK"
   },
   {
+   "say": "Lima terasnya dicapai lewat sekitar 370 anak tangga batu andesit.",
+   "sfx": "",
+   "shots": [
+    "a long steep flight of old andesite stone steps up a misty green hill, no people"
+   ],
+   "speaker": "n",
+   "show": "Lima terasnya dicapai lewat sekitar 370 anak tangga batu andesit.",
+   "label": ""
+  },
+  {
    "speaker": "n",
    "say": "Penelitian sempat mengusulkan usianya sangat tua.",
    "show": "Penelitian sempat mengusulkan usianya sangat tua.",
@@ -79,6 +89,16 @@
     "an old notebook with sketches of stone terraces in lamplight"
    ],
    "caption": "MASIH DIPERDEBATKAN"
+  },
+  {
+   "say": "Uji karbon menunjukkan sebagian situs berusia sekitar 500 sampai 200 Sebelum Masehi.",
+   "sfx": "",
+   "shots": [
+    "close-up of weathered stone columns with soil samples in small bags, no people"
+   ],
+   "speaker": "n",
+   "show": "Uji karbon menunjukkan sebagian situs berusia sekitar 500 sampai 200 Sebelum Masehi.",
+   "label": ""
   },
   {
    "speaker": "n",
@@ -145,7 +165,7 @@
  ],
  "teaser": {
   "text": "Usianya masih diperdebatkan ahli 😨",
-  "segment": 4
+  "segment": 5
  },
  "theme": {
   "bg1": "#070806",
