@@ -1,6 +1,6 @@
 """Bangun data dasbor: site/data/scripts.json (dari content/ dan content-drack/) dan
 site/data/stats.json (statistik YouTube, bila env token tersedia)."""
-import shutil, glob, json, os, re, urllib.parse, urllib.request, datetime
+import shutil, glob, json, os, re, sys, urllib.error, urllib.parse, urllib.request, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *p: os.path.join(ROOT, *p)
 WIB = datetime.timezone(datetime.timedelta(hours=7))
@@ -59,9 +59,15 @@ def yt(cid, secret, rt, label):
     tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
     def api(path):
         r = urllib.request.Request("https://www.googleapis.com/youtube/v3/" + path, headers={"Authorization": "Bearer " + tok})
-        return json.load(urllib.request.urlopen(r))
-    ch = api("channels?part=statistics,snippet&mine=true")["items"][0]
-    ids = [i["id"]["videoId"] for i in api("search?part=id&forMine=true&type=video&maxResults=50")["items"]]
+        try:
+            return json.load(urllib.request.urlopen(r))
+        except urllib.error.HTTPError as e:
+            print("YouTube API", e.code, path.split("?")[0], e.read()[:300].decode("utf-8", "replace"), file=sys.stderr)
+            raise
+    ch = api("channels?part=statistics,snippet,contentDetails&mine=true")["items"][0]
+    # daftar unggahan lewat playlist (1 unit kuota); search.list memakan 100 unit per panggilan
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids = [i["contentDetails"]["videoId"] for i in api("playlistItems?part=contentDetails&maxResults=50&playlistId=" + up)["items"]]
     vids = []
     for v in api("videos?part=snippet,statistics&id=" + ",".join(ids))["items"]:
         s = v["statistics"]
@@ -93,13 +99,25 @@ def build_stats():
     cid, sec = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
     if not (cid and sec):
         return
+    sp = J("site", "data", "stats.json")
+    old = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
     st = {"at": datetime.datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB")}
+    failed = False
     for k, env in (("kokoh", "YT_REFRESH_TOKEN"), ("drack", "YT_REFRESH_TOKEN_DRACK")):
         if os.environ.get(env):
-            st[k] = yt(cid, sec, os.environ[env], k)
-    json.dump(st, open(J("site", "data", "stats.json"), "w", encoding="utf-8"), ensure_ascii=False)
-    json.dump(VIDS, open(J("site", "data", "videos.json"), "w", encoding="utf-8"))
-    if "kokoh" in st and "drack" in st:
+            try:
+                st[k] = yt(cid, sec, os.environ[env], k)
+            except Exception as e:
+                # kuota atau token bermasalah: pakai angka sebelumnya, jangan gagalkan seluruh sinkron (naskah dan jadwal tetap diperbarui)
+                print("PERINGATAN: stats", k, "gagal:", e, file=sys.stderr); failed = True
+                if k in old:
+                    st[k] = old[k]; st["at_" + k] = old.get("at_" + k, old.get("at"))
+    json.dump(st, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
+    vp = J("site", "data", "videos.json")
+    if failed and os.path.exists(vp):
+        VIDS.update({i: v for i, v in json.load(open(vp, encoding="utf-8")).items() if i not in VIDS})
+    json.dump(VIDS, open(vp, "w", encoding="utf-8"))
+    if "kokoh" in st and "drack" in st and not failed:
         hp = J("site", "data", "history.json")
         h = json.load(open(hp)) if os.path.exists(hp) else []
         h.append({"t": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
