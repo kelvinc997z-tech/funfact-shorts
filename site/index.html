@@ -557,6 +557,10 @@ a{color:var(--lav)}
 }
 .nfenable{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:0 0 8px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;font-size:12.5px;color:var(--mute)}
 .nfenable button{border:0;border-radius:999px;padding:6px 12px;background:var(--lav);color:var(--lavink);font:600 12.5px var(--sans);cursor:pointer}
+
+.dch.s{height:204px;padding:0}
+.dch.s .dc::before,.dch.s .dc i{-webkit-mask:radial-gradient(circle,#000 2.6px,transparent 3.1px) center bottom/10px 12px;mask:radial-gradient(circle,#000 2.6px,transparent 3.1px) center bottom/10px 12px}
+.anch .dch.s{height:204px}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -733,14 +737,9 @@ function Line({ch,set}){
   let body;
   if(pts.length<2)body=RE("div",{className:"empty"},"Grafik mulai terbentuk setelah dua pembacaan. Pembacaan pertama: "+(pts[0]!=null?fmt(pts[0])+" subscriber.":"belum ada."));
   else{
-    const W=300,H=170,lo=Math.min(...pts),hi=Math.max(...pts),r=hi-lo||1;
-    const xy=pts.map((v,i)=>[8+i/(pts.length-1)*(W-16),H-24-((v-lo)/r)*(H-52)]),d=xy.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(""),L=xy[xy.length-1];
-    body=RE("svg",{viewBox:"0 0 "+W+" "+H,className:"chart",preserveAspectRatio:"none",role:"img","aria-label":"Tren subscriber"},
-      RE("line",{x1:0,x2:W,y1:H-24,y2:H-24,stroke:"var(--line)"}),RE("line",{x1:0,x2:W,y1:28,y2:28,stroke:"var(--line)"}),
-      RE("path",{d:d+"L"+L[0]+" "+(H-24)+"L"+xy[0][0]+" "+(H-24)+"Z",fill:"var(--lav)",className:"area"+(go?" on":"")}),
-      RE("path",{d,fill:"none",stroke:"var(--lav)",strokeWidth:2.5,pathLength:1,className:"ln"+(go?" on":""),vectorEffect:"non-scaling-stroke",strokeLinejoin:"round"}),
-      RE("circle",{cx:L[0],cy:L[1],r:5,fill:"var(--card)",stroke:"var(--org)",strokeWidth:2.5,className:"dotp"+(go?" on":"")}),
-      );
+    const lo=Math.min(...pts),hi=Math.max(...pts),sl=pts.slice(-24);
+    body=RE("div",{className:"dch s",role:"img","aria-label":"Tren subscriber",style:{gridTemplateColumns:"repeat("+sl.length+",10px)"}},sl.map((v,i)=>{const k=Math.max(1,Math.round((v-lo)/(hi-lo||1)*16));
+      return RE("div",{key:i,className:"dc"+(i===sl.length-1?" hot":""),title:fmt(v)},RE("i",{style:{height:(go?k*12:0)+"px",transitionDelay:(i*14)+"ms"}}))}));
     body=RE(React.Fragment,null,body,RE("div",{className:"lblrow"},RE("span",null,"Terendah "+fmt(lo)),RE("b",null,"Kini "+fmt(pts[pts.length-1])),RE("span",null,"Tertinggi "+fmt(hi))));
   }
   return RE("section",{className:"card c3 rise",style:{"--i":3}},RE(Hd,{t:"Tren subscriber",s:"Dibaca tiap jam",r:RE(Seg,{v:ch,set})}),body);
@@ -1241,13 +1240,9 @@ function tile(n,t,sub){const e=el("div","tile");e.append(el("b",null,n),el("span
 function lineChart(pts,color,fmtv){
   const W=640,H=170,P=8,box=el("div","anch");
   if(!pts.length||pts.every(x=>!x.v)){box.append(el("div","empty","Belum ada data pada rentang ini."));return box}
-  const mx=Math.max(1,...pts.map(x=>x.v)),n=pts.length,X=i=>P+(n<2?0:i*(W-2*P)/(n-1)),Y=v=>H-P-(v/mx)*(H-2*P-6);
-  const s=svg(W,H);s.style.width="100%";s.style.height="170px";
-  for(let k=0;k<=3;k++){se(s,"line",{x1:P,x2:W-P,y1:Y(mx*k/3),y2:Y(mx*k/3),stroke:"currentColor","stroke-opacity":".1"})}
-  let d="M"+X(0)+" "+Y(pts[0].v);pts.forEach((x,i)=>{if(i)d+=" L"+X(i)+" "+Y(x.v)});
-  se(s,"path",{d:d+" L"+X(n-1)+" "+(H-P)+" L"+X(0)+" "+(H-P)+" Z",fill:color,"fill-opacity":".16"});
-  se(s,"path",{d,fill:"none",stroke:color,"stroke-width":"2.5","stroke-linejoin":"round","stroke-linecap":"round","vector-effect":"non-scaling-stroke"});
-  box.append(s);
+  const mx=Math.max(1,...pts.map(x=>x.v)),n=pts.length,P2=pts.slice(-36),g=el("div","dch s");g.style.gridTemplateColumns="repeat("+P2.length+",10px)";g.setAttribute("role","img");
+  P2.forEach(x=>{const c=el("div","dc"+(x.v===mx?" hot":"")),i=el("i");i.style.height=Math.max(x.v?1:0,Math.round(x.v/mx*16))*12+"px";c.title=x.d+": "+(fmtv||fmt)(x.v);c.append(i);g.append(c)});
+  box.append(g);
   const ft=el("div","anft"),f=fmtv||fmt;
   ft.append(el("span",null,pts[0].d),el("span",null,"tertinggi "+f(mx)),el("span",null,pts[n-1].d));box.append(ft);
   return box;
