@@ -1609,7 +1609,7 @@ $("#reqform").onsubmit=async e=>{
   document.getElementById("theme").onclick=()=>{const n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}paint()};
   mq.addEventListener&&mq.addEventListener("change",paint);paint();
 })();
-render();load().then(()=>{pollLive();pollIg();loadRs();loadNf();loadMarks()});setInterval(pollLive,300000);setInterval(pollIg,60000);setInterval(()=>{if(!document.hidden)loadNf()},120000);setInterval(()=>{if(!document.hidden&&RS&&(RS.running||[]).length)loadRs()},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
+render();load().then(()=>{pollLive();pollIg();loadRs();loadNf();loadMarks()});setInterval(pollLive,900000);setInterval(pollIg,60000);setInterval(()=>{if(!document.hidden)loadNf()},120000);setInterval(()=>{if(!document.hidden&&RS&&(RS.running||[]).length)loadRs()},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
 </body>
 </html>
