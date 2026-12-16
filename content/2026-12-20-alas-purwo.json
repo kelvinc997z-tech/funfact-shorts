@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Konon, di hutan ini ada pintu gaib.",
-   "show": "Konon, di hutan ini ada pintu gaib.",
+   "say": "Konon, hutan ini rumah para roh leluhur.",
+   "show": "Konon, hutan ini rumah para roh leluhur.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -28,8 +28,8 @@
   },
   {
    "speaker": "n",
-   "say": "Alas Purwo, ujung timur Pulau Jawa.",
-   "show": "Alas Purwo, ujung timur Pulau Jawa.",
+   "say": "Alas Purwo, ujung tenggara Pulau Jawa.",
+   "show": "Alas Purwo, ujung tenggara Pulau Jawa.",
    "label": "",
    "sfx": "whisper",
    "shots": [
@@ -40,8 +40,8 @@
   },
   {
    "speaker": "n",
-   "say": "Namanya sering diartikan hutan yang paling awal.",
-   "show": "Namanya sering diartikan hutan yang paling awal.",
+   "say": "Namanya berarti hutan pertama, atau hutan purba.",
+   "show": "Namanya berarti hutan pertama, atau hutan purba.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -50,8 +50,8 @@
   },
   {
    "speaker": "n",
-   "say": "Kini ia berstatus taman nasional.",
-   "show": "Kini ia berstatus taman nasional.",
+   "say": "Ia ditetapkan sebagai taman nasional pada 1992.",
+   "show": "Ia ditetapkan sebagai taman nasional pada 1992.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -81,8 +81,8 @@
   },
   {
    "speaker": "n",
-   "say": "Warga percaya ada pintu menuju alam gaib.",
-   "show": "Warga percaya ada pintu menuju alam gaib.",
+   "say": "Banyak warga meyakini roh leluhur bersemayam di sini.",
+   "show": "Banyak warga meyakini roh leluhur bersemayam di sini.",
    "label": "",
    "sfx": "whisper",
    "shots": [
@@ -92,8 +92,8 @@
   },
   {
    "speaker": "n",
-   "say": "Tak ada bukti ilmiah untuk pintu itu.",
-   "show": "Tak ada bukti ilmiah untuk pintu itu.",
+   "say": "Tak ada bukti ilmiah untuk keyakinan itu.",
+   "show": "Tak ada bukti ilmiah untuk keyakinan itu.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -137,15 +137,15 @@
   "https://id.wikipedia.org/wiki/Taman_Nasional_Alas_Purwo",
   "https://en.wikipedia.org/wiki/Alas_Purwo_National_Park"
  ],
- "title": "Alas Purwo Banyuwangi: Hutan yang Dipercaya sebagai Pintu Gaib 😨 #shorts",
+ "title": "Alas Purwo Banyuwangi: Hutan Purba yang Dipercaya Angker 😨 #shorts",
  "hook": "HUTAN PERTAMA DI JAWA",
- "description": "Alas Purwo di Banyuwangi adalah taman nasional. Warga percaya hutannya punya pintu gaib, tapi itu hanya kepercayaan.\n\nTaman nasionalnya nyata. Cerita pintu gaib adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Taman_Nasional_Alas_Purwo\n- https://en.wikipedia.org/wiki/Alas_Purwo_National_Park\n\n#faktaseram #misteri #alaspurwo #shorts",
+ "description": "Alas Purwo di Banyuwangi adalah taman nasional. Warga percaya hutannya tempat roh leluhur, tapi itu hanya kepercayaan.\n\nTaman nasionalnya nyata. Keyakinan tentang roh leluhur adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Taman_Nasional_Alas_Purwo\n- https://en.wikipedia.org/wiki/Alas_Purwo_National_Park\n\n#faktaseram #misteri #alaspurwo #shorts",
  "tags": [
   "alas purwo",
   "banyuwangi",
   "taman nasional",
   "hutan angker",
-  "pintu gaib",
+  "roh leluhur",
   "misteri nusantara",
   "legenda indonesia",
   "tempat angker",
@@ -153,7 +153,7 @@
   "misteri indonesia"
  ],
  "teaser": {
-  "text": "Konon, hutan ini punya pintu gaib 😨",
+  "text": "Konon, hutan ini rumah roh leluhur 😨",
   "segment": 3
  },
  "theme": {
@@ -165,12 +165,12 @@
  "atmos": "spores",
  "thumbnail": {
   "top": "MISTERI NUSANTARA · BANYUWANGI",
-  "big": "HUTAN PINTU GAIB",
+  "big": "HUTAN PURBA ANGKER",
   "emoji": "🌲"
  },
  "comment": "Kamu berani masuk hutan ini? 🌲 Tulis di bawah 👇",
  "en": {
   "title": "Alas Purwo: The Forest Said to Hold a Hidden Gate 😨 #shorts",
-  "description": "Alas Purwo in Banyuwangi is a national park. The hidden gate is only local belief, not fact."
+  "description": "Alas Purwo in Banyuwangi is a national park. The belief in ancestral spirits is only local belief, not fact."
  }
 }

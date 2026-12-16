@@ -40,8 +40,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ia sebenarnya bukit kecil, bukan gunung tinggi.",
-   "show": "Ia sebenarnya bukit kecil, bukan gunung tinggi.",
+   "say": "Ia sebuah bukit di tepi Waduk Kedungombo.",
+   "show": "Ia sebuah bukit di tepi Waduk Kedungombo.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -82,25 +82,25 @@
   },
   {
    "speaker": "n",
-   "say": "Lalu tumbuh kebiasaan ziarah pada malam tertentu.",
-   "show": "Lalu tumbuh kebiasaan ziarah pada malam tertentu.",
+   "say": "Lalu tumbuh kebiasaan ziarah pada hari Jumat Pon.",
+   "show": "Lalu tumbuh kebiasaan ziarah pada hari Jumat Pon.",
    "label": "",
    "sfx": "whisper",
    "shots": [
     "a hill path lit by lanterns at night, no people"
    ],
-   "caption": "MALAM JUMAT PON"
+   "caption": "JUMAT PON"
   },
   {
    "speaker": "n",
-   "say": "Sebagian ritual yang berkembang banyak dikritik.",
-   "show": "Sebagian ritual yang berkembang banyak dikritik.",
+   "say": "Sebagian ritual yang berkembang di sana dilarang pemerintah.",
+   "show": "Sebagian ritual yang berkembang di sana dilarang pemerintah.",
    "label": "",
    "sfx": "",
    "shots": [
     "an empty ritual hall with dim light"
    ],
-   "caption": "DIKRITIK TOKOH AGAMA DAN BUDAYA"
+   "caption": "RITUAL DILARANG PEMERINTAH"
   },
   {
    "speaker": "n",
@@ -139,9 +139,9 @@
   "https://id.wikipedia.org/wiki/Gunung_Kemukus",
   "https://en.wikipedia.org/wiki/Gunung_Kemukus"
  ],
- "title": "Gunung Kemukus Sragen: Ziarah Malam Jumat Pon yang Kontroversial 😨 #shorts",
+ "title": "Gunung Kemukus Sragen: Ziarah Jumat Pon yang Kontroversial 😨 #shorts",
  "hook": "ZIARAH YANG DIPERDEBATKAN",
- "description": "Gunung Kemukus di Sragen adalah tempat ziarah dengan legenda Pangeran Samudro. Ritualnya kontroversial dan banyak dikritik.\n\nTempatnya nyata. Kisah Pangeran Samudro adalah legenda, dan ritual yang berkembang di sana banyak dikritik.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Kemukus\n- https://en.wikipedia.org/wiki/Gunung_Kemukus\n\n#faktaseram #misteri #gunungkemukus #shorts",
+ "description": "Gunung Kemukus di Sragen adalah tempat ziarah dengan legenda Pangeran Samudro. Sebagian ritualnya kontroversial dan dilarang pemerintah.\n\nTempatnya nyata. Kisah Pangeran Samudro adalah legenda, dan sebagian ritual yang berkembang di sana dilarang pemerintah.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Kemukus\n- https://en.wikipedia.org/wiki/Gunung_Kemukus\n\n#faktaseram #misteri #gunungkemukus #shorts",
  "tags": [
   "gunung kemukus",
   "sragen",
@@ -173,6 +173,6 @@
  "comment": "Kamu pernah dengar tempat ini? ⛰️ Tulis di bawah 👇",
  "en": {
   "title": "Gunung Kemukus Sragen: The Controversial Pilgrimage 😨 #shorts",
-  "description": "Gunung Kemukus in Sragen is a pilgrimage place with the legend of Prince Samudro. Its rituals are controversial."
+  "description": "Gunung Kemukus in Sragen is a pilgrimage place with the legend of Prince Samudro. Some of its rituals are controversial and banned."
  }
 }

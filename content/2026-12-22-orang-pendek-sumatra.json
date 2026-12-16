@@ -51,8 +51,8 @@
   },
   {
    "speaker": "n",
-   "say": "Laporan tentangnya sudah ada sejak lama.",
-   "show": "Laporan tentangnya sudah ada sejak lama.",
+   "say": "Laporan tentangnya ada setidaknya seratus tahun.",
+   "show": "Laporan tentangnya ada setidaknya seratus tahun.",
    "label": "",
    "sfx": "rising",
    "shots": [
@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Peneliti pernah mencari jejak dan bukti.",
-   "show": "Peneliti pernah mencari jejak dan bukti.",
+   "say": "Tinggi yang dilaporkan sekitar 80 sampai 150 sentimeter.",
+   "show": "Tinggi yang dilaporkan sekitar 80 sampai 150 sentimeter.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -92,8 +92,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ilmuwan menyebutnya kriptid, makhluk yang belum terbukti.",
-   "show": "Ilmuwan menyebutnya kriptid, makhluk yang belum terbukti.",
+   "say": "Ia digolongkan kriptid, makhluk yang belum terbukti.",
+   "show": "Ia digolongkan kriptid, makhluk yang belum terbukti.",
    "label": "",
    "sfx": "whisper",
    "shots": [

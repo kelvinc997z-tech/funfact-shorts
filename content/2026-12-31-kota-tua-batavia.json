@@ -40,8 +40,8 @@
   },
   {
    "speaker": "n",
-   "say": "Batavia didirikan VOC pada tahun 1619.",
-   "show": "Batavia didirikan VOC pada tahun 1619.",
+   "say": "VOC merebut Jayakarta tahun 1619, lalu membangun Batavia.",
+   "show": "VOC merebut Jayakarta tahun 1619, lalu membangun Batavia.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Dulu ada ruang tahanan di bagian bawahnya.",
-   "show": "Dulu ada ruang tahanan di bagian bawahnya.",
+   "say": "Di bawahnya ada bekas penjara bawah tanah.",
+   "show": "Di bawahnya ada bekas penjara bawah tanah.",
    "label": "",
    "sfx": "silence",
    "shots": [
@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Dari situ muncul cerita suara dan bayangan.",
-   "show": "Dari situ muncul cerita suara dan bayangan.",
+   "say": "Gedung tua seperti ini sering dikaitkan dengan cerita hantu.",
+   "show": "Gedung tua seperti ini sering dikaitkan dengan cerita hantu.",
    "label": "",
    "sfx": "whisper",
    "shots": [
@@ -113,8 +113,8 @@
   },
   {
    "speaker": "n",
-   "say": "Kini kawasan itu ramai oleh wisatawan dan pencinta sejarah.",
-   "show": "Kini kawasan itu ramai oleh wisatawan dan pencinta sejarah.",
+   "say": "Kini alun-alun itu menjadi kawasan wisata.",
+   "show": "Kini alun-alun itu menjadi kawasan wisata.",
    "label": "",
    "sfx": "",
    "shots": [

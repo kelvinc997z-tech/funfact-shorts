@@ -50,8 +50,8 @@
   },
   {
    "speaker": "n",
-   "say": "Pesawat turun mendekati lereng gunung.",
-   "show": "Pesawat turun mendekati lereng gunung.",
+   "say": "Pilot meminta turun dari 10.000 ke 6.000 kaki.",
+   "show": "Pilot meminta turun dari 10.000 ke 6.000 kaki.",
    "label": "",
    "sfx": "rising",
    "shots": [
@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Tim SAR menemukan puing di lereng Salak.",
-   "show": "Tim SAR menemukan puing di lereng Salak.",
+   "say": "Reruntuhan pesawat ditemukan esoknya di Gunung Salak.",
+   "show": "Reruntuhan pesawat ditemukan esoknya di Gunung Salak.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -81,8 +81,8 @@
   },
   {
    "speaker": "n",
-   "say": "Penyelidik resmi memaparkan faktor manusia dan situasi di kokpit.",
-   "show": "Penyelidik resmi memaparkan faktor manusia dan situasi di kokpit.",
+   "say": "Menurut hasil penyelidikan, peringatan medan dimatikan dan kru terganggu.",
+   "show": "Menurut hasil penyelidikan, peringatan medan dimatikan dan kru terganggu.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -92,25 +92,25 @@
   },
   {
    "speaker": "n",
-   "say": "Warga lalu bercerita tentang Salak yang angker.",
-   "show": "Warga lalu bercerita tentang Salak yang angker.",
+   "say": "Laporan akhirnya diumumkan pada Desember 2012.",
+   "show": "Laporan akhirnya diumumkan pada Desember 2012.",
    "label": "",
    "sfx": "whisper",
    "shots": [
     "a dark misty mountain forest at night with a faint glow"
    ],
-   "caption": "KEPERCAYAAN WARGA"
+   "caption": "LAPORAN RESMI"
   },
   {
    "speaker": "n",
-   "say": "Cerita itu bukan penyebab kecelakaan.",
-   "show": "Cerita itu bukan penyebab kecelakaan.",
+   "say": "Ini kecelakaan dengan penjelasan resmi, bukan misteri gaib.",
+   "show": "Ini kecelakaan dengan penjelasan resmi, bukan misteri gaib.",
    "label": "",
    "sfx": "",
    "shots": [
     "a calm mountain at clear sunrise"
    ],
-   "caption": "BUKAN FAKTA"
+   "caption": "KASUS RESMI"
   },
   {
    "speaker": "n",
@@ -138,9 +138,9 @@
   "https://id.wikipedia.org/wiki/Kecelakaan_Sukhoi_Superjet_100_di_Gunung_Salak",
   "https://en.wikipedia.org/wiki/2012_Sukhoi_Superjet_100_crash"
  ],
- "title": "Sukhoi 2012 di Gunung Salak: Kisah Nyata dan Kepercayaan Warga 😨 #shorts",
+ "title": "Sukhoi 2012 di Gunung Salak: Kecelakaan Nyata yang Diselidiki Resmi 😨 #shorts",
  "hook": "SAAT PESAWAT MENGHILANG",
- "description": "Pada 9 Mei 2012 pesawat Sukhoi Superjet 100 jatuh di Gunung Salak. Kepercayaan warga tentang Salak hanyalah cerita.\n\nKecelakaan ini nyata dan diselidiki resmi. Cerita angker Gunung Salak adalah kepercayaan warga, bukan penyebab kecelakaan.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Kecelakaan_Sukhoi_Superjet_100_di_Gunung_Salak\n- https://en.wikipedia.org/wiki/2012_Sukhoi_Superjet_100_crash\n\n#faktaseram #misteri #sukhoigunungsalak #shorts",
+ "description": "Pada 9 Mei 2012 pesawat Sukhoi Superjet 100 jatuh di Gunung Salak. Penyebabnya sudah diselidiki secara resmi.\n\nKecelakaan ini nyata dan diselidiki resmi. Penyebabnya sudah diselidiki KNKT, bukan hal gaib.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Kecelakaan_Sukhoi_Superjet_100_di_Gunung_Salak\n- https://en.wikipedia.org/wiki/2012_Sukhoi_Superjet_100_crash\n\n#faktaseram #misteri #sukhoigunungsalak #shorts",
  "tags": [
   "sukhoi",
   "gunung salak",
@@ -149,7 +149,7 @@
   "knkt",
   "misteri nusantara",
   "misteri indonesia",
-  "tempat angker",
+  "knkt",
   "fakta seram",
   "sejarah indonesia"
  ],
@@ -171,7 +171,7 @@
  },
  "comment": "Kamu ingat kejadian ini? ✈️ Tulis di bawah 👇",
  "en": {
-  "title": "Sukhoi 2012 at Mount Salak: Fact and Local Belief 😨 #shorts",
-  "description": "On 9 May 2012 a Sukhoi Superjet 100 crashed on Mount Salak. The local mystery stories are belief, not the cause."
+  "title": "Sukhoi 2012 at Mount Salak: A Real Crash, Officially Investigated 😨 #shorts",
+  "description": "On 9 May 2012 a Sukhoi Superjet 100 crashed on Mount Salak. The cause was investigated officially."
  }
 }

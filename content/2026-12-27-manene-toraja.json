@@ -51,8 +51,8 @@
   },
   {
    "speaker": "n",
-   "say": "Keluarga berkumpul dengan penuh rasa hormat.",
-   "show": "Keluarga berkumpul dengan penuh rasa hormat.",
+   "say": "Tetua adat membacakan doa, dan keluarga berkumpul.",
+   "show": "Tetua adat membacakan doa, dan keluarga berkumpul.",
    "label": "",
    "sfx": "rising",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Mereka membersihkan dan merawat makam keluarga.",
-   "show": "Mereka membersihkan dan merawat makam keluarga.",
+   "say": "Leluhur dirawat, dan pakaiannya diganti dengan kain baru.",
+   "show": "Leluhur dirawat, dan pakaiannya diganti dengan kain baru.",
    "label": "",
    "sfx": "silence",
    "shots": [
@@ -81,8 +81,8 @@
   },
   {
    "speaker": "n",
-   "say": "Biasanya digelar setelah masa panen.",
-   "show": "Biasanya digelar setelah masa panen.",
+   "say": "Biasanya digelar sekali dalam tiga sampai empat tahun.",
+   "show": "Biasanya digelar sekali dalam tiga sampai empat tahun.",
    "label": "",
    "sfx": "",
    "shots": [

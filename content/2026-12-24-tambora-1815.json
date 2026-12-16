@@ -40,8 +40,8 @@
   },
   {
    "speaker": "n",
-   "say": "Letusannya salah satu yang terbesar dalam sejarah tercatat.",
-   "show": "Letusannya salah satu yang terbesar dalam sejarah tercatat.",
+   "say": "Letusannya yang terbesar dalam sejarah tercatat.",
+   "show": "Letusannya yang terbesar dalam sejarah tercatat.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Kerajaan Tambora ikut terkubur oleh abu panas.",
-   "show": "Kerajaan Tambora ikut terkubur oleh abu panas.",
+   "say": "Desa Tambora ikut lenyap tersapu letusan.",
+   "show": "Desa Tambora ikut lenyap tersapu letusan.",
    "label": "",
    "sfx": "silence",
    "shots": [
@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ratusan tahun kemudian, sisa kerajaan itu ditemukan.",
-   "show": "Ratusan tahun kemudian, sisa kerajaan itu ditemukan.",
+   "say": "Pada tahun 2004, sisa pemukiman terkubur ditemukan.",
+   "show": "Pada tahun 2004, sisa pemukiman terkubur ditemukan.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -127,9 +127,9 @@
   "https://id.wikipedia.org/wiki/Gunung_Tambora",
   "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
  ],
- "title": "Tambora 1815: Letusan Terbesar yang Mengubur Sebuah Kerajaan 😨 #shorts",
- "hook": "KERAJAAN YANG HILANG",
- "description": "Letusan Gunung Tambora di Sumbawa pada April 1815 adalah salah satu letusan terbesar dalam sejarah tercatat dan mengubur kerajaan Tambora.\n\nIni fakta sejarah dan sains, bukan legenda. Dampaknya terasa sampai tahun 1816, yang dijuluki tahun tanpa musim panas.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Tambora\n- https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora\n\n#faktaseram #misteri #tambora1815 #shorts",
+ "title": "Tambora 1815: Letusan Terbesar yang Melenyapkan Sebuah Desa 😨 #shorts",
+ "hook": "DESA YANG LENYAP",
+ "description": "Letusan Gunung Tambora di Sumbawa pada April 1815 adalah letusan terbesar dalam sejarah tercatat dan melenyapkan desa Tambora.\n\nIni fakta sejarah dan sains, bukan legenda. Dampaknya terasa sampai tahun 1816, yang dijuluki tahun tanpa musim panas.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Tambora\n- https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora\n\n#faktaseram #misteri #tambora1815 #shorts",
  "tags": [
   "tambora",
   "sumbawa",
@@ -155,12 +155,12 @@
  "atmos": "embers",
  "thumbnail": {
   "top": "MISTERI NUSANTARA · SUMBAWA",
-  "big": "KERAJAAN TERKUBUR",
+  "big": "DESA TERKUBUR",
   "emoji": "🌋"
  },
  "comment": "Kamu tahu soal letusan ini sebelumnya? 🌋 Tulis di bawah 👇",
  "en": {
   "title": "Tambora 1815: The Eruption That Buried a Kingdom 😨 #shorts",
-  "description": "The April 1815 eruption of Mount Tambora in Sumbawa was one of the largest in recorded history and buried the Tambora kingdom."
+  "description": "The April 1815 eruption of Mount Tambora in Sumbawa was the largest in recorded history and wiped out the village of Tambora."
  }
 }

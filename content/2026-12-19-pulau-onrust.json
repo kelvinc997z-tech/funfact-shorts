@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Banyak yang wafat di sana, dan dimakamkan di pulau itu.",
-   "show": "Banyak yang wafat di sana, dan dimakamkan di pulau itu.",
+   "say": "Pada tahun 1972, pulau ini ditetapkan sebagai pulau bersejarah.",
+   "show": "Pada tahun 1972, pulau ini ditetapkan sebagai pulau bersejarah.",
    "label": "",
    "sfx": "silence",
    "shots": [
@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Reruntuhan tua dan makam Belanda masih bisa ditemui.",
-   "show": "Reruntuhan tua dan makam Belanda masih bisa ditemui.",
+   "say": "Reruntuhan bangunan tua masih bisa ditemui.",
+   "show": "Reruntuhan bangunan tua masih bisa ditemui.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -82,25 +82,25 @@
   },
   {
    "speaker": "n",
-   "say": "Dari situ lahir cerita suara dan bayangan di malam hari.",
-   "show": "Dari situ lahir cerita suara dan bayangan di malam hari.",
+   "say": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
+   "show": "Pembangunan di pulau ini sudah dimulai sejak tahun 1613.",
    "label": "",
    "sfx": "whisper",
    "shots": [
     "a dark jetty at night with fog and a single lantern"
    ],
-   "caption": "KONON · CERITA WARGA"
+   "caption": "SEJARAH NYATA"
   },
   {
    "speaker": "n",
-   "say": "Tak ada bukti ilmiah untuk cerita itu.",
-   "show": "Tak ada bukti ilmiah untuk cerita itu.",
+   "say": "Kini ia menjadi taman purbakala yang dilindungi.",
+   "show": "Kini ia menjadi taman purbakala yang dilindungi.",
    "label": "",
    "sfx": "",
    "shots": [
     "an island at calm daylight with clear water"
    ],
-   "caption": "BUKAN FAKTA"
+   "caption": "DILINDUNGI"
   },
   {
    "speaker": "n",
@@ -128,9 +128,9 @@
   "https://id.wikipedia.org/wiki/Pulau_Onrust",
   "https://en.wikipedia.org/wiki/Onrust_Island"
  ],
- "title": "Pulau Onrust: Bekas Karantina Haji dan Galangan Kapal VOC 😨 #shorts",
+ "title": "Pulau Onrust: Galangan Kapal VOC dan Karantina Haji 🏝️ #shorts",
  "hook": "PULAU YANG TAK PERNAH TENANG",
- "description": "Pulau Onrust di Kepulauan Seribu dulu galangan kapal VOC dan karantina haji. Kisah gaibnya hanya konon.\n\nPulau ini nyata dan jadi cagar budaya. Cerita gaibnya adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Pulau_Onrust\n- https://en.wikipedia.org/wiki/Onrust_Island\n\n#faktaseram #misteri #pulauonrust #shorts",
+ "description": "Pulau Onrust di Kepulauan Seribu dulu galangan kapal VOC dan karantina haji. \n\nPulau ini nyata dan dilindungi sebagai kawasan bersejarah. Video ini hanya sejarah, tanpa cerita gaib yang tidak terbukti.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Pulau_Onrust\n- https://en.wikipedia.org/wiki/Onrust_Island\n\n#faktaseram #misteri #pulauonrust #shorts",
  "tags": [
   "pulau onrust",
   "kepulauan seribu",
@@ -139,7 +139,7 @@
   "sejarah jakarta",
   "misteri nusantara",
   "legenda indonesia",
-  "tempat angker",
+  "sejarah indonesia",
   "fakta seram",
   "misteri indonesia"
  ],
@@ -162,6 +162,6 @@
  "comment": "Kamu mau ke Pulau Onrust? 🏝️ Tulis di bawah 👇",
  "en": {
   "title": "Onrust Island: The Restless Island of Jakarta 😨 #shorts",
-  "description": "Onrust Island in the Thousand Islands was a VOC shipyard and a pilgrim quarantine. Ghost stories there are only local belief."
+  "description": "Onrust Island in the Thousand Islands was a VOC shipyard and a pilgrim quarantine. The history is real and documented."
  }
 }

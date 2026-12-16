@@ -71,8 +71,8 @@
   },
   {
    "speaker": "n",
-   "say": "Namun sebagian arkeolog meragukan klaim itu.",
-   "show": "Namun sebagian arkeolog meragukan klaim itu.",
+   "say": "Makalah klaim usia itu kemudian ditarik jurnalnya.",
+   "show": "Makalah klaim usia itu kemudian ditarik jurnalnya.",
    "label": "",
    "sfx": "silence",
    "shots": [
@@ -82,8 +82,8 @@
   },
   {
    "speaker": "n",
-   "say": "Warga punya cerita: konon tempat ini dijaga makhluk gaib.",
-   "show": "Warga punya cerita: konon tempat ini dijaga makhluk gaib.",
+   "say": "Orang Sunda menganggapnya sakral, dan konon dibangun dalam semalam.",
+   "show": "Orang Sunda menganggapnya sakral, dan konon dibangun dalam semalam.",
    "label": "",
    "sfx": "whisper",
    "shots": [
@@ -93,8 +93,8 @@
   },
   {
    "speaker": "n",
-   "say": "Cerita gaib itu tidak bisa dibuktikan.",
-   "show": "Cerita gaib itu tidak bisa dibuktikan.",
+   "say": "Cerita itu legenda, tidak bisa dibuktikan.",
+   "show": "Cerita itu legenda, tidak bisa dibuktikan.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -162,6 +162,6 @@
  "comment": "Menurutmu situs ini buatan siapa? 🗿 Tulis di bawah 👇",
  "en": {
   "title": "Gunung Padang: Indonesia Ancient Mystery Site 😨 #shorts",
-  "description": "Gunung Padang in Cianjur is a terraced megalithic site. Its age is still debated by experts, and ghost stories are only local belief."
+  "description": "Gunung Padang in Cianjur is a terraced megalithic site. Its age is still debated by experts, and the legend that it was built overnight is local belief."
  }
 }
