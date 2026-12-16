@@ -85,12 +85,12 @@ export async function onRequestPost({ request, env }) {
     if (b.channel === "ig") return await igAction(env, b);
     const id = String(b.id || ""), act = String(b.action || "");
     const isDrack = /^drack-[a-z0-9-]+$/.test(id), isKokoh = /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(id);
-    if ((!isDrack && !isKokoh) || !["render", "post", "post_ready"].includes(act)) return json({ error: "Input tidak valid" }, 400);
+    if ((!isDrack && !isKokoh) || !["render", "post", "post_ready", "post_now"].includes(act)) return json({ error: "Input tidak valid" }, 400);
     const ch = isDrack ? "drack" : "kokoh";
     const dir = isDrack ? "content-drack" : "content", upDir = isDrack ? "uploaded-drack" : "uploaded";
     const f = await gh(env, `contents/${dir}/${id}.json`);
     if (f.status !== 200) return json({ error: "Naskah tidak ditemukan" }, 404);
-    if (act === "post" || act === "post_ready") {
+    if (act === "post" || act === "post_ready" || act === "post_now") {
       if ((await gh(env, `contents/${upDir}/${id}.txt`)).status === 200) return json({ error: "Naskah ini sudah diunggah" }, 409);
       if (isDrack) {
         const j = await f.json();
@@ -98,13 +98,14 @@ export async function onRequestPost({ request, env }) {
         if (!/"approved":\s*true/.test(txt)) return json({ error: "Naskah Drack belum disetujui" }, 409);
       }
     }
-    if (act === "post_ready") {
+    if (act === "post_ready" || act === "post_now") {
       const ar = await gh(env, `actions/artifacts?name=${id}&per_page=20`);
       const has = ar.ok && ((await ar.json()).artifacts || []).some(x => !x.expired);
       if (!has) return json({ error: "Berkas render tidak ada atau sudah kedaluwarsa. Render ulang dulu." }, 409);
     }
     const inputs = { id, upload: act === "render" ? "false" : "true" };
-    if (act === "post_ready") inputs.post_only = "true";
+    if (act === "post_ready" || act === "post_now") inputs.post_only = "true";
+    if (act === "post_now" && isDrack) inputs.publish_now = "true";  // Kokoh tayang langsung dari awal; hanya Drack punya jadwal tayang
     const d = await gh(env, `actions/workflows/${WF[ch]}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs }) });
     if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo ini" }, 403);
     if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);

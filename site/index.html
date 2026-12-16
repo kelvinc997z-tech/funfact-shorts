@@ -943,7 +943,7 @@ function metrics(d){
 async function loadRs(){
   const was=RS&&(RS.running||[]).length;
   try{const r=await fetch("/api/render",{cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));RS=j;rsErr="";
-    if(was&&!(j.running||[]).length){const l=Object.values(j.last||{}).sort((a,b)=>new Date(b.at)-new Date(a.at))[0];toast(l&&l.conclusion==="failure"?"Render selesai tapi gagal. Lihat tab Notifikasi.":"Render selesai.");loadNf()}}
+    if(was&&!(j.running||[]).length){const l=Object.values(j.last||{}).sort((a,b)=>new Date(b.at)-new Date(a.at))[0];toast(l&&l.conclusion==="failure"?"Render selesai tapi gagal. Lihat tab Notifikasi.":"Render selesai. Sekarang bisa tekan Posting sekarang atau Posting sesuai jadwal.");loadNf()}}
   catch(e){RS=null;rsErr=String(e.message||e)}
   if(["naskah","keputusan","sched"].includes(tab))render();
 }
@@ -953,7 +953,7 @@ async function runWf(d,act){
     const body=d.channel==="ig"?{channel:"ig",key:d.igkey,story:d.story,action:act}:{id:d.id,action:act};
     const r=await fetch("/api/render",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
     const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
-    toast(d.channel==="ig"?(act==="post"?"Posting Instagram dimulai. Hasilnya muncul di notifikasi.":"Render Instagram dimulai (memakai suara Liam yang sudah tersimpan). Hasilnya muncul di notifikasi."):act==="post_ready"?"Posting hasil render dimulai. Butuh beberapa menit, hasilnya muncul di tab Terjadwal.":act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render dimulai tanpa posting. Butuh sekitar 20 menit.");
+    toast(d.channel==="ig"?(act==="post"?"Posting Instagram dimulai. Hasilnya muncul di notifikasi.":"Render Instagram dimulai (memakai suara Liam yang sudah tersimpan). Hasilnya muncul di notifikasi."):act==="post_now"?"Posting sekarang dimulai. Butuh beberapa menit, lalu video tayang langsung di YouTube.":act==="post_ready"?"Posting hasil render dimulai. Butuh beberapa menit, hasilnya muncul di tab Terjadwal.":act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render dimulai tanpa posting. Butuh sekitar 20 menit.");
     setTimeout(loadRs,8000);
   }catch(e){toast("Gagal: "+String(e.message||e))}
   finally{delete busy["rn"+d.id];render()}
@@ -996,11 +996,12 @@ function renderBox(d){
   const mk=(key,txt,armTxt,act,cls)=>{const b=el("button","btn "+(armed===key?"arm":cls),armed===key?armTxt:txt);b.disabled=bu;b.onclick=()=>{if(armed===key)runWf(d,act);else{armed=key;render()}};return b};
   const bRe=el("button","btn",run?"Sedang berjalan":a?"Render ulang":"Render saja");bRe.disabled=bu;bRe.onclick=()=>runWf(d,"render");
   if(a){
-    row.append(mk(k,"Posting hasil render","Yakin? Tekan lagi: posting ke YouTube sekarang","post_ready","go"),bRe);
-    bx.append(row,el("p","hint","Posting memakai video yang sudah dirender, tanpa render ulang. Video diunggah ke YouTube dengan jadwal tayang otomatis. Render ulang membuat video baru dan mengganti berkas ini."));
+    const sch=d.channel==="drack"?"Posting sesuai jadwal":"Posting hasil render";
+    row.append(mk("pn:"+d.id,"Posting sekarang","Yakin? Tekan lagi: tayang di YouTube sekarang","post_now","go"),mk(k,sch,"Yakin? Tekan lagi: posting sesuai jadwal","post_ready",""),bRe);
+    bx.append(row,el("p","hint",d.channel==="drack"?"Video sudah dirender. Posting sekarang: tayang langsung. Posting sesuai jadwal: diunggah dan tayang 12:00 atau 17:40 WIB. Keduanya memakai video yang sama, tanpa render ulang. Render ulang membuat video baru dan mengganti berkas ini.":"Video sudah dirender. Posting memakai video yang sama, tanpa render ulang, dan tayang langsung. Render ulang membuat video baru dan mengganti berkas ini."));
   }else{
-    row.append(bRe,mk(k,"Render dan posting","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
-    bx.append(row,el("p","hint","Render saja hanya membuat video tanpa mengunggah. Render dan posting mengunggah ke YouTube dengan jadwal tayang otomatis."));
+    row.append(bRe,mk(k,d.channel==="drack"?"Render dan posting (sesuai jadwal)":"Render dan posting","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
+    bx.append(row,el("p","hint","Render saja membuat video tanpa mengunggah; setelah selesai muncul pilihan Posting sekarang. Render dan posting mengunggah otomatis dan tayang sesuai jadwal ("+(d.channel==="drack"?"Drack 12:00 atau 17:40 WIB":"Kokoh 21:00 WIB")+")."));
   }
   return bx;
 }

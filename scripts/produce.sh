@@ -33,6 +33,7 @@ if [[ "${2:-}" != "--no-upload" ]]; then
   [[ -f "public/$ID/props.json" ]] && ARGS+=(--props "../public/$ID/props.json")
   PUB=$(jq -r '.publish_at // empty' "$C")
   [[ -z "$PUB" && -n "${PUBLISH_AT_TIME:-}" ]] && PUB="$(TZ=Asia/Jakarta date +%F)T${PUBLISH_AT_TIME}:00+07:00"  # jadwal tayang harian (Drack: 17:40)
+  [[ "${PUBLISH_NOW:-}" == "true" ]] && PUB=""  # "Posting sekarang" dari dasbor: tayang langsung, tanpa jadwal
   [[ -n "$PUB" ]] && ARGS+=(--publish-at "$PUB")
   (cd scripts && $PY upload_short.py "../out/$ID.mp4" "${ARGS[@]}" --token "${YT_TOKEN:-../token.json}") | tee "out/$ID.upload.log"
 fi
