@@ -1,0 +1,222 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-036-hijrah-allah-bersama-kita",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi muhammad",
+ "title": "Hijrah Nabi ﷺ: Allah Bersama Kita di Dalam Gua #shorts",
+ "hook": "ALLAH BERSAMA KITA",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Jangan bersedih. Sesungguhnya Allah bersama kita.",
+   "show": "Jangan bersedih. Sesungguhnya Allah bersama kita.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark mountain cave entrance under a starry night sky, soft golden glow inside, no people"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Mekkah, tahun 622 Masehi. Kaum Quraisy bersekongkol menghentikan dakwah.",
+   "show": "Mekkah, tahun 622 Masehi. Kaum Quraisy bersekongkol menghentikan dakwah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "torchlight on a stone wall in a dark alley of an ancient desert town at night, no people"
+   ],
+   "caption": "QS. AL-ANFAL : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: mereka membuat tipu daya, dan Allah pun membalas tipu daya mereka.",
+   "show": "Allah berfirman: mereka membuat tipu daya, dan Allah pun membalas tipu daya mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a cloudy night sky covering the moon over an ancient town, calm"
+   ],
+   "caption": "QS. AL-ANFAL : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka Rasulullah ﷺ berhijrah bersama sahabatnya, Abu Bakar.",
+   "show": "Maka Rasulullah ﷺ berhijrah bersama sahabatnya, Abu Bakar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long desert path under stars leading to rocky mountains, no people"
+   ],
+   "caption": "HIJRAH · 622 M"
+  },
+  {
+   "speaker": "n",
+   "say": "Menurut riwayat sirah, mereka bersembunyi di sebuah gua, yang dikenal sebagai Gua Tsur.",
+   "show": "Menurut riwayat sirah, mereka bersembunyi di sebuah gua, yang dikenal sebagai Gua Tsur.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a rocky mountain cave entrance at night with thin mist, no people"
+   ],
+   "caption": "MENURUT RIWAYAT SIRAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Di dalam gua, sang sahabat merasa cemas.",
+   "show": "Di dalam gua, sang sahabat merasa cemas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dim cave interior with a faint warm light from the entrance, no people"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka beliau menenangkannya: janganlah engkau bersedih.",
+   "show": "Maka beliau menenangkannya: janganlah engkau bersedih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling at the mouth of a dark cave at dawn"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Sesungguhnya Allah bersama kita.",
+   "show": "Sesungguhnya Allah bersama kita.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "warm golden light spreading across rocky hills at sunrise, calm"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menurunkan ketenangan kepadanya, dan menguatkannya dengan bala tentara yang tidak kalian lihat.",
+   "show": "Allah menurunkan ketenangan kepadanya, dan menguatkannya dengan bala tentara yang tidak kalian lihat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear dawn sky over a calm desert valley with soft clouds"
+   ],
+   "caption": "QS. AT-TAUBAH : 40"
+  },
+  {
+   "speaker": "n",
+   "say": "Perjalanan itu berakhir di Madinah, kota yang menyambut dengan gembira.",
+   "show": "Perjalanan itu berakhir di Madinah, kota yang menyambut dengan gembira.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a palm oasis town glowing in golden evening light, no people"
+   ],
+   "caption": "MADINAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat takut, ingatlah: Allah bersama kita.",
+   "show": "Saat takut, ingatlah: Allah bersama kita.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lantern glowing softly on a stone ledge at night, calm"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Versi lengkap lima menit ada di kanal Drack Bercerita.",
+   "show": "Wallāhu a‘lam. Versi lengkap 5 menit ada di kanal Drack Bercerita.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Versi lengkap 5 menit ada di kanal ini"
+ },
+ "sources": [
+  "https://quran.com/9/40",
+  "https://quran.com/8/30"
+ ],
+ "description": "Kisah hijrah Nabi Muhammad ﷺ dan ketenangan di dalam gua, berdasarkan QS. At-Taubah:40.\nVersi lengkap 5 menit ada di kanal Drack Bercerita: Sirah Nabawiyah dari Lahir hingga Wafat.\n\nSumber:\n- https://quran.com/9/40\n- https://quran.com/8/30\n\n\nCatatan: tidak ada gambar Nabi, sahabat, maupun malaikat; visual hanya suasana dan alam.\n\n#sirahnabawiyah #kisahnabi #kisahparanabi #drackbercerita #shorts",
+ "tags": [
+  "hijrah nabi",
+  "kisah hijrah nabi muhammad",
+  "gua tsur",
+  "at taubah 40",
+  "allah bersama kita",
+  "sirah nabawiyah",
+  "kisah nabi muhammad",
+  "sejarah islam",
+  "hijrah ke madinah",
+  "kisah rasulullah",
+  "kisah islami",
+  "drack bercerita",
+  "shorts islami"
+ ],
+ "teaser": {
+  "text": "Apa yang beliau katakan di dalam gua? 🌙",
+  "segment": 2
+ },
+ "theme": {
+  "bg1": "#07101a",
+  "bg2": "#5a4a2a",
+  "accent": "#f0c46e",
+  "hl": "#f3d9a0"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUHAMMAD"
+ },
+ "comment": "Ayat ini menenangkan: “Janganlah engkau bersedih, sesungguhnya Allah bersama kita” (QS. At-Taubah:40). Kisah hijrah selengkapnya ada di video 5 menit di kanal kami (tautan di deskripsi). Bagian mana yang paling menyentuhmu?",
+ "en": {
+  "title": "The Prophet’s Hijrah: “Indeed Allah Is With Us” #shorts",
+  "description": "The Qur’an records the Prophet’s words in the cave during the Hijrah: do not grieve, Allah is with us (9:40)."
+ },
+ "approved": false,
+ "lengthened": false,
+ "ayat_penutup": true
+}

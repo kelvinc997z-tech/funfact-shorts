@@ -1,0 +1,224 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-037-wahyu-pertama-iqra",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi muhammad",
+ "title": "Wahyu Pertama di Gua Hira: Kata Pertama “Iqra” #shorts",
+ "hook": "IQRA’: BACALAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu kata pertama dari langit: Iqra’. Bacalah!",
+   "show": "Satu kata pertama dari langit: Iqra’. Bacalah!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark mountain cave interior with a soft beam of golden light from above, dust floating, no people"
+   ],
+   "caption": "QS. AL-‘ALAQ : 1"
+  },
+  {
+   "speaker": "n",
+   "say": "Di Gua Hira, Nabi ﷺ biasa menyendiri.",
+   "show": "Di Gua Hira, Nabi ﷺ biasa menyendiri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a rocky mountain peak at dusk with a small cave entrance, warm glow, no people"
+   ],
+   "caption": "GUA HIRA"
+  },
+  {
+   "speaker": "n",
+   "say": "Hadis dalam Shahih Bukhari nomor 3 menceritakan awal wahyu.",
+   "show": "Hadis dalam Shahih Bukhari nomor 3 menceritakan awal wahyu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open ancient manuscript on a stone ledge in warm light, calm, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3"
+  },
+  {
+   "speaker": "n",
+   "say": "Wahyu pertama datang di bulan Ramadan.",
+   "show": "Wahyu pertama datang di bulan Ramadan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a crescent moon over a quiet desert mountain at night, stars"
+   ],
+   "caption": "RAMADAN"
+  },
+  {
+   "speaker": "n",
+   "say": "Perintahnya: Bacalah!",
+   "show": "Perintahnya: Bacalah!",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "golden light flooding a dark cave interior, dust floating, no people"
+   ],
+   "caption": "QS. AL-‘ALAQ : 1"
+  },
+  {
+   "speaker": "n",
+   "say": "Bacalah dengan nama Tuhanmu yang menciptakan.",
+   "show": "Bacalah dengan nama Tuhanmu yang menciptakan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a soft glowing light over a still desert lake at dawn, calm"
+   ],
+   "caption": "QS. AL-‘ALAQ : 1"
+  },
+  {
+   "speaker": "n",
+   "say": "Dia menciptakan manusia dari segumpal darah.",
+   "show": "Dia menciptakan manusia dari segumpal darah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "abstract soft warm light waves in a dark space, calm"
+   ],
+   "caption": "QS. AL-‘ALAQ : 2"
+  },
+  {
+   "speaker": "n",
+   "say": "Bacalah, dan Tuhanmu Maha Mulia, yang mengajar dengan pena.",
+   "show": "Bacalah, dan Tuhanmu Maha Mulia, yang mengajar dengan pena.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient reed pen and an inkwell on a wooden desk in warm candlelight, no people"
+   ],
+   "caption": "QS. AL-‘ALAQ : 3–4"
+  },
+  {
+   "speaker": "n",
+   "say": "Dia mengajarkan manusia apa yang tidak diketahuinya.",
+   "show": "Dia mengajarkan manusia apa yang tidak diketahuinya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a warm sunrise over green hills, hopeful"
+   ],
+   "caption": "QS. AL-‘ALAQ : 5"
+  },
+  {
+   "speaker": "n",
+   "say": "Setelah itu, beliau pulang dengan gemetar, dan Khadijah menenangkannya.",
+   "show": "Setelah itu, beliau pulang dengan gemetar, dan Khadijah menenangkannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet house doorway lit by a warm lantern at night, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3"
+  },
+  {
+   "speaker": "n",
+   "say": "Dari satu kata itu, dimulailah risalah yang mengubah dunia.",
+   "show": "Dari satu kata itu, dimulailah risalah yang mengubah dunia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over the valley of Makkah, calm, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Versi lengkap lima menit ada di kanal Drack Bercerita.",
+   "show": "Wallāhu a‘lam. Versi lengkap 5 menit ada di kanal Drack Bercerita.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Versi lengkap 5 menit ada di kanal ini"
+ },
+ "sources": [
+  "https://quran.com/96/1-5",
+  "https://quran.com/95/4",
+  "https://sunnah.com/bukhari:3"
+ ],
+ "description": "Kisah turunnya wahyu pertama di Gua Hira dan makna “Iqra’” (QS. Al-‘Alaq:1-5).\nVersi lengkap 5 menit ada di kanal Drack Bercerita: Sirah Nabawiyah dari Lahir hingga Wafat.\n\nSumber:\n- https://quran.com/96/1-5\n- https://quran.com/95/4\nhttps://sunnah.com/bukhari:3\n\nCatatan: tidak ada gambar Nabi, sahabat, maupun malaikat; visual hanya suasana dan alam.\n\n#sirahnabawiyah #kisahnabi #kisahparanabi #drackbercerita #shorts",
+ "tags": [
+  "wahyu pertama",
+  "gua hira",
+  "iqra bacalah",
+  "al alaq 1-5",
+  "awal kenabian",
+  "kisah nabi muhammad",
+  "sirah nabawiyah",
+  "kisah rasulullah",
+  "nuzulul quran",
+  "sejarah islam",
+  "hadis bukhari no 3",
+  "kisah islami",
+  "drack bercerita",
+  "shorts islami"
+ ],
+ "teaser": {
+  "text": "Kata pertama yang turun 📖",
+  "segment": 0
+ },
+ "theme": {
+  "bg1": "#07101a",
+  "bg2": "#4a5a7a",
+  "accent": "#a8c8f0",
+  "hl": "#d0e2fa"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUHAMMAD"
+ },
+ "comment": "Ayat pertama yang turun: “Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan” (QS. Al-‘Alaq:1). Riwayatnya ada dalam HR. Bukhari no. 3. Kisah dari awal kenabian sampai wafat ada di video 5 menit kami (tautan di deskripsi).",
+ "en": {
+  "title": "The First Revelation in Hira: the First Word “Iqra” #shorts",
+  "description": "The first revelation: Read in the name of your Lord who created (96:1-5), narrated in Sahih al-Bukhari no. 3."
+ },
+ "approved": false,
+ "lengthened": false,
+ "ayat_penutup": true
+}

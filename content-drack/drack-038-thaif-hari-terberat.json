@@ -1,0 +1,212 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-038-thaif-hari-terberat",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi muhammad",
+ "title": "Hari Terberat Nabi ﷺ: Thaif dan Jawaban Beliau #shorts",
+ "hook": "HARI TERBERAT NABI",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Aisyah bertanya: adakah hari yang lebih berat dari Uhud?",
+   "show": "Aisyah bertanya: adakah hari yang lebih berat dari Uhud?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark rocky mountain pass at dusk, long shadows, no people"
+   ],
+   "caption": "HR. BUKHARI 3231"
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah ﷺ menjawab: hari yang paling berat adalah hari ‘Aqabah.",
+   "show": "Rasulullah ﷺ menjawab: hari yang paling berat adalah hari ‘Aqabah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a narrow rocky mountain road at dusk with cold light, no people"
+   ],
+   "caption": "HR. MUSLIM 1795"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau pergi ke Thaif, berharap penduduknya menerima Islam.",
+   "show": "Beliau pergi ke Thaif, berharap penduduknya menerima Islam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a distant green town on a barren mountainside at dusk, no people"
+   ],
+   "caption": "THAIF"
+  },
+  {
+   "speaker": "n",
+   "say": "Menurut riwayat sirah, mereka menolak, bahkan mengusir beliau.",
+   "show": "Menurut riwayat sirah, mereka menolak, bahkan mengusir beliau.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty mountain track with scattered stones at dusk, no people"
+   ],
+   "caption": "MENURUT RIWAYAT SIRAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau pergi dengan hati yang sangat sedih.",
+   "show": "Beliau pergi dengan hati yang sangat sedih.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a lone lantern glowing on a rocky path at night, no people"
+   ],
+   "caption": "HR. BUKHARI 3231"
+  },
+  {
+   "speaker": "n",
+   "say": "Hingga tersadar saat berada di Qarnuts Tsa‘alib.",
+   "show": "Hingga tersadar saat berada di Qarnuts Tsa‘alib.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide misty valley at dusk with silhouetted ridges, no people"
+   ],
+   "caption": "QARNUTS TSA‘ALIB"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu datang tawaran: malaikat penjaga gunung siap menimpakan dua gunung kepada mereka.",
+   "show": "Lalu datang tawaran: malaikat penjaga gunung siap menimpakan dua gunung kepada mereka.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "two huge dark mountains standing over a quiet valley at dusk, mist, no people"
+   ],
+   "caption": "HR. MUSLIM 1795"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau menjawab: tidak. Aku berharap Allah mengeluarkan dari keturunan mereka orang yang menyembah-Nya saja.",
+   "show": "Beliau menjawab: tidak. Aku berharap Allah mengeluarkan dari keturunan mereka orang yang menyembah-Nya saja.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "warm golden sunrise light over a green valley, hopeful, no people"
+   ],
+   "caption": "HR. BUKHARI 3231"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau memilih rahmat, saat bisa membalas.",
+   "show": "Beliau memilih rahmat, saat bisa membalas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a soft golden path of light across a calm sunrise valley"
+   ],
+   "caption": "QS. AL-ANBIYA : 107"
+  },
+  {
+   "speaker": "n",
+   "say": "Sabar, kasih sayang, dan harapan pada hidayah.",
+   "show": "Sabar, kasih sayang, dan harapan pada hidayah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden dawn over the rocky hills of Makkah, calm, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "show": "Artinya: Katakanlah, Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft golden light falling over an ancient open book on a wooden desk, calm, serene, no people"
+   ],
+   "caption": "QS. AL-IKHLAS : 1–4",
+   "ayah": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Versi lengkap lima menit ada di kanal Drack Bercerita.",
+   "show": "Wallāhu a‘lam. Versi lengkap 5 menit ada di kanal Drack Bercerita.",
+   "label": "",
+   "sfx": "boom",
+   "endcard": true,
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Versi lengkap 5 menit ada di kanal ini"
+ },
+ "sources": [
+  "https://quran.com/21/107",
+  "https://sunnah.com/bukhari:3231",
+  "https://sunnah.com/muslim:1795"
+ ],
+ "description": "Kisah Rasulullah ﷺ di Thaif: hari yang beliau sebut paling berat, dan jawaban penuh kasih beliau (HR. Bukhari 3231, Muslim 1795).\nVersi lengkap 5 menit ada di kanal Drack Bercerita: Sirah Nabawiyah dari Lahir hingga Wafat.\n\nSumber:\n- https://quran.com/21/107\nhttps://sunnah.com/bukhari:3231\nhttps://sunnah.com/muslim:1795\n\nCatatan: tidak ada gambar Nabi, sahabat, maupun malaikat; visual hanya suasana dan alam.\n\n#sirahnabawiyah #kisahnabi #kisahparanabi #drackbercerita #shorts",
+ "tags": [
+  "kisah thaif",
+  "nabi di thaif",
+  "hari terberat nabi",
+  "akhlak rasulullah",
+  "sabar nabi muhammad",
+  "sirah nabawiyah",
+  "kisah nabi muhammad",
+  "hadis bukhari 3231",
+  "hadis muslim 1795",
+  "sejarah islam",
+  "kisah islami",
+  "drack bercerita",
+  "shorts islami"
+ ],
+ "teaser": {
+  "text": "Tawaran itu ditolak beliau 🌿",
+  "segment": 5
+ },
+ "theme": {
+  "bg1": "#100d0a",
+  "bg2": "#6a4a2a",
+  "accent": "#e8b878",
+  "hl": "#f1cc9a"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "NABI MUHAMMAD"
+ },
+ "comment": "Beliau memilih berharap dari keturunan mereka lahir orang yang menyembah Allah saja (HR. Bukhari 3231, Muslim 1795). Teladan kesabaran yang luar biasa. Kisah lengkapnya ada di video 5 menit kami (tautan di deskripsi).",
+ "en": {
+  "title": "The Prophet’s Hardest Day: Ta’if and His Answer #shorts",
+  "description": "In Bukhari 3231 and Muslim 1795 the Prophet calls the day at ‘Aqabah the hardest, yet he hoped for their descendants to worship Allah."
+ },
+ "approved": false,
+ "lengthened": false,
+ "ayat_penutup": true
+}
