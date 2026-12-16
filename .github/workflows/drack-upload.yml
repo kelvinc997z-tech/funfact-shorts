@@ -42,6 +42,8 @@ jobs:
 
       - name: Pilih konten
         id: pick
+        env:
+          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           ID="${{ github.event.inputs.id }}"
           if [ "${{ github.event.schedule }}" = "10 23 * * *" ]; then SLOT=1; TIME=06:30; else SLOT=2; TIME=17:40; fi
@@ -59,6 +61,15 @@ jobs:
             done
           fi
           if [ -z "$ID" ] || { [ -f "uploaded-drack/$ID.txt" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; }; then echo "Tidak ada konten Drack yang disetujui."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
+          # cek kuota ElevenLabs: lewati slot bila sisa kuota tidak cukup untuk seluruh naskah (hindari kredit terbakar setengah jalan)
+          if [ "${{ github.event.inputs.post_only }}" != "true" ] && [ -n "$ELEVEN_API_KEY" ]; then
+            NEED=$(jq '[.segments[].say | length] | add' "content-drack/$ID.json")
+            LEFT=$(curl -s https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $ELEVEN_API_KEY" | jq '.character_limit - .character_count' 2>/dev/null || echo "")
+            echo "Kuota ElevenLabs: sisa $LEFT, butuh $NEED"
+            if [ -n "$LEFT" ] && [ "$LEFT" != "null" ] && [ "$LEFT" -lt $((NEED + 30)) ]; then
+              echo "::warning::Kuota ElevenLabs tidak cukup untuk $ID (sisa $LEFT, butuh $NEED). Slot dilewati."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
+            fi
+          fi
           echo "id=$ID" >> $GITHUB_OUTPUT; echo "Konten: $ID"
 
       - uses: actions/setup-node@v4
