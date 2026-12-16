@@ -53,6 +53,33 @@
   },
   {
    "speaker": "n",
+   "say": "Dalam hadis yang sama: menunjukkan jalan kepada orang yang tersesat, juga sedekah.",
+   "show": "Dalam hadis yang sama: menunjukkan jalan kepada orang yang tersesat, juga sedekah.",
+   "label": "",
+   "sfx": "",
+   "scene": "directions",
+   "caption": "HR. TIRMIDZI NO. 1956"
+  },
+  {
+   "speaker": "n",
+   "say": "Menyingkirkan batu, duri, dan tulang dari jalan, juga sedekah.",
+   "show": "Menyingkirkan batu, duri, dan tulang dari jalan, juga sedekah.",
+   "label": "",
+   "sfx": "",
+   "scene": "stone",
+   "caption": "HR. TIRMIDZI NO. 1956"
+  },
+  {
+   "speaker": "n",
+   "say": "Bahkan menuangkan air dari embermu ke ember saudaramu, itu pun sedekah.",
+   "show": "Bahkan menuangkan air dari embermu ke ember saudaramu, itu pun sedekah.",
+   "label": "",
+   "sfx": "",
+   "scene": "bucket",
+   "caption": "HR. TIRMIDZI NO. 1956"
+  },
+  {
+   "speaker": "n",
    "say": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
    "show": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
    "label": "",
@@ -104,7 +131,7 @@
   "https://sunnah.com/tirmidhi:1956",
   "https://sunnah.com/muslim:2626"
  ],
- "description": "Senyum itu sedekah. Rasulullah ﷺ mengajarkan bahwa senyum di hadapan saudara termasuk sedekah, dan tidak boleh meremehkan kebaikan sekecil apa pun.\nSunnah nabi, adab sehari-hari, kisah islami.\n\nDalil hadis:\n- HR. Tirmidzi no. 1956 (dari Abu Dzar; dinilai sahih oleh Al-Albani dan Ahmad Syakir) https://sunnah.com/tirmidhi:1956\n- HR. Muslim no. 2626 (dari Abu Dzar: jangan meremehkan kebaikan walau hanya bertemu saudara dengan wajah berseri) https://sunnah.com/muslim:2626\n\nAnimasi 3D ini menggambarkan warga biasa, bukan Nabi ﷺ atau sahabat.\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.",
+ "description": "Senyum itu sedekah. Rasulullah ﷺ mengajarkan bahwa senyum di hadapan saudara termasuk sedekah, begitu juga menunjukkan jalan, menyingkirkan gangguan dari jalan, dan berbagi air, dan tidak boleh meremehkan kebaikan sekecil apa pun.\nSunnah nabi, adab sehari-hari, kisah islami.\n\nDalil hadis:\n- HR. Tirmidzi no. 1956 (dari Abu Dzar; dinilai sahih oleh Al-Albani dan Ahmad Syakir) https://sunnah.com/tirmidhi:1956\n- HR. Muslim no. 2626 (dari Abu Dzar: jangan meremehkan kebaikan walau hanya bertemu saudara dengan wajah berseri) https://sunnah.com/muslim:2626\n\nAnimasi 3D ini menggambarkan warga biasa, bukan Nabi ﷺ atau sahabat.\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.",
  "tags": [
   "senyum itu sedekah",
   "senyum sedekah hadis",
