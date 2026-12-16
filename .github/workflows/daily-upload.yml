@@ -16,6 +16,12 @@ on:
         description: "Posting hasil render yang sudah ada (tanpa render ulang)"
         type: boolean
         default: false
+      publish_date:
+        description: "Tanggal tayang (YYYY-MM-DD, WIB). Kosong = hari ini"
+        required: false
+      publish_time:
+        description: "Jam tayang (HH:MM, WIB). Kosong = jadwal harian"
+        required: false
       publish_now:
         description: "Tayang sekarang (abaikan jadwal 21:00)"
         type: boolean
@@ -95,6 +101,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PUBLISH_AT_TIME: ${{ github.event_name == 'workflow_dispatch' && '21:00' || '' }}  # manual dari dasbor: tayang 21:00 WIB (run otomatis 20:40 tetap tayang langsung)
           PUBLISH_NOW: ${{ github.event.inputs.publish_now }}
+          PUBLISH_DATE: ${{ github.event.inputs.publish_date }}
+          PUBLISH_TIME: ${{ github.event.inputs.publish_time }}
         run: |
           if [ "${{ github.event.inputs.post_only }}" = "true" ]; then
             scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json" --upload-only

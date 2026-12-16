@@ -33,6 +33,11 @@ if [[ "${2:-}" != "--no-upload" ]]; then
   [[ -f "public/$ID/props.json" ]] && ARGS+=(--props "../public/$ID/props.json")
   PUB=$(jq -r '.publish_at // empty' "$C")
   [[ -z "$PUB" && -n "${PUBLISH_AT_TIME:-}" ]] && PUB="$(TZ=Asia/Jakarta date +%F)T${PUBLISH_AT_TIME}:00+07:00"  # jadwal tayang harian (Drack: 17:40)
+  # tanggal/jam pilihan dari dasbor (WIB); kosong = jadwal harian
+  if [[ -z "$(jq -r '.publish_at // empty' "$C")" && ( -n "${PUBLISH_DATE:-}" || -n "${PUBLISH_TIME:-}" ) ]]; then
+    PUB="${PUBLISH_DATE:-$(TZ=Asia/Jakarta date +%F)}T${PUBLISH_TIME:-${PUBLISH_AT_TIME:-}}:00+07:00"
+    [[ "$PUB" == *"T:00+07:00" ]] && PUB=""
+  fi
   [[ "${PUBLISH_NOW:-}" == "true" ]] && PUB=""  # "Posting sekarang" dari dasbor: tayang langsung, tanpa jadwal
   # jadwal yang sudah lewat (atau kurang dari 5 menit lagi) -> tayang langsung
   [[ -n "$PUB" ]] && [[ $(date -d "$PUB" +%s) -lt $(( $(date +%s) + 300 )) ]] && { echo "Jadwal $PUB sudah lewat/terlalu dekat: tayang langsung"; PUB=""; }

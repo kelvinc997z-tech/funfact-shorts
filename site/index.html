@@ -950,13 +950,36 @@ async function loadRs(){
 async function runWf(d,act){
   if(busy["rn"+d.id])return;busy["rn"+d.id]=1;armed="";render();
   try{
-    const body=d.channel==="ig"?{channel:"ig",key:d.igkey,story:d.story,action:act}:{id:d.id,action:act};
+    const body=d.channel==="ig"?{channel:"ig",key:d.igkey,story:d.story,action:act}:Object.assign({id:d.id,action:act},(act==="post"||act==="post_ready")?schedOf(d):{});
     const r=await fetch("/api/render",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
     const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
     toast(d.channel==="ig"?(act==="post"?"Posting Instagram dimulai. Hasilnya muncul di notifikasi.":"Render Instagram dimulai (memakai suara Liam yang sudah tersimpan). Hasilnya muncul di notifikasi."):act==="post_now"?"Posting sekarang dimulai. Butuh beberapa menit, lalu video tayang langsung di YouTube.":act==="post_ready"?"Posting hasil render dimulai. Butuh beberapa menit, hasilnya muncul di tab Terjadwal.":act==="post"?"Render dan posting dimulai. Butuh sekitar 20 menit, hasilnya muncul di tab Sudah tayang atau Terjadwal.":"Render dimulai tanpa posting. Butuh sekitar 20 menit.");
     setTimeout(loadRs,8000);
   }catch(e){toast("Gagal: "+String(e.message||e))}
   finally{delete busy["rn"+d.id];render()}
+}
+const SCHED={};
+const wibNow=()=>new Date(Date.now()+7*36e5);
+const SLOTJAM={drack:["12:00","17:40"],kokoh:["21:00"]};
+function schedOf(d){
+  let x=SCHED[d.id];
+  if(!x){
+    const n=wibNow(),today=n.toISOString().slice(0,10),hm=n.toISOString().slice(11,16),sl=SLOTJAM[d.channel]||["21:00"];
+    const nx=sl.find(t=>t>hm);x=SCHED[d.id]={date:nx?today:new Date(n.getTime()+864e5).toISOString().slice(0,10),time:nx||sl[0]};
+  }
+  return x;
+}
+const tglTxt=x=>new Date(x.date+"T00:00:00Z").toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})+" "+x.time+" WIB";
+function schedRow(d){
+  const x=schedOf(d),row=el("div","act");row.style.cssText="align-items:center;gap:8px;flex-wrap:wrap";
+  const lb=el("span","hint","Tanggal tayang");lb.style.margin="0";
+  const di=el("input");di.type="date";di.value=x.date;di.min=wibNow().toISOString().slice(0,10);di.setAttribute("aria-label","Tanggal tayang");
+  di.style.cssText="padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit";
+  di.onchange=()=>{if(di.value){x.date=di.value;armed="";render()}};
+  const sl=SLOTJAM[d.channel]||["21:00"],se=el("select");se.setAttribute("aria-label","Jam tayang");
+  se.style.cssText=di.style.cssText;sl.forEach(t=>{const o=el("option",null,t+" WIB");o.value=t;if(t===x.time)o.selected=true;se.append(o)});
+  se.onchange=()=>{x.time=se.value;armed="";render()};
+  row.append(lb,di,se);return row;
 }
 function renderBox(d){
   const bx=el("div","rbox"),ln=el("div","rst");
@@ -994,13 +1017,16 @@ function renderBox(d){
   const row=el("div","act"),bu=!!busy["rn"+d.id]||run;
   const k="rp:"+d.id,kr="rq:"+d.id;
   const mk=(key,txt,armTxt,act,cls)=>{const b=el("button","btn "+(armed===key?"arm":cls),armed===key?armTxt:txt);b.disabled=bu;b.onclick=()=>{if(armed===key)runWf(d,act);else{armed=key;render()}};return b};
+  const sx=schedOf(d),tg=tglTxt(sx);
   const bRe=el("button","btn",run?"Sedang berjalan":a?"Render ulang":"Render saja");bRe.disabled=bu;bRe.onclick=()=>runWf(d,"render");
   if(a){
     const sch="Posting sesuai jadwal";
-    row.append(mk("pn:"+d.id,"Posting sekarang","Yakin? Tekan lagi: tayang di YouTube sekarang","post_now","go"),mk(k,sch,"Yakin? Tekan lagi: posting sesuai jadwal","post_ready",""),bRe);
+    bx.append(schedRow(d));
+    row.append(mk("pn:"+d.id,"Posting sekarang","Yakin? Tekan lagi: tayang di YouTube sekarang","post_now","go"),mk(k,sch,"Yakin? Tekan lagi: tayang "+tg,"post_ready",""),bRe);
     bx.append(row,el("p","hint","Video sudah dirender. Posting sekarang: tayang langsung. Posting sesuai jadwal: diunggah dan tayang "+(d.channel==="drack"?"12:00 atau 17:40":"21:00")+" WIB (kalau jamnya sudah lewat, tayang langsung). Keduanya memakai video yang sama, tanpa render ulang. Render ulang membuat video baru dan mengganti berkas ini."));
   }else{
-    row.append(bRe,mk(k,"Render dan posting (sesuai jadwal)","Yakin? Tekan lagi: render dan posting ke YouTube","post","go"));
+    bx.append(schedRow(d));
+    row.append(bRe,mk(k,"Render dan posting (sesuai jadwal)","Yakin? Tekan lagi: render, tayang "+tg,"post","go"));
     bx.append(row,el("p","hint","Render saja membuat video tanpa mengunggah; setelah selesai muncul pilihan Posting sekarang. Render dan posting mengunggah otomatis dan tayang sesuai jadwal ("+(d.channel==="drack"?"Drack 12:00 atau 17:40 WIB":"Kokoh 21:00 WIB")+")."));
   }
   return bx;

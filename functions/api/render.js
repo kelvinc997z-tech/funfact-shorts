@@ -106,6 +106,18 @@ export async function onRequestPost({ request, env }) {
     const inputs = { id, upload: act === "render" ? "false" : "true" };
     if (act === "post_ready" || act === "post_now") inputs.post_only = "true";
     if (act === "post_now") inputs.publish_now = "true";
+    if (act === "post" || act === "post_ready") {  // tanggal dan jam tayang pilihan (WIB)
+      const dt = String(b.date || ""), tm = String(b.time || "");
+      if (dt) {
+        const today = wibDate(), max = new Date(Date.now() + 7 * 36e5 + 90 * 864e5).toISOString().slice(0, 10);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(dt) || dt < today || dt > max) return json({ error: "Tanggal tayang tidak valid (hari ini sampai 90 hari ke depan)" }, 400);
+        inputs.publish_date = dt;
+      }
+      if (tm) {
+        if (!/^(12:00|17:40|21:00)$/.test(tm)) return json({ error: "Jam tayang tidak valid" }, 400);
+        inputs.publish_time = tm;
+      }
+    }
     const d = await gh(env, `actions/workflows/${WF[ch]}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs }) });
     if (d.status === 403 || d.status === 404) return json({ error: "Token belum punya izin Actions (Read dan write) di repo ini" }, 403);
     if (d.status !== 204) return json({ error: "GitHub menolak: " + d.status }, 502);
