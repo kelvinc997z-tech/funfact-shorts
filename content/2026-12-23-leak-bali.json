@@ -50,6 +50,26 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Ilmunya disebut Aji Pengeleakan.",
+   "show": "Ilmunya disebut Aji Pengeleakan.",
+   "sfx": "",
+   "shots": [
+    "an old Balinese palm-leaf manuscript on a dark wooden table, candle light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Konon, ia bisa menjelma menjadi bola api atau binatang.",
+   "show": "Konon, ia bisa menjelma menjadi bola api atau binatang.",
+   "sfx": "",
+   "shots": [
+    "a floating orb of fire above a dark Balinese rice field at night"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Banyak yang mengaitkannya dengan kisah Calon Arang.",
    "show": "Banyak yang mengaitkannya dengan kisah Calon Arang.",
    "label": "",
@@ -71,12 +91,22 @@
   },
   {
    "speaker": "n",
-   "say": "Rangda, tokoh dalam kisah Calon Arang, sering dikaitkan dengannya.",
-   "show": "Rangda, tokoh dalam kisah Calon Arang, sering dikaitkan dengannya.",
+   "label": "",
+   "say": "Menurut legenda, ia hanya tampak saat sandikala, menjelang malam.",
+   "show": "Menurut legenda, ia hanya tampak saat sandikala, menjelang malam.",
+   "sfx": "",
+   "shots": [
+    "a Balinese temple gate silhouette at dusk, purple sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rangda, tokoh kisah Calon Arang, disebut ratu para leak.",
+   "show": "Rangda, tokoh kisah Calon Arang, disebut ratu para leak.",
    "label": "",
    "sfx": "",
    "shots": [
-    "a traditional guardian statue at a temple gate at dusk"
+    "a carved Rangda mask on a dark temple wall, incense smoke"
    ]
   },
   {
@@ -89,6 +119,16 @@
     "a bamboo offering basket with flowers and incense smoke at night"
    ],
    "caption": "TRADISI LOKAL"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Sebagian orang Bali memaknainya sebagai ilmu meditasi, bukan ilmu hitam.",
+   "show": "Sebagian orang Bali memaknainya sebagai ilmu meditasi, bukan ilmu hitam.",
+   "sfx": "",
+   "shots": [
+    "incense smoke over offerings in a quiet Balinese shrine, no people"
+   ]
   },
   {
    "speaker": "n",
@@ -144,7 +184,7 @@
  ],
  "teaser": {
   "text": "Konon, wujudnya bisa berubah 😨",
-  "segment": 3
+  "segment": 5
  },
  "theme": {
   "bg1": "#0a0405",
