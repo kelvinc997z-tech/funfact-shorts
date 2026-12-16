@@ -8,10 +8,10 @@ C="$1"; ID=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'
 PY=${PYTHON:-python3}
 if [[ "${2:-}" != "--upload-only" ]]; then
 $PY scripts/make_audio.py "$C"
-# gambar AI gratis untuk layar penjelas; kalau gagal, segmen itu kembali ke adegan kartun
-$PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
+# gambar AI gratis untuk layar penjelas; kalau gagal atau macet >25 menit (timeout), segmen itu kembali ke adegan kartun
+timeout 1500 $PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
 # peta kedalaman untuk parallax 2.5D (gaya film); kalau gagal, gambar tetap tampil tanpa parallax
-[[ "$(jq -r '.style // empty' "$C")" == film ]] && { $PY scripts/gen_depth.py "$C" || echo "PERINGATAN: peta kedalaman gagal"; }
+[[ "$(jq -r '.style // empty' "$C")" == film ]] && { timeout 600 $PY scripts/gen_depth.py "$C" || echo "PERINGATAN: peta kedalaman gagal"; }
 $PY - "$ID" <<'PYEOF'
 import json, os, sys
 i = sys.argv[1]; p = f"public/{i}/props.json"; d = json.load(open(p))
