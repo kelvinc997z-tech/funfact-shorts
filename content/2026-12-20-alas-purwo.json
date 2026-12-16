@@ -50,6 +50,16 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Legenda Jawa menyebut bumi pertama muncul dari laut di sini.",
+   "show": "Legenda Jawa menyebut bumi pertama muncul dari laut di sini.",
+   "sfx": "",
+   "shots": [
+    "dark ocean waves crashing on a jungle coastline at dawn, mist"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Ia ditetapkan sebagai taman nasional pada 1992.",
    "show": "Ia ditetapkan sebagai taman nasional pada 1992.",
    "label": "",
@@ -58,6 +68,16 @@
     "a national park gate with a wooden sign in a forest, daylight"
    ],
    "caption": "TAMAN NASIONAL"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Luasnya sekitar 43 ribu hektare.",
+   "show": "Luasnya sekitar 43 ribu hektare.",
+   "sfx": "",
+   "shots": [
+    "aerial view of endless tropical forest canopy with low fog"
+   ]
   },
   {
    "speaker": "n",
@@ -71,12 +91,32 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Empat jenis penyu juga ditemukan di pesisirnya.",
+   "show": "Empat jenis penyu juga ditemukan di pesisirnya.",
+   "sfx": "",
+   "shots": [
+    "sea turtle tracks on an empty dark sand beach at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Di dalamnya ada gua dan tempat yang dianggap sakral.",
    "show": "Di dalamnya ada gua dan tempat yang dianggap sakral.",
    "label": "",
    "sfx": "silence",
    "shots": [
     "a dim limestone cave entrance with roots and a faint glow"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Tercatat sekitar 44 gua, salah satunya Gua Istana.",
+   "show": "Tercatat sekitar 44 gua, salah satunya Gua Istana.",
+   "sfx": "",
+   "shots": [
+    "the mouth of a dark limestone cave in a jungle, mist, no people"
    ]
   },
   {
@@ -154,7 +194,7 @@
  ],
  "teaser": {
   "text": "Konon, hutan ini rumah roh leluhur 😨",
-  "segment": 3
+  "segment": 4
  },
  "theme": {
   "bg1": "#040a05",
