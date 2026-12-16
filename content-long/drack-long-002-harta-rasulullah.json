@@ -26,8 +26,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Harta melimpah melewati tangannya... namun hampir tak ada yang tertinggal padanya.",
-   "show": "Harta melimpah melewati tangannya... namun hampir tak ada yang tertinggal padanya.",
+   "say": "Ia lahir sebagai anak yatim. Kelak harta melimpah melewati tangannya... namun hampir tak ada yang tertinggal padanya.",
+   "show": "Ia lahir sebagai anak yatim. Kelak harta melimpah melewati tangannya... namun hampir tak ada yang tertinggal padanya.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -36,8 +36,8 @@
   },
   {
    "speaker": "n",
-   "say": "Inilah kisah harta Rasulullah, shallallahu ‘alaihi wa sallam: dari mana, untuk apa, dan ke mana perginya.",
-   "show": "Inilah kisah harta Rasulullah, shallallahu ‘alaihi wa sallam: dari mana, untuk apa, dan ke mana perginya.",
+   "say": "Inilah kisah harta Rasulullah, shallallahu ‘alaihi wa sallam. Dari mana asalnya, untuk apa, dan ke mana perginya.",
+   "show": "Inilah kisah harta Rasulullah, shallallahu ‘alaihi wa sallam. Dari mana asalnya, untuk apa, dan ke mana perginya.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -47,8 +47,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau tumbuh yatim. Allah berfirman: Dia mendapatimu kekurangan, lalu mencukupkanmu.",
-   "show": "Beliau tumbuh yatim. Allah berfirman: Dia mendapatimu kekurangan, lalu mencukupkanmu.",
+   "say": "Beliau tumbuh tanpa harta warisan yang berarti. Allah mengingatkan: bukankah Dia mendapatimu yatim, lalu melindungimu? Dan mendapatimu kekurangan, lalu Dia mencukupkanmu.",
+   "show": "Beliau tumbuh tanpa harta warisan yang berarti. Allah mengingatkan: bukankah Dia mendapatimu yatim, lalu melindungimu? Dan mendapatimu kekurangan, lalu Dia mencukupkanmu.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -56,13 +56,15 @@
    ],
    "caption": "BAB 1 · DARI MANA HARTANYA",
    "ayah": [
+    "93:6",
+    "93:7",
     "93:8"
    ]
   },
   {
    "speaker": "n",
-   "say": "Sumber pertama, kerja tangan sendiri: menggembala kambing penduduk Makkah, dengan upah beberapa qirath.",
-   "show": "Sumber pertama, kerja tangan sendiri: menggembala kambing penduduk Makkah, dengan upah beberapa qirath.",
+   "say": "Sumber pertama adalah kerja tangan sendiri. Beliau bersabda, beliau pernah menggembala kambing penduduk Makkah, dengan upah beberapa qirath.",
+   "show": "Sumber pertama adalah kerja tangan sendiri. Beliau bersabda, beliau pernah menggembala kambing penduduk Makkah, dengan upah beberapa qirath.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -72,8 +74,8 @@
   },
   {
    "speaker": "n",
-   "say": "Kedua, berdagang. Menurut ahli sirah, beliau membawa dagangan Khadijah ke Syam.",
-   "show": "Kedua, berdagang. Menurut ahli sirah, beliau membawa dagangan Khadijah ke Syam.",
+   "say": "Sumber kedua, berdagang. Menurut para ahli sirah, beliau membawa barang dagangan Khadijah ke negeri Syam, dan dikenal jujur dalam berniaga.",
+   "show": "Sumber kedua, berdagang. Menurut para ahli sirah, beliau membawa barang dagangan Khadijah ke negeri Syam, dan dikenal jujur dalam berniaga.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -83,8 +85,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ketiga, setelah hijrah: seperlima ghanimah dan harta fai’.",
-   "show": "Ketiga, setelah hijrah: seperlima ghanimah dan harta fai’.",
+   "say": "Sumber ketiga datang setelah hijrah: harta fai’ dan ghanimah. Allah menetapkan seperlima ghanimah untuk Allah dan Rasul, kerabat, anak yatim, orang miskin, dan musafir.",
+   "show": "Sumber ketiga datang setelah hijrah: harta fai’ dan ghanimah. Allah menetapkan seperlima ghanimah untuk Allah dan Rasul, kerabat, anak yatim, orang miskin, dan musafir.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -94,8 +96,19 @@
   },
   {
    "speaker": "n",
-   "say": "Saat hijrah, unta dari Abu Bakar beliau bayar. Tanah masjid Nabawi pun beliau beli dari dua anak yatim.",
-   "show": "Saat hijrah, unta dari Abu Bakar beliau bayar. Tanah masjid Nabawi pun beliau beli dari dua anak yatim.",
+   "say": "Beliau juga menerima hadiah. Tetapi bila makanan itu sedekah, beliau tidak ikut memakannya.",
+   "show": "Beliau juga menerima hadiah. Tetapi bila makanan itu sedekah, beliau tidak ikut memakannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple bowl of dates and bread on a woven mat, warm light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 2576"
+  },
+  {
+   "speaker": "n",
+   "say": "Bahkan saat hijrah, ketika Abu Bakar menawarkan untanya, beliau menjawab: harus dengan harga. Tanah masjid Nabawi pun beliau beli dari dua anak yatim, meski keduanya ingin menghibahkannya.",
+   "show": "Bahkan saat hijrah, ketika Abu Bakar menawarkan untanya, beliau menjawab: harus dengan harga. Tanah masjid Nabawi pun beliau beli dari dua anak yatim, meski keduanya ingin menghibahkannya.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -105,8 +118,8 @@
   },
   {
    "speaker": "n",
-   "say": "Mahar untuk Khadijah, menurut ahli sirah, dua puluh unta muda.",
-   "show": "Mahar untuk Khadijah, menurut ahli sirah, dua puluh unta muda.",
+   "say": "Bagaimana dengan mahar? Menurut para ahli sirah, mahar beliau untuk Khadijah adalah dua puluh ekor unta muda.",
+   "show": "Bagaimana dengan mahar? Menurut para ahli sirah, mahar beliau untuk Khadijah adalah dua puluh ekor unta muda.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -116,8 +129,8 @@
   },
   {
    "speaker": "n",
-   "say": "Untuk istri-istri lainnya, kata Aisyah, lima ratus dirham.",
-   "show": "Untuk istri-istri lainnya, kata Aisyah, lima ratus dirham.",
+   "say": "Untuk istri-istri lainnya, Aisyah menjelaskan: mahar Rasulullah adalah dua belas setengah uqiyah. Itu sama dengan lima ratus dirham.",
+   "show": "Untuk istri-istri lainnya, Aisyah menjelaskan: mahar Rasulullah adalah dua belas setengah uqiyah. Itu sama dengan lima ratus dirham.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -127,8 +140,8 @@
   },
   {
    "speaker": "n",
-   "say": "Kecuali Ummu Habibah: empat ribu dirham, dibayarkan Raja Najasyi.",
-   "show": "Kecuali Ummu Habibah: empat ribu dirham, dibayarkan Raja Najasyi.",
+   "say": "Ada pengecualian. Mahar Ummu Habibah sebesar empat ribu dirham, dibayarkan atas nama beliau oleh Raja Najasyi di negeri Habasyah.",
+   "show": "Ada pengecualian. Mahar Ummu Habibah sebesar empat ribu dirham, dibayarkan atas nama beliau oleh Raja Najasyi di negeri Habasyah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -138,8 +151,8 @@
   },
   {
    "speaker": "n",
-   "say": "Untuk apa hartanya? Nafkah keluarga setahun, sisanya untuk perlengkapan di jalan Allah.",
-   "show": "Untuk apa hartanya? Nafkah keluarga setahun, sisanya untuk perlengkapan di jalan Allah.",
+   "say": "Lalu, untuk apa harta beliau? Dari harta fai’ Bani Nadhir, beliau memberi nafkah keluarganya untuk setahun. Sisanya untuk kuda dan senjata, di jalan Allah.",
+   "show": "Lalu, untuk apa harta beliau? Dari harta fai’ Bani Nadhir, beliau memberi nafkah keluarganya untuk setahun. Sisanya untuk kuda dan senjata, di jalan Allah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -149,8 +162,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau manusia paling dermawan, terlebih di bulan Ramadan.",
-   "show": "Beliau manusia paling dermawan, terlebih di bulan Ramadan.",
+   "say": "Ibnu Abbas berkata: Rasulullah adalah manusia paling dermawan, dan paling dermawan di bulan Ramadan, lebih cepat dari angin yang berhembus.",
+   "show": "Ibnu Abbas berkata: Rasulullah adalah manusia paling dermawan, dan paling dermawan di bulan Ramadan, lebih cepat dari angin yang berhembus.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -160,8 +173,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau tak pernah menjawab tidak, saat dimintai sesuatu.",
-   "show": "Beliau tak pernah menjawab tidak, saat dimintai sesuatu.",
+   "say": "Jabir berkata: beliau tak pernah dimintai sesuatu, lalu menjawab tidak.",
+   "show": "Jabir berkata: beliau tak pernah dimintai sesuatu, lalu menjawab tidak.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -171,8 +184,8 @@
   },
   {
    "speaker": "n",
-   "say": "Seseorang diberi kambing sepenuh lembah. Ia berkata: Muhammad memberi seperti orang yang tak takut miskin.",
-   "show": "Seseorang diberi kambing sepenuh lembah. Ia berkata: Muhammad memberi seperti orang yang tak takut miskin.",
+   "say": "Seseorang pernah diberi kambing sepenuh lembah di antara dua gunung. Ia pulang dan berkata kepada kaumnya: masuklah Islam, Muhammad memberi seperti orang yang tak takut miskin.",
+   "show": "Seseorang pernah diberi kambing sepenuh lembah di antara dua gunung. Ia pulang dan berkata kepada kaumnya: masuklah Islam, Muhammad memberi seperti orang yang tak takut miskin.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -182,8 +195,8 @@
   },
   {
    "speaker": "n",
-   "say": "Usai Hunain, Shafwan bin Umayyah diberi tiga ratus unta.",
-   "show": "Usai Hunain, Shafwan bin Umayyah diberi tiga ratus unta.",
+   "say": "Seusai Perang Hunain, beliau memberi Shafwan bin Umayyah seratus unta, lalu seratus lagi, lalu seratus lagi.",
+   "show": "Seusai Perang Hunain, beliau memberi Shafwan bin Umayyah seratus unta, lalu seratus lagi, lalu seratus lagi.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -193,8 +206,19 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau bersabda: andai aku punya emas sebesar Uhud, tak akan tersisa lewat tiga hari, kecuali untuk bayar utang.",
-   "show": "Beliau bersabda: andai aku punya emas sebesar Uhud, tak akan tersisa lewat tiga hari, kecuali untuk bayar utang.",
+   "say": "Suatu kali selesai shalat, beliau bergegas pulang. Beliau teringat sepotong emas di rumah, dan tak suka ia bermalam di sana. Maka beliau perintahkan untuk dibagikan.",
+   "show": "Suatu kali selesai shalat, beliau bergegas pulang. Beliau teringat sepotong emas di rumah, dan tak suka ia bermalam di sana. Maka beliau perintahkan untuk dibagikan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a small piece of raw gold on a wooden shelf in a dim room, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 1221"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau bersabda: seandainya aku punya emas sebesar gunung Uhud, aku tak senang bila lewat tiga hari masih tersisa padaku, kecuali yang kusimpan untuk membayar utang.",
+   "show": "Beliau bersabda: seandainya aku punya emas sebesar gunung Uhud, aku tak senang bila lewat tiga hari masih tersisa padaku, kecuali yang kusimpan untuk membayar utang.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -204,8 +228,8 @@
   },
   {
    "speaker": "n",
-   "say": "Di rumahnya, pernah dua bulan dapur tak menyalakan api. Makanannya kurma dan air.",
-   "show": "Di rumahnya, pernah dua bulan dapur tak menyalakan api. Makanannya kurma dan air.",
+   "say": "Sementara di rumahnya sendiri, Aisyah bercerita: kami melihat tiga kali hilal dalam dua bulan, dan tak ada api menyala di rumah-rumah Rasulullah. Makanan mereka hanya kurma dan air.",
+   "show": "Sementara di rumahnya sendiri, Aisyah bercerita: kami melihat tiga kali hilal dalam dua bulan, dan tak ada api menyala di rumah-rumah Rasulullah. Makanan mereka hanya kurma dan air.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -215,8 +239,19 @@
   },
   {
    "speaker": "n",
-   "say": "Saat wafat, beliau tak meninggalkan dinar atau dirham. Hanya bighal putih, senjata, dan tanah yang disedekahkan.",
-   "show": "Saat wafat, beliau tak meninggalkan dinar atau dirham. Hanya bighal putih, senjata, dan tanah yang disedekahkan.",
+   "say": "Alas tidur beliau terbuat dari kulit, berisi sabut kurma.",
+   "show": "Alas tidur beliau terbuat dari kulit, berisi sabut kurma.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple leather mattress on a mud floor in dim morning light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 6456"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu, apa yang beliau tinggalkan saat wafat? Amr bin Al-Harits berkata: beliau tidak meninggalkan dinar, dirham, maupun budak. Hanya seekor bighal putih, senjata, dan sebidang tanah yang telah beliau sedekahkan.",
+   "show": "Lalu, apa yang beliau tinggalkan saat wafat? Amr bin Al-Harits berkata: beliau tidak meninggalkan dinar, dirham, maupun budak. Hanya seekor bighal putih, senjata, dan sebidang tanah yang telah beliau sedekahkan.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -226,8 +261,8 @@
   },
   {
    "speaker": "n",
-   "say": "Baju besinya pun masih tergadai, untuk tiga puluh sha’ gandum.",
-   "show": "Baju besinya pun masih tergadai, untuk tiga puluh sha’ gandum.",
+   "say": "Aisyah berkata: ketika beliau wafat, baju besinya masih tergadai pada seorang Yahudi, untuk tiga puluh sha’ gandum.",
+   "show": "Aisyah berkata: ketika beliau wafat, baju besinya masih tergadai pada seorang Yahudi, untuk tiga puluh sha’ gandum.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -237,19 +272,30 @@
   },
   {
    "speaker": "n",
-   "say": "Hartanya tidak diwariskan. Selain nafkah istri dan pekerja, semuanya sedekah, dikelola Abu Bakar lalu Umar.",
-   "show": "Hartanya tidak diwariskan. Selain nafkah istri dan pekerja, semuanya sedekah, dikelola Abu Bakar lalu Umar.",
+   "say": "Beliau telah berpesan: warisanku tidak dibagi, baik dinar maupun dirham. Selain nafkah istri-istriku dan upah pekerjaku, semuanya adalah sedekah.",
+   "show": "Beliau telah berpesan: warisanku tidak dibagi, baik dinar maupun dirham. Selain nafkah istri-istriku dan upah pekerjaku, semuanya adalah sedekah.",
    "label": "",
    "sfx": "",
    "shots": [
     "hands of anonymous people sharing bread and dates, faces not shown"
    ],
-   "caption": "HR. BUKHARI NO. 2776 · 3094"
+   "caption": "HR. BUKHARI NO. 2776"
   },
   {
    "speaker": "n",
-   "say": "Nilainya hari ini? Tak ada catatan total yang sahih. Ini perkiraan kasar.",
-   "show": "Nilainya hari ini? Tak ada catatan total yang sahih. Ini perkiraan kasar.",
+   "say": "Maka Abu Bakar, lalu Umar, mengelola harta itu persis seperti cara Rasulullah mengelolanya.",
+   "show": "Maka Abu Bakar, lalu Umar, mengelola harta itu persis seperti cara Rasulullah mengelolanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet Madinah orchard with irrigation channels at morning, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3093–3094"
+  },
+  {
+   "speaker": "n",
+   "say": "Berapa nilai semua itu hari ini? Perlu dicatat: tak ada riwayat sahih tentang total kekayaan beliau. Ini hanya perkiraan kasar.",
+   "show": "Berapa nilai semua itu hari ini? Perlu dicatat: tak ada riwayat sahih tentang total kekayaan beliau. Ini hanya perkiraan kasar.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -259,8 +305,8 @@
   },
   {
    "speaker": "n",
-   "say": "Lima ratus dirham, sekitar satu setengah kilo perak: kira-kira empat puluh lima juta rupiah. Mahar Ummu Habibah, sekitar tiga ratus lima puluh juta.",
-   "show": "Lima ratus dirham, sekitar satu setengah kilo perak: kira-kira empat puluh lima juta rupiah. Mahar Ummu Habibah, sekitar tiga ratus lima puluh juta.",
+   "say": "Lima ratus dirham sekitar satu setengah kilogram perak. Dengan harga perak sekarang, kira-kira empat puluh lima juta rupiah. Mahar Ummu Habibah, hampir dua belas kilogram perak, sekitar tiga ratus lima puluh juta rupiah.",
+   "show": "Lima ratus dirham sekitar satu setengah kilogram perak. Dengan harga perak sekarang, kira-kira empat puluh lima juta rupiah. Mahar Ummu Habibah, hampir dua belas kilogram perak, sekitar tiga ratus lima puluh juta rupiah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -270,19 +316,19 @@
   },
   {
    "speaker": "n",
-   "say": "Tiga ratus unta di Hunain: sekitar empat sampai enam miliar rupiah. Untuk satu orang, dalam satu hari.",
-   "show": "Tiga ratus unta di Hunain: sekitar empat sampai enam miliar rupiah. Untuk satu orang, dalam satu hari.",
+   "say": "Tiga ratus unta yang diberikan di Hunain, dengan acuan harga unta di Arab Saudi, nilainya kini sekitar empat sampai enam miliar rupiah. Itu untuk satu orang, dalam satu hari.",
+   "show": "Tiga ratus unta yang diberikan di Hunain, dengan acuan harga unta di Arab Saudi, nilainya kini sekitar empat sampai enam miliar rupiah. Itu untuk satu orang, dalam satu hari.",
    "label": "",
    "sfx": "",
    "shots": [
     "a vast herd of camels across golden dunes at sunset, no people"
    ],
-   "caption": "ESTIMASI · 100 UNTA ±SAR 300–400 RB"
+   "caption": "ESTIMASI · 100 UNTA ±SAR 300–400 RIBU"
   },
   {
    "speaker": "n",
-   "say": "Yang beliau tinggalkan: baju besi tergadai, untuk sekitar tujuh puluh lima kilo gandum.",
-   "show": "Yang beliau tinggalkan: baju besi tergadai, untuk sekitar tujuh puluh lima kilo gandum.",
+   "say": "Sedangkan yang beliau tinggalkan: baju besi yang tergadai untuk sekitar tujuh puluh lima kilogram gandum.",
+   "show": "Sedangkan yang beliau tinggalkan: baju besi yang tergadai untuk sekitar tujuh puluh lima kilogram gandum.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -291,8 +337,8 @@
   },
   {
    "speaker": "n",
-   "say": "Yang abadi bukan yang disimpan, tapi yang diberikan.",
-   "show": "Yang abadi bukan yang disimpan, tapi yang diberikan.",
+   "say": "Harta itu titipan. Beliau mengajarkan kita: yang abadi bukan yang disimpan, tapi yang diberikan.",
+   "show": "Harta itu titipan. Beliau mengajarkan kita: yang abadi bukan yang disimpan, tapi yang diberikan.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -301,8 +347,8 @@
   },
   {
    "speaker": "n",
-   "say": "Wallahu a‘lam. Ikuti Drack Bercerita.",
-   "show": "Wallahu a‘lam. Ikuti Drack Bercerita.",
+   "say": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah dan sunnah berikutnya.",
+   "show": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah dan sunnah berikutnya.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -316,7 +362,7 @@
   "sub": "Kisah dan sunnah berikutnya · setiap hari 06.30 & 17.40 WIB"
  },
  "sources": [
-  "https://quran.com/93/8",
+  "https://quran.com/93/6-8",
   "https://quran.com/8/41",
   "https://sunnah.com/bukhari:2262",
   "https://sunnah.com/bukhari:2576",
@@ -338,7 +384,7 @@
   "https://sunnah.com/bukhari:3093",
   "https://sunnah.com/bukhari:3094"
  ],
- "description": "Dari mana harta Rasulullah ﷺ? Untuk apa beliau gunakan, berapa mahar beliau untuk istri-istrinya, dan ke mana hartanya setelah beliau wafat? Ditutup dengan estimasi nilainya jika dikonversi ke rupiah hari ini. Disusun dari Al-Qur'an dan hadis shahih, tanpa gambar Nabi.\n\nPlaylist Sirah Nabawiyah: https://www.youtube.com/playlist?list=PLfVeFY7UEVYY\n\nDaftar bab:\n{{BAB}}\n\nSumber Al-Qur'an: QS. Ad-Duha 93:8, QS. Al-Anfal 8:41 (quran.com)\n\nDalil hadis (sunnah.com):\n- HR. Bukhari no. 2262: menggembala kambing dengan upah qirath\n- HR. Bukhari no. 2576: menerima hadiah, tidak memakan sedekah\n- HR. Bukhari no. 3905: unta hijrah \"dengan harga\", tanah masjid dibeli dari dua anak yatim\n- HR. Muslim no. 1426: mahar 12,5 uqiyah = 500 dirham (dari Aisyah)\n- HR. Abu Dawud no. 2107: mahar Ummu Habibah 4.000 dirham dibayarkan Raja Najasyi (dinilai sahih oleh Al-Albani)\n- HR. Bukhari no. 2904: fai' Bani Nadhir untuk nafkah setahun dan perlengkapan jihad\n- HR. Bukhari no. 6 dan no. 6034: kedermawanan beliau\n- HR. Muslim no. 2312 dan no. 2313: kambing sepenuh lembah, 300 unta untuk Shafwan bin Umayyah\n- HR. Bukhari no. 1221: sepotong emas yang segera dibagikan\n- HR. Bukhari no. 2389: emas sebesar Uhud\n- HR. Bukhari no. 2567 dan no. 6456: dapur tanpa api, alas tidur dari kulit berisi sabut\n- HR. Bukhari no. 2739, 2916, 2776, 3093, 3094: peninggalan beliau, baju besi tergadai, harta tidak diwariskan\n\nCatatan:\n- Perdagangan dengan modal Khadijah dan mahar 20 unta muda untuk Khadijah bersumber dari kitab sirah (Ibnu Hisyam), bukan hadis.\n- Estimasi rupiah hanya perkiraan kasar: 1 dirham = 2,975 gram perak; harga perak ±Rp30.000/gram (Desember 2026); 100 unta ±SAR 300-400 ribu (acuan diyat Arab Saudi); kurs ±Rp4.900/riyal; 1 sha' ±2,5 kg.\n- Tidak ada riwayat sahih tentang total kekayaan Nabi ﷺ. Angka miliaran atau triliun yang beredar di internet tidak punya dasar riwayat.\n\nTidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan benda. Bacaan Arab dari rekaman CC0. Video ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.\n\nSubscribe Drack Bercerita, video baru setiap hari jam 06.30 dan 17.40 WIB.\n\n#hartanabi #sirahnabawiyah #kisahnabimuhammad #maharnabi #drackbercerita",
+ "description": "Dari mana harta Rasulullah ﷺ? Untuk apa beliau gunakan, berapa mahar beliau untuk istri-istrinya, dan ke mana hartanya setelah beliau wafat? Ditutup dengan estimasi nilainya jika dikonversi ke rupiah hari ini. Disusun dari Al-Qur'an dan hadis shahih, tanpa gambar Nabi.\n\nPlaylist Sirah Nabawiyah: https://www.youtube.com/playlist?list=PLfVeFY7UEVYY\n\nDaftar bab:\n{{BAB}}\n\nSumber Al-Qur'an: QS. Ad-Duha 93:6-8, QS. Al-Anfal 8:41 (quran.com)\n\nDalil hadis (sunnah.com):\n- HR. Bukhari no. 2262: menggembala kambing dengan upah qirath\n- HR. Bukhari no. 2576: menerima hadiah, tidak memakan sedekah\n- HR. Bukhari no. 3905: unta hijrah \"dengan harga\", tanah masjid dibeli dari dua anak yatim\n- HR. Muslim no. 1426: mahar 12,5 uqiyah = 500 dirham (dari Aisyah)\n- HR. Abu Dawud no. 2107: mahar Ummu Habibah 4.000 dirham dibayarkan Raja Najasyi (dinilai sahih oleh Al-Albani)\n- HR. Bukhari no. 2904: fai' Bani Nadhir untuk nafkah setahun dan perlengkapan jihad\n- HR. Bukhari no. 6 dan no. 6034: kedermawanan beliau\n- HR. Muslim no. 2312 dan no. 2313: kambing sepenuh lembah, 300 unta untuk Shafwan bin Umayyah\n- HR. Bukhari no. 1221: sepotong emas yang segera dibagikan\n- HR. Bukhari no. 2389: emas sebesar Uhud\n- HR. Bukhari no. 2567 dan no. 6456: dapur tanpa api, alas tidur dari kulit berisi sabut\n- HR. Bukhari no. 2739, 2916, 2776, 3093, 3094: peninggalan beliau, baju besi tergadai, harta tidak diwariskan\n\nCatatan:\n- Perdagangan dengan modal Khadijah dan mahar 20 unta muda untuk Khadijah bersumber dari kitab sirah (Ibnu Hisyam), bukan hadis.\n- Estimasi rupiah hanya perkiraan kasar: 1 dirham = 2,975 gram perak; harga perak ±Rp30.000/gram (Desember 2026); 100 unta ±SAR 300-400 ribu (acuan diyat Arab Saudi); kurs ±Rp4.900/riyal; 1 sha' ±2,5 kg.\n- Tidak ada riwayat sahih tentang total kekayaan Nabi ﷺ. Angka miliaran atau triliun yang beredar di internet tidak punya dasar riwayat.\n\nTidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan benda. Bacaan Arab dari rekaman CC0. Video ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.\n\nSubscribe Drack Bercerita, video baru setiap hari jam 06.30 dan 17.40 WIB.\n\n#hartanabi #sirahnabawiyah #kisahnabimuhammad #maharnabi #drackbercerita",
  "tags": [
   "harta nabi muhammad",
   "kekayaan nabi muhammad",
