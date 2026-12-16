@@ -540,6 +540,23 @@ a{color:var(--lav)}
 .hc.on{background:color-mix(in srgb,var(--nred) var(--a),#8a8f9c)}
 .top h1,.hero .big,.vw .big,.tile b,.big{font-family:"Doto",var(--sans);font-weight:800;letter-spacing:.01em}
 .top h1{font-size:50px}
+
+.dch{display:grid;justify-content:space-between;align-items:end;height:252px;padding:0 4px}
+.dc{position:relative;height:100%}
+.dc::before,.dc i{content:"";position:absolute;left:0;right:0;bottom:0;-webkit-mask:radial-gradient(circle,#000 3.2px,transparent 3.8px) center bottom/12px 14px;mask:radial-gradient(circle,#000 3.2px,transparent 3.8px) center bottom/12px 14px}
+.dc::before{top:0;background:var(--line);opacity:.8}
+.dc i{background:var(--ink);transition:height .8s cubic-bezier(.2,.8,.2,1)}
+.dc.hot i,.dc.on i{background:var(--nred)}
+.gs .gchart{display:none}
+
+@media(min-width:1000px){
+  #theme{position:fixed;top:26px;right:84px;margin:0;z-index:45}
+  .bellwrap{position:fixed;top:26px;right:30px;margin:0;z-index:45}
+  .nfpanel{top:76px;right:30px}
+  .top{padding-right:150px}
+}
+.nfenable{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:0 0 8px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;font-size:12.5px;color:var(--mute)}
+.nfenable button{border:0;border-radius:999px;padding:6px 12px;background:var(--lav);color:var(--lavink);font:600 12.5px var(--sans);cursor:pointer}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
@@ -801,14 +818,10 @@ function Growth(){
     const on=(e)=>{const b=e.currentTarget.getBoundingClientRect();const f=(e.clientX-b.left)/b.width;setHv(Math.max(0,Math.min(s.length-1,Math.round(((f*W)-P)/(W-2*P)*(s.length-1)))))};
     const h=hv>=0?xy[hv]:null;
     body=RE("div",{className:"gw",onMouseMove:on,onMouseLeave:()=>setHv(-1)},RE("div",{className:"gs"},
-      RE("svg",{viewBox:"0 0 "+W+" "+H,preserveAspectRatio:"none",className:"gchart",role:"img","aria-label":"Pertumbuhan "+NAME[pl]},
-        RE("defs",null,RE("linearGradient",{id:"gar",x1:0,y1:0,x2:0,y2:1},RE("stop",{offset:0,stopColor:"var(--lav)",stopOpacity:.35}),RE("stop",{offset:1,stopColor:"var(--lav)",stopOpacity:0}))),
-        [0,.5,1].map(f=>RE("line",{key:f,x1:P,x2:W-P,y1:P+f*(H-2*P),y2:P+f*(H-2*P),stroke:"var(--line)",strokeDasharray:"3 5"})),
-        RE("path",{d:d+"L"+xy[xy.length-1][0]+" "+(H-P)+"L"+xy[0][0]+" "+(H-P)+"Z",fill:"url(#gar)",className:"area"+(go?" on":"")}),
-        RE("path",{d,fill:"none",stroke:"var(--lav)",strokeWidth:3,pathLength:1,className:"ln"+(go?" on":""),vectorEffect:"non-scaling-stroke",strokeLinejoin:"round",strokeLinecap:"round"}),
-        h&&RE("line",{x1:h[0],x2:h[0],y1:P,y2:H-P,stroke:"var(--mute)",strokeDasharray:"3 4",vectorEffect:"non-scaling-stroke"})),
+      RE("div",{className:"dch",role:"img","aria-label":"Pertumbuhan "+NAME[pl],style:{gridTemplateColumns:"repeat("+s.length+",12px)"}},s.map((x,i)=>{
+        const base=vm?0:lo,k=hi===base?0:Math.round((x.v-base)/(hi-base)*18),kk=(!vm&&k===0)?1:k;
+        return RE("div",{key:i,className:"dc"+(x.v===hi?" hot":"")+(i===hv?" on":"")},RE("i",{style:{height:(go?kk*14:0)+"px",transitionDelay:(i*14)+"ms"}}))})),
       RE("span",{className:"gy hi"},fmt(hi)),RE("span",{className:"gy lo"},fmt(lo)),
-      h&&RE("span",{className:"gdot",style:{left:(h[0]/W*100)+"%",top:(h[1]/H*100)+"%"}}),
       h&&RE("div",{className:"gtip",style:{left:Math.min(82,Math.max(8,h[0]/W*100))+"%"}},RE("small",null,dayLbl(s[hv].l)),RE("b",null,fmt(s[hv].v)+unit))),
       RE("div",{className:"gx"},RE("span",null,dayLbl(s[0].l)),RE("span",null,dayLbl(s[s.length-1].l))));
   }
@@ -1447,7 +1460,7 @@ function renderInstagram(v){
 async function loadNf(){
   try{const r=await fetch("/api/notif",{cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));NF=j;nfErr=""}
   catch(e){NF=null;nfErr=String(e.message||e)}
-  updateBell();
+  updateBell();nfNotify();
 }
 function nfItems(){
   const out=[],now=Date.now(),wk=7*864e5;
@@ -1488,6 +1501,31 @@ function renderNotif(v,keep){
     v.append(c);
   }
 }
+
+function nfNotify(){
+  try{
+    if(!("Notification"in window)||Notification.permission!=="granted"||localStorage.getItem("nfdev")!=="1")return;
+    const since=+localStorage.getItem("nfdevts")||0;let done={};try{done=JSON.parse(localStorage.getItem("nfdone")||"{}")}catch(e){}
+    const fresh=nfItems().filter(x=>x.lvl!=="run"&&x.ts>since&&!done[x.ts+x.t]);
+    fresh.slice(0,4).forEach(x=>{
+      done[x.ts+x.t]=1;
+      const o={body:x.s,tag:String(x.ts),icon:"logo.svg",data:{u:"/"}};
+      const t=(x.lvl==="bad"?"Gagal: ":"")+x.t;
+      if(navigator.serviceWorker&&navigator.serviceWorker.controller){navigator.serviceWorker.ready.then(r=>r.showNotification(t,o)).catch(()=>{})}
+      else{try{new Notification(t,o)}catch(e){}}
+    });
+    fresh.forEach(x=>{done[x.ts+x.t]=1});
+    const k=Object.keys(done).slice(-200),m={};k.forEach(z=>m[z]=1);localStorage.setItem("nfdone",JSON.stringify(m));
+  }catch(e){}
+}
+async function nfEnable(){
+  if(!("Notification"in window)){toast("Browser ini tidak mendukung notifikasi.");return false}
+  const p=await Notification.requestPermission();
+  if(p!=="granted"){toast("Izin notifikasi ditolak. Aktifkan lewat pengaturan situs di browser.");return false}
+  try{localStorage.setItem("nfdev","1");localStorage.setItem("nfdevts",String(Date.now()))}catch(e){}
+  try{if("serviceWorker"in navigator)await navigator.serviceWorker.register("sw.js")}catch(e){}
+  toast("Notifikasi perangkat aktif. Muncul saat render selesai atau gagal dan saat video tayang.");return true;
+}
 function updateBell(){
   const u=nfUnread(),b=$("#bdg");if(!b)return;b.hidden=!u;b.textContent=u>99?"99+":String(u);
 }
@@ -1498,6 +1536,7 @@ function updateBell(){
     e.stopPropagation();
     if(!pn.hidden){close();return}
     pn.textContent="";const h2=el("div","nfh");h2.append(el("b",null,"Notifikasi"));pn.append(h2);
+    if("Notification"in window){const on=Notification.permission==="granted"&&localStorage.getItem("nfdev")==="1";const bx=el("div","nfenable");bx.append(el("span",null,on?"Notifikasi perangkat aktif.":"Terima notifikasi di perangkat ini (selama dasbor terbuka di tab atau aplikasi)."));const bb=el("button",null,on?"Matikan":"Aktifkan");bb.onclick=async e=>{e.stopPropagation();if(on){try{localStorage.setItem("nfdev","0")}catch(x){}toast("Notifikasi perangkat dimatikan.")}else await nfEnable();bell.click();bell.click()};bx.append(bb);pn.append(bx)}
     const body=el("div","nfb");pn.append(body);renderNotif(body,true);
     pn.hidden=false;bell.setAttribute("aria-expanded","true");
     try{localStorage.setItem("nfseen",String(Date.now()))}catch(e2){}
