@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Tempat ziarah ini penuh kontroversi.",
-   "show": "Tempat ziarah ini penuh kontroversi.",
+   "say": "Sebagian ritual di bukit ini dilarang pemerintah.",
+   "show": "Sebagian ritual di bukit ini dilarang pemerintah.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -93,8 +93,8 @@
   },
   {
    "speaker": "n",
-   "say": "Sebagian ritual yang berkembang di sana dilarang pemerintah.",
-   "show": "Sebagian ritual yang berkembang di sana dilarang pemerintah.",
+   "say": "Ziarah di sana lama jadi sorotan.",
+   "show": "Ziarah di sana lama jadi sorotan.",
    "label": "",
    "sfx": "",
    "shots": [

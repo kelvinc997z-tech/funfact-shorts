@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Bukit ini tersusun dari batu. Siapa yang menyusunnya?",
-   "show": "Bukit ini tersusun dari batu. Siapa yang menyusunnya?",
+   "say": "Klaim usia situs ini ditarik jurnalnya.",
+   "show": "Klaim usia situs ini ditarik jurnalnya.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Penelitian mengusulkan usianya sangat tua.",
-   "show": "Penelitian mengusulkan usianya sangat tua.",
+   "say": "Penelitian sempat mengusulkan usianya sangat tua.",
+   "show": "Penelitian sempat mengusulkan usianya sangat tua.",
    "label": "",
    "sfx": "rising",
    "shots": [

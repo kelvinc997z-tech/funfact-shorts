@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Pesawat itu lenyap dari layar radar.",
-   "show": "Pesawat itu lenyap dari layar radar.",
+   "say": "Pilot minta turun ke 6.000 kaki. Lalu sunyi.",
+   "show": "Pilot minta turun ke 6.000 kaki. Lalu sunyi.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -50,8 +50,8 @@
   },
   {
    "speaker": "n",
-   "say": "Pilot meminta turun dari 10.000 ke 6.000 kaki.",
-   "show": "Pilot meminta turun dari 10.000 ke 6.000 kaki.",
+   "say": "Sebelumnya, ia terbang di ketinggian 10.000 kaki.",
+   "show": "Sebelumnya, ia terbang di ketinggian 10.000 kaki.",
    "label": "",
    "sfx": "rising",
    "shots": [

@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Gedung tua ini menyimpan sejarah dan cerita.",
-   "show": "Gedung tua ini menyimpan sejarah dan cerita.",
+   "say": "Di bawah balai kota ada bekas penjara.",
+   "show": "Di bawah balai kota ada bekas penjara.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -51,8 +51,8 @@
   },
   {
    "speaker": "n",
-   "say": "Di sana berdiri balai kota yang kini jadi museum.",
-   "show": "Di sana berdiri balai kota yang kini jadi museum.",
+   "say": "Balai kota Batavia itu kini jadi museum.",
+   "show": "Balai kota Batavia itu kini jadi museum.",
    "label": "",
    "sfx": "rising",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Di bawahnya ada bekas penjara bawah tanah.",
-   "show": "Di bawahnya ada bekas penjara bawah tanah.",
+   "say": "Bekas penjara bawah tanahnya masih ada.",
+   "show": "Bekas penjara bawah tanahnya masih ada.",
    "label": "",
    "sfx": "silence",
    "shots": [

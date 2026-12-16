@@ -18,8 +18,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Tradisi ini sering disangka cerita horor.",
-   "show": "Tradisi ini sering disangka cerita horor.",
+   "say": "Mereka mengganti pakaian leluhur dengan kain baru.",
+   "show": "Mereka mengganti pakaian leluhur dengan kain baru.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -61,8 +61,8 @@
   },
   {
    "speaker": "n",
-   "say": "Leluhur dirawat, dan pakaiannya diganti dengan kain baru.",
-   "show": "Leluhur dirawat, dan pakaiannya diganti dengan kain baru.",
+   "say": "Leluhur dirawat dengan penuh hormat.",
+   "show": "Leluhur dirawat dengan penuh hormat.",
    "label": "",
    "sfx": "silence",
    "shots": [
