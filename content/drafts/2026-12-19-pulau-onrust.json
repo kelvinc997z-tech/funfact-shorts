@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-19-pulau-onrust",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Namanya berarti tak pernah tenang.",
+   "show": "Namanya berarti tak pernah tenang.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small flat island with ruined brick walls in a calm sea at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau Onrust, Kepulauan Seribu, Jakarta.",
+   "show": "Pulau Onrust, Kepulauan Seribu, Jakarta.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "an aerial view of a small island with old ruins in a calm bay",
+    "a wooden jetty leading to a low island at dusk"
+   ],
+   "caption": "PULAU ONRUST"
+  },
+  {
+   "speaker": "n",
+   "say": "Di abad ke-17, VOC memakainya sebagai galangan kapal.",
+   "show": "Di abad ke-17, VOC memakainya sebagai galangan kapal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old wooden sailing ship under construction at a shore, dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kemudian pulau ini jadi tempat karantina jemaah haji.",
+   "show": "Kemudian pulau ini jadi tempat karantina jemaah haji.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "empty old brick barracks on a quiet island with palm trees"
+   ],
+   "caption": "KARANTINA HAJI"
+  },
+  {
+   "speaker": "n",
+   "say": "Banyak yang wafat di sana, dan dimakamkan di pulau itu.",
+   "show": "Banyak yang wafat di sana, dan dimakamkan di pulau itu.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "old gravestones in a quiet tropical cemetery under dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Reruntuhan tua dan makam Belanda masih bisa ditemui.",
+   "show": "Reruntuhan tua dan makam Belanda masih bisa ditemui.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ruined brick walls overgrown with roots on an island, mist"
+   ],
+   "caption": "SEJARAH NYATA"
+  },
+  {
+   "speaker": "n",
+   "say": "Dari situ lahir cerita suara dan bayangan di malam hari.",
+   "show": "Dari situ lahir cerita suara dan bayangan di malam hari.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark jetty at night with fog and a single lantern"
+   ],
+   "caption": "KONON · CERITA WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada bukti ilmiah untuk cerita itu.",
+   "show": "Tak ada bukti ilmiah untuk cerita itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an island at calm daylight with clear water"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Kini pulau ini dijaga sebagai cagar budaya.",
+   "show": "Kini pulau ini dijaga sebagai cagar budaya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a tidy heritage island park with old ruins, morning light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau kecil dengan sejarah besar... Follow!",
+   "show": "Pulau kecil dengan sejarah besar... Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone island silhouette in a misty sea at dusk"
+   ],
+   "caption": "ONRUST · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Pulau_Onrust",
+  "https://en.wikipedia.org/wiki/Onrust_Island"
+ ],
+ "title": "Pulau Onrust: Bekas Karantina Haji dan Galangan Kapal VOC 😨 #shorts",
+ "hook": "PULAU YANG TAK PERNAH TENANG",
+ "description": "Pulau Onrust di Kepulauan Seribu dulu galangan kapal VOC dan karantina haji. Kisah gaibnya hanya konon.\n\nPulau ini nyata dan jadi cagar budaya. Cerita gaibnya adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Pulau_Onrust\n- https://en.wikipedia.org/wiki/Onrust_Island\n\n#faktaseram #misteri #pulauonrust #shorts",
+ "tags": [
+  "pulau onrust",
+  "kepulauan seribu",
+  "karantina haji",
+  "voc",
+  "sejarah jakarta",
+  "misteri nusantara",
+  "legenda indonesia",
+  "tempat angker",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Namanya saja berarti tak pernah tenang 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#04060a",
+  "bg2": "#1a2a4a",
+  "accent": "#6aa8ff",
+  "hl": "#b5d3ff"
+ },
+ "atmos": "mist",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · KEPULAUAN SERIBU",
+  "big": "PULAU TAK TENANG",
+  "emoji": "🏝️"
+ },
+ "comment": "Kamu mau ke Pulau Onrust? 🏝️ Tulis di bawah 👇",
+ "en": {
+  "title": "Onrust Island: The Restless Island of Jakarta 😨 #shorts",
+  "description": "Onrust Island in the Thousand Islands was a VOC shipyard and a pilgrim quarantine. Ghost stories there are only local belief."
+ }
+}

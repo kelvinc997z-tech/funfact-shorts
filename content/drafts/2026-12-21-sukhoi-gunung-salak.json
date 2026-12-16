@@ -1,0 +1,177 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-21-sukhoi-gunung-salak",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Pesawat itu lenyap dari layar radar.",
+   "show": "Pesawat itu lenyap dari layar radar.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone mountain peak in thick clouds at dusk, dark"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "9 Mei 2012, Gunung Salak, Jawa Barat.",
+   "show": "9 Mei 2012, Gunung Salak, Jawa Barat.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a rugged tropical volcano peak wrapped in fog",
+    "a distant passenger jet silhouette in grey clouds"
+   ],
+   "caption": "9 MEI 2012 · GUNUNG SALAK"
+  },
+  {
+   "speaker": "n",
+   "say": "Sukhoi Superjet 100 sedang terbang demonstrasi.",
+   "show": "Sukhoi Superjet 100 sedang terbang demonstrasi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a modern passenger jet flying above clouds, daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pesawat turun mendekati lereng gunung.",
+   "show": "Pesawat turun mendekati lereng gunung.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a mountain slope covered by cloud, nothing visible"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kontak dengan menara pengawas terputus.",
+   "show": "Kontak dengan menara pengawas terputus.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "an old radar screen with a fading sweep in a dark room, no people"
+   ],
+   "caption": "KEJADIAN NYATA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tim SAR menemukan puing di lereng Salak.",
+   "show": "Tim SAR menemukan puing di lereng Salak.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a rescue helicopter flying over a misty forested mountain"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penyelidik resmi memaparkan faktor manusia dan situasi di kokpit.",
+   "show": "Penyelidik resmi memaparkan faktor manusia dan situasi di kokpit.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an investigation report on a desk with a pen, soft light"
+   ],
+   "caption": "HASIL PENYELIDIKAN RESMI"
+  },
+  {
+   "speaker": "n",
+   "say": "Warga lalu bercerita tentang Salak yang angker.",
+   "show": "Warga lalu bercerita tentang Salak yang angker.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark misty mountain forest at night with a faint glow"
+   ],
+   "caption": "KEPERCAYAAN WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Cerita itu bukan penyebab kecelakaan.",
+   "show": "Cerita itu bukan penyebab kecelakaan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm mountain at clear sunrise"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Peristiwa ini mengingatkan kita pada pentingnya keselamatan penerbangan.",
+   "show": "Peristiwa ini mengingatkan kita pada pentingnya keselamatan penerbangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm airport runway at sunrise with a parked aircraft far away"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah nyata yang diingat, dan gunung yang tetap diam. Follow!",
+   "show": "Kisah nyata yang diingat, dan gunung yang tetap diam. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a mountain peak in mist at dusk, still"
+   ],
+   "caption": "GUNUNG SALAK"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Kecelakaan_Sukhoi_Superjet_100_di_Gunung_Salak",
+  "https://en.wikipedia.org/wiki/2012_Sukhoi_Superjet_100_crash"
+ ],
+ "title": "Sukhoi 2012 di Gunung Salak: Kisah Nyata dan Kepercayaan Warga 😨 #shorts",
+ "hook": "SAAT PESAWAT MENGHILANG",
+ "description": "Pada 9 Mei 2012 pesawat Sukhoi Superjet 100 jatuh di Gunung Salak. Kepercayaan warga tentang Salak hanyalah cerita.\n\nKecelakaan ini nyata dan diselidiki resmi. Cerita angker Gunung Salak adalah kepercayaan warga, bukan penyebab kecelakaan.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Kecelakaan_Sukhoi_Superjet_100_di_Gunung_Salak\n- https://en.wikipedia.org/wiki/2012_Sukhoi_Superjet_100_crash\n\n#faktaseram #misteri #sukhoigunungsalak #shorts",
+ "tags": [
+  "sukhoi",
+  "gunung salak",
+  "sukhoi superjet 100",
+  "kecelakaan pesawat",
+  "knkt",
+  "misteri nusantara",
+  "misteri indonesia",
+  "tempat angker",
+  "fakta seram",
+  "sejarah indonesia"
+ ],
+ "teaser": {
+  "text": "Pesawat itu lenyap dari radar 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#04060a",
+  "bg2": "#1a2a4a",
+  "accent": "#6aa8ff",
+  "hl": "#b5d3ff"
+ },
+ "atmos": "mist",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · BOGOR",
+  "big": "PESAWAT HILANG",
+  "emoji": "✈️"
+ },
+ "comment": "Kamu ingat kejadian ini? ✈️ Tulis di bawah 👇",
+ "en": {
+  "title": "Sukhoi 2012 at Mount Salak: Fact and Local Belief 😨 #shorts",
+  "description": "On 9 May 2012 a Sukhoi Superjet 100 crashed on Mount Salak. The local mystery stories are belief, not the cause."
+ }
+}

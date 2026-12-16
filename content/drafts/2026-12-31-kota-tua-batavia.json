@@ -1,0 +1,176 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-31-kota-tua-batavia",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Gedung tua ini menyimpan sejarah dan cerita.",
+   "show": "Gedung tua ini menyimpan sejarah dan cerita.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old colonial town hall facade at dusk with fog, empty square"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kota Tua, Jakarta. Dulu bernama Batavia.",
+   "show": "Kota Tua, Jakarta. Dulu bernama Batavia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a historic cobblestone square at blue hour, no people",
+    "an old white colonial building with a clock tower at dusk"
+   ],
+   "caption": "KOTA TUA · BATAVIA"
+  },
+  {
+   "speaker": "n",
+   "say": "Batavia didirikan VOC pada tahun 1619.",
+   "show": "Batavia didirikan VOC pada tahun 1619.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old map of a harbour town in lamplight"
+   ],
+   "caption": "SEJARAH NYATA"
+  },
+  {
+   "speaker": "n",
+   "say": "Di sana berdiri balai kota yang kini jadi museum.",
+   "show": "Di sana berdiri balai kota yang kini jadi museum.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a large colonial museum building with arched windows at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dulu ada ruang tahanan di bagian bawahnya.",
+   "show": "Dulu ada ruang tahanan di bagian bawahnya.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dark brick basement with iron bars, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dari situ muncul cerita suara dan bayangan.",
+   "show": "Dari situ muncul cerita suara dan bayangan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dim corridor with a flickering lamp, empty"
+   ],
+   "caption": "KONON · CERITA WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada bukti ilmiah untuk cerita itu.",
+   "show": "Tak ada bukti ilmiah untuk cerita itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the same museum in clear morning light, calm"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Yang pasti, sejarah kota ini sangat panjang.",
+   "show": "Yang pasti, sejarah kota ini sangat panjang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a cobblestone square in warm afternoon light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gedung-gedungnya kini dirawat sebagai warisan budaya.",
+   "show": "Gedung-gedungnya kini dirawat sebagai warisan budaya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "restored colonial buildings in a sunny square, tidy"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kini kawasan itu ramai oleh wisatawan dan pencinta sejarah.",
+   "show": "Kini kawasan itu ramai oleh wisatawan dan pencinta sejarah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a sunny historic square with colonial buildings, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mungkin yang bersuara hanyalah sejarahnya. Follow!",
+   "show": "Mungkin yang bersuara hanyalah sejarahnya. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old town hall silhouette at dusk with mist"
+   ],
+   "caption": "KOTA TUA · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Museum_Sejarah_Jakarta",
+  "https://en.wikipedia.org/wiki/Fatahillah_Square"
+ ],
+ "title": "Kota Tua Batavia: Sejarah VOC dan Cerita Hantu di Balik Gedungnya 😨 #shorts",
+ "hook": "GEDUNG TUA JAKARTA",
+ "description": "Kota Tua Jakarta adalah bekas pusat Batavia zaman VOC. Cerita hantu di gedung tuanya hanya kepercayaan warga.\n\nSejarah Batavia dan gedungnya nyata. Cerita hantunya hanya konon, tanpa bukti.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Museum_Sejarah_Jakarta\n- https://en.wikipedia.org/wiki/Fatahillah_Square\n\n#faktaseram #misteri #kotatuabatavia #shorts",
+ "tags": [
+  "kota tua jakarta",
+  "batavia",
+  "museum fatahillah",
+  "voc",
+  "sejarah jakarta",
+  "misteri nusantara",
+  "tempat angker",
+  "legenda indonesia",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Gedung tuanya menyimpan sejarah dan cerita 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#04060a",
+  "bg2": "#1a2a4a",
+  "accent": "#6aa8ff",
+  "hl": "#b5d3ff"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · JAKARTA",
+  "big": "KOTA TUA BATAVIA",
+  "emoji": "🏛️"
+ },
+ "comment": "Kamu pernah ke Kota Tua? 🏛️ Tulis di bawah 👇",
+ "en": {
+  "title": "Old Town Batavia: VOC History and the Ghost Stories 😨 #shorts",
+  "description": "Jakarta Old Town was the center of Dutch East Indies Batavia. Ghost stories there are only local belief."
+ }
+}

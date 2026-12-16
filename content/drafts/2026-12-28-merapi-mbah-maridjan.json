@@ -1,0 +1,177 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-28-merapi-mbah-maridjan",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Saat semua turun, ia memilih tetap di sana.",
+   "show": "Saat semua turun, ia memilih tetap di sana.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a smoking volcano at dusk above a quiet village, glowing sky"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gunung Merapi, Yogyakarta.",
+   "show": "Gunung Merapi, Yogyakarta.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "Mount Merapi silhouette with a plume of smoke at dawn",
+    "a mountain village road with ash on leaves, no people"
+   ],
+   "caption": "MERAPI · YOGYAKARTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Mbah Maridjan adalah juru kunci gunung ini.",
+   "show": "Mbah Maridjan adalah juru kunci gunung ini.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple wooden house on a volcano slope at dawn, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ia mendapat tugas dari Keraton Yogyakarta.",
+   "show": "Ia mendapat tugas dari Keraton Yogyakarta.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a traditional Javanese pendopo hall in lamplight, empty"
+   ],
+   "caption": "FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Pada Oktober 2010, Merapi meletus dahsyat.",
+   "show": "Pada Oktober 2010, Merapi meletus dahsyat.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a volcano erupting with an ash column at night, distant view"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Banyak yang mengungsi, ia memilih bertahan di rumahnya.",
+   "show": "Banyak yang mengungsi, ia memilih bertahan di rumahnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty village road covered in grey ash at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ia wafat saat letusan itu, bersama banyak warga.",
+   "show": "Ia wafat saat letusan itu, bersama banyak warga.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a quiet memorial of flowers at a volcano slope, no people"
+   ],
+   "caption": "FAKTA SEJARAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Warga lalu bercerita tentang keraton gaib di Merapi.",
+   "show": "Warga lalu bercerita tentang keraton gaib di Merapi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dim stone gate in a mountain forest in mist, dark"
+   ],
+   "caption": "KONON · KEPERCAYAAN WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Cerita itu tidak bisa dibuktikan.",
+   "show": "Cerita itu tidak bisa dibuktikan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear sunrise over a quiet volcano"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya dikenang warga sebagai sosok yang setia pada tugasnya.",
+   "show": "Namanya dikenang warga sebagai sosok yang setia pada tugasnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a volcano slope with green grass and a small shrine at dawn, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Setia pada tugas, sampai akhir. Follow!",
+   "show": "Setia pada tugas, sampai akhir. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "Merapi silhouette at dusk with a faint glow"
+   ],
+   "caption": "MERAPI · 2010"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Mbah_Maridjan",
+  "https://en.wikipedia.org/wiki/Mbah_Maridjan"
+ ],
+ "title": "Merapi dan Mbah Maridjan: Juru Kunci yang Setia pada Gunungnya 😨 #shorts",
+ "hook": "JURU KUNCI MERAPI",
+ "description": "Mbah Maridjan adalah juru kunci Gunung Merapi yang wafat saat erupsi 2010. Kepercayaan tentang keraton gaib Merapi hanya cerita warga.\n\nLetusan Merapi 2010 dan wafatnya Mbah Maridjan adalah fakta. Cerita keraton gaib adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Mbah_Maridjan\n- https://en.wikipedia.org/wiki/Mbah_Maridjan\n\n#faktaseram #misteri #merapimbahmaridjan #shorts",
+ "tags": [
+  "mbah maridjan",
+  "merapi",
+  "juru kunci merapi",
+  "erupsi merapi 2010",
+  "yogyakarta",
+  "misteri nusantara",
+  "legenda indonesia",
+  "sejarah indonesia",
+  "misteri indonesia",
+  "fakta seram"
+ ],
+ "teaser": {
+  "text": "Ia memilih tetap tinggal di sana 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#0a0405",
+  "bg2": "#3a1520",
+  "accent": "#e0566b",
+  "hl": "#ffa5b3"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · YOGYAKARTA",
+  "big": "JURU KUNCI MERAPI",
+  "emoji": "🌋"
+ },
+ "comment": "Kamu ingat peristiwa ini? 🌋 Tulis di bawah 👇",
+ "en": {
+  "title": "Mount Merapi and Mbah Maridjan: The Faithful Gatekeeper 😨 #shorts",
+  "description": "Mbah Maridjan was the gatekeeper of Mount Merapi, who died in the 2010 eruption. The unseen palace is only local belief."
+ }
+}

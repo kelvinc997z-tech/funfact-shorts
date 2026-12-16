@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-24-tambora-1815",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu letusan, dan dunia kehilangan musim panasnya.",
+   "show": "Satu letusan, dan dunia kehilangan musim panasnya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a huge volcano erupting with a dark ash column at dusk, distant view"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Gunung Tambora, Pulau Sumbawa, April 1815.",
+   "show": "Gunung Tambora, Pulau Sumbawa, April 1815.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a massive volcanic caldera on an island in hazy light",
+    "a red glowing sky over a volcano ash cloud"
+   ],
+   "caption": "TAMBORA · APRIL 1815"
+  },
+  {
+   "speaker": "n",
+   "say": "Letusannya salah satu yang terbesar dalam sejarah tercatat.",
+   "show": "Letusannya salah satu yang terbesar dalam sejarah tercatat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a gigantic ash cloud spreading over a dark sea, dramatic"
+   ],
+   "caption": "FAKTA SEJARAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Abu menutup langit sampai ke wilayah yang jauh.",
+   "show": "Abu menutup langit sampai ke wilayah yang jauh.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a darkened sky at midday with falling ash over a quiet village, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kerajaan Tambora ikut terkubur oleh abu panas.",
+   "show": "Kerajaan Tambora ikut terkubur oleh abu panas.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a field covered in grey volcanic ash with a faint outline of ruins"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ratusan tahun kemudian, sisa kerajaan itu ditemukan.",
+   "show": "Ratusan tahun kemudian, sisa kerajaan itu ditemukan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "archaeologists tools and a trench in grey ash soil, no people"
+   ],
+   "caption": "DITEMUKAN KEMBALI"
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun 1816 dijuluki tahun tanpa musim panas.",
+   "show": "Tahun 1816 dijuluki tahun tanpa musim panas.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a cold grey summer landscape with frost on green fields"
+   ],
+   "caption": "FAKTA SAINS"
+  },
+  {
+   "speaker": "n",
+   "say": "Panen gagal di banyak belahan dunia.",
+   "show": "Panen gagal di banyak belahan dunia.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a field of withered crops under grey clouds"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Satu gunung di Nusantara mengguncang dunia.",
+   "show": "Satu gunung di Nusantara mengguncang dunia.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a distant volcano silhouette over the sea at sunrise"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kini Tambora tenang... tapi tak pernah benar-benar tidur. Follow!",
+   "show": "Kini Tambora tenang... tapi tak pernah benar-benar tidur. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a volcano crater rim in calm morning mist"
+   ],
+   "caption": "TAMBORA · HARI INI"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gunung_Tambora",
+  "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+ ],
+ "title": "Tambora 1815: Letusan Terbesar yang Mengubur Sebuah Kerajaan 😨 #shorts",
+ "hook": "KERAJAAN YANG HILANG",
+ "description": "Letusan Gunung Tambora di Sumbawa pada April 1815 adalah salah satu letusan terbesar dalam sejarah tercatat dan mengubur kerajaan Tambora.\n\nIni fakta sejarah dan sains, bukan legenda. Dampaknya terasa sampai tahun 1816, yang dijuluki tahun tanpa musim panas.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Gunung_Tambora\n- https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora\n\n#faktaseram #misteri #tambora1815 #shorts",
+ "tags": [
+  "tambora",
+  "sumbawa",
+  "letusan tambora 1815",
+  "tahun tanpa musim panas",
+  "gunung berapi",
+  "misteri nusantara",
+  "sejarah indonesia",
+  "fakta sejarah",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Dunia kehilangan musim panasnya 😨",
+  "segment": 4
+ },
+ "theme": {
+  "bg1": "#0a0405",
+  "bg2": "#3a1520",
+  "accent": "#e0566b",
+  "hl": "#ffa5b3"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · SUMBAWA",
+  "big": "KERAJAAN TERKUBUR",
+  "emoji": "🌋"
+ },
+ "comment": "Kamu tahu soal letusan ini sebelumnya? 🌋 Tulis di bawah 👇",
+ "en": {
+  "title": "Tambora 1815: The Eruption That Buried a Kingdom 😨 #shorts",
+  "description": "The April 1815 eruption of Mount Tambora in Sumbawa was one of the largest in recorded history and buried the Tambora kingdom."
+ }
+}

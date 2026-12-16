@@ -1,0 +1,176 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-27-manene-toraja",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Tradisi ini sering disangka cerita horor.",
+   "show": "Tradisi ini sering disangka cerita horor.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "traditional Toraja tongkonan houses on a green mountain in mist, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ma’nene, Toraja, Sulawesi Selatan.",
+   "show": "Ma’nene, Toraja, Sulawesi Selatan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "curved roof tongkonan houses in a misty valley at dawn",
+    "terraced rice fields in a mountain valley in Sulawesi"
+   ],
+   "caption": "MA’NENE · TORAJA"
+  },
+  {
+   "speaker": "n",
+   "say": "Ini tradisi untuk mengenang leluhur.",
+   "show": "Ini tradisi untuk mengenang leluhur.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a family gathering seen from far away in a mountain village, no faces"
+   ],
+   "caption": "TRADISI BUDAYA"
+  },
+  {
+   "speaker": "n",
+   "say": "Keluarga berkumpul dengan penuh rasa hormat.",
+   "show": "Keluarga berkumpul dengan penuh rasa hormat.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an elder hand placing flowers on a stone, close up, no face"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka membersihkan dan merawat makam keluarga.",
+   "show": "Mereka membersihkan dan merawat makam keluarga.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a hillside stone tomb with flowers at dawn, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bagi mereka, kematian bukan akhir dari ikatan keluarga.",
+   "show": "Bagi mereka, kematian bukan akhir dari ikatan keluarga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a candle glowing at a family shrine, warm light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Biasanya digelar setelah masa panen.",
+   "show": "Biasanya digelar setelah masa panen.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden rice harvest on terraces in Toraja, daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Orang luar sering menilainya aneh dan menyeramkan.",
+   "show": "Orang luar sering menilainya aneh dan menyeramkan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a misty mountain at dusk with a dim village light"
+   ],
+   "caption": "SALAH PAHAM"
+  },
+  {
+   "speaker": "n",
+   "say": "Padahal ini bentuk cinta dan penghormatan.",
+   "show": "Padahal ini bentuk cinta dan penghormatan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a warm sunrise over tongkonan houses, peaceful"
+   ],
+   "caption": "BUKAN HOROR"
+  },
+  {
+   "speaker": "n",
+   "say": "Tradisi ini diwariskan dari generasi ke generasi dengan penuh makna.",
+   "show": "Tradisi ini diwariskan dari generasi ke generasi dengan penuh makna.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a mountain village with tongkonan houses in warm light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tak semua yang asing itu seram. Follow!",
+   "show": "Tak semua yang asing itu seram. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a tongkonan house at dawn with soft mist"
+   ],
+   "caption": "MA’NENE · TORAJA"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Manene",
+  "https://en.wikipedia.org/wiki/Ma%27nene%27"
+ ],
+ "title": "Ma’nene Toraja: Tradisi Mengenang Leluhur yang Sering Disalahpahami 😨 #shorts",
+ "hook": "BUKAN HOROR, BUKAN HANTU",
+ "description": "Ma’nene adalah tradisi Toraja untuk mengenang leluhur. Ini tradisi budaya yang nyata, bukan cerita hantu.\n\nTradisi ini dilakukan keluarga dengan penuh hormat. Video ini hanya penjelasan budaya, tanpa menampilkan jenazah.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Manene\n- https://en.wikipedia.org/wiki/Ma%27nene%27\n\n#faktaseram #misteri #manenetoraja #shorts",
+ "tags": [
+  "manene",
+  "toraja",
+  "tradisi toraja",
+  "sulawesi selatan",
+  "budaya indonesia",
+  "misteri nusantara",
+  "budaya nusantara",
+  "misteri indonesia",
+  "fakta unik",
+  "tongkonan"
+ ],
+ "teaser": {
+  "text": "Ini bukan horor, ini cinta keluarga 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#070806",
+  "bg2": "#33301f",
+  "accent": "#d9b45a",
+  "hl": "#f3dc9a"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · TORAJA",
+  "big": "TRADISI TORAJA",
+  "emoji": "⛰️"
+ },
+ "comment": "Kamu tahu tradisi ini? ⛰️ Tulis di bawah 👇",
+ "en": {
+  "title": "Ma’nene in Toraja: A Misunderstood Ancestor Tradition 😨 #shorts",
+  "description": "Ma’nene is a Toraja tradition honoring ancestors. It is real culture, not a ghost story."
+ }
+}

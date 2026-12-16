@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-22-orang-pendek-sumatra",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Banyak saksi melihatnya. Tapi tak ada buktinya.",
+   "show": "Banyak saksi melihatnya. Tapi tak ada buktinya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a deep Sumatran rainforest with fog, a dark shape far between trees"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Orang pendek, rimba Sumatra.",
+   "show": "Orang pendek, rimba Sumatra.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dense tropical rainforest canopy in mist",
+    "a muddy forest trail in Sumatra with giant roots"
+   ],
+   "caption": "ORANG PENDEK · SUMATRA"
+  },
+  {
+   "speaker": "n",
+   "say": "Warga menyebutnya makhluk kecil yang berjalan tegak.",
+   "show": "Warga menyebutnya makhluk kecil yang berjalan tegak.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "small footprints in wet forest soil, close up, no people"
+   ],
+   "caption": "KATA WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Laporan tentangnya sudah ada sejak lama.",
+   "show": "Laporan tentangnya sudah ada sejak lama.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an old forest map and a lantern on a wooden table"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Biasanya dilaporkan di hutan sekitar Kerinci.",
+   "show": "Biasanya dilaporkan di hutan sekitar Kerinci.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a misty mountain forest valley near a volcano in Sumatra"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Peneliti pernah mencari jejak dan bukti.",
+   "show": "Peneliti pernah mencari jejak dan bukti.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a camera trap strapped to a tree in a rainforest"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Namun belum ada spesimen yang membuktikannya.",
+   "show": "Namun belum ada spesimen yang membuktikannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty forest clearing with sunlight, calm"
+   ],
+   "caption": "BELUM TERBUKTI"
+  },
+  {
+   "speaker": "n",
+   "say": "Ilmuwan menyebutnya kriptid, makhluk yang belum terbukti.",
+   "show": "Ilmuwan menyebutnya kriptid, makhluk yang belum terbukti.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark silhouette of ferns and trees in fog, unclear"
+   ],
+   "caption": "KRIPTID · BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Mungkin salah lihat. Mungkin hewan yang sudah dikenal.",
+   "show": "Mungkin salah lihat. Mungkin hewan yang sudah dikenal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a sun bear walking in a forest, daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rimba itu luas, dan rahasianya masih banyak. Follow!",
+   "show": "Rimba itu luas, dan rahasianya masih banyak. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast rainforest canopy at dusk in mist"
+   ],
+   "caption": "ORANG PENDEK · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Orang_pendek",
+  "https://en.wikipedia.org/wiki/Orang_pendek"
+ ],
+ "title": "Orang Pendek Sumatra: Makhluk Misterius yang Belum Terbukti 😨 #shorts",
+ "hook": "MAKHLUK PENDEK RIMBA",
+ "description": "Orang pendek disebut warga Sumatra sebagai makhluk kecil di hutan. Keberadaannya belum terbukti secara ilmiah.\n\nBanyak laporan saksi, tapi belum ada spesimen atau bukti ilmiah. Ini cerita warga dan kriptid, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Orang_pendek\n- https://en.wikipedia.org/wiki/Orang_pendek\n\n#faktaseram #misteri #orangpendeksumatra #shorts",
+ "tags": [
+  "orang pendek",
+  "sumatra",
+  "kerinci",
+  "kriptid",
+  "hutan sumatra",
+  "misteri nusantara",
+  "legenda indonesia",
+  "misteri indonesia",
+  "fakta seram",
+  "makhluk misterius"
+ ],
+ "teaser": {
+  "text": "Banyak saksi, belum ada bukti 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#040a05",
+  "bg2": "#1d3a1f",
+  "accent": "#6fd06a",
+  "hl": "#b7f0b2"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · SUMATRA",
+  "big": "ORANG PENDEK",
+  "emoji": "🌿"
+ },
+ "comment": "Menurutmu orang pendek itu ada? 🌿 Tulis di bawah 👇",
+ "en": {
+  "title": "Orang Pendek of Sumatra: The Unproven Forest Creature 😨 #shorts",
+  "description": "Orang pendek is a small forest creature said by locals to live in Sumatra. It has not been proven scientifically."
+ }
+}

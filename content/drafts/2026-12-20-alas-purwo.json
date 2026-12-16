@@ -1,0 +1,176 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-20-alas-purwo",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Konon, di hutan ini ada pintu gaib.",
+   "show": "Konon, di hutan ini ada pintu gaib.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dense dark tropical forest path in mist at dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Alas Purwo, ujung timur Pulau Jawa.",
+   "show": "Alas Purwo, ujung timur Pulau Jawa.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a giant tree with buttress roots in a misty forest",
+    "an aerial view of a dense coastal forest at the eastern tip of Java"
+   ],
+   "caption": "ALAS PURWO · BANYUWANGI"
+  },
+  {
+   "speaker": "n",
+   "say": "Namanya sering diartikan hutan yang paling awal.",
+   "show": "Namanya sering diartikan hutan yang paling awal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient forest at sunrise with shafts of light"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kini ia berstatus taman nasional.",
+   "show": "Kini ia berstatus taman nasional.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a national park gate with a wooden sign in a forest, daylight"
+   ],
+   "caption": "TAMAN NASIONAL"
+  },
+  {
+   "speaker": "n",
+   "say": "Hutannya dihuni banteng, rusa, dan burung langka.",
+   "show": "Hutannya dihuni banteng, rusa, dan burung langka.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "wild banteng cattle grazing in a green savanna clearing, daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Di dalamnya ada gua dan tempat yang dianggap sakral.",
+   "show": "Di dalamnya ada gua dan tempat yang dianggap sakral.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a dim limestone cave entrance with roots and a faint glow"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Warga percaya ada pintu menuju alam gaib.",
+   "show": "Warga percaya ada pintu menuju alam gaib.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a stone doorway shape between two giant trees in mist, dark"
+   ],
+   "caption": "KONON · KEPERCAYAAN WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada bukti ilmiah untuk pintu itu.",
+   "show": "Tak ada bukti ilmiah untuk pintu itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet forest trail with sunlight, calm"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Yang nyata: hutan ini kaya dan dilindungi.",
+   "show": "Yang nyata: hutan ini kaya dan dilindungi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lush protected tropical forest canopy at sunrise"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pengunjung wajib menaati aturan dan menjaga kelestarian hutan.",
+   "show": "Pengunjung wajib menaati aturan dan menjaga kelestarian hutan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a forest trail with a wooden sign and green canopy in daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Mungkin yang gaib hanyalah heningnya. Follow!",
+   "show": "Mungkin yang gaib hanyalah heningnya. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a still misty forest at dusk with a faint glow"
+   ],
+   "caption": "ALAS PURWO · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Taman_Nasional_Alas_Purwo",
+  "https://en.wikipedia.org/wiki/Alas_Purwo_National_Park"
+ ],
+ "title": "Alas Purwo Banyuwangi: Hutan yang Dipercaya sebagai Pintu Gaib 😨 #shorts",
+ "hook": "HUTAN PERTAMA DI JAWA",
+ "description": "Alas Purwo di Banyuwangi adalah taman nasional. Warga percaya hutannya punya pintu gaib, tapi itu hanya kepercayaan.\n\nTaman nasionalnya nyata. Cerita pintu gaib adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Taman_Nasional_Alas_Purwo\n- https://en.wikipedia.org/wiki/Alas_Purwo_National_Park\n\n#faktaseram #misteri #alaspurwo #shorts",
+ "tags": [
+  "alas purwo",
+  "banyuwangi",
+  "taman nasional",
+  "hutan angker",
+  "pintu gaib",
+  "misteri nusantara",
+  "legenda indonesia",
+  "tempat angker",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Konon, hutan ini punya pintu gaib 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#040a05",
+  "bg2": "#1d3a1f",
+  "accent": "#6fd06a",
+  "hl": "#b7f0b2"
+ },
+ "atmos": "spores",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · BANYUWANGI",
+  "big": "HUTAN PINTU GAIB",
+  "emoji": "🌲"
+ },
+ "comment": "Kamu berani masuk hutan ini? 🌲 Tulis di bawah 👇",
+ "en": {
+  "title": "Alas Purwo: The Forest Said to Hold a Hidden Gate 😨 #shorts",
+  "description": "Alas Purwo in Banyuwangi is a national park. The hidden gate is only local belief, not fact."
+ }
+}

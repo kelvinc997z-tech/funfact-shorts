@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-23-leak-bali",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Konon, ada yang berubah wujud saat malam.",
+   "show": "Konon, ada yang berubah wujud saat malam.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a Balinese temple gate at night with fog and torch light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Leak. Sosok dalam kepercayaan Bali.",
+   "show": "Leak. Sosok dalam kepercayaan Bali.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a stone Balinese split gate in mist at night",
+    "a dim village road in Bali with a lone offering lamp"
+   ],
+   "caption": "LEAK · KEPERCAYAAN BALI"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam cerita, ia belajar ilmu hitam yang kuat.",
+   "show": "Dalam cerita, ia belajar ilmu hitam yang kuat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old palm leaf manuscript lit by a candle, closeup"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Banyak yang mengaitkannya dengan kisah Calon Arang.",
+   "show": "Banyak yang mengaitkannya dengan kisah Calon Arang.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a shadow theatre puppet silhouette against a lit screen"
+   ],
+   "caption": "KISAH CALON ARANG"
+  },
+  {
+   "speaker": "n",
+   "say": "Kisah itu dikenal dalam kesenian Bali.",
+   "show": "Kisah itu dikenal dalam kesenian Bali.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a traditional Balinese mask on a wall in warm lamp light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam cerita, kekuatannya selalu dilawan oleh sosok pelindung.",
+   "show": "Dalam cerita, kekuatannya selalu dilawan oleh sosok pelindung.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a traditional guardian statue at a temple gate at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Warga lama masih menjaga sesaji dan doa.",
+   "show": "Warga lama masih menjaga sesaji dan doa.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a bamboo offering basket with flowers and incense smoke at night"
+   ],
+   "caption": "TRADISI LOKAL"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada bukti ilmiah tentang manusia yang berubah wujud.",
+   "show": "Tak ada bukti ilmiah tentang manusia yang berubah wujud.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet rice terrace in clear morning light"
+   ],
+   "caption": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Cerita ini menjaga budaya dan adat tetap hidup.",
+   "show": "Cerita ini menjaga budaya dan adat tetap hidup.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a temple ceremony scene from far away at sunrise, no faces"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Legenda yang hidup di antara dupa dan malam. Follow!",
+   "show": "Legenda yang hidup di antara dupa dan malam. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a Balinese temple gate with incense smoke at night"
+   ],
+   "caption": "LEAK · LEGENDA"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Leak",
+  "https://en.wikipedia.org/wiki/Leyak"
+ ],
+ "title": "Leak Bali: Legenda Ilmu Hitam dari Pulau Dewata 😨 #shorts",
+ "hook": "SOSOK DARI LEGENDA BALI",
+ "description": "Leak adalah sosok dalam kepercayaan Bali. Ini legenda dan kepercayaan lokal, bukan fakta yang terbukti.\n\nLeak ada dalam cerita dan kepercayaan Bali, dikaitkan dengan kisah Calon Arang. Tidak ada bukti ilmiah.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Leak\n- https://en.wikipedia.org/wiki/Leyak\n\n#faktaseram #misteri #leakbali #shorts",
+ "tags": [
+  "leak bali",
+  "leyak",
+  "calon arang",
+  "mitos bali",
+  "legenda bali",
+  "misteri nusantara",
+  "legenda indonesia",
+  "hantu indonesia",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Konon, wujudnya bisa berubah 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#0a0405",
+  "bg2": "#3a1520",
+  "accent": "#e0566b",
+  "hl": "#ffa5b3"
+ },
+ "atmos": "embers",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · BALI",
+  "big": "LEGENDA LEAK",
+  "emoji": "🔥"
+ },
+ "comment": "Kamu pernah dengar cerita leak? 🔥 Tulis di bawah 👇",
+ "en": {
+  "title": "Leak of Bali: The Dark Magic Legend of the Island 😨 #shorts",
+  "description": "Leak is a figure in Balinese belief. It is legend and local belief, not proven fact."
+ }
+}

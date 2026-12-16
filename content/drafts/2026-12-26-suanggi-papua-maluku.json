@@ -1,0 +1,166 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-26-suanggi-papua-maluku",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Satu kata bisa menjadi tuduhan yang berbahaya.",
+   "show": "Satu kata bisa menjadi tuduhan yang berbahaya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark coastal village hut under a night sky, fog, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Suanggi. Kepercayaan dari Papua dan Maluku.",
+   "show": "Suanggi. Kepercayaan dari Papua dan Maluku.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a mist covered tropical coast at dusk with a canoe",
+    "a forest village at night with a single fire glow, far away"
+   ],
+   "caption": "SUANGGI · KEPERCAYAAN LOKAL"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam kepercayaan, ia dianggap kekuatan gaib yang jahat.",
+   "show": "Dalam kepercayaan, ia dianggap kekuatan gaib yang jahat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a campfire smoke trail rising over a dark jungle"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Warga memakainya untuk menjelaskan sakit atau musibah.",
+   "show": "Warga memakainya untuk menjelaskan sakit atau musibah.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "an empty bed in a wooden hut by a small lamp, quiet"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Padahal sebagian besar punya sebab medis.",
+   "show": "Padahal sebagian besar punya sebab medis.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a village clinic table with a stethoscope in daylight"
+   ],
+   "caption": "PENJELASAN ILMIAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Tuduhan suanggi kadang memicu konflik antarwarga.",
+   "show": "Tuduhan suanggi kadang memicu konflik antarwarga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty village path with scattered leaves, tense mood"
+   ],
+   "caption": "RAWAN DISALAHPAHAMI"
+  },
+  {
+   "speaker": "n",
+   "say": "Orang yang dituduh bisa dikucilkan.",
+   "show": "Orang yang dituduh bisa dikucilkan.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a lone house at the edge of a forest at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada bukti ilmiah bahwa suanggi benar ada.",
+   "show": "Tak ada bukti ilmiah bahwa suanggi benar ada.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bright clear sky above a green valley"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Memahami budaya berarti tidak menuduh sembarangan.",
+   "show": "Memahami budaya berarti tidak menuduh sembarangan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a respectful view of a traditional village at sunrise, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kepercayaan itu hidup, dan tuduhan bisa melukai. Follow!",
+   "show": "Kepercayaan itu hidup, dan tuduhan bisa melukai. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a dark jungle village silhouette at dusk, still"
+   ],
+   "caption": "SUANGGI · KEPERCAYAAN"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Suanggi",
+  "https://en.wikipedia.org/wiki/Suanggi"
+ ],
+ "title": "Suanggi: Kepercayaan Gaib di Papua dan Maluku yang Rawan Disalahpahami 😨 #shorts",
+ "hook": "TUDUHAN YANG BERBAHAYA",
+ "description": "Suanggi adalah kepercayaan tentang ilmu gaib di Papua dan Maluku. Ini kepercayaan lokal, bukan fakta yang terbukti.\n\nTuduhan suanggi bisa berbahaya bagi orang yang dituduh. Tidak ada bukti ilmiah, dan penjelasan di video ini hanya kepercayaan lokal.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Suanggi\n- https://en.wikipedia.org/wiki/Suanggi\n\n#faktaseram #misteri #suanggipapuamaluku #shorts",
+ "tags": [
+  "suanggi",
+  "papua",
+  "maluku",
+  "kepercayaan lokal",
+  "ilmu gaib",
+  "misteri nusantara",
+  "legenda indonesia",
+  "misteri indonesia",
+  "fakta seram",
+  "budaya indonesia"
+ ],
+ "teaser": {
+  "text": "Kepercayaan ini rawan disalahpahami 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#04060a",
+  "bg2": "#1a2a4a",
+  "accent": "#6aa8ff",
+  "hl": "#b5d3ff"
+ },
+ "atmos": "mist",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · TIMUR",
+  "big": "KEPERCAYAAN SUANGGI",
+  "emoji": "🌑"
+ },
+ "comment": "Kamu pernah mendengar istilah ini? 🌑 Tulis di bawah 👇",
+ "en": {
+  "title": "Suanggi: Belief in Eastern Indonesia Often Misunderstood 😨 #shorts",
+  "description": "Suanggi is a local belief in Papua and Maluku about supernatural power. It is belief, not proven fact, and accusations can be dangerous."
+ }
+}

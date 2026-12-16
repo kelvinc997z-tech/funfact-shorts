@@ -1,0 +1,167 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-25-pulau-kemaro",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Di tengah sungai, ada pulau dengan legenda cinta.",
+   "show": "Di tengah sungai, ada pulau dengan legenda cinta.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a small island with a red pagoda in a wide brown river at dusk, mist"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau Kemaro, Sungai Musi, Palembang.",
+   "show": "Pulau Kemaro, Sungai Musi, Palembang.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a red nine storey pagoda on a river island at dusk",
+    "a river boat approaching a small island in mist"
+   ],
+   "caption": "PULAU KEMARO · PALEMBANG"
+  },
+  {
+   "speaker": "n",
+   "say": "Pulaunya nyata, dan kini jadi tempat wisata.",
+   "show": "Pulaunya nyata, dan kini jadi tempat wisata.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a riverside island temple with red lanterns at dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ada pagoda sembilan lantai berdiri di sana.",
+   "show": "Ada pagoda sembilan lantai berdiri di sana.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "a tall red pagoda reflecting in river water at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Legendanya tentang Tan Bun An dan Siti Fatimah.",
+   "show": "Legendanya tentang Tan Bun An dan Siti Fatimah.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a pair of old wooden chests on a riverbank in lantern light, no people"
+   ],
+   "caption": "LEGENDA"
+  },
+  {
+   "speaker": "n",
+   "say": "Dikisahkan, ia melamar sang putri dari Palembang.",
+   "show": "Dikisahkan, ia melamar sang putri dari Palembang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old river boat with red cloth at dusk, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam cerita, mereka tenggelam dan muncul pulau di sungai.",
+   "show": "Dalam cerita, mereka tenggelam dan muncul pulau di sungai.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a new sandbar rising from a wide river at dusk, ripples"
+   ],
+   "caption": "KONON · LEGENDA"
+  },
+  {
+   "speaker": "n",
+   "say": "Ceritanya punya beberapa versi.",
+   "show": "Ceritanya punya beberapa versi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a river island at calm daylight with green trees"
+   ],
+   "caption": "VERSI BERBEDA-BEDA"
+  },
+  {
+   "speaker": "n",
+   "say": "Tak ada catatan resmi yang membuktikan kisah itu.",
+   "show": "Tak ada catatan resmi yang membuktikan kisah itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old river map on a desk in lamplight"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Pulau di tengah arus, menyimpan kisah yang hanyut. Follow!",
+   "show": "Pulau di tengah arus, menyimpan kisah yang hanyut. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a river island pagoda silhouette at dusk in mist"
+   ],
+   "caption": "KEMARO · LEGENDA"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Pulau_Kemaro",
+  "https://en.wikipedia.org/wiki/Kemaro_Island"
+ ],
+ "title": "Pulau Kemaro Palembang: Legenda Cinta di Tengah Sungai Musi 😨 #shorts",
+ "hook": "PULAU YANG TAK PERNAH BANJIR",
+ "description": "Pulau Kemaro di Sungai Musi, Palembang, punya legenda tentang Tan Bun An dan Siti Fatimah. Ini legenda, bukan fakta.\n\nPulaunya nyata dan jadi tempat wisata. Kisah cintanya adalah legenda yang punya beberapa versi.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Pulau_Kemaro\n- https://en.wikipedia.org/wiki/Kemaro_Island\n\n#faktaseram #misteri #pulaukemaro #shorts",
+ "tags": [
+  "pulau kemaro",
+  "palembang",
+  "sungai musi",
+  "legenda palembang",
+  "tan bun an",
+  "misteri nusantara",
+  "legenda indonesia",
+  "cerita rakyat",
+  "misteri indonesia",
+  "fakta seram"
+ ],
+ "teaser": {
+  "text": "Legenda cinta di tengah sungai 😨",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#030a0a",
+  "bg2": "#0f3a3a",
+  "accent": "#3fd1b4",
+  "hl": "#9bf0dc"
+ },
+ "atmos": "mist",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · PALEMBANG",
+  "big": "LEGENDA PULAU",
+  "emoji": "🏝️"
+ },
+ "comment": "Kamu sudah pernah ke sana? 🏝️ Tulis di bawah 👇",
+ "en": {
+  "title": "Kemaro Island Palembang: Love Legend on the Musi River 😨 #shorts",
+  "description": "Kemaro Island on the Musi River has a legend of Tan Bun An and Siti Fatimah. It is a legend, not fact."
+ }
+}

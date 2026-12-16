@@ -1,0 +1,177 @@
+{
+ "kind": "kisah",
+ "style": "film",
+ "series": "Misteri Nusantara",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "pitch": 0.9,
+    "speed": 0.92,
+    "stability": 0.6,
+    "style": 0.4
+   }
+  }
+ },
+ "id": "2026-12-18-lawang-sewu",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Namanya berarti seribu pintu.",
+   "show": "Namanya berarti seribu pintu.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "an old Dutch colonial building with rows of tall arched doors at dusk, fog"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lawang Sewu, jantung kota Semarang.",
+   "show": "Lawang Sewu, jantung kota Semarang.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a grand colonial building facade in Semarang at dusk",
+    "a long corridor of tall wooden doors with dim light"
+   ],
+   "caption": "LAWANG SEWU · SEMARANG"
+  },
+  {
+   "speaker": "n",
+   "say": "Gedung ini dibangun Belanda sekitar tahun 1904.",
+   "show": "Gedung ini dibangun Belanda sekitar tahun 1904.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a vintage colonial railway office building with twin towers, evening"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dulu ia kantor perusahaan kereta api Hindia Belanda.",
+   "show": "Dulu ia kantor perusahaan kereta api Hindia Belanda.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an old railway ledger and a brass lamp on a desk, dusty"
+   ],
+   "caption": "BEKAS KANTOR KERETA API"
+  },
+  {
+   "speaker": "n",
+   "say": "Pintu dan jendelanya memang sangat banyak.",
+   "show": "Pintu dan jendelanya memang sangat banyak.",
+   "label": "",
+   "sfx": "rising",
+   "shots": [
+    "rows of tall arched windows glowing at dusk, symmetrical"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Pada tahun 1945, sekitar tempat ini terjadi pertempuran.",
+   "show": "Pada tahun 1945, sekitar tempat ini terjadi pertempuran.",
+   "label": "",
+   "sfx": "silence",
+   "shots": [
+    "a quiet old colonial courtyard at dusk, empty, long shadows"
+   ],
+   "caption": "SEJARAH NYATA"
+  },
+  {
+   "speaker": "n",
+   "say": "Dari situ muncul cerita gaib di lorong dan ruang bawah.",
+   "show": "Dari situ muncul cerita gaib di lorong dan ruang bawah.",
+   "label": "",
+   "sfx": "whisper",
+   "shots": [
+    "a dark underground brick passage with dripping water, no people"
+   ],
+   "caption": "KONON · CERITA WARGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Cerita hantu itu tak pernah terbukti.",
+   "show": "Cerita hantu itu tak pernah terbukti.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty historic hallway with sunlight, calm"
+   ],
+   "caption": "BUKAN FAKTA"
+  },
+  {
+   "speaker": "n",
+   "say": "Kini gedung ini dirawat sebagai cagar budaya.",
+   "show": "Kini gedung ini dirawat sebagai cagar budaya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a restored colonial building at golden hour, tidy garden"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bangunan ini kini terbuka untuk dikunjungi umum.",
+   "show": "Bangunan ini kini terbuka untuk dikunjungi umum.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a restored colonial building open to visitors in daylight"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Seribu pintu... dan seribu cerita. Follow!",
+   "show": "Seribu pintu... dan seribu cerita. Follow!",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a corridor of old wooden doors fading into dark, still"
+   ],
+   "caption": "LAWANG SEWU · KONON"
+  }
+ ],
+ "sources": [
+  "https://id.wikipedia.org/wiki/Lawang_Sewu",
+  "https://en.wikipedia.org/wiki/Lawang_Sewu"
+ ],
+ "title": "Lawang Sewu Semarang: Gedung Bersejarah yang Terkenal Angker 😨 #shorts",
+ "hook": "SERIBU PINTU SEMARANG",
+ "description": "Lawang Sewu di Semarang adalah bekas kantor kereta api Belanda. Kisah hantunya hanya cerita warga.\n\nGedung ini nyata dan kini jadi cagar budaya. Cerita hantunya adalah kepercayaan warga, bukan fakta.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://id.wikipedia.org/wiki/Lawang_Sewu\n- https://en.wikipedia.org/wiki/Lawang_Sewu\n\n#faktaseram #misteri #lawangsewu #shorts",
+ "tags": [
+  "lawang sewu",
+  "semarang",
+  "gedung angker",
+  "sejarah semarang",
+  "nis",
+  "misteri nusantara",
+  "legenda indonesia",
+  "hantu indonesia",
+  "fakta seram",
+  "misteri indonesia"
+ ],
+ "teaser": {
+  "text": "Seribu pintu. Banyak cerita 😨",
+  "segment": 4
+ },
+ "theme": {
+  "bg1": "#0a0405",
+  "bg2": "#3a1520",
+  "accent": "#e0566b",
+  "hl": "#ffa5b3"
+ },
+ "atmos": "dust",
+ "thumbnail": {
+  "top": "MISTERI NUSANTARA · SEMARANG",
+  "big": "SERIBU PINTU",
+  "emoji": "🚪"
+ },
+ "comment": "Kamu pernah ke Lawang Sewu? 🚪 Ceritakan di bawah 👇",
+ "en": {
+  "title": "Lawang Sewu: Semarang Famous Haunted Building 😨 #shorts",
+  "description": "Lawang Sewu in Semarang is a former Dutch railway office. Its ghost stories are local belief, not fact."
+ }
+}
