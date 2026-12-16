@@ -1,0 +1,136 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "id": "drack-040-doa-keluar-rumah",
+ "render": "clay",
+ "subject": "doa keluar rumah",
+ "title": "Doa Keluar Rumah: Dijaga, Dicukupi, dan Setan Menjauh #shorts",
+ "hook": "DOA KELUAR RUMAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Mau keluar rumah? Jangan lupa baca doa ini.",
+   "show": "Mau keluar rumah? Jangan lupa baca doa ini.",
+   "label": "",
+   "sfx": "boom",
+   "scene": "door"
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah ﷺ bersabda: jika seseorang keluar dari rumahnya, lalu mengucapkan,",
+   "show": "Rasulullah ﷺ bersabda: jika seseorang keluar dari rumahnya, lalu mengucapkan,",
+   "label": "",
+   "sfx": "",
+   "scene": "step",
+   "caption": "HR. ABU DAWUD NO. 5095"
+  },
+  {
+   "speaker": "n",
+   "say": "Bismillahi tawakkaltu 'alallah, laa hawla wa laa quwwata illa billah.",
+   "show": "Bismillahi tawakkaltu 'alallah, laa hawla wa laa quwwata illa billah.",
+   "label": "",
+   "sfx": "",
+   "scene": "doa"
+  },
+  {
+   "speaker": "n",
+   "say": "Dengan nama Allah, aku bertawakal kepada Allah. Tidak ada daya dan kekuatan kecuali dengan Allah.",
+   "show": "Dengan nama Allah, aku bertawakal kepada Allah. Tidak ada daya dan kekuatan kecuali dengan Allah.",
+   "label": "",
+   "sfx": "",
+   "scene": "doa2"
+  },
+  {
+   "speaker": "n",
+   "say": "Maka dikatakan kepadanya: engkau telah diberi petunjuk, dicukupi, dan dijaga.",
+   "show": "Maka dikatakan kepadanya: engkau telah diberi petunjuk, dicukupi, dan dijaga.",
+   "label": "",
+   "sfx": "",
+   "scene": "walk",
+   "caption": "HR. ABU DAWUD NO. 5095"
+  },
+  {
+   "speaker": "n",
+   "say": "Dan setan pun menjauh darinya.",
+   "show": "Dan setan pun menjauh darinya.",
+   "label": "",
+   "sfx": "",
+   "scene": "walk2"
+  },
+  {
+   "speaker": "n",
+   "say": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
+   "show": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
+   "label": "",
+   "sfx": "",
+   "scene": "wave",
+   "caption": "SAHIH · AL-ALBANI"
+  },
+  {
+   "speaker": "n",
+   "say": "Yuk biasakan setiap pagi. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Yuk biasakan setiap pagi. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "scene": "end",
+   "endcard": true
+  }
+ ],
+ "teaser": {
+  "text": "Apa doa keluar rumah? 🚪",
+  "segment": 2
+ },
+ "sources": [
+  "https://sunnah.com/abudawud:5095",
+  "https://sunnah.com/tirmidhi:3426"
+ ],
+ "description": "Doa keluar rumah sesuai sunnah Nabi ﷺ: Bismillahi tawakkaltu 'alallah, laa hawla wa laa quwwata illa billah. Orang yang membacanya diberi petunjuk, dicukupi, dijaga, dan setan menjauh darinya.\nSunnah nabi, adab sehari-hari, kisah islami.\n\nDalil hadis:\n- HR. Abu Dawud no. 5095 (dari Anas bin Malik; dinilai sahih oleh Al-Albani) https://sunnah.com/abudawud:5095\n- HR. Tirmidzi no. 3426 (riwayat serupa; hasan sahih gharib menurut At-Tirmidzi, sahih menurut Al-Albani dan Ahmad Syakir) https://sunnah.com/tirmidhi:3426\n\nAnimasi clay ini menggambarkan warga biasa, bukan Nabi ﷺ atau sahabat.\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.",
+ "tags": [
+  "doa keluar rumah",
+  "bismillahi tawakkaltu alallah",
+  "adab keluar rumah",
+  "doa sehari-hari",
+  "sunnah nabi",
+  "hadis abu dawud",
+  "kajian islam singkat",
+  "edukasi islami",
+  "animasi islami",
+  "drack bercerita"
+ ],
+ "en": {
+  "title": "Dua When Leaving Home: Guided, Sufficed, Protected #shorts",
+  "description": "The Prophet's dua when leaving the house (Abu Dawud 5095): whoever says it is guided, sufficed and protected, and the devils move away."
+ },
+ "thumbnail": {
+  "top": "DOA KELUAR RUMAH",
+  "big": "DIJAGA ALLAH"
+ },
+ "theme": {
+  "bg1": "#1a1240",
+  "bg2": "#4a35b5",
+  "accent": "#c4b8ff",
+  "hl": "#f3c969"
+ },
+ "approved": false
+}
