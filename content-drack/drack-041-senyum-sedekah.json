@@ -1,0 +1,129 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "theme": {
+  "bg1": "#1a1240",
+  "bg2": "#4a35b5",
+  "accent": "#c4b8ff",
+  "hl": "#f3c969"
+ },
+ "id": "drack-041-senyum-sedekah",
+ "render": "3d",
+ "subject": "senyum itu sedekah",
+ "title": "Senyum Itu Sedekah: Kebaikan Paling Ringan Menurut Hadis #shorts",
+ "hook": "SENYUM ITU SEDEKAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Sedekah paling ringan? Cukup tersenyum.",
+   "show": "Sedekah paling ringan? Cukup tersenyum.",
+   "label": "",
+   "sfx": "boom",
+   "scene": "meet"
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah ﷺ bersabda: senyummu di hadapan saudaramu adalah sedekah.",
+   "show": "Rasulullah ﷺ bersabda: senyummu di hadapan saudaramu adalah sedekah.",
+   "label": "",
+   "sfx": "",
+   "scene": "smile",
+   "caption": "HR. TIRMIDZI NO. 1956"
+  },
+  {
+   "speaker": "n",
+   "say": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
+   "show": "Hadis ini dinilai sahih oleh Syaikh Al-Albani.",
+   "label": "",
+   "sfx": "",
+   "scene": "handshake",
+   "caption": "SAHIH · AL-ALBANI"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau juga bersabda: jangan meremehkan kebaikan sedikit pun,",
+   "show": "Beliau juga bersabda: jangan meremehkan kebaikan sedikit pun,",
+   "label": "",
+   "sfx": "",
+   "scene": "think",
+   "caption": "HR. MUSLIM NO. 2626"
+  },
+  {
+   "speaker": "n",
+   "say": "walaupun hanya bertemu saudaramu dengan wajah yang berseri.",
+   "show": "walaupun hanya bertemu saudaramu dengan wajah yang berseri.",
+   "label": "",
+   "sfx": "",
+   "scene": "laugh",
+   "caption": "HR. MUSLIM NO. 2626"
+  },
+  {
+   "speaker": "n",
+   "say": "Senyum itu gratis, tapi tercatat sebagai sedekah.",
+   "show": "Senyum itu gratis, tapi tercatat sebagai sedekah.",
+   "label": "",
+   "sfx": "",
+   "scene": "laugh2"
+  },
+  {
+   "speaker": "n",
+   "say": "Yuk, sapa tetanggamu dengan senyuman. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Yuk, sapa tetanggamu dengan senyuman. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "scene": "end",
+   "endcard": true
+  }
+ ],
+ "teaser": {
+  "text": "Sedekah tanpa uang? 😊",
+  "segment": 1
+ },
+ "sources": [
+  "https://sunnah.com/tirmidhi:1956",
+  "https://sunnah.com/muslim:2626"
+ ],
+ "description": "Senyum itu sedekah. Rasulullah ﷺ mengajarkan bahwa senyum di hadapan saudara termasuk sedekah, dan tidak boleh meremehkan kebaikan sekecil apa pun.\nSunnah nabi, adab sehari-hari, kisah islami.\n\nDalil hadis:\n- HR. Tirmidzi no. 1956 (dari Abu Dzar; dinilai sahih oleh Al-Albani dan Ahmad Syakir) https://sunnah.com/tirmidhi:1956\n- HR. Muslim no. 2626 (dari Abu Dzar: jangan meremehkan kebaikan walau hanya bertemu saudara dengan wajah berseri) https://sunnah.com/muslim:2626\n\nAnimasi 3D ini menggambarkan warga biasa, bukan Nabi ﷺ atau sahabat.\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.",
+ "tags": [
+  "senyum itu sedekah",
+  "senyum sedekah hadis",
+  "sedekah tanpa uang",
+  "adab bertetangga",
+  "akhlak muslim",
+  "sunnah nabi",
+  "hadis tirmidzi",
+  "kajian islam singkat",
+  "animasi islami",
+  "drack bercerita"
+ ],
+ "en": {
+  "title": "Smiling Is Charity: The Easiest Good Deed in Hadith #shorts",
+  "description": "The Prophet's teaching that smiling at your brother is charity (Tirmidhi 1956), and never belittle any good deed, even meeting your brother with a cheerful face (Muslim 2626)."
+ },
+ "thumbnail": {
+  "top": "SENYUM ITU SEDEKAH",
+  "big": "SEDEKAH TANPA UANG"
+ },
+ "approved": false
+}
