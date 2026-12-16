@@ -1176,10 +1176,33 @@ function sortable(heads,rows,key,setKey){
   heads.forEach(([k,n])=>{const th=el("th",null,n+(k===key?" ↓":""));if(k){th.style.cursor="pointer";th.onclick=()=>setKey(k)}hr.append(th)});
   const th=el("thead");th.append(hr);t.append(th);const tb=el("tbody");rows.forEach(r=>tb.append(r));t.append(tb);w.append(t);return w;
 }
+function monetCard(C,k){
+  const M=C.monet||{},lv=chanLive(k),subs=lv?lv.subs:0;
+  const hrL=(M.minLong365||0)/60,hrS=(M.minShorts365||0)/60,vs=M.viewsShorts90||0;
+  const cut=new Date(Date.now()-90*864e5).toISOString();
+  const up=Object.values(VID||{}).filter(x=>(k==="drack")===/^drack/.test(x.sid||"")&&x.p==="public"&&(x.at||"")>=cut).length;
+  const c=el("section","card");c.style.setProperty("--c","var(--"+k+")");
+  c.append(cardHd("Syarat monetisasi YouTube (YPP)","Jam tayang 12 bulan terakhir dan progres menuju syarat"));
+  const t=el("div","tiles");
+  t.append(tile(hrL.toFixed(1).replace(".",","),"jam tonton video panjang (12 bulan)"),tile(hrS.toFixed(1).replace(".",","),"jam tonton Shorts (12 bulan, tidak dihitung)"),tile(fmt(vs),"tayangan Shorts (90 hari)"),tile(fmt(up),"unggahan publik (90 hari)"));
+  c.append(t);
+  const bar=(label,cur,goal,note)=>{const w=el("div","vr");const pc=Math.min(100,cur/goal*100);w.append(el("span",null,label),el("span","n",fmt(Math.round(cur*10)/10)+" / "+fmt(goal)+" ("+pc.toFixed(1).replace(".",",")+"%)"));const b=el("div","b"),i=el("i");i.style.width=pc+"%";b.append(i);w.append(b);c.append(w);if(note)c.append(el("p","hint",note))};
+  c.append(el("h4",null,"Jalur penuh (bagi hasil iklan)"));
+  bar("Subscriber",subs,1000);
+  bar("Jam tonton publik video panjang",hrL,4000,"Atau, sebagai pengganti jam tonton: 10 juta tayangan Shorts publik dalam 90 hari.");
+  bar("Tayangan Shorts 90 hari (jalur pengganti)",vs,10000000);
+  c.append(el("h4",null,"Jalur awal (fan funding: Super Thanks, keanggotaan)"));
+  bar("Subscriber",subs,500);
+  bar("Unggahan publik 90 hari",up,3);
+  bar("Jam tonton video panjang (12 bulan)",hrL,3000,"Atau 3 juta tayangan Shorts publik dalam 90 hari.");
+  c.append(el("p","hint","Syarat lain: verifikasi dua langkah aktif, tidak ada strike pelanggaran Pedoman Komunitas, mengikuti kebijakan monetisasi, lalu akun AdSense disambungkan. Jam tonton Shorts tidak dihitung ke 4.000 jam, hanya video panjang publik. Syarat bisa berubah dan keputusan akhir ada di YouTube Studio, menu Monetisasi. Data Analytics tertunda 2 sampai 3 hari dan video privat tidak dihitung."));
+  return c;
+}
 function renderYtAn(v,k){
   const C=AN&&AN.channels&&AN.channels[k];if(!C){v.append(el("div","empty",anErr?"Data analitik belum terbaca: "+anErr:"Memuat data analitik."));return}
   const R=C.ranges[anRange]||{},T=R.tot||{};
   v.append(el("p","hint","Sumber: YouTube Analytics, diperbarui "+AN.at+". Data tertunda 2 sampai 3 hari, dan hanya menghitung video yang masih ada (video yang sudah dibuat privat tidak ikut). Angka kecil kadang disembunyikan YouTube."));
+  v.append(monetCard(C,k));
   const tl=el("div","tiles");
   tl.append(tile(fmt(T.views||0),"tayangan"),tile((((T.min||0)/60).toFixed(1)).replace(".",","),"jam tonton"),tile(mmss(T.avgDur),"rata-rata durasi tonton"),tile((T.avgPct||0).toFixed(1).replace(".",",")+"%","rata-rata ditonton"),tile(fmt(T.likes||0),"suka"),tile(fmt(T.comments||0),"komentar"),tile(fmt(T.shares||0),"bagikan"),tile(((T.subsG||0)-(T.subsL||0)>0?"+":"")+fmt((T.subsG||0)-(T.subsL||0)),"subscriber bersih","("+fmt(T.subsG||0)+" masuk, "+fmt(T.subsL||0)+" keluar)"));
   const cd=el("section","card");cd.style.setProperty("--c","var(--"+k+")");

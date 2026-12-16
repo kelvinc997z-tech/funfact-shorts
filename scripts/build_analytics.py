@@ -17,6 +17,29 @@ def run(ya, st, en, **k):
     except Exception as e:
         print("  gagal:", k.get("dimensions"), str(e)[:90], file=sys.stderr); return []
 
+def monet(ya, yt, end):
+    """Data syarat monetisasi: jam tonton 12 bulan (video panjang), tayangan Shorts 90 hari, unggahan publik 90 hari."""
+    m = {"minLong365": 0, "minShorts365": 0, "viewsShorts90": 0, "viewsLong90": 0, "uploads90": 0}
+    for r in run(ya, end - dt.timedelta(days=365), end, metrics="views,estimatedMinutesWatched", dimensions="creatorContentType"):
+        m["minShorts365" if str(r[0]).lower() == "shorts" else "minLong365"] += r[2]
+    for r in run(ya, end - dt.timedelta(days=90), end, metrics="views", dimensions="creatorContentType"):
+        m["viewsShorts90" if str(r[0]).lower() == "shorts" else "viewsLong90"] += r[1]
+    try:
+        up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        ids, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r["items"]]; tok = r.get("nextPageToken")
+            if not tok: break
+        cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=90)).isoformat()
+        for i in range(0, len(ids), 50):
+            for v in yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute()["items"]:
+                if v["status"]["privacyStatus"] == "public" and v["snippet"]["publishedAt"] >= cut: m["uploads90"] += 1
+    except Exception as e:
+        print("  gagal unggahan:", str(e)[:90], file=sys.stderr)
+    m = {k: round(x) for k, x in m.items()}
+    return m
+
 def main():
     out = {"at": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime("%d %b %Y, %H:%M WIB"), "channels": {}}
     end = dt.date.today()
@@ -44,6 +67,7 @@ def main():
                     for v in yt.videos().list(part="snippet", id=ids).execute().get("items", []): titles[v["id"]] = v["snippet"]["title"]
             R["videos"] = [{"id": r[0], "title": titles.get(r[0], r[0]), "views": r[1], "min": r[2], "avgDur": round(r[3]), "avgPct": round(r[4], 1), "likes": r[5], "comments": r[6], "shares": r[7], "subsG": r[8]} for r in vids]
             d["ranges"][str(n)] = R
+        d["monet"] = monet(ya, yt, end)
         out["channels"][ch] = d
         print(ch, "ok", len(d["daily"]), "hari")
     json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
