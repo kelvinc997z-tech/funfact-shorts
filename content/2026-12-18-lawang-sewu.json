@@ -71,6 +71,26 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Faktanya, pintunya hanya 928 buah.",
+   "show": "Faktanya, pintunya hanya 928 buah.",
+   "sfx": "",
+   "shots": [
+    "rows of tall arched wooden doors in an old colonial corridor, dim light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Jendelanya yang tinggi dan besar sering dikira pintu.",
+   "show": "Jendelanya yang tinggi dan besar sering dikira pintu.",
+   "sfx": "",
+   "shots": [
+    "huge tall colonial windows with wooden frames along a long hallway, soft daylight"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Pada tahun 1945, sekitar tempat ini terjadi pertempuran.",
    "show": "Pada tahun 1945, sekitar tempat ini terjadi pertempuran.",
    "label": "",
@@ -90,6 +110,16 @@
     "a dark underground brick passage with dripping water, no people"
    ],
    "caption": "KONON · CERITA WARGA"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Lorong bawah tanahnya sebenarnya berfungsi sebagai saluran air.",
+   "show": "Lorong bawah tanahnya sebenarnya berfungsi sebagai saluran air.",
+   "sfx": "",
+   "shots": [
+    "a dark brick underground tunnel with shallow water on the floor, faint light at the end"
+   ]
   },
   {
    "speaker": "n",
@@ -114,12 +144,12 @@
   },
   {
    "speaker": "n",
-   "say": "Bangunan ini kini terbuka untuk dikunjungi umum.",
-   "show": "Bangunan ini kini terbuka untuk dikunjungi umum.",
+   "say": "Di depannya berdiri Tugu Muda, pengingat Pertempuran Lima Hari.",
+   "show": "Di depannya berdiri Tugu Muda, pengingat Pertempuran Lima Hari.",
    "label": "",
    "sfx": "",
    "shots": [
-    "a restored colonial building open to visitors in daylight"
+    "a tall stone monument in a city roundabout at dusk, colonial building behind"
    ]
   },
   {
