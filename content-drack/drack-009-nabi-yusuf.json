@@ -189,8 +189,7 @@
   "title": "The Story of Prophet Yusuf: From the Bottom of a Well to Egypt's Treasury #shorts",
   "description": "The story of Prophet Yusuf (Joseph) from the Qur'an: the dream of eleven stars, the well, prison, interpreting the king's dream, and forgiving his brothers."
  },
- "approved": false,
+ "approved": true,
  "lengthened": true,
- "ayat_penutup": true,
- "rewrite": "2026-12-16: dipangkas dari naskah lama (<=~780 karakter), dalil tetap; menunggu persetujuan"
+ "ayat_penutup": true
 }
