@@ -1,0 +1,171 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-039-hujan-adab-larangan",
+ "kind": "gayahidup",
+ "series": "Gaya Hidup Nabi",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "adab saat hujan",
+ "title": "Hujan Menurut Islam: Doa, Rahmat, dan Larangan Saat Hujan #shorts",
+ "hook": "ADAB SAAT HUJAN",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Hujan turun. Apa yang sebaiknya kita ucapkan?",
+   "show": "Hujan turun. Apa yang sebaiknya kita ucapkan?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "rain falling over desert hills at dusk, soft mist, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Allah menurunkan hujan setelah manusia berputus asa, dan menyebarkan rahmat-Nya.",
+   "show": "Allah menurunkan hujan setelah manusia berputus asa, dan menyebarkan rahmat-Nya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "raindrops on green leaves in soft golden light, macro",
+    "a rain cloud over distant hills, sun rays"
+   ],
+   "caption": "QS. ASY-SYURA : 28"
+  },
+  {
+   "speaker": "n",
+   "say": "Kami turunkan dari langit air yang penuh berkah.",
+   "show": "Kami turunkan dari langit air yang penuh berkah.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "clear rainwater collecting in a stone basin, golden light, no people"
+   ],
+   "caption": "QS. QAF : 9"
+  },
+  {
+   "speaker": "n",
+   "say": "Saat melihat hujan, Rasulullah ﷺ berdoa: Allahumma shayyiban nafi'an. Ya Allah, jadikan hujan ini bermanfaat.",
+   "show": "Saat melihat hujan, Rasulullah ﷺ berdoa: Allahumma shayyiban nafi'an. Ya Allah, jadikan hujan ini bermanfaat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a quiet courtyard in soft rain at dawn, warm lantern light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 1032"
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam hadis qudsi, Allah berfirman: yang berkata hujan turun karena karunia dan rahmat Allah, ia beriman kepada-Ku.",
+   "show": "Dalam hadis qudsi, Allah berfirman: yang berkata hujan turun karena karunia dan rahmat Allah, ia beriman kepada-Ku.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "golden light breaking through rain clouds over a calm valley, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 846"
+  },
+  {
+   "speaker": "n",
+   "say": "Yang berkata hujan turun karena bintang ini atau itu, ia kafir kepada-Ku dan beriman kepada bintang-bintang.",
+   "show": "Yang berkata hujan turun karena bintang ini atau itu, ia kafir kepada-Ku dan beriman kepada bintang-bintang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a night sky of stars above a dark desert, a few drops falling, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 846"
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi ﷺ juga melarang: jangan mencela angin. Kalau ada yang tidak kamu sukai, mintalah kebaikannya dan berlindunglah dari keburukannya.",
+   "show": "Nabi ﷺ juga melarang: jangan mencela angin. Kalau ada yang tidak kamu sukai, mintalah kebaikannya dan berlindunglah dari keburukannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "wind moving through palm trees under stormy clouds, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 2252"
+  },
+  {
+   "speaker": "n",
+   "say": "Hujan itu rahmat. Syukuri, berdoa, dan jangan mencela.",
+   "show": "Hujan itu rahmat. Syukuri, berdoa, dan jangan mencela.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over a green valley after rain, hopeful"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a'lam. Ikuti Drack Bercerita, untuk sunnah berikutnya.",
+   "show": "Wallāhu a‘lam. Ikuti Drack Bercerita untuk sunnah berikutnya.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a glowing open ancient book on a wooden desk under a starry night sky with a golden crescent moon, warm candle light, serene"
+   ],
+   "endcard": true
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Sunnah berikutnya · setiap hari 06.30 & 17.40 WIB"
+ },
+ "sources": [
+  "https://quran.com/42/28",
+  "https://quran.com/50/9",
+  "https://sunnah.com/bukhari:1032",
+  "https://sunnah.com/bukhari:846",
+  "https://sunnah.com/tirmidhi:2252"
+ ],
+ "description": "Hujan menurut Islam: rahmat dari Allah, doa saat melihat hujan, dan larangan seperti menisbatkan hujan kepada bintang atau mencela angin.\nSunnah nabi, adab saat hujan, kisah islami.\n\nSumber (Al-Qur'an):\n- QS. Asy-Syura 42:28 https://quran.com/42/28\n- QS. Qaf 50:9 https://quran.com/50/9\n\nDalil hadis:\n- HR. Bukhari no. 1032 (doa saat melihat hujan, dari Aisyah) https://sunnah.com/bukhari:1032\n- HR. Bukhari no. 846 (hadis qudsi, dari Zaid bin Khalid Al-Juhani) https://sunnah.com/bukhari:846\n- HR. Tirmidzi no. 2252 (jangan mencela angin, dari Ubay bin Ka'b; dinilai sahih oleh Al-Albani dan Ahmad Syakir) https://sunnah.com/tirmidhi:2252\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi.\nVideo baru setiap hari pukul 06.30 dan 17.40 WIB.\n\n#hujan #adabhujan #sunnahnabi #kisahislami #shorts",
+ "tags": [
+  "hujan menurut islam",
+  "doa saat hujan",
+  "larangan saat hujan",
+  "mencela hujan",
+  "mencela angin",
+  "adab hujan",
+  "hujan rahmat",
+  "sunnah nabi",
+  "kajian islam singkat",
+  "edukasi islami",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Apa doa saat hujan? 🌧️",
+  "segment": 3
+ },
+ "theme": {
+  "bg1": "#06121c",
+  "bg2": "#1f4a63",
+  "accent": "#9fd3e6",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "ADAB SAAT HUJAN",
+  "big": "HUJAN & LARANGANNYA"
+ },
+ "comment": "Doa apa yang kamu baca saat hujan? 🌧️",
+ "en": {
+  "title": "Rain in Islam: Dua, Mercy, and What Not to Say #shorts",
+  "description": "Rain as mercy from Allah, the Prophet's dua when seeing rain, and the warning against attributing rain to stars or cursing the wind."
+ },
+ "approved": true
+}
