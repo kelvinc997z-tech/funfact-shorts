@@ -130,5 +130,22 @@ def build_stats():
         json.dump(h[-1500:], open(hp, "w"))
     print("stats ok")
 
+def build_quota():
+    """Kuota ElevenLabs -> site/data/quota.json (hanya angka; kunci API tidak pernah ditulis)."""
+    key = os.environ.get("ELEVEN_API_KEY")
+    if not key:
+        return
+    import urllib.request
+    try:
+        req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key})
+        d = json.load(urllib.request.urlopen(req, timeout=20))
+        q = {"tier": d.get("tier"), "used": d.get("character_count"), "limit": d.get("character_limit"),
+             "reset": d.get("next_character_count_reset_unix"),
+             "at": datetime.datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB")}
+        json.dump(q, open(J("site", "data", "quota.json"), "w"), ensure_ascii=False)
+        print("quota ok", q["used"], "/", q["limit"])
+    except Exception as e:
+        print("PERINGATAN: kuota gagal:", type(e).__name__, file=sys.stderr)
+
 if __name__ == "__main__":
-    build_scripts(); build_stats()
+    build_scripts(); build_stats(); build_quota()

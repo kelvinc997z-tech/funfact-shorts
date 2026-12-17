@@ -621,7 +621,7 @@ const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon",ig:"Drack News (IG)"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
 let MARKS={},VID={},fltCh="all",NEWS=null,IGL=null,igErr="",RS=null,rsErr="",NF=null,nfErr="";
-let lastSel="",tab="ringkasan",chSel="kokoh",docs={},stats=null,hist=[],sel="",armed="",busy={},ready=false;
+let lastSel="",tab="ringkasan",chSel="kokoh",docs={},stats=null,QUOTA=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 const fmt=n=>Number(n).toLocaleString("id-ID");
@@ -911,9 +911,22 @@ function Traffic(){
       RE("text",{x:60,y:64,textAnchor:"middle",fontSize:16,fontWeight:700,fill:"var(--ink)"},fmt(tot))),
       RE("div",{className:"leg"},top.map(([n,v],i)=>RE("div",{key:n},RE("span",{className:"dot",style:{"--c":PAL[i]}}),n,RE("b",null,Math.round(v/tot*100)+"%"))))));
 }
+function QuotaCard(){
+  const q=QUOTA;if(!q||!q.limit)return null;
+  const left=q.limit-q.used,pct=Math.min(100,Math.round(q.used/q.limit*100)),low=left<1300,out=left<650;
+  const col=out?"#e5484d":low?"#f5a524":"#30a46c";
+  const rs=q.reset?new Date(q.reset*1000).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"}):"-";
+  return RE("section",{className:"card rise c12"},
+    RE("div",{className:"pch"},RE("div",null,RE("b",null,"Kuota suara ElevenLabs"),RE("div",{className:"sub"},"Paket "+(q.tier||"-")+" · reset "+rs+" · data "+(q.at||"-")))),
+    RE("div",{className:"pcn"},
+      RE("div",null,RE("div",{className:"sub"},"Sisa karakter"),RE("div",{className:"big",style:{color:col}},left.toLocaleString("id-ID"))),
+      RE("div",null,RE("div",{className:"sub"},"Terpakai"),RE("div",{className:"big sm"},q.used.toLocaleString("id-ID")+" / "+q.limit.toLocaleString("id-ID")))),
+    RE("div",{style:{height:8,borderRadius:4,background:"rgba(128,128,128,.25)",margin:"4px 16px 14px",overflow:"hidden"}},RE("div",{style:{width:pct+"%",height:"100%",background:col}})),
+    (out||low)&&RE("div",{className:"sub",style:{padding:"0 16px 14px",color:col}},out?"Kuota habis: video baru tidak diproduksi sampai langganan diperbaiki.":"Kuota menipis: sekitar "+Math.floor(left/600)+" video lagi."));
+}
 function Ringkasan(){
   const [ch,setCh]=useState("kokoh");
-  return RE("div",{className:"grid rv"},RE(PlatCard,{k:"kokoh"}),RE(PlatCard,{k:"drack"}),RE(PlatCard,{k:"ig"}),RE(Growth),RE(Activity),RE(TopPosts),RE(Traffic),RE(Heat),RE(Donut),RE(Rows),RE(Bars,{ch,set:setCh}));
+  return RE("div",{className:"grid rv"},RE(QuotaCard),RE(PlatCard,{k:"kokoh"}),RE(PlatCard,{k:"drack"}),RE(PlatCard,{k:"ig"}),RE(Growth),RE(Activity),RE(TopPosts),RE(Traffic),RE(Heat),RE(Donut),RE(Rows),RE(Bars,{ch,set:setCh}));
 }
 let rk=null,tk=0;
 function renderRingkasan(v){
@@ -1638,7 +1651,7 @@ async function pollLive(force){
 async function load(){
   try{
     const j=u=>dataJson(u);
-    const [s,t,h,vd,nw]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json")]);VID=vd||{};NEWS=nw;
+    const [s,t,h,vd,nw,qt]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json"),j("data/quota.json")]);VID=vd||{};NEWS=nw;QUOTA=qt;
     if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d});applyPend()}
     if(NEWS&&NEWS.items&&!Object.keys(busy).length)NEWS.items.slice().sort((a,b)=>new Date(a.at)-new Date(b.at)).forEach((x,i)=>{
       const nar=(x.narration||[]).map(n=>({say:n.say,cap:n.cap}));
