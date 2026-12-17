@@ -51,6 +51,16 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Korbannya sedikitnya 71.000 jiwa, menurut perkiraan para peneliti.",
+   "show": "Korbannya sedikitnya 71.000 jiwa, menurut perkiraan para peneliti.",
+   "sfx": "",
+   "shots": [
+    "gunung berapi meletus, abu pekat, tanpa orang"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Abu menutup langit sampai ke wilayah yang jauh.",
    "show": "Abu menutup langit sampai ke wilayah yang jauh.",
    "label": "",
@@ -82,6 +92,16 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Penggalinya menyebut temuan itu semacam Pompeii dari timur.",
+   "show": "Penggalinya menyebut temuan itu semacam Pompeii dari timur.",
+   "sfx": "",
+   "shots": [
+    "situs galian tanah berabu, tanpa orang"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Tahun 1816 dijuluki tahun tanpa musim panas.",
    "show": "Tahun 1816 dijuluki tahun tanpa musim panas.",
    "label": "",
@@ -90,6 +110,16 @@
     "a cold grey summer landscape with frost on green fields"
    ],
    "caption": "FAKTA SAINS"
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Cuaca dingin ekstrem menghantam Amerika Utara dan Eropa.",
+   "show": "Cuaca dingin ekstrem menghantam Amerika Utara dan Eropa.",
+   "sfx": "",
+   "shots": [
+    "langit kelabu dingin, ladang beku, tanpa orang"
+   ]
   },
   {
    "speaker": "n",
@@ -144,7 +174,7 @@
  ],
  "teaser": {
   "text": "Dunia kehilangan musim panasnya 😨",
-  "segment": 4
+  "segment": 5
  },
  "theme": {
   "bg1": "#0a0405",

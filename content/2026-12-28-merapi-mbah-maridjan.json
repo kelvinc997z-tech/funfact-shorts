@@ -61,6 +61,16 @@
   },
   {
    "speaker": "n",
+   "label": "",
+   "say": "Saat itu usianya sudah 83 tahun, lahir pada 1927.",
+   "show": "Saat itu usianya sudah 83 tahun, lahir pada 1927.",
+   "sfx": "",
+   "shots": [
+    "rumah joglo di lereng gunung, tanpa orang"
+   ]
+  },
+  {
+   "speaker": "n",
    "say": "Pada Oktober 2010, Merapi meletus dahsyat.",
    "show": "Pada Oktober 2010, Merapi meletus dahsyat.",
    "label": "",
@@ -77,6 +87,16 @@
    "sfx": "",
    "shots": [
     "an empty village road covered in grey ash at dusk"
+   ]
+  },
+  {
+   "speaker": "n",
+   "label": "",
+   "say": "Ia wafat pada 26 Oktober 2010, saat awan panas menerjang.",
+   "show": "Ia wafat pada 26 Oktober 2010, saat awan panas menerjang.",
+   "sfx": "",
+   "shots": [
+    "awan panas dari gunung berapi, tanpa orang"
    ]
   },
   {
