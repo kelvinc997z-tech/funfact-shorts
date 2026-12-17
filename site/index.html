@@ -916,13 +916,13 @@ function QuotaCard(){
   const left=q.limit-q.used,pct=Math.min(100,Math.round(q.used/q.limit*100)),low=left<1300,out=left<650;
   const col=out?"#e5484d":low?"#f5a524":"#30a46c";
   const rs=q.reset?new Date(q.reset*1000).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"}):"-";
-  return RE("section",{className:"card rise c12"},
-    RE("div",{className:"pch"},RE("div",null,RE("b",null,"Kuota suara ElevenLabs"),RE("div",{className:"sub"},"Paket "+(q.tier||"-")+" · reset "+rs+" · data "+(q.at||"-")))),
-    RE("div",{className:"pcn"},
-      RE("div",null,RE("div",{className:"sub"},"Sisa karakter"),RE("div",{className:"big",style:{color:col}},left.toLocaleString("id-ID"))),
-      RE("div",null,RE("div",{className:"sub"},"Terpakai"),RE("div",{className:"big sm"},q.used.toLocaleString("id-ID")+" / "+q.limit.toLocaleString("id-ID")))),
-    RE("div",{style:{height:8,borderRadius:4,background:"rgba(128,128,128,.25)",margin:"4px 16px 14px",overflow:"hidden"}},RE("div",{style:{width:pct+"%",height:"100%",background:col}})),
-    (out||low)&&RE("div",{className:"sub",style:{padding:"0 16px 14px",color:col}},out?"Kuota habis: video baru tidak diproduksi sampai langganan diperbaiki.":"Kuota menipis: sekitar "+Math.floor(left/600)+" video lagi."));
+  const msg=out?"Kuota habis: video baru tidak diproduksi sampai langganan diperbaiki.":low?"Menipis, sekitar "+Math.floor(left/600)+" video lagi.":"";
+  return RE("section",{className:"card rise c12",style:{padding:"10px 16px",display:"flex",flexWrap:"wrap",alignItems:"center",gap:"6px 16px"},title:"Paket "+(q.tier||"-")+" · reset "+rs+" · data "+(q.at||"-")},
+    RE("b",{style:{fontSize:13}},"Kuota ElevenLabs"),
+    RE("span",{style:{color:col,fontWeight:700,fontSize:14}},left.toLocaleString("id-ID")+" sisa"),
+    RE("span",{className:"sub"},q.used.toLocaleString("id-ID")+" / "+q.limit.toLocaleString("id-ID")+" · reset "+rs),
+    RE("div",{style:{flex:"1 1 120px",minWidth:120,height:6,borderRadius:3,background:"rgba(128,128,128,.25)",overflow:"hidden"}},RE("div",{style:{width:pct+"%",height:"100%",background:col}})),
+    msg&&RE("span",{className:"sub",style:{color:col,flexBasis:"100%"}},msg));
 }
 function Ringkasan(){
   const [ch,setCh]=useState("kokoh");
