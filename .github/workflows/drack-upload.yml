@@ -1,9 +1,8 @@
-name: Drack Bercerita (06:30 & 17:40 WIB)
+name: Drack Bercerita (17:40 WIB, 1 video/hari)
 
 on:
   schedule:
-    - cron: "10 23 * * *"   # 06:10 WIB: render ±20 menit, tayang 06:30 WIB (video 1)
-    - cron: "0 10 * * *"   # 17:00 WIB: render ±20 menit, tayang 17:40 WIB (video 2)
+    - cron: "0 10 * * *"   # 17:00 WIB: render ±20 menit, tayang 17:40 WIB (1 video/hari)
   workflow_dispatch:
     inputs:
       id:
@@ -46,7 +45,7 @@ jobs:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           ID="${{ github.event.inputs.id }}"
-          if [ "${{ github.event.schedule }}" = "10 23 * * *" ]; then SLOT=1; TIME=06:30; else SLOT=2; TIME=17:40; fi
+          SLOT=1; TIME=17:40
           echo "time=$TIME" >> $GITHUB_OUTPUT
           DONE=$(cat uploaded-drack/*.txt 2>/dev/null | grep -cx "$(TZ=Asia/Jakarta date +%F)" || true)
           # urutan antrean: kolom "antre" (angka kecil duluan), lalu nama file

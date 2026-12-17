@@ -25,8 +25,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Bahkan di hari-hari terakhirnya, beliau tetap meminta izin istri-istrinya.",
-   "show": "Bahkan di hari-hari terakhirnya, beliau tetap meminta izin istri-istrinya.",
+   "say": "Menjelang wafat, beliau masih meminta izin istri-istrinya.",
+   "show": "Menjelang wafat, beliau masih meminta izin istri-istrinya.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -35,8 +35,8 @@
   },
   {
    "speaker": "n",
-   "say": "Aisyah bercerita: bila hendak bepergian, Nabi ﷺ mengundi di antara istri-istrinya.",
-   "show": "Aisyah bercerita: bila hendak bepergian, Nabi ﷺ mengundi di antara istri-istrinya.",
+   "say": "Bila hendak bepergian, Nabi ﷺ mengundi di antara istri-istrinya.",
+   "show": "Bila hendak bepergian, Nabi ﷺ mengundi di antara istri-istrinya.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -46,8 +46,8 @@
   },
   {
    "speaker": "n",
-   "say": "Siapa yang namanya keluar, dialah yang ikut bersama beliau.",
-   "show": "Siapa yang namanya keluar, dialah yang ikut bersama beliau.",
+   "say": "Yang namanya keluar, dialah yang ikut bersama beliau.",
+   "show": "Yang namanya keluar, dialah yang ikut bersama beliau.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -68,8 +68,8 @@
   },
   {
    "speaker": "n",
-   "say": "Saat sakit menjelang wafat, beliau bertanya: di mana aku besok? Di mana aku besok?",
-   "show": "Saat sakit menjelang wafat, beliau bertanya: di mana aku besok? Di mana aku besok?",
+   "say": "Saat sakit, beliau bertanya: di mana aku besok? Di mana aku besok?",
+   "show": "Saat sakit, beliau bertanya: di mana aku besok? Di mana aku besok?",
    "label": "",
    "sfx": "",
    "shots": [
@@ -79,19 +79,8 @@
   },
   {
    "speaker": "n",
-   "say": "Para istrinya memahami, lalu mengizinkan beliau dirawat di rumah Aisyah.",
-   "show": "Para istrinya memahami, lalu mengizinkan beliau dirawat di rumah Aisyah.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "an oil lamp beside a folded blanket in a calm room, no people"
-   ],
-   "caption": "HR. BUKHARI NO. 5217"
-  },
-  {
-   "speaker": "n",
-   "say": "Di rumah itulah beliau wafat.",
-   "show": "Di rumah itulah beliau wafat.",
+   "say": "Para istrinya mengizinkan beliau dirawat di rumah Aisyah. Di sanalah beliau wafat.",
+   "show": "Para istrinya mengizinkan beliau dirawat di rumah Aisyah. Di sanalah beliau wafat.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -111,8 +100,8 @@
   },
   {
    "speaker": "n",
-   "say": "Semoga kita bisa meneladani beliau di rumah kita sendiri. Wallahu a'lam.",
-   "show": "Semoga kita bisa meneladani beliau di rumah kita sendiri. Wallahu a'lam.",
+   "say": "Semoga kita bisa meneladaninya di rumah sendiri. Kirim ke keluargamu.",
+   "show": "Semoga kita bisa meneladaninya di rumah sendiri. Kirim ke keluargamu.",
    "label": "",
    "sfx": "boom",
    "shots": [

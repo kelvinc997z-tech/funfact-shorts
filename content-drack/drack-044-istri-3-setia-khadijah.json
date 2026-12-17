@@ -25,8 +25,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Allah sendiri menitipkan salam untuknya.",
-   "show": "Allah sendiri menitipkan salam untuknya.",
+   "say": "Allah sendiri menitipkan salam untuk Khadijah.",
+   "show": "Allah sendiri menitipkan salam untuk Khadijah.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -35,8 +35,8 @@
   },
   {
    "speaker": "n",
-   "say": "Jibril datang dan berkata: Khadijah sedang datang membawa makanan. Sampaikan salam dari Rabbnya dan dariku.",
-   "show": "Jibril datang dan berkata: Khadijah sedang datang membawa makanan. Sampaikan salam dari Rabbnya dan dariku.",
+   "say": "Jibril berkata: Khadijah sedang datang membawa makanan. Sampaikan salam dari Rabbnya dan dariku.",
+   "show": "Jibril berkata: Khadijah sedang datang membawa makanan. Sampaikan salam dari Rabbnya dan dariku.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -46,8 +46,8 @@
   },
   {
    "speaker": "n",
-   "say": "Dan kabarkan kepadanya sebuah rumah di surga, tanpa keributan dan tanpa lelah.",
-   "show": "Dan kabarkan kepadanya sebuah rumah di surga, tanpa keributan dan tanpa lelah.",
+   "say": "Dan kabarkan kepadanya rumah di surga, tanpa keributan dan tanpa lelah.",
+   "show": "Dan kabarkan kepadanya rumah di surga, tanpa keributan dan tanpa lelah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -68,8 +68,8 @@
   },
   {
    "speaker": "n",
-   "say": "Saat mendengar suara saudari Khadijah, beliau tersentak dan berkata: Ya Allah, ini Halah.",
-   "show": "Saat mendengar suara saudari Khadijah, beliau tersentak dan berkata: Ya Allah, ini Halah.",
+   "say": "Saat mendengar suara saudarinya, beliau tersentak dan berkata: Ya Allah, ini Halah.",
+   "show": "Saat mendengar suara saudarinya, beliau tersentak dan berkata: Ya Allah, ini Halah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -90,17 +90,6 @@
   },
   {
    "speaker": "n",
-   "say": "Dari Khadijahlah beliau dikaruniai anak-anak.",
-   "show": "Dari Khadijahlah beliau dikaruniai anak-anak.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a quiet family home courtyard at dusk with lamps, no people"
-   ],
-   "caption": "HR. BUKHARI NO. 3818"
-  },
-  {
-   "speaker": "n",
    "say": "Setia bukan hanya saat bersama, tapi juga saat tinggal kenangan.",
    "show": "Setia bukan hanya saat bersama, tapi juga saat tinggal kenangan.",
    "label": "",
@@ -111,8 +100,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ikuti bagian berikutnya.",
-   "show": "Ikuti bagian berikutnya.",
+   "say": "Kirim ke orang yang setia mendampingimu.",
+   "show": "Kirim ke orang yang setia mendampingimu.",
    "label": "",
    "sfx": "boom",
    "shots": [

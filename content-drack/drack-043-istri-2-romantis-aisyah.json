@@ -25,8 +25,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Nabi ﷺ pernah lomba lari dengan istrinya.",
-   "show": "Nabi ﷺ pernah lomba lari dengan istrinya.",
+   "say": "Rasulullah ﷺ pernah kalah lomba lari dari istrinya.",
+   "show": "Rasulullah ﷺ pernah kalah lomba lari dari istrinya.",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -46,8 +46,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beberapa tahun kemudian, saat badanku lebih berisi, kami berlomba lagi, dan beliau menang.",
-   "show": "Beberapa tahun kemudian, saat badanku lebih berisi, kami berlomba lagi, dan beliau menang.",
+   "say": "Beberapa tahun kemudian badanku lebih berisi. Kami berlomba lagi, dan beliau menang.",
+   "show": "Beberapa tahun kemudian badanku lebih berisi. Kami berlomba lagi, dan beliau menang.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -68,8 +68,8 @@
   },
   {
    "speaker": "n",
-   "say": "Aisyah juga bercerita: bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
-   "show": "Aisyah juga bercerita: bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
+   "say": "Bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
+   "show": "Bila aku minum lalu menyerahkan gelasku, beliau meletakkan mulutnya di bekas mulutku, lalu minum.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -79,8 +79,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau bahkan bersandar di pangkuan Aisyah sambil membaca Al-Qur'an.",
-   "show": "Beliau bahkan bersandar di pangkuan Aisyah sambil membaca Al-Qur'an.",
+   "say": "Beliau juga bersandar di pangkuanku sambil membaca Al-Qur'an.",
+   "show": "Beliau juga bersandar di pangkuanku sambil membaca Al-Qur'an.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -90,19 +90,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau memanggilnya dengan panggilan sayang: Ya 'Aisy.",
-   "show": "Beliau memanggilnya dengan panggilan sayang: Ya 'Aisy.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a calm room with a curtain moving in a gentle breeze, warm light, no people"
-   ],
-   "caption": "HR. BUKHARI NO. 3768"
-  },
-  {
-   "speaker": "n",
-   "say": "Romantis tidak harus mahal. Cukup hadir, bercanda, dan lembut.",
-   "show": "Romantis tidak harus mahal. Cukup hadir, bercanda, dan lembut.",
+   "say": "Romantis tidak harus mahal. Cukup hadir dan lembut.",
+   "show": "Romantis tidak harus mahal. Cukup hadir dan lembut.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -111,8 +100,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ikuti bagian berikutnya.",
-   "show": "Ikuti bagian berikutnya.",
+   "say": "Kirim ke pasanganmu. Nabi ﷺ pun pernah kalah lomba lari dari istrinya.",
+   "show": "Kirim ke pasanganmu. Nabi ﷺ pun pernah kalah lomba lari dari istrinya.",
    "label": "",
    "sfx": "boom",
    "shots": [

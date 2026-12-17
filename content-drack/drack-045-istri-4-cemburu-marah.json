@@ -25,8 +25,8 @@
  "segments": [
   {
    "speaker": "n",
-   "say": "Seorang istri memecahkan piring di depan Nabi ﷺ. Apa reaksi beliau?",
-   "show": "Seorang istri memecahkan piring di depan Nabi ﷺ. Apa reaksi beliau?",
+   "say": "Piring pecah di depan Nabi ﷺ. Apa reaksinya?",
+   "show": "Piring pecah di depan Nabi ﷺ. Apa reaksinya?",
    "label": "",
    "sfx": "boom",
    "shots": [
@@ -35,19 +35,8 @@
   },
   {
    "speaker": "n",
-   "say": "Saat beliau di rumah salah satu istrinya, istri yang lain mengirim makanan dalam sebuah piring.",
-   "show": "Saat beliau di rumah salah satu istrinya, istri yang lain mengirim makanan dalam sebuah piring.",
-   "label": "",
-   "sfx": "",
-   "shots": [
-    "a clay dish of food on a tray near a doorway, no people"
-   ],
-   "caption": "HR. BUKHARI NO. 5225"
-  },
-  {
-   "speaker": "n",
-   "say": "Karena cemburu, istri tuan rumah memukul tangan pelayan, dan piring itu pecah.",
-   "show": "Karena cemburu, istri tuan rumah memukul tangan pelayan, dan piring itu pecah.",
+   "say": "Seorang istri mengirim makanan. Istri yang lain, karena cemburu, memukul tangan pelayan hingga piringnya pecah.",
+   "show": "Seorang istri mengirim makanan. Istri yang lain, karena cemburu, memukul tangan pelayan hingga piringnya pecah.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -57,8 +46,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau mengumpulkan pecahannya dan makanannya, lalu berkata: ibu kalian sedang cemburu.",
-   "show": "Beliau mengumpulkan pecahannya dan makanannya, lalu berkata: ibu kalian sedang cemburu.",
+   "say": "Beliau mengumpulkan pecahannya dan berkata: ibu kalian sedang cemburu.",
+   "show": "Beliau mengumpulkan pecahannya dan berkata: ibu kalian sedang cemburu.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -68,8 +57,8 @@
   },
   {
    "speaker": "n",
-   "say": "Lalu piring yang utuh dikirim sebagai ganti, dan yang pecah disimpan di rumah yang memecahkannya.",
-   "show": "Lalu piring yang utuh dikirim sebagai ganti, dan yang pecah disimpan di rumah yang memecahkannya.",
+   "say": "Lalu beliau mengganti dengan piring yang utuh.",
+   "show": "Lalu beliau mengganti dengan piring yang utuh.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -79,8 +68,8 @@
   },
   {
    "speaker": "n",
-   "say": "Beliau juga tahu kapan Aisyah marah. Kalau senang, ia bersumpah: demi Rabb Muhammad. Kalau marah: tidak, demi Rabb Ibrahim.",
-   "show": "Beliau juga tahu kapan Aisyah marah. Kalau senang, ia bersumpah: demi Rabb Muhammad. Kalau marah: tidak, demi Rabb Ibrahim.",
+   "say": "Beliau tahu kapan Aisyah marah. Kalau senang ia bersumpah: demi Rabb Muhammad. Kalau marah: demi Rabb Ibrahim.",
+   "show": "Beliau tahu kapan Aisyah marah. Kalau senang ia bersumpah: demi Rabb Muhammad. Kalau marah: demi Rabb Ibrahim.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -101,8 +90,8 @@
   },
   {
    "speaker": "n",
-   "say": "Tapi saat Aisyah mengejek fisik Shafiyyah, beliau menegurnya: kata itu bisa mengotori lautan.",
-   "show": "Tapi saat Aisyah mengejek fisik Shafiyyah, beliau menegurnya: kata itu bisa mengotori lautan.",
+   "say": "Tapi saat ada ucapan yang menyakiti, beliau menegur: kata itu bisa mengotori lautan.",
+   "show": "Tapi saat ada ucapan yang menyakiti, beliau menegur: kata itu bisa mengotori lautan.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -112,8 +101,8 @@
   },
   {
    "speaker": "n",
-   "say": "Lembut kepada yang cemburu, tegas kepada ucapan yang menyakiti.",
-   "show": "Lembut kepada yang cemburu, tegas kepada ucapan yang menyakiti.",
+   "say": "Lembut kepada yang cemburu, tegas pada ucapan yang menyakiti.",
+   "show": "Lembut kepada yang cemburu, tegas pada ucapan yang menyakiti.",
    "label": "",
    "sfx": "",
    "shots": [
@@ -122,8 +111,8 @@
   },
   {
    "speaker": "n",
-   "say": "Ikuti bagian terakhirnya.",
-   "show": "Ikuti bagian terakhirnya.",
+   "say": "Kirim ke yang sedang belajar bersabar.",
+   "show": "Kirim ke yang sedang belajar bersabar.",
    "label": "",
    "sfx": "boom",
    "shots": [
