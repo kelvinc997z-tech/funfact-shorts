@@ -41,6 +41,8 @@ button:hover{filter:brightness(1.07)}
 
 export async function onRequest({ request, env, next }) {
   const url = new URL(request.url);
+  // alamat lama (pages.dev) dialihkan ke domain utama
+  if (url.hostname.endsWith(".pages.dev")) return Response.redirect("https://media.drack.online" + url.pathname + url.search, 308);
   if (!env.DASH_PASSWORD || !env.SESSION_SECRET) return new Response("Login belum dikonfigurasi", { status: 503 });
   if (url.pathname === "/login" && request.method === "POST") {
     const f = await request.formData();
