@@ -24,6 +24,16 @@ jobs:
           YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python scripts/build_dash_data.py
+      - name: Perbarui YouTube Analytics rinci
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python scripts/build_analytics.py
       - name: Commit bila berubah
         run: |
           git config user.name "dash-bot"; git config user.email "dash-bot@users.noreply.github.com"

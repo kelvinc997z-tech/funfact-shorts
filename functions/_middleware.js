@@ -47,6 +47,7 @@ export async function onRequest({ request, env, next }) {
   if (url.hostname === "pantau.tradingsignal.cloud") return new Response(OLD_HOST_PAGE, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
   // alamat lama (pages.dev) dialihkan ke domain utama
   if (url.hostname.endsWith(".pages.dev")) return Response.redirect("https://media.drack.online" + url.pathname + url.search, 308);
+  if (request.method === "GET" && ["/manifest.webmanifest", "/sw.js", "/icon-192.png", "/icon-512.png", "/icon-maskable.png"].includes(url.pathname)) return next();
   if (!env.DASH_PASSWORD || !env.SESSION_SECRET) return new Response("Login belum dikonfigurasi", { status: 503 });
   if (url.pathname === "/login" && request.method === "POST") {
     const f = await request.formData();

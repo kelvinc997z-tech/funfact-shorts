@@ -8,13 +8,18 @@ from googleapiclient.discovery import build
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "site", "data", "analytics.json")
 CH = {"kokoh": "scripts/token.json", "drack": "scripts/token_drack.json"}
+REFRESH = {"kokoh": "YT_REFRESH_TOKEN", "drack": "YT_REFRESH_TOKEN_DRACK"}
 TOT = "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained,subscribersLost"
 TK = ["views", "min", "avgDur", "avgPct", "likes", "comments", "shares", "subsG", "subsL"]
+auth_failed = False
 
 def run(ya, st, en, **k):
+    global auth_failed
     try:
         return ya.reports().query(ids="channel==MINE", startDate=str(st), endDate=str(en), **k).execute().get("rows", [])
     except Exception as e:
+        if getattr(getattr(e, "resp", None), "status", None) in (401, 403):
+            auth_failed = True
         print("  gagal:", k.get("dimensions"), str(e)[:90], file=sys.stderr); return []
 
 def monet(ya, yt, end):
@@ -44,7 +49,14 @@ def main():
     out = {"at": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime("%d %b %Y, %H:%M WIB"), "channels": {}}
     end = dt.date.today()
     for ch, tok in CH.items():
-        c = Credentials.from_authorized_user_file(os.path.join(ROOT, tok))
+        refresh = os.environ.get(REFRESH[ch])
+        if refresh:
+            c = Credentials(token=None, refresh_token=refresh,
+                            token_uri="https://oauth2.googleapis.com/token",
+                            client_id=os.environ["YT_CLIENT_ID"],
+                            client_secret=os.environ["YT_CLIENT_SECRET"])
+        else:
+            c = Credentials.from_authorized_user_file(os.path.join(ROOT, tok))
         ya = build("youtubeAnalytics", "v2", credentials=c); yt = build("youtube", "v3", credentials=c)
         d = {"ranges": {}}
         daily = run(ya, end - dt.timedelta(days=90), end, metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost,likes,comments,shares", dimensions="day", sort="day")
@@ -70,6 +82,8 @@ def main():
         d["monet"] = monet(ya, yt, end)
         out["channels"][ch] = d
         print(ch, "ok", len(d["daily"]), "hari")
+    if auth_failed:
+        raise SystemExit("YouTube Analytics menolak izin token. Data analytics lama dipertahankan.")
     json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
 
 main()
