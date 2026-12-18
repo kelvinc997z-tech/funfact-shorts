@@ -217,6 +217,12 @@ tr.rise{animation-duration:.4s}
 .tile b{display:block;font:700 22px/1.15 var(--sans)}
 .tile.wide{grid-column:1/-1}.tile.wide b{font-size:14px}
 .tile span{font-size:12px;color:var(--mute)}
+.an-tiles{grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin:18px 0}
+.an-tiles .tile{padding:18px;border:1px solid var(--line)}
+.an-tiles .tile b{font-family:var(--sans);font-size:clamp(27px,2.5vw,36px);font-weight:750;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.an-tiles .tile span{display:block;margin-top:7px;font-size:14px;line-height:1.35;color:var(--ink)}
+.an-table .tbl th{font-size:13px;color:var(--ink);font-weight:700;padding:11px 9px}
+.an-table .tbl td{font-size:14px;padding:12px 9px;font-variant-numeric:tabular-nums}
 .anch{margin-top:6px}.anft{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin-top:2px}
 .chart.big{height:170px}
 .doc h2{font:700 20px/1.3 var(--sans)}
@@ -1361,7 +1367,7 @@ function renderYtAn(v,k){
   const R=C.ranges[anRange]||{},T=R.tot||{};
   v.append(el("p","hint","Sumber: YouTube Analytics, diperbarui "+AN.at+". Data tertunda 2 sampai 3 hari, dan hanya menghitung video yang masih ada (video yang sudah dibuat privat tidak ikut). Angka kecil kadang disembunyikan YouTube."));
   v.append(monetCard(C,k));
-  const tl=el("div","tiles");
+  const tl=el("div","tiles an-tiles");
   tl.append(tile(fmt(T.views||0),"tayangan"),tile((((T.min||0)/60).toFixed(1)).replace(".",","),"jam tonton"),tile(mmss(T.avgDur),"rata-rata durasi tonton"),tile((T.avgPct||0).toFixed(1).replace(".",",")+"%","rata-rata ditonton"),tile(fmt(T.likes||0),"suka"),tile(fmt(T.comments||0),"komentar"),tile(fmt(T.shares||0),"bagikan"),tile(((T.subsG||0)-(T.subsL||0)>0?"+":"")+fmt((T.subsG||0)-(T.subsL||0)),"subscriber bersih","("+fmt(T.subsG||0)+" masuk, "+fmt(T.subsL||0)+" keluar)"));
   const cd=el("section","card");cd.style.setProperty("--c","var(--"+k+")");
   cd.append(cardHd("Tren harian","Per hari dalam "+anRange+" hari terakhir"));
@@ -1380,7 +1386,7 @@ function renderYtAn(v,k){
   mk("Usia","Persentase penonton",bars(R.age,x=>String(x).replace("age","").replace("-"," sampai "),"Belum cukup data. YouTube menyembunyikan demografi untuk channel kecil.","%"));
   mk("Jenis kelamin","Persentase penonton",bars(R.gender,x=>({female:"Perempuan",male:"Laki-laki",user_specified:"Lainnya"})[x]||x,"Belum cukup data untuk demografi.","%"));
   v.append(g);
-  const vc=el("section","card");vc.append(cardHd("Per video","Diurutkan menurut "+({views:"tayangan",min:"menit tonton",avgPct:"persentase ditonton",likes:"suka",subsG:"subscriber"})[anSort]+" (klik judul kolom untuk mengurutkan)"));
+  const vc=el("section","card an-table");vc.append(cardHd("Per video","Diurutkan menurut "+({views:"tayangan",min:"menit tonton",avgPct:"persentase ditonton",likes:"suka",subsG:"subscriber"})[anSort]+" (klik judul kolom untuk mengurutkan)"));
   const vids=(R.videos||[]).slice().sort((a,b)=>(b[anSort]||0)-(a[anSort]||0));
   if(!vids.length)vc.append(el("p","hint","Belum ada data video pada rentang ini."));
   else{
@@ -1396,7 +1402,7 @@ function renderIgAn(v){
   const r=IGAN.ranges[anRange==="7"?"7":"28"]||{},nul=x=>x==null;
   const val=x=>nul(x)?"–":fmt(x);
   v.append(el("p","hint","Sumber: Instagram Graph API, diperbarui "+whenTxt(IGAN.at)+". Tanda – berarti Instagram tidak mengirim metrik itu untuk akun ini. "+(anRange==="90"?"Instagram hanya menyediakan 7 dan 28 hari, jadi 90 hari menampilkan 28 hari. ":"")+"Demografi penonton baru tersedia di atas 100 follower."));
-  const tl=el("div","tiles");
+  const tl=el("div","tiles an-tiles");
   tl.append(tile(val(IGAN.followers),"follower"),tile(val(IGAN.posts),"postingan"),tile(val(r.views),"tayangan"),tile(val(r.reach),"jangkauan"),tile(val(r.profile_views),"kunjungan profil"),tile(val(r.accounts_engaged),"akun berinteraksi"),tile(val(r.total_interactions),"interaksi"),tile(val(r.likes),"suka"),tile(val(r.comments),"komentar"),tile(val(r.shares),"bagikan"),tile(val(r.saves),"simpan"),tile(nul(r.follows_and_unfollows)?"–":(r.follows_and_unfollows>0?"+":"")+fmt(r.follows_and_unfollows),"follow bersih"));
   v.append(tl);
   const g=el("div","grid");
