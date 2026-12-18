@@ -2,7 +2,9 @@ name: Daily Short (21:00 WIB)
 
 on:
   schedule:
+    - cron: "40 12 * * *"   # 19:40 WIB: cadangan awal (GitHub sering menunda jadwal)
     - cron: "40 13 * * *"   # 20:40 WIB: render ±15 menit, upload sebelum/di sekitar 21:00 WIB
+    - cron: "40 14 * * *"   # 21:40 WIB: cadangan terakhir (tayang langsung)
   workflow_dispatch:
     inputs:
       id:
