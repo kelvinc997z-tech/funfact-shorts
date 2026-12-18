@@ -1,0 +1,24 @@
+name: diag-token (cek ciri secret YouTube, tanpa membuka nilainya)
+on: workflow_dispatch
+permissions: {}
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ciri secret
+        env:
+          CID: ${{ secrets.YT_CLIENT_ID }}
+          CSEC: ${{ secrets.YT_CLIENT_SECRET }}
+          K: ${{ secrets.YT_REFRESH_TOKEN }}
+          D: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
+        run: |
+          f() { v="$2"; ws=no; [[ "$v" =~ [[:space:]] ]] && ws=ADA; q=no; [[ "$v" == *\"* ]] && q=ADA; echo "$1: panjang=${#v} awal=${v:0:4} spasi/baris-baru=$ws kutip=$q"; }
+          f client_id "$CID"; echo "client_id akhir: ${CID: -22}"
+          f client_secret "$CSEC"
+          f kokoh_refresh "$K"
+          f drack_refresh "$D"
+          for n in kokoh drack; do
+            [ $n = kokoh ] && T="$K" || T="$D"
+            code=$(curl -s -o /tmp/r.json -w "%{http_code}" https://oauth2.googleapis.com/token -d client_id="$CID" -d client_secret="$CSEC" -d refresh_token="$T" -d grant_type=refresh_token)
+            echo "tukar token $n: HTTP $code $(python3 -c "import json;d=json.load(open('/tmp/r.json'));print(d.get('error',''),d.get('error_description',''))")"
+          done
