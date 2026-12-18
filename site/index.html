@@ -1365,10 +1365,10 @@ function monetCard(C,k){
 function renderYtAn(v,k){
   const C=AN&&AN.channels&&AN.channels[k];if(!C){v.append(el("div","empty",anErr?"Data analitik belum terbaca: "+anErr:"Memuat data analitik."));return}
   const R=C.ranges[anRange]||{},T=R.tot||{};
-  v.append(el("p","hint","Sumber: YouTube Analytics, diperbarui "+AN.at+". Data tertunda 2 sampai 3 hari, dan hanya menghitung video yang masih ada (video yang sudah dibuat privat tidak ikut). Angka kecil kadang disembunyikan YouTube."));
+  v.append(el("p","hint","Sumber: YouTube Analytics, diperbarui "+AN.at+". Data tertunda 2 sampai 3 hari. Angka kecil kadang disembunyikan YouTube. Rasio ditonton atau dilewati di feed Shorts tersedia di YouTube Studio dan tidak dikirim oleh API ini."));
   v.append(monetCard(C,k));
   const tl=el("div","tiles an-tiles");
-  tl.append(tile(fmt(T.views||0),"tayangan"),tile((((T.min||0)/60).toFixed(1)).replace(".",","),"jam tonton"),tile(mmss(T.avgDur),"rata-rata durasi tonton"),tile((T.avgPct||0).toFixed(1).replace(".",",")+"%","rata-rata ditonton"),tile(fmt(T.likes||0),"suka"),tile(fmt(T.comments||0),"komentar"),tile(fmt(T.shares||0),"bagikan"),tile(((T.subsG||0)-(T.subsL||0)>0?"+":"")+fmt((T.subsG||0)-(T.subsL||0)),"subscriber bersih","("+fmt(T.subsG||0)+" masuk, "+fmt(T.subsL||0)+" keluar)"));
+  tl.append(tile(fmt(T.views||0),"tayangan"),tile(T.engagedViews==null?"–":fmt(T.engagedViews),"tayangan terlibat"),tile((((T.min||0)/60).toFixed(1)).replace(".",","),"jam tonton"),tile(mmss(T.avgDur),"rata-rata durasi tonton"),tile((T.avgPct||0).toFixed(1).replace(".",",")+"%","rata-rata ditonton"),tile(fmt(T.likes||0),"suka"),tile(fmt(T.comments||0),"komentar"),tile(fmt(T.shares||0),"bagikan"),tile(((T.subsG||0)-(T.subsL||0)>0?"+":"")+fmt((T.subsG||0)-(T.subsL||0)),"subscriber bersih","("+fmt(T.subsG||0)+" masuk, "+fmt(T.subsL||0)+" keluar)"));
   const cd=el("section","card");cd.style.setProperty("--c","var(--"+k+")");
   cd.append(cardHd("Tren harian","Per hari dalam "+anRange+" hari terakhir"));
   cd.append(el("div","hint","Pilih metrik:"));
@@ -1391,8 +1391,8 @@ function renderYtAn(v,k){
   if(!vids.length)vc.append(el("p","hint","Belum ada data video pada rentang ini."));
   else{
     const rows=vids.map(x=>{const tr=el("tr"),a=el("td","t"),ln=el("a",null,clean(x.title));ln.href="https://www.youtube.com/watch?v="+encodeURIComponent(x.id);ln.target="_blank";ln.rel="noopener";a.append(ln);tr.append(a);
-      [fmt(x.views),fmt(x.min),mmss(x.avgDur),x.avgPct.toFixed(1).replace(".",",")+"%",fmt(x.likes),fmt(x.comments),fmt(x.shares),(x.subsG>0?"+":"")+fmt(x.subsG)].forEach(t=>tr.append(el("td",null,t)));return tr});
-    vc.append(sortable([["","Judul"],["views","Tayangan"],["min","Menit"],["","Durasi rata-rata"],["avgPct","% ditonton"],["likes","Suka"],["","Komentar"],["","Bagikan"],["subsG","Sub +"]],rows,anSort,k2=>{anSort=k2;render()}));
+      [fmt(x.views),x.engagedViews==null?"–":fmt(x.engagedViews),fmt(x.min),mmss(x.avgDur),x.avgPct.toFixed(1).replace(".",",")+"%",fmt(x.likes),fmt(x.comments),fmt(x.shares),(x.subsG>0?"+":"")+fmt(x.subsG)].forEach(t=>tr.append(el("td",null,t)));return tr});
+    vc.append(sortable([["","Judul"],["views","Tayangan"],["engagedViews","Terlibat"],["min","Menit"],["","Durasi rata-rata"],["avgPct","% ditonton"],["likes","Suka"],["","Komentar"],["","Bagikan"],["subsG","Sub +"]],rows,anSort,k2=>{anSort=k2;render()}));
   }
   v.append(vc);
 }

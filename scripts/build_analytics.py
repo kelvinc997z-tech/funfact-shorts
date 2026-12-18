@@ -9,8 +9,8 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "site", "data", "analytics.json")
 CH = {"kokoh": "scripts/token.json", "drack": "scripts/token_drack.json"}
 REFRESH = {"kokoh": "YT_REFRESH_TOKEN", "drack": "YT_REFRESH_TOKEN_DRACK"}
-TOT = "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained,subscribersLost"
-TK = ["views", "min", "avgDur", "avgPct", "likes", "comments", "shares", "subsG", "subsL"]
+TOT = "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained,subscribersLost"
+TK = ["views", "engagedViews", "min", "avgDur", "avgPct", "likes", "comments", "shares", "subsG", "subsL"]
 auth_failed = False
 
 def run(ya, st, en, **k):
@@ -71,13 +71,13 @@ def main():
             R["age"] = run(ya, st, end, metrics="viewerPercentage", dimensions="ageGroup", sort="-viewerPercentage")
             R["gender"] = run(ya, st, end, metrics="viewerPercentage", dimensions="gender", sort="-viewerPercentage")
             R["subscribed"] = run(ya, st, end, metrics="views", dimensions="subscribedStatus", sort="-views")
-            vids = run(ya, st, end, metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained", dimensions="video", sort="-views", maxResults=30)
+            vids = run(ya, st, end, metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained", dimensions="video", sort="-views", maxResults=30)
             titles = {}
             for i in range(0, len(vids), 50):
                 ids = ",".join(r[0] for r in vids[i:i + 50])
                 if ids:
                     for v in yt.videos().list(part="snippet", id=ids).execute().get("items", []): titles[v["id"]] = v["snippet"]["title"]
-            R["videos"] = [{"id": r[0], "title": titles.get(r[0], r[0]), "views": r[1], "min": r[2], "avgDur": round(r[3]), "avgPct": round(r[4], 1), "likes": r[5], "comments": r[6], "shares": r[7], "subsG": r[8]} for r in vids]
+            R["videos"] = [{"id": r[0], "title": titles.get(r[0], r[0]), "views": r[1], "engagedViews": r[2], "min": r[3], "avgDur": round(r[4]), "avgPct": round(r[5], 1), "likes": r[6], "comments": r[7], "shares": r[8], "subsG": r[9]} for r in vids]
             d["ranges"][str(n)] = R
         d["monet"] = monet(ya, yt, end)
         out["channels"][ch] = d
