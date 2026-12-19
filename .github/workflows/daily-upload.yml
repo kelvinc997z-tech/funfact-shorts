@@ -50,6 +50,7 @@ jobs:
         id: pick
         env:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}  # opsional: kunci cadangan bila kuota kunci utama kurang
         run: |
           ID="${{ github.event.inputs.id }}"
           # Kunci slot: baca catatan upload terbaru dari branch utama. Run yang menunggu giliran
@@ -75,10 +76,18 @@ jobs:
           # kuota ElevenLabs: lewati bila sisa tidak cukup (hindari suara cadangan berkualitas rendah)
           if [ "${{ github.event.inputs.post_only }}" != "true" ] && [ -n "$ELEVEN_API_KEY" ]; then
             NEED=$(jq '[.segments[].say | length] | add' "content/$ID.json")
-            LEFT=$(curl -s https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $ELEVEN_API_KEY" | jq '.character_limit - .character_count' 2>/dev/null || echo "")
-            echo "Kuota ElevenLabs: sisa $LEFT, butuh $NEED"
+            sisa() { curl -s https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $1" | jq '.character_limit - .character_count' 2>/dev/null || echo ""; }
+            LEFT=$(sisa "$ELEVEN_API_KEY")
+            echo "Kuota ElevenLabs utama: sisa $LEFT, butuh $NEED"
             if [ -n "$LEFT" ] && [ "$LEFT" != "null" ] && [ "$LEFT" -lt $((NEED + 30)) ]; then
-              echo "::warning::Kuota ElevenLabs tidak cukup untuk $ID (sisa $LEFT, butuh $NEED). Dilewati."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
+              # kunci utama kurang: coba kunci cadangan (secret ELEVENLABS_API_KEY_2) sebelum melewati slot
+              LEFT2=""
+              if [ -n "$ELEVEN_API_KEY_2" ]; then LEFT2=$(sisa "$ELEVEN_API_KEY_2"); echo "Kuota ElevenLabs cadangan: sisa $LEFT2"; fi
+              if [ -n "$LEFT2" ] && [ "$LEFT2" != "null" ] && [ "$LEFT2" -ge $((NEED + 30)) ]; then
+                echo "::notice::Kuota kunci utama kurang (sisa $LEFT, butuh $NEED). Memakai kunci ElevenLabs cadangan."; echo "eleven=2" >> $GITHUB_OUTPUT
+              else
+                echo "::warning::Kuota ElevenLabs tidak cukup untuk $ID (utama $LEFT, cadangan ${LEFT2:-tidak ada}, butuh $NEED). Dilewati."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0
+              fi
             fi
           fi
           echo "id=$ID" >> $GITHUB_OUTPUT; echo "Konten: $ID"
@@ -123,7 +132,7 @@ jobs:
       - name: Buat, render, upload
         if: steps.pick.outputs.skip != '1'
         env:
-          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_API_KEY: ${{ steps.pick.outputs.eleven == '2' && secrets.ELEVENLABS_API_KEY_2 || secrets.ELEVENLABS_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

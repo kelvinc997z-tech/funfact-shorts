@@ -5,7 +5,7 @@
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
 **Terakhir dikerjakan oleh:** akun B (dikonfirmasi pengguna), sesi Claude Code, Sabtu 19 Desember 2026 sekitar 18.30 WIB.
-Isi sesi itu: kunci upload di `daily-upload.yml` dan `drack-upload.yml`, membuat `STATUS.md` dan `CLAUDE.md`. Dikerjakan di branch `claude/jolly-pascal-obhzp8` dan belum digabung ke `main`.
+Isi sesi itu: kunci upload dan kunci ElevenLabs cadangan di `daily-upload.yml` dan `drack-upload.yml`, membuat `STATUS.md` dan `CLAUDE.md`. Dikerjakan di branch `claude/jolly-pascal-obhzp8` dan belum digabung ke `main`.
 
 Data di bawah dicek per 19 Des 2026 sekitar 18.15 WIB.
 
@@ -28,6 +28,13 @@ Catatan:
 - Langkah "Pilih konten" sekarang membaca catatan upload terbaru dari `origin/main`, bukan dari checkout saat run dipicu. Sebelumnya run yang antre di belakang run lain memakai checkout lama dan bisa tidak melihat catatan upload dari run sebelumnya, lalu upload lagi. (Diuji lokal: dengan checkout sebelum catatan Drack-045, logika lama menghitung 0 video hari ini, logika baru melewati slot.)
 - Langkah "Tandai sudah diupload" mencoba push catatan sampai 4 kali. Kalau tetap gagal, run ditandai error dengan pesan agar catatan diisi manual.
 - Upload manual dengan `id` tetap bisa dipakai untuk susulan, tetapi dilewati kalau ID itu sudah tercatat terunggah.
+
+## 2b. Kunci ElevenLabs cadangan (dipasang 19 Des, branch `claude/jolly-pascal-obhzp8`)
+
+- Kalau sisa kuota kunci utama (`ELEVENLABS_API_KEY`) kurang dari kebutuhan naskah + 30 karakter, workflow mengecek secret `ELEVENLABS_API_KEY_2`. Kalau sisanya cukup, narasi dibuat dengan kunci cadangan. Kalau tidak, slot dilewati seperti sebelumnya.
+- **Status: secret `ELEVENLABS_API_KEY_2` belum dipasang.** Sampai dipasang, perilaku workflow sama seperti sebelumnya.
+- Suara yang dipakai: `eESTQeTcGUli0jYysKtx` (Senandika). Kalau itu suara dari Voice Library, suara itu harus ditambahkan dulu ke "My Voices" di akun ElevenLabs cadangan, kalau tidak pembuatan narasi gagal. Uji dulu dengan run manual `upload=false`.
+- Kartu kuota di dasbor hanya membaca kunci utama.
 
 ## 3. Sudah terunggah
 
@@ -145,7 +152,7 @@ Sebelum disetujui: cek nomor dan kesahihan setiap ayat dan hadis, dan pastikan s
 | No | Masalah | Status per 19 Des 18.15 WIB |
 |---|---|---|
 | 1 | Token YouTube Kokoh (`YT_REFRESH_TOKEN`) kedaluwarsa, upload gagal sejak 18 Des | **Sudah beres.** Run 18 Des gagal dengan `unauthorized_client` / `deleted_client` (OAuth client terhapus). Setelah secret diganti, run 19 Des sekitar 02.15 WIB berhasil mengunggah Onrust dan Lawang Sewu. Token Drack juga jalan (Drack-045 terunggah 19 Des sekitar 11.11 WIB). |
-| 2 | Kredit ElevenLabs Starter hampir habis | **Masih berlaku, lebih mendesak.** Data dasbor (`site/data/quota.json`, 19 Des 11.08 WIB): terpakai 29.109 dari 30.021, sisa sekitar 912 karakter. Reset tercatat **8 Jan 2027 sekitar 11.19 WIB**, bukan 6 Jan. Workflow otomatis melewati slot kalau sisa kurang dari kebutuhan + 30. Kebutuhan 20 Des sampai 7 Jan sekitar 12.000 karakter untuk Kokoh saja. Perlu keputusan: upgrade paket, tambah kredit, atau terima slot kosong sampai 8 Jan. |
+| 2 | Kredit ElevenLabs Starter hampir habis | **Masih berlaku, lebih mendesak.** Data dasbor (`site/data/quota.json`, 19 Des 11.08 WIB): terpakai 29.109 dari 30.021, sisa sekitar 912 karakter. Reset tercatat **8 Jan 2027 sekitar 11.19 WIB**, bukan 6 Jan. Workflow otomatis melewati slot kalau sisa kurang dari kebutuhan + 30. Kebutuhan 20 Des sampai 7 Jan sekitar 12.000 karakter untuk Kokoh saja. Perlu keputusan: upgrade paket, tambah kredit, atau terima slot kosong sampai 8 Jan. Workflow sudah siap memakai kunci cadangan (bagian 2b); tinggal pasang secret `ELEVENLABS_API_KEY_2`. |
 | 3 | Mary Celeste dua kali di antrean (3 Jan dan 16 Jan) | **Masih berlaku.** `content/2027-01-03-mary-celeste.json` (708 karakter) dan `content/2027-01-16-mary-celeste.json` (542 karakter). Belum diubah, menunggu keputusan mana yang dipertahankan. |
 | 4 | Belum terverifikasi: laporan KNKT Sukhoi, sumber Kamar 308, pemukiman Tambora 2004 | **Masih berlaku.** Sumber di naskah hanya Wikipedia. Kamar 308 **sudah tayang** 16 Des (kalau keliru, koreksi lewat deskripsi atau komentar tersemat). Sukhoi dijadwalkan 21 Des, Tambora 24 Des; keduanya kemungkinan tertahan kuota, jadi masih ada waktu untuk verifikasi. |
 | 5 | Jadwal Drack | **Baru ditemukan.** Brief menyebut 06.30 dan 17.40, workflow hanya 17.40 sejak 17 Des. Deskripsi dan endcard naskah Drack masih menulis "06.30 & 17.40". Perlu keputusan: kembali ke 2 slot, atau ubah teks naskah ke 1 slot. |
