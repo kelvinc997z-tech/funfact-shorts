@@ -32,7 +32,12 @@ on:
 permissions:
   contents: write
 
-concurrency: drack-upload
+# Kunci upload: hanya satu run channel ini yang jalan pada satu waktu.
+# Run yang datang belakangan menunggu (tidak membatalkan run yang sedang upload).
+# Catatan GitHub: bila sudah ada run yang menunggu, run menunggu yang lebih lama diganti yang terbaru.
+concurrency:
+  group: drack-upload
+  cancel-in-progress: false
 
 jobs:
   upload:
@@ -47,9 +52,19 @@ jobs:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           ID="${{ github.event.inputs.id }}"
+          # Kunci slot: baca catatan upload terbaru dari branch utama. Run yang menunggu giliran
+          # memakai checkout saat dipicu, jadi catatan dari run sebelumnya bisa belum terlihat.
+          REC=uploaded-drack
+          if git fetch --quiet origin main; then
+            REC="$RUNNER_TEMP/rec/uploaded-drack"; mkdir -p "$RUNNER_TEMP/rec"
+            git archive FETCH_HEAD uploaded-drack | tar -x -C "$RUNNER_TEMP/rec" || mkdir -p "$REC"
+            cp -n uploaded-drack/*.txt "$REC"/ 2>/dev/null || true
+          else
+            echo "::warning::Gagal mengambil catatan upload terbaru; memakai catatan dari checkout."
+          fi
           SLOT=1; TIME=17:40
           echo "time=$TIME" >> $GITHUB_OUTPUT
-          DONE=$(cat uploaded-drack/*.txt 2>/dev/null | grep -cx "$(TZ=Asia/Jakarta date +%F)" || true)
+          DONE=$(cat "$REC"/*.txt 2>/dev/null | grep -cx "$(TZ=Asia/Jakarta date +%F)" || true)
           # urutan antrean: kolom "antre" (angka kecil duluan), lalu nama file
           LIST=$(for f in content-drack/*.json; do jq -e '.approved == true' "$f" >/dev/null 2>&1 && printf '%s\t%s\n' "$(jq -r '.antre // 9999' "$f")" "$f" || true; done | sort -t"$(printf '\t')" -k1,1n -k2,2 | cut -f2)
           TODAY=$(TZ=Asia/Jakarta date +%F)
@@ -58,10 +73,10 @@ jobs:
           fi
           if [ -z "$ID" ]; then
             for c in $LIST; do
-              i=$(basename "$c" .json); [ -f "uploaded-drack/$i.txt" ] || { ID=$i; break; }
+              i=$(basename "$c" .json); [ -f "$REC/$i.txt" ] || { ID=$i; break; }
             done
           fi
-          if [ -z "$ID" ] || { [ -f "uploaded-drack/$ID.txt" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; }; then echo "Tidak ada konten Drack yang disetujui."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ -z "$ID" ] || { [ -f "$REC/$ID.txt" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; }; then echo "Tidak ada konten Drack yang disetujui."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
           # cek kuota ElevenLabs: lewati slot bila sisa kuota tidak cukup untuk seluruh naskah (hindari kredit terbakar setengah jalan)
           if [ "${{ github.event.inputs.post_only }}" != "true" ] && [ -n "$ELEVEN_API_KEY" ]; then
             NEED=$(jq '[.segments[].say | length] | add' "content-drack/$ID.json")
@@ -141,7 +156,10 @@ jobs:
           ID=${{ steps.pick.outputs.id }}
           { grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log; TZ=Asia/Jakarta date +%F; } > uploaded-drack/$ID.txt
           git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
-          git add uploaded-drack/$ID.txt && git commit -m "Uploaded $ID" && git pull --rebase && git push
+          git add uploaded-drack/$ID.txt && git commit -m "Uploaded $ID"
+          # catatan ini adalah kunci slot: coba push beberapa kali supaya run berikutnya tidak upload ulang
+          for n in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((n * 10)); done
+          echo "::error::Video $ID sudah terunggah tetapi catatan uploaded-drack/$ID.txt gagal di-push. Catat manual sebelum run berikutnya."; exit 1
 
       - uses: actions/upload-artifact@v4
         if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true'
