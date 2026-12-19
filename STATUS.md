@@ -5,7 +5,7 @@
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
 **Terakhir dikerjakan oleh:** akun B (dikonfirmasi pengguna), sesi Claude Code, Sabtu 19 Desember 2026 sekitar 18.30 WIB.
-Isi sesi itu: kunci upload dan kunci ElevenLabs cadangan di `daily-upload.yml` dan `drack-upload.yml`, membuat `STATUS.md` dan `CLAUDE.md`. Dikerjakan di branch `claude/jolly-pascal-obhzp8` dan belum digabung ke `main`.
+Isi sesi itu: kunci upload dan kunci ElevenLabs cadangan di `daily-upload.yml` dan `drack-upload.yml`, membuat `STATUS.md` dan `CLAUDE.md`. Dikerjakan di branch `claude/jolly-pascal-obhzp8`, digabung ke `main` 19 Des 2026 atas persetujuan pengguna.
 
 Data di bawah dicek per 19 Des 2026 sekitar 18.15 WIB.
 
