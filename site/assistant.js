@@ -25,12 +25,14 @@
   const states={received:'Diterima',in_progress:'Dikerjakan',completed:'Selesai'};
 
   function renderMessages(rows) {
-    feed.replaceChildren(...(rows.length?rows.map(row=>{
+    byId("assistant-welcome").hidden=rows.length>0;
+    feed.replaceChildren(...rows.map(row=>{
       const item=element('li','', 'assistant-message '+(roles[row.role]?row.role:'assistant'));
       item.append(element('small',roles[row.role] ?? 'Pesan'),element('p',row.text));
       return item;
-    }):[element('li','Belum ada percakapan.','empty-schedule')]));
-    feed.scrollTop=feed.scrollHeight;
+    }));
+    const scroll=byId('assistant-chat-scroll');
+    scroll.scrollTop=scroll.scrollHeight;
   }
 
   function requestRow(row) {
@@ -126,5 +128,42 @@
   });
 
   byId('assistant-reload').addEventListener('click',window.loadDrackAssistant);
-  if (!byId('assistant-view').hidden) window.loadDrackAssistant();
+  const dialog=byId('assistant-view');
+  const launcher=byId('reqfab');
+  const tabs=[byId('assistant-chat-tab'),byId('assistant-request-tab')];
+  const selectTab=index=>{
+    tabs.forEach((tab,i)=>{
+      tab.setAttribute('aria-selected',String(index===i));
+      tab.tabIndex=index===i?0:-1;
+      byId(tab.getAttribute('aria-controls')).hidden=index!==i;
+    });
+  };
+  tabs.forEach((tab,index)=>{
+    tab.addEventListener('click',()=>selectTab(index));
+    tab.addEventListener('keydown',event=>{
+      if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      const next=event.key==='Home'?0:event.key==='End'?1:1-index;
+      selectTab(next);
+      tabs[next].focus();
+    });
+  });
+  dialog.querySelectorAll('[data-prompt]').forEach(button=>button.addEventListener('click',()=>{
+    chat.elements.text.value=button.dataset.prompt;
+    chat.elements.text.focus();
+  }));
+  const open=()=>{
+    if (dialog.open) return;
+    dialog.showModal();
+    launcher.setAttribute('aria-expanded','true');
+    tabs.find(tab=>tab.getAttribute('aria-selected')==='true').focus();
+    window.loadDrackAssistant();
+  };
+  launcher.addEventListener('click',open);
+  byId('assistant-close').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('close',()=>{
+    launcher.setAttribute('aria-expanded','false');
+    launcher.focus({preventScroll:true});
+  });
+  if (location.hash==='#asisten') open();
 })();
