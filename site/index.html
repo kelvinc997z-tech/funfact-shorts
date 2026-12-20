@@ -1065,7 +1065,7 @@ function vidOf(d){const e=Object.entries(VID).find(([k,x])=>x.sid===d.id);return
 function igMedia(d){if(!IGL||!IGL.media||!d.caption)return null;const k=d.caption.split("\n")[0].slice(0,90);return IGL.media.find(m=>m.cap===k)||null}
 function postLink(d){
   const m=MARKS[d.id];if(m&&m.url)return m.url;
-  if(d.channel==="ig"){const g=igMedia(d);return g?g.url:null}
+  if(d.channel==="ig"){const g=igMedia(d);return g?g.url:d.permalink||null}
   const x=vidOf(d);return x?"https://www.youtube.com/shorts/"+x.id:null;
 }
 function isLive(d){
@@ -1666,7 +1666,7 @@ async function load(){
     if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d});applyPend()}
     if(NEWS&&NEWS.items&&!Object.keys(busy).length)NEWS.items.slice().sort((a,b)=>new Date(a.at)-new Date(b.at)).forEach((x,i)=>{
       const nar=(x.narration||[]).map(n=>({say:n.say,cap:n.cap}));
-      docs["ig:"+x.key]={id:"ig:"+x.key,channel:"ig",order:i,title:x.title,series:x.format+(x.keyword?" · "+x.keyword:""),chars:nar.reduce((a,n)=>a+n.say.length,0),approved:true,rejected:false,uploaded:x.status==="published",pub:x.status==="published",caption:x.caption||"",rendered:!!x.rendered,igkey:x.key,story:x.story,date:x.date,url:x.video,
+      docs["ig:"+x.key]={id:"ig:"+x.key,channel:"ig",order:i,title:x.title,series:x.format+(x.keyword?" · "+x.keyword:""),chars:nar.reduce((a,n)=>a+n.say.length,0),approved:true,rejected:false,uploaded:x.status==="published",pub:x.status==="published",caption:x.caption||"",rendered:!!x.rendered,igkey:x.key,story:x.story,date:x.date,url:x.video,permalink:x.permalink,
         narration:nar.length?nar:[{say:"Naskah episode ini belum tersedia di repo (cabang produksinya tidak ditemukan). Caption: "+(x.caption||"-"),cap:""}],dalil:x.links||[],flags:x.hook?["hook: "+x.hook]:[]};
     });
     stats=t&&t.kokoh?t:null;hist=h||[];
