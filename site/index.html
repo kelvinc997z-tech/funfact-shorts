@@ -609,29 +609,38 @@ a{color:var(--lav)}
 }
 </style>
 <link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#7a63e6"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="/assistant.css">
 </head>
 <body>
-<div class="reqbox" id="reqbox" hidden role="dialog" aria-modal="true" aria-labelledby="reqt">
-  <form id="reqform"><h2 id="reqt">Minta update ke Claude</h2>
-  <p class="sub">Tulis apa yang mau diubah atau ditambah. Permintaan disimpan di repo dan dikerjakan pada sinkron berikutnya (paling lama sekitar satu jam). Untuk jawaban langsung, tulis di obrolan sesi.</p>
-  <label for="reqtext">Permintaan</label><textarea id="reqtext" maxlength="2000" rows="5" required placeholder="Contoh: tambah 7 naskah Kokoh untuk minggu depan"></textarea>
-  <div class="act"><button class="btn go" type="submit" id="reqsend">Kirim permintaan</button><button class="btn" type="button" id="reqx">Batal</button></div></form>
-</div>
 <div class="app">
-  <aside><div class="brand"><i></i><span class="bt"><b>Drack Media</b><small>PT. Drack Things Indonesia</small></span></div><nav id="tabs" role="tablist" aria-label="Bagian"></nav><button class="bell reqbtn" id="reqfab" aria-haspopup="dialog" aria-label="Minta update ke Claude" title="Minta update ke Claude"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span class="rl">Minta update</span></button><button class="bell" id="theme" aria-label="Ganti mode terang atau gelap" title="Ganti mode terang atau gelap"><svg viewBox="0 0 24 24" id="themeic"></svg></button><div class="bellwrap"><button class="bell" id="bell" aria-label="Notifikasi" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg><span class="bdg" id="bdg" hidden></span></button><div class="nfpanel" id="nfpanel" hidden></div></div><div class="side-foot">Data YouTube dan naskah diperbarui tiap jam.</div></aside>
-  <main><div class="top"><h1 id="ttl">Ringkasan</h1><div class="stamp" id="stamp">memuat data</div></div><div id="view"></div></main>
+  <aside><div class="brand"><i></i><span class="bt"><b>Drack Media</b><small>PT. Drack Things Indonesia</small></span></div><nav id="tabs" role="tablist" aria-label="Bagian"></nav><button class="bell reqbtn" id="reqfab" aria-label="Buka Asisten Drack" title="Buka Asisten Drack"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span class="rl">Minta update</span></button><button class="bell" id="theme" aria-label="Ganti mode terang atau gelap" title="Ganti mode terang atau gelap"><svg viewBox="0 0 24 24" id="themeic"></svg></button><div class="bellwrap"><button class="bell" id="bell" aria-label="Notifikasi" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg><span class="bdg" id="bdg" hidden></span></button><div class="nfpanel" id="nfpanel" hidden></div></div><div class="side-foot">Data YouTube dan naskah diperbarui tiap jam.</div></aside>
+  <main><div class="top"><h1 id="ttl">Ringkasan</h1><div class="stamp" id="stamp">memuat data</div></div><div id="view"></div>
+    <section class="assistant-panel" id="assistant-view" aria-label="Asisten Drack" hidden>
+      <article class="card">
+        <header class="assistant-header"><div><h2>Chat AI</h2><small id="assistant-connection" class="sub">Memeriksa koneksi…</small></div><button id="assistant-reload" class="btn" type="button">Muat ulang</button></header>
+        <ol id="assistant-messages" class="assistant-feed" role="log" aria-label="Riwayat percakapan"></ol>
+        <form class="assistant-form" id="assistant-chat-form"><label for="assistant-chat-text">Tanya soal kanal atau jadwal</label><textarea id="assistant-chat-text" name="text" rows="3" maxlength="1800" placeholder="Reel Drack News berikutnya jam berapa?" required></textarea><button class="btn go" type="submit" disabled>Kirim ke AI</button></form>
+        <p id="assistant-chat-status" class="sub assistant-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h2>Permintaan</h2>
+        <form class="assistant-form" id="assistant-request-form"><label for="assistant-request-text">Perubahan yang kamu inginkan</label><textarea id="assistant-request-text" name="text" rows="3" maxlength="1800" placeholder="Buat draf baru untuk Kokoh Klepon." required></textarea><button class="btn go" type="submit">Simpan permintaan</button></form>
+        <p id="assistant-request-status" class="sub assistant-status" role="status"></p>
+        <ol id="assistant-requests" class="assistant-feed" aria-label="Riwayat permintaan"></ol>
+      </article>
+    </section></main>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script>
-const IC={ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/>',sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',komentar:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
-const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","Sudah tayang"],["sched","Terjadwal"],["ig","Instagram"],["naskah","Naskah"],["analitik","Analitik"],["komentar","Komentar"],["usulan","Usulan"]];
+const IC={asisten:'<path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"/>',ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/>',sched:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',live:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',ring:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',jadwal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',keputusan:'<path d="M5 12l4 4 10-10"/>',naskah:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',analitik:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',komentar:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',usulan:'<path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10zM10 20h4"/>'};
+const TABS=[["ringkasan","Ringkasan"],["jadwal","Jadwal tayang"],["keputusan","Keputusan"],["live","Sudah tayang"],["sched","Terjadwal"],["ig","Instagram"],["naskah","Naskah"],["analitik","Analitik"],["komentar","Komentar"],["usulan","Usulan"],["asisten","Asisten"]];
 const SLOTS=[["drack","17:40"],["kokoh","21:00"]];
 const NAME={drack:"Drack Bercerita",kokoh:"Kokoh Klepon",ig:"Drack News (IG)"};
 const DAYS=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
 const MON=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
 let MARKS={},VID={},fltCh="all",NEWS=null,IGL=null,igErr="",RS=null,rsErr="",NF=null,nfErr="";
-let lastSel="",tab="ringkasan",chSel="kokoh",docs={},stats=null,QUOTA=null,hist=[],sel="",armed="",busy={},ready=false;
+let lastSel="",tab=location.hash==="#asisten"?"asisten":"ringkasan",chSel="kokoh",docs={},stats=null,QUOTA=null,hist=[],sel="",armed="",busy={},ready=false;
 const $=s=>document.querySelector(s);
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 const fmt=n=>Number(n).toLocaleString("id-ID");
@@ -956,8 +965,7 @@ function renderMnav(){
   const item=k=>{const n=TABS.find(x=>x[0]===k)[1],b=el("button");b.title=n;b.setAttribute("aria-label",n);b.setAttribute("aria-current",String(k===tab));b.innerHTML=ic(k);if(k==="keputusan"&&w)b.append(el("span","n",String(w)));b.onclick=()=>go(k);return b};
   const cta=el("button","mcta");cta.setAttribute("aria-label","Menu lainnya");cta.setAttribute("aria-haspopup","true");cta.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
   cta.onclick=e=>{e.stopPropagation();const o=pop.hidden;pop.hidden=!o;cta.classList.toggle("open",o)};
-  ["sched","ig","naskah","analitik","komentar","usulan"].forEach(k=>{const n=TABS.find(x=>x[0]===k)[1],r=el("button","mrow"+(k===tab?" on":""));r.innerHTML=ic(k);r.append(el("span",null,n));r.onclick=()=>go(k);pop.append(r)});
-  const rq=el("button","mrow mreq");rq.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';rq.append(el("span",null,"Minta update ke Claude"));rq.onclick=()=>{closeM();document.getElementById("reqfab").click()};pop.append(rq);
+  ["sched","ig","naskah","analitik","komentar","usulan","asisten"].forEach(k=>{const n=TABS.find(x=>x[0]===k)[1],r=el("button","mrow"+(k===tab?" on":""));r.innerHTML=ic(k);r.append(el("span",null,n));r.onclick=()=>go(k);pop.append(r)});
   bar.append(item("ringkasan"),item("jadwal"),cta,item("keputusan"),item("live"));
   m.append(pop,bar);
   if(!window.__mnavBound){window.__mnavBound=1;document.addEventListener("click",e=>{const p=document.getElementById("mpop");if(p&&!p.hidden&&!p.contains(e.target)){p.hidden=true;const c=document.querySelector(".mcta");c&&c.classList.remove("open")}})}
@@ -1630,6 +1638,15 @@ function render(){
   renderTabs();$("#stamp").textContent=stats&&stats.at?"Data YouTube: "+stats.at:"Data belum dimuat";
   $("#ttl").textContent=(TABS.find(x=>x[0]===tab)||[])[1]||"";
   const v=$("#view");
+  const assistant=$("#assistant-view");
+  const opening=tab==="asisten"&&assistant.hidden;
+  assistant.hidden=tab!=="asisten";
+  v.hidden=tab==="asisten";
+  if(tab==="asisten"){
+    if(rk){rk.root.unmount();rk=null}
+    if(opening)window.loadDrackAssistant?.();
+    return;
+  }
   v.classList.remove("fit");v.classList.toggle("fitcal",tab==="jadwal"&&!docs[sel]);
   if(tab==="ringkasan"&&ready){renderRingkasan(v);return}
   if(rk){rk.root.unmount();rk=null}
@@ -1673,20 +1690,7 @@ async function load(){
   }catch(e){}
   applyMarks();ready=true;render();
 }
-const rb=$("#reqbox"),rt=$("#reqtext");
-$("#reqfab").onclick=()=>{rb.hidden=false;rt.focus()};
-$("#reqx").onclick=()=>{rb.hidden=true};
-rb.addEventListener("click",e=>{if(e.target===rb)rb.hidden=true});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")rb.hidden=true});
-$("#reqform").onsubmit=async e=>{
-  e.preventDefault();const b=$("#reqsend");b.disabled=true;
-  try{
-    const r=await fetch("/api/request",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({text:rt.value})});
-    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||("HTTP "+r.status));
-    rt.value="";rb.hidden=true;toast("Permintaan terkirim. Dikerjakan pada sinkron berikutnya.");
-  }catch(x){toast("Gagal mengirim: "+(x.message||x))}
-  finally{b.disabled=false}
-};
+$("#reqfab").onclick=()=>{tab="asisten";render();window.scrollTo(0,0);$("#assistant-request-text").focus()};
 (function(){
   const SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',MOON='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
   const root=document.documentElement,mq=window.matchMedia("(prefers-color-scheme:dark)");
@@ -1698,5 +1702,6 @@ $("#reqform").onsubmit=async e=>{
 try{if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")}catch(e){}
 render();load().then(()=>{pollLive();pollIg();loadRs();loadNf();loadMarks()});setInterval(pollLive,900000);setInterval(pollIg,60000);setInterval(()=>{if(!document.hidden)loadNf()},120000);setInterval(()=>{if(!document.hidden&&RS&&(RS.running||[]).length)loadRs()},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});setInterval(load,300000);
 </script>
+<script src="/assistant.js" defer></script>
 </body>
 </html>

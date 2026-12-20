@@ -1,0 +1,15 @@
+{
+  "name": "dasbor-konten",
+  "pages_build_output_dir": "./site",
+  "compatibility_date": "2026-05-01",
+  "ai": {"binding": "AI"},
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DRACK_ASSISTANT",
+        "class_name": "DrackAssistantVault",
+        "script_name": "black-intellisense-media"
+      }
+    ]
+  }
+}
