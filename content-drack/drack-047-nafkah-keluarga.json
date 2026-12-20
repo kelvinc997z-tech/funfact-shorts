@@ -1,0 +1,127 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "brand": "DRACK BERCERITA",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "channel": "drack",
+ "id": "drack-047-nafkah-keluarga",
+ "kind": "gayahidup",
+ "series": "Keluarga Sakinah",
+ "playlist": "Gaya Hidup Nabi",
+ "subject": "nafkah keluarga dan niat mengharap pahala",
+ "title": "Nafkah Keluarga Bisa Bernilai Sedekah? Ini Syaratnya | Drack Bercerita #shorts",
+ "hook": "NAFKAH BISA JADI SEDEKAH",
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Belanja untuk keluarga bisa bernilai sedekah. Apa syaratnya?",
+   "show": "Belanja untuk keluarga bisa bernilai sedekah. Apa syaratnya?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a modest wooden table with rice, vegetables, and a handful of coins, warm morning light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah mengajarkan bahwa nafkah menjadi sedekah ketika kita mengharap pahala dari Allah.",
+   "show": "Rasulullah mengajarkan bahwa nafkah menjadi sedekah ketika kita mengharap pahala dari Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a plain grocery basket beside a folded shopping list on a rustic kitchen counter, warm light, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 55"
+  },
+  {
+   "speaker": "n",
+   "say": "Nafkah itu tetap tanggung jawab. Niat baik membuat kita juga berharap pahala.",
+   "show": "Nafkah itu tetap tanggung jawab. Niat baik membuat kita juga berharap pahala.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a household budget notebook beside bowls of rice, gentle daylight, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam hadis lain, nafkah keluarga disebut paling besar pahalanya di antara beberapa pengeluaran yang dibandingkan.",
+   "show": "Dalam hadis lain, nafkah keluarga disebut paling besar pahalanya di antara beberapa pengeluaran yang dibandingkan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple meal laid out for a family, ceramic bowls and warm side lighting, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 995"
+  },
+  {
+   "speaker": "n",
+   "say": "Contohnya, dahulukan kebutuhan makan, tempat tinggal, dan keperluan anak sesuai kemampuan.",
+   "show": "Contohnya, dahulukan kebutuhan makan, tempat tinggal, dan keperluan anak sesuai kemampuan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a plate of rice, a house key and a child's school book in soft daylight, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sebelum belanja hari ini, coba niatkan untuk memenuhi amanah keluarga dan mencari rida Allah.",
+   "show": "Sebelum belanja hari ini, coba niatkan untuk memenuhi amanah keluarga dan mencari rida Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wicker grocery basket at the doorway of a simple home, soft evening light, no people"
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Keluarga Sakinah · 17.40 WIB"
+ },
+ "sources": [
+  "https://sunnah.com/bukhari:55",
+  "https://sunnah.com/muslim:995"
+ ],
+ "description": "Nafkah keluarga bisa bernilai sedekah ketika diberikan dengan niat mengharap pahala dari Allah. Kenali dalil dan contoh kebutuhan yang bisa diprioritaskan sesuai kemampuan.\n\nRujukan: HR. Bukhari no. 55 https://sunnah.com/bukhari:55 dan HR. Muslim no. 995 https://sunnah.com/muslim:995\n\n#NafkahKeluarga #KeluargaSakinah #DrackBercerita #shorts",
+ "tags": [
+  "nafkah keluarga",
+  "nafkah dalam Islam",
+  "sedekah",
+  "keluarga sakinah",
+  "drack bercerita"
+ ],
+ "teaser": {
+  "text": "Nafkah juga bisa jadi sedekah",
+  "segment": 0
+ },
+ "theme": {
+  "bg1": "#140a12",
+  "bg2": "#4a2340",
+  "accent": "#e9a8c9",
+  "hl": "#f3c969"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KELUARGA SAKINAH",
+  "big": "NAFKAH JADI SEDEKAH"
+ },
+ "comment": "Apa kebiasaan yang membantu kamu mendahulukan kebutuhan keluarga?",
+ "en": {
+  "title": "When family spending counts as charity",
+  "description": "A short explanation of family provision and intention, based on Sahih al-Bukhari 55 and Sahih Muslim 995."
+ },
+ "approved": false,
+ "publish_at": "2026-12-22T17:40:00+07:00"
+}
