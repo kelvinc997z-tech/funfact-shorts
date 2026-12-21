@@ -863,7 +863,8 @@ function Rows(){
           d.channel==="drack"&&!d.approved&&!d.rejected&&RE("button",{className:"btn "+(armedId===d.id?"arm":"go"),disabled:!!busy[d.id],onClick:()=>{if(armedId===d.id){setArmed("");decide(d,"approve")}else setArmed(d.id)}},armedId===d.id?"Yakin? Tekan lagi":"Setujui terbit"))));})))));
 }
 /* ---- Ringkasan gaya baru: kartu platform, pertumbuhan, aktivitas, pos teratas ---- */
-const YTI=id=>"https://i.ytimg.com/vi/"+id+"/mqdefault.jpg";
+const drackCovers=new Set(["drack-001-nabi-adam","drack-004a-adam-part-1","drack-004b-adam-part-2","drack-004c-adam-part-3","drack-004d-adam-part-4","drack-025-nabi-nuh-lengkap","drack-036-hijrah-allah-bersama-kita","drack-037-wahyu-pertama-iqra","drack-039-hujan-adab-larangan","drack-042-istri-1-suami-terbaik","drack-043-istri-2-romantis-aisyah","drack-044-istri-3-setia-khadijah","drack-045-istri-4-cemburu-marah","drack-046-istri-5-adil","drack-047-nafkah-keluarga"]);
+const YTI=(id,size="mqdefault")=>{const sid=VID[id]?.sid;return drackCovers.has(sid)?"/covers/"+sid+".jpg":"https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/"+size+".jpg"};
 const PAL=["var(--lav)","var(--org)","#d65b93","#5b8dd6","#f3c969","#9aa0aa"];
 function wibStr(t){return new Date(new Date(t).getTime()+7*36e5)}
 function growthSeries(k){
@@ -1296,7 +1297,7 @@ function renderTayang(v,live){
     const g=el("div","vgrid");
     shown.forEach(({d,x})=>{
       const b=el("button","vcard");if(d.id===sel)b.setAttribute("aria-current","true");
-      const th=el("div","th"),im=el("img");im.src="https://i.ytimg.com/vi/"+encodeURIComponent(x.id)+"/hqdefault.jpg";im.alt="Thumbnail "+d.title;im.loading="lazy";th.append(im);
+      const th=el("div","th"),im=el("img");im.src=YTI(x.id,"hqdefault");im.alt="Thumbnail "+d.title;im.loading="lazy";th.append(im);
       th.append(el("span","ch",NAME[d.channel]));
       const bd=el("div","bd");bd.append(el("div","tt",d.title));
       const st=el("div","st");[[x.v,"tayangan"],[x.l,"suka"],[x.c,"komentar"]].forEach(([n,l])=>{const s=el("span");s.append(el("b",null,fmt(n)),document.createTextNode(" "+l));st.append(s)});

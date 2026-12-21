@@ -207,6 +207,15 @@ def main():
     resp = upload(youtube, args.video, body, part)
     vid = resp["id"]
     print(f"Selesai. Status: {resp['status']['privacyStatus']}")
+    publish_at = resp["status"].get("publishAt")
+    if args.publish_at and not publish_at:
+        try:
+            items = youtube.videos().list(part="status", id=vid).execute().get("items", [])
+            publish_at = items[0]["status"].get("publishAt") if items else None
+        except HttpError as error:
+            print(f"Verifikasi publishAt gagal ({error.resp.status}).")
+    if publish_at:
+        print(f"PublishAt: {publish_at}")
     if args.thumbnail:
         try:
             youtube.thumbnails().set(videoId=vid, media_body=MediaFileUpload(args.thumbnail)).execute()

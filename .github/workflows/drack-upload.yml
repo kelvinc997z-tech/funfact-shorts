@@ -147,7 +147,17 @@ jobs:
           PUBLISH_TIME: ${{ github.event.inputs.publish_time }}
         run: |
           if [ "${{ github.event.inputs.post_only }}" = "true" ]; then
-            scripts/produce.sh "content-drack/${{ steps.pick.outputs.id }}.json" --upload-only
+            ID=${{ steps.pick.outputs.id }}
+            COVER="site/covers/$ID.jpg"
+            if [ -f "$COVER" ]; then
+              # Sertakan cover sebagai frame penutup agar tersedia di pemilih thumbnail Shorts.
+              ffmpeg -v error -y -i "out/$ID.mp4" -loop 1 -framerate 30 -t 0.6 -i "$COVER" \
+                -filter_complex "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];[1:v]scale=1080:1920,setsar=1,format=yuv420p[v1];[v0][v1]concat=n=2:v=1:a=0[v]" \
+                -map "[v]" -map 0:a -af apad -shortest -c:v libx264 -preset fast -crf 19 -c:a aac -movflags +faststart "out/$ID.cover.mp4"
+              mv "out/$ID.cover.mp4" "out/$ID.mp4"
+              cp "$COVER" "out/$ID.jpg"
+            fi
+            scripts/produce.sh "content-drack/$ID.json" --upload-only
           elif [ "${{ github.event.inputs.upload }}" = "false" ]; then
             test -n "$ELEVEN_API_KEY" && echo "ELEVENLABS_API_KEY: ada" || echo "ELEVENLABS_API_KEY: KOSONG"
             test -n "$YT_REFRESH_TOKEN" && echo "YT_REFRESH_TOKEN_DRACK: ada" || echo "YT_REFRESH_TOKEN_DRACK: KOSONG"
@@ -163,7 +173,15 @@ jobs:
         if: steps.pick.outputs.skip != '1' && github.event.inputs.upload != 'false'
         run: |
           ID=${{ steps.pick.outputs.id }}
-          { grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' out/$ID.upload.log; TZ=Asia/Jakarta date +%F; } > uploaded-drack/$ID.txt
+          URL=$(grep -o 'https://youtube.com/shorts/[A-Za-z0-9_-]*' "out/$ID.upload.log" | tail -1)
+          test -n "$URL"
+          PUBLISHED_AT=$(sed -n 's/^PublishAt: //p' "out/$ID.upload.log" | tail -1)
+          if [ -n "$PUBLISHED_AT" ]; then
+            SLOT_DATE=$(TZ=Asia/Jakarta date -d "$PUBLISHED_AT" +%F)
+          else
+            SLOT_DATE=$(TZ=Asia/Jakarta date +%F)
+          fi
+          printf '%s\n%s\n' "$URL" "$SLOT_DATE" > "uploaded-drack/$ID.txt"
           git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
           git add uploaded-drack/$ID.txt && git commit -m "Uploaded $ID"
           # catatan ini adalah kunci slot: coba push beberapa kali supaya run berikutnya tidak upload ulang
