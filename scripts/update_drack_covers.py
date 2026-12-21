@@ -1,5 +1,6 @@
 """Apply the approved Drack Bercerita cover set to matching Shorts."""
 import json
+import os
 from pathlib import Path
 import re
 
@@ -27,6 +28,13 @@ for video_id, row in videos.items():
         raise SystemExit(f"JPG tidak valid: {sid}")
     targets[video_id] = cover
 
+requested = os.environ.get("COVER_VIDEO_IDS", "").strip()
+if requested:
+    identifiers = requested.split(",")
+    if any(video_id not in targets for video_id in identifiers):
+        raise SystemExit("Ada ID yang tidak memiliki cover Shorts Drack Bercerita.")
+    targets = {video_id: targets[video_id] for video_id in identifiers}
+
 if not targets:
     raise SystemExit("Tidak ada Shorts yang cocok.")
 youtube = build("youtube", "v3", credentials=load_credentials("/dev/null"))
@@ -47,7 +55,12 @@ for video_id, cover in targets.items():
         print(f"DITERIMA {video_id} {cover.stem}", flush=True)
     except HttpError as error:
         failed.append(video_id)
-        print(f"GAGAL {video_id} HTTP {error.resp.status}", flush=True)
+        try:
+            reasons = [item.get("reason", "") for item in json.loads(error.content)["error"].get("errors", [])]
+        except (KeyError,ValueError,TypeError):
+            reasons = []
+        retry = error.resp.get("retry-after", "")
+        print(f"GAGAL {video_id} HTTP {error.resp.status} {' '.join(reasons)} retry_after={retry}", flush=True)
         if error.resp.status in (401, 429) or b'"quotaExceeded"' in error.content:
             break
     except RuntimeError:
