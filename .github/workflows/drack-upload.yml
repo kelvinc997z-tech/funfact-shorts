@@ -145,6 +145,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
           PUBLISH_AT_TIME: ${{ steps.pick.outputs.time }}
+          HOOK_EXPERIMENT_CHANNEL: ${{ github.event_name == 'schedule' && 'drack' || '' }}
           PUBLISH_NOW: ${{ github.event.inputs.publish_now }}
           PUBLISH_DATE: ${{ github.event.inputs.publish_date }}
           PUBLISH_TIME: ${{ github.event.inputs.publish_time }}
@@ -185,6 +186,9 @@ jobs:
             SLOT_DATE=$(TZ=Asia/Jakarta date +%F)
           fi
           printf '%s\n%s\n' "$URL" "$SLOT_DATE" > "uploaded-drack/$ID.txt"
+          if [ -f "out/$ID.experiment-tag" ] && [ "${{ github.event.inputs.post_only }}" != "true" ]; then
+            cat "out/$ID.experiment-tag" >> "uploaded-drack/$ID.txt"
+          fi
           git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
           git add uploaded-drack/$ID.txt && git commit -m "Uploaded $ID"
           # catatan ini adalah kunci slot: coba push beberapa kali supaya run berikutnya tidak upload ulang

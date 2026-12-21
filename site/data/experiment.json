@@ -1,0 +1,277 @@
+{
+  "id": "drack-hook-14d",
+  "channels": {
+    "ig": {
+      "name": "Drack News",
+      "time": "07:45",
+      "A": "Dampak dulu",
+      "B": "Headline dulu"
+    },
+    "drack": {
+      "name": "Drack Bercerita",
+      "time": "17:40",
+      "A": "Pertanyaan sehari-hari",
+      "B": "Adegan konkret"
+    },
+    "kokoh": {
+      "name": "Kokoh Klepon",
+      "time": "21:00",
+      "A": "Bukti visual konkret",
+      "B": "Pertanyaan"
+    }
+  },
+  "rows": [
+    {
+      "day": "2026-12-23",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-23",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-23",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-24",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-24",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-24",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-25",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-25",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-25",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-26",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-26",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-26",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-27",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-27",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-27",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-28",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-28",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-28",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-29",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-29",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-29",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-30",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-30",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-30",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-31",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-31",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2026-12-31",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-01",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-01",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-01",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-02",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-02",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-02",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-03",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-03",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-03",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-04",
+      "channel": "ig",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-04",
+      "channel": "drack",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-04",
+      "channel": "kokoh",
+      "variant": "A",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-05",
+      "channel": "ig",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-05",
+      "channel": "drack",
+      "variant": "B",
+      "samples": {}
+    },
+    {
+      "day": "2027-01-05",
+      "channel": "kokoh",
+      "variant": "B",
+      "samples": {}
+    }
+  ]
+}

@@ -118,6 +118,8 @@ def build_stats():
                     st[k] = old[k]; st["at_" + k] = old.get("at_" + k, old.get("at"))
     json.dump(st, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
     vp = J("site", "data", "videos.json")
+    from build_experiment import update
+    update(VIDS, datetime.datetime.now(datetime.timezone.utc))
     if failed and os.path.exists(vp):
         VIDS.update({i: v for i, v in json.load(open(vp, encoding="utf-8")).items() if i not in VIDS})
     json.dump(VIDS, open(vp, "w", encoding="utf-8"))

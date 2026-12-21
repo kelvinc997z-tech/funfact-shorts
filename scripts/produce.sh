@@ -6,6 +6,18 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 C="$1"; ID=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$C")
 PY=${PYTHON:-python3}
+if [[ -n "${HOOK_EXPERIMENT_CHANNEL:-}" && -z "${2:-}" && "${PUBLISH_NOW:-}" != true ]]; then
+  EXP_DAY=${PUBLISH_DATE:-$(TZ=Asia/Jakarta date +%F)}
+  EXP_CONTENT="out/$ID.experiment.json"
+  mkdir -p out
+  EXP_TAG=$($PY scripts/prepare_experiment.py "$HOOK_EXPERIMENT_CHANNEL" "$EXP_DAY" "$C" "$EXP_CONTENT")
+  if [[ "$EXP_TAG" == drack-hook-14d:* ]]; then
+    C="$EXP_CONTENT"
+    printf '%s\n' "$EXP_TAG" > "out/$ID.experiment-tag"
+  elif [[ -n "$EXP_TAG" ]]; then
+    echo "$EXP_TAG"
+  fi
+fi
 if [[ "${2:-}" != "--upload-only" ]]; then
 $PY scripts/make_audio.py "$C"
 # gambar AI gratis untuk layar penjelas; kalau gagal atau macet >25 menit (timeout), segmen itu kembali ke adegan kartun
