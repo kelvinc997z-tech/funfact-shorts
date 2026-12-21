@@ -131,7 +131,10 @@ jobs:
           if [ -z "$URL" ] || [ "$URL" = "null" ]; then echo "Berkas render tidak ditemukan atau sudah kedaluwarsa. Render ulang dulu."; exit 1; fi
           mkdir -p out && gh api "$URL" > /tmp/a.zip && unzip -qo /tmp/a.zip -d out
           test -f "out/$ID.mp4" || { echo "out/$ID.mp4 tidak ada di berkas"; exit 1; }
-          sudo apt-get install -y -qq jq >/dev/null 2>&1 || true
+          if ! command -v ffmpeg >/dev/null || ! command -v jq >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg jq
+          fi
           pip install -q -r requirements.txt
 
       - name: Buat, render, upload
