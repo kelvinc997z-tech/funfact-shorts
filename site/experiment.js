@@ -1,3 +1,30 @@
+let experimentIncidents = {};
+const experimentIncidentStatus = {
+  failed: "Gagal tayang",
+  late: "Tayang terlambat",
+  retrying: "Sedang dipulihkan",
+  recovered: "Pulih · sudah tayang",
+  blocked: "Perlu tindakan",
+};
+const experimentIncidentTime = new Intl.DateTimeFormat("id-ID", {
+  timeZone: "Asia/Jakarta", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit",
+});
+
+function appendExperimentIncident(cell, day, type) {
+  const incident = experimentIncidents[day + ":" + type];
+  const label = experimentIncidentStatus[incident?.status];
+  if (typeof label !== "string") return;
+  const detail = el("div","ex-incident");
+  detail.append(el("strong",null,label));
+  if (incident.reason) detail.append(el("div","sub",incident.reason));
+  if (incident.action) detail.append(el("div","sub",incident.action));
+  for (const [key, text] of [["published_at","Tayang"],["updated_at","Diperbarui"]]) {
+    const time = Date.parse(incident[key]);
+    if (Number.isFinite(time)) detail.append(el("div","sub",text + " " + experimentIncidentTime.format(time) + " WIB"));
+  }
+  cell.append(detail);
+}
+
 let experimentData, experimentLoading = false, experimentChannel = "ig";
 const experimentNumber = new Intl.NumberFormat("id-ID", {maximumFractionDigits: 1});
 const experimentMetrics = {
@@ -91,6 +118,7 @@ function renderExperiment(view) {
       video.textContent = row.published ? "Tayang" : passed ? "Varian belum terverifikasi" : "Menunggu slot";
     }
     if (row.on_time === false) video.append(el("div","sub","Di luar slot uji"));
+    appendExperimentIncident(video, row.day, row.channel);
     tr.append(video);
     for (const hours of ["24","72"]) {
       const sample = row.samples[hours];
@@ -114,7 +142,11 @@ function renderExperiment(view) {
 async function fetchExperiment() {
   if (experimentLoading) return;
   experimentLoading = true;
-  const data = await dataJson("data/experiment.json");
+  const [data, incidents] = await Promise.all([
+    dataJson("data/experiment.json"),
+    dataJson("data/experiment-incidents.json"),
+  ]);
+  if (incidents && typeof incidents === "object") experimentIncidents = incidents;
   experimentLoading = false;
   if (data?.channels && Array.isArray(data.rows)) experimentData = data;
   if (tab !== "eksperimen") return;
