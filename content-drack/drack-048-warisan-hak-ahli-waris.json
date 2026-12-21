@@ -1,0 +1,123 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-048-warisan-hak-ahli-waris",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "hak ahli waris dan kewajiban sebelum pembagian warisan",
+  "title": "Warisan Keluarga: Siapa yang Berhak? | Pesan Rasulullah ﷺ #shorts",
+  "hook": "WARISAN: SIAPA YANG BERHAK?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Warisan keluarga, siapa yang harus didahulukan?",
+      "show": "Warisan keluarga, siapa yang harus didahulukan?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "old house key and a closed ledger on a family table, warm directional daylight, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah mengajarkan, berikan bagian warisan kepada mereka yang berhak.",
+      "show": "Rasulullah mengajarkan, berikan bagian warisan kepada mereka yang berhak.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed ledger beside several neatly arranged envelopes, warm light, no people"
+      ],
+      "caption": "HR. BUKHARI NO. 6732"
+    },
+    {
+      "speaker": "n",
+      "say": "Surah An-Nisa menjelaskan bagian untuk beberapa ahli waris. Bagiannya bergantung pada siapa yang masih hidup.",
+      "show": "Surah An-Nisa menjelaskan bagian untuk beberapa ahli waris. Bagiannya bergantung pada siapa yang masih hidup.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed Quran on a simple wooden stand near a window, no people, no visible writing"
+      ],
+      "caption": "QS. AN-NISA: 11–12"
+    },
+    {
+      "speaker": "n",
+      "say": "Sebelum membagi, lunasi utang almarhum dan tunaikan wasiat yang sah.",
+      "show": "Sebelum membagi, lunasi utang almarhum dan tunaikan wasiat yang sah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old debt ledger and binding letter under a brass paperweight, no people, no readable text"
+      ],
+      "caption": "QS. AN-NISA: 11–12"
+    },
+    {
+      "speaker": "n",
+      "say": "Misalnya, kalau masih ada utang, jangan langsung membagi seluruh uang di rekening sebagai warisan.",
+      "show": "Misalnya, kalau masih ada utang, jangan langsung membagi seluruh uang di rekening sebagai warisan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a stack of coins separated from a simple ledger on a warm tabletop, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Catat harta, utang, dan anggota keluarga yang masih hidup. Untuk menghitung bagiannya, mintalah bantuan ahli faraid.",
+      "show": "Catat harta, utang, dan anggota keluarga yang masih hidup. Untuk menghitung bagiannya, mintalah bantuan ahli faraid.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "simple notebook, pencil and house key on a family table at dawn, no people"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6732",
+    "https://quran.com/4/11-12"
+  ],
+  "description": "Rasulullah ﷺ mengajarkan agar bagian warisan diberikan kepada yang berhak. Video ini membahas hak ahli waris dan kewajiban yang perlu ditunaikan sebelum pembagian.\n\nRujukan HR. Bukhari no. 6732 dan QS. An-Nisa ayat 11–12.\n\n#WarisanIslam #Faraid #DrackBercerita #shorts",
+  "tags": [
+    "warisan islam",
+    "faraid",
+    "ahli waris",
+    "drack bercerita",
+    "hadis nabi"
+  ],
+  "teaser": {
+    "text": "Nafkah juga bisa jadi sedekah",
+    "segment": 0
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "comment": "Apa kebiasaan yang membantu kamu mendahulukan kebutuhan keluarga?",
+  "en": {
+    "title": "When family spending counts as charity",
+    "description": "A short explanation of family provision and intention, based on Sahih al-Bukhari 55 and Sahih Muslim 995."
+  },
+  "approved": true
+}
