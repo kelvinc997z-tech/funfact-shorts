@@ -1042,8 +1042,18 @@ function renderJadwal(v){
     const w=new Date(new Date(x.at).getTime()+7*36e5);
     put(key(w.getUTCFullYear(),w.getUTCMonth(),w.getUTCDate()),{ch:"ig",tm:String(w.getUTCHours()).padStart(2,"0")+":"+String(w.getUTCMinutes()).padStart(2,"0"),d:{title:"IG: "+x.title,ig:postLink(docs["ig:"+x.key]||{id:"ig:"+x.key,channel:"ig",caption:x.caption})||x.video,id:"ig:"+x.key,igl:true},kind:isLive(docs["ig:"+x.key]||{id:"ig:"+x.key,channel:"ig",caption:x.caption,pub:x.status==="published"})?"live":(new Date(x.at)>Date.now()-3600e3?"sched":"kosong")});
   });
+  const reserved = new Set();
+  Object.values(docs).filter(d=>d.approved&&!d.uploaded&&d.plannedAt).forEach(d=>{
+    const at=Date.parse(d.plannedAt);if(!Number.isFinite(at))return;
+    const w=new Date(at+7*36e5);
+    const date=key(w.getUTCFullYear(),w.getUTCMonth(),w.getUTCDate());
+    const time=String(w.getUTCHours()).padStart(2,"0")+":"+String(w.getUTCMinutes()).padStart(2,"0");
+    if((ev[date]||[]).some(o=>o.ch===d.channel&&o.tm===time))return;
+    put(date,{ch:d.channel,tm:time,d,kind:"plan"});
+    reserved.add(d.id);
+  });
   // 2) proyeksi antrean mulai sekarang
-  const qd=list("drack").filter(d=>!d.uploaded&&d.approved),qk=list("kokoh").filter(d=>!d.uploaded);
+  const qd=list("drack").filter(d=>!d.uploaded&&d.approved&&!reserved.has(d.id)),qk=list("kokoh").filter(d=>!d.uploaded);
   let di=0,ki=0;
   const last=new Date(Date.UTC(calM.y,calM.m+1,0));
   const span=Math.max(0,Math.round((last-new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())))/864e5));
