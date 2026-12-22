@@ -24,6 +24,8 @@ jobs:
           YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python scripts/build_dash_data.py
+      - name: Sinkronkan performa Reel
+        run: python scripts/build_reel_performance.py
       - name: Perbarui YouTube Analytics rinci
         continue-on-error: true
         env:

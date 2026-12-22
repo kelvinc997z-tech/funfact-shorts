@@ -620,6 +620,7 @@ a{color:var(--lav)}
   @media(max-width:600px){.ex-summaries{grid-template-columns:1fr}}
 </style>
 <script src="experiment.js" defer></script>
+<script src="reel-performance.js" defer></script>
 </head>
 <body>
 <div class="app">
@@ -1490,7 +1491,7 @@ function renderAnalitik(v){
   l.append(anSeg([["kokoh","Kokoh Klepon"],["drack","Drack Bercerita"],["ig","Instagram"]],anSrc,k=>{anSrc=k;render()}),anSeg([["7","7 hari"],["28","28 hari"],["90","90 hari"]],anRange,k=>{anRange=k;render()}));
   const rf=el("button","btn go",anLoading?"Menarik data":"Segarkan");rf.disabled=anLoading;rf.onclick=async()=>{if(anLoading)return;anLoading=true;render();await Promise.all([loadAn(),anSrc==="ig"?loadIgan():Promise.resolve()]);anLoading=false;render();toast("Data analitik diperbarui.")};
   l.append(rf);top.append(l);v.append(top);
-  if(anSrc==="ig")renderIgAn(v);else renderYtAn(v,anSrc);
+  if(anSrc==="ig"){renderReelPerformance(v);renderIgAn(v)}else renderYtAn(v,anSrc);
 }
 
 /* ---- usulan ---- */
@@ -1572,6 +1573,7 @@ function igLive(v){
 }
 function renderInstagram(v){
   igLive(v);
+  renderReelPerformance(v);
   if(!NEWS||!NEWS.items){v.append(el("div","card empty","Data Drack News belum dimuat."));return}
   const it=NEWS.items,pub=it.filter(x=>x.status==="published"),now=Date.now(),q=it.filter(x=>x.status!=="published"&&new Date(x.at)>now-3600e3),lost=it.filter(x=>x.status!=="published"&&new Date(x.at)<=now-3600e3);
   const hs=NEWS.hist||[],f0=hs.length?hs[0].f:null,d0=hs.length?hs[0].d:"";
@@ -1720,7 +1722,8 @@ async function pollLive(force){
 async function load(){
   try{
     const j=u=>dataJson(u);
-    const [s,t,h,vd,nw,qt]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json"),j("data/quota.json")]);VID=vd||{};NEWS=nw;QUOTA=qt;
+    const [s,t,h,vd,nw,qt,reels]=await Promise.all([j("data/scripts.json"),j("data/stats.json"),j("data/history.json"),j("data/videos.json"),j("data/news.json"),j("data/quota.json"),j("data/reel-performance.json")]);VID=vd||{};NEWS=nw;QUOTA=qt;
+    if(reels?.windows&&Array.isArray(reels.reels))reelPerformance=reels;
     if(s&&!Object.keys(busy).length){docs={};s.forEach(d=>{d.title=clean(d.title);docs[d.id]=d});applyPend()}
     if(NEWS&&NEWS.items&&!Object.keys(busy).length)NEWS.items.slice().sort((a,b)=>new Date(a.at)-new Date(b.at)).forEach((x,i)=>{
       const nar=(x.narration||[]).map(n=>({say:n.say,cap:n.cap}));
