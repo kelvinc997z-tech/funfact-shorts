@@ -1,0 +1,108 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-050-kasih-sayang-anak",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Saat Rasulullah Mencium Cucunya",
+  "title": "Saat Rasulullah Mencium Cucunya | Drack Bercerita #shorts",
+  "hook": "SAYANG ANAK",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kapan terakhir anak merasa didengar?",
+      "show": "Kapan terakhir anak merasa didengar?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an empty chair beside a small school bag, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah pernah mencium cucunya, Hasan bin Ali. Al-Aqra melihatnya.",
+      "show": "Rasulullah pernah mencium cucunya, Hasan bin Ali. Al-Aqra melihatnya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet family home interior with warm window light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Al-Aqra berkata, ia punya sepuluh anak dan belum pernah mencium mereka. Rasulullah mengingatkan pentingnya menyayangi.",
+      "show": "Al-Aqra berkata, ia punya sepuluh anak dan belum pernah mencium mereka. Rasulullah mengingatkan pentingnya menyayangi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed book on a wooden stand, quiet natural light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ],
+      "caption": "HR. BUKHARI NO. 5997"
+    },
+    {
+      "speaker": "n",
+      "say": "Hari ini, saat anak bercerita, letakkan ponsel dan dengarkan sampai ia selesai.",
+      "show": "Hari ini, saat anak bercerita, letakkan ponsel dan dengarkan sampai ia selesai.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two seated silhouettes seen from behind in a warm living room, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "show": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple home doorway and warm evening light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5997"
+  ],
+  "description": "Saat Rasulullah Mencium Cucunya. Rujukan HR. Bukhari no. 5997 https://sunnah.com/bukhari:5997\n\n#KeluargaSakinah #DrackBercerita #shorts",
+  "tags": [
+    "keluarga sakinah",
+    "hadis nabi",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Saat Rasulullah Mencium Cucunya",
+    "segment": 0
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "SAYANG ANAK"
+  },
+  "approved": true,
+  "antre": 7
+}

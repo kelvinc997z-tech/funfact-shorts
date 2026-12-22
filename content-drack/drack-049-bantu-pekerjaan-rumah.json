@@ -1,0 +1,108 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-049-bantu-pekerjaan-rumah",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Rasulullah Membantu Keluarga di Rumah",
+  "title": "Rasulullah Membantu Keluarga di Rumah | Drack Bercerita #shorts",
+  "hook": "BANTU DI RUMAH",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pernah menunggu disuruh membantu?",
+      "show": "Pernah menunggu disuruh membantu?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "ceramic plates on a simple dining table, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Aisyah ditanya, apa yang Rasulullah lakukan saat berada di rumah?",
+      "show": "Aisyah ditanya, apa yang Rasulullah lakukan saat berada di rumah?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet family home interior with warm window light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Aisyah menjawab, beliau membantu pekerjaan keluarganya. Ketika waktu salat tiba, beliau keluar untuk salat.",
+      "show": "Aisyah menjawab, beliau membantu pekerjaan keluarganya. Ketika waktu salat tiba, beliau keluar untuk salat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed book on a wooden stand, quiet natural light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ],
+      "caption": "HR. BUKHARI NO. 676"
+    },
+    {
+      "speaker": "n",
+      "say": "Mulai dari yang ada di depan mata. Kalau meja makan belum dibereskan, angkat piring dan rapikan bersama.",
+      "show": "Mulai dari yang ada di depan mata. Kalau meja makan belum dibereskan, angkat piring dan rapikan bersama.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "anonymous hands picking up used plates, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "show": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple home doorway and warm evening light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:676"
+  ],
+  "description": "Rasulullah Membantu Keluarga di Rumah. Rujukan HR. Bukhari no. 676 https://sunnah.com/bukhari:676\n\n#KeluargaSakinah #DrackBercerita #shorts",
+  "tags": [
+    "keluarga sakinah",
+    "hadis nabi",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Rasulullah Membantu Keluarga di Rumah",
+    "segment": 0
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "BANTU DI RUMAH"
+  },
+  "approved": true,
+  "antre": 6
+}

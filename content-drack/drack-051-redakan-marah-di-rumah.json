@@ -1,0 +1,108 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-051-redakan-marah-di-rumah",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Saat Marah di Rumah, Apa Arti Kuat?",
+  "title": "Saat Marah di Rumah, Apa Arti Kuat? | Drack Bercerita #shorts",
+  "hook": "KUAT SAAT MARAH",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pernah hampir membentak di rumah?",
+      "show": "Pernah hampir membentak di rumah?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a glass of water and two chairs at a dining table, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah menjelaskan seperti apa orang yang benar-benar kuat.",
+      "show": "Rasulullah menjelaskan seperti apa orang yang benar-benar kuat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet family home interior with warm window light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau menyebut orang yang mampu mengendalikan dirinya saat marah.",
+      "show": "Beliau menyebut orang yang mampu mengendalikan dirinya saat marah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed book on a wooden stand, quiet natural light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ],
+      "caption": "HR. BUKHARI NO. 6114"
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau obrolan di rumah mulai panas, berhenti sejenak. Lanjutkan setelah kamu bisa mendengarkan dan menjawab dengan tenang.",
+      "show": "Kalau obrolan di rumah mulai panas, berhenti sejenak. Lanjutkan setelah kamu bisa mendengarkan dan menjawab dengan tenang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "tense anonymous hands resting beside plates on a dining table, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "show": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple home doorway and warm evening light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6114"
+  ],
+  "description": "Saat Marah di Rumah, Apa Arti Kuat?. Rujukan HR. Bukhari no. 6114 https://sunnah.com/bukhari:6114\n\n#KeluargaSakinah #DrackBercerita #shorts",
+  "tags": [
+    "keluarga sakinah",
+    "hadis nabi",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Saat Marah di Rumah, Apa Arti Kuat?",
+    "segment": 0
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "KUAT SAAT MARAH"
+  },
+  "approved": true,
+  "antre": 8
+}

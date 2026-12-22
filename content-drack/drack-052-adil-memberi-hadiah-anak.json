@@ -1,0 +1,108 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-052-adil-memberi-hadiah-anak",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Pesan Rasulullah Saat Memberi Hadiah kepada Anak",
+  "title": "Pesan Rasulullah Saat Memberi Hadiah kepada Anak | Drack Bercerita #shorts",
+  "hook": "ADIL MEMBERI HADIAH",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pernah bingung membagi hadiah anak?",
+      "show": "Pernah bingung membagi hadiah anak?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a wrapped gift on a quiet family table, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Ayah Numan bin Basyir ingin Rasulullah menjadi saksi atas hadiah untuk putranya.",
+      "show": "Ayah Numan bin Basyir ingin Rasulullah menjadi saksi atas hadiah untuk putranya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet family home interior with warm window light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Setelah tahu anak-anak lain tidak mendapat hadiah serupa, Rasulullah mengingatkan agar orang tua berlaku adil kepada anak-anaknya.",
+      "show": "Setelah tahu anak-anak lain tidak mendapat hadiah serupa, Rasulullah mengingatkan agar orang tua berlaku adil kepada anak-anaknya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed book on a wooden stand, quiet natural light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ],
+      "caption": "HR. BUKHARI NO. 2587"
+    },
+    {
+      "speaker": "n",
+      "say": "Sebelum memberi hadiah, pikirkan bagaimana keputusan itu akan dipahami oleh anak-anakmu.",
+      "show": "Sebelum memberi hadiah, pikirkan bagaimana keputusan itu akan dipahami oleh anak-anakmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "one paper-wrapped gift between two empty chairs, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "show": "Satu kebiasaan kecil bisa jadi awal yang baik di rumah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple home doorway and warm evening light, cinematic original illustration, no visible faces, no depiction of prophets"
+      ]
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:2587"
+  ],
+  "description": "Pesan Rasulullah Saat Memberi Hadiah kepada Anak. Rujukan HR. Bukhari no. 2587 https://sunnah.com/bukhari:2587\n\n#KeluargaSakinah #DrackBercerita #shorts",
+  "tags": [
+    "keluarga sakinah",
+    "hadis nabi",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Pesan Rasulullah Saat Memberi Hadiah kepada Anak",
+    "segment": 0
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "ADIL MEMBERI HADIAH"
+  },
+  "approved": true,
+  "antre": 9
+}
