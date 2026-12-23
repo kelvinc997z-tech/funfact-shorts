@@ -112,11 +112,11 @@ Kolom "Render" = hasil render sudah tersimpan sebagai artifact dan akan dipakai 
 |---|---|---|---|---|
 | 24 Des | 2026-12-24-tambora-1815 | B | Bagaimana Tambora mengubah cuaca dunia? | siap |
 | 25 Des | 2026-12-25-pulau-kemaro | A | Konon, dua kekasih dimakamkan di pulau ini. | siap |
-| 26 Des | 2026-12-26-suanggi-papua-maluku | B | Apa akibat dituduh suanggi? | belum |
+| 26 Des | 2026-12-26-suanggi-papua-maluku | B | Apa akibat dituduh suanggi? | siap |
 | 27 Des | 2026-12-27-manene-toraja | A | Di sini, pakaian leluhur diganti kain baru. | siap |
-| 28 Des | 2026-12-28-merapi-mbah-maridjan | B | Kenapa Mbah Maridjan tetap di Merapi? | belum |
+| 28 Des | 2026-12-28-merapi-mbah-maridjan | B | Kenapa Mbah Maridjan tetap di Merapi? | siap |
 | 29 Des | 2026-12-29-gunung-kemukus | A | Di bukit ini, sebuah ritual dilarang pemerintah. | siap |
-| 30 Des | 2026-12-30-batu-menangis | B | Kenapa batu ini disebut menangis? | belum |
+| 30 Des | 2026-12-30-batu-menangis | B | Kenapa batu ini disebut menangis? | siap |
 
 ### Kokoh Klepon, 31 Des dan seterusnya (belum dirender)
 
@@ -154,7 +154,7 @@ Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama ya
 | 27 Des | drack-054-tangis-bayi-saat-salat | A | Pernah merasa bersalah saat anakmu menangis di masjid? | siap |
 | 28 Des | drack-055-ibu-tiga-kali | B | Telepon dari ibu kembali diabaikan. | siap |
 | 29 Des | drack-056-pasangan-tempat-tenang | A | Siapa yang membuat rumahmu terasa tenang? | siap |
-| 30 Des | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | belum |
+| 30 Des | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | siap |
 
 Setelah itu: drack-004f-nabi-ibrahim, 004g-nabi-yunus, 005 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
