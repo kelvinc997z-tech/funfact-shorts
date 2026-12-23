@@ -40,13 +40,19 @@ def build_scripts():
                     dst = J("site", "audio", "%03d%03d.mp3" % (sr, ayn))
                     if not os.path.exists(dst): shutil.copyfile(src, dst)
                     ay.append({"ref": "%d:%d" % (sr, ayn), "file": "audio/%03d%03d.mp3" % (sr, ayn)})
+            plan = d.get("planned_at")
+            # Kokoh: naskah bertanggal tayang pada tanggal di nama filenya (sama dengan cara daily-upload.yml memilih).
+            # Yang tanggalnya sudah lewat tidak dikunci, supaya mengisi slot kosong berikutnya.
+            m = re.match(r"(\d{4}-\d{2}-\d{2})-", cid)
+            if not plan and ch == "kokoh" and m and m.group(1) >= datetime.datetime.now(WIB).strftime("%Y-%m-%d"):
+                plan = m.group(1) + "T21:00:00+07:00"
             out.append({
                 "id": cid, "channel": ch, "ayah": ay, "order": i, "_antre": d.get("antre", 9999), "_rank": 1 if folder == "content-long" else 0, "title": d.get("title", cid),
                 "series": d.get("series", ""), "kind": d.get("kind", ""),
                 "chars": sum(len(n["say"]) for n in nar),
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
                 "uploaded": up, "url": url, "narration": nar,
-                **({"plannedAt": d["planned_at"]} if d.get("planned_at") else {}),
+                **({"plannedAt": plan} if plan else {}),
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
                 "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []) + (["video panjang 16:9"] if d.get("format") == "long" else []),
             })
