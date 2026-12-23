@@ -1,7 +1,7 @@
 // Gaya "film horor bercerita": gambar penuh layar, satu narator, gerak kamera ala film,
 // letterbox, grain, subtitle sinematik, kartu judul & kartu lokasi.
 import React from 'react';
-import {AbsoluteFill, Audio, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 type Word = {w: string; s: number; e: number};
 type Seg = {say: string; show?: string; caption?: string; shotFiles?: string[]; depthFiles?: (string | null)[]; label?: string};
@@ -49,6 +49,18 @@ const ShotLayer: React.FC<{s: Shot; t: number; opacity: number; calm?: boolean}>
   const sc = dir * PX * (1 - 2 * e);
   const id = `dm${s.g}`;
   const grade = calm ? 'contrast(1.04) saturate(1.06) brightness(1.0)' : 'contrast(1.12) saturate(0.82) brightness(0.92)';
+  const {fps} = useVideoConfig();
+  if (/\.mp4$/i.test(s.src)) { // klip video asli: sudah bergerak sendiri, cukup dorongan kamera tipis
+    return (
+      <AbsoluteFill style={{opacity}}>
+        <div style={{position: 'absolute', inset: 0, transform: `scale(${1 + 0.05 * e})`}}>
+          <Sequence from={Math.round(s.a * fps)} layout="none">
+            <OffthreadVideo src={staticFile(s.src)} muted style={{width: 1080, height: 1920, objectFit: 'cover', display: 'block', filter: grade}} />
+          </Sequence>
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{opacity}}>
       {s.depth && (

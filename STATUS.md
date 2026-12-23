@@ -4,6 +4,8 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
+> **Catatan 23 Des 2026 sekitar 17.30 WIB** (akun belum dikonfirmasi pengguna, sesi Claude Code, branch `claude/drack-klip-stok`): uji gaya video klip stok untuk Drack. `src/Film.tsx` kini bisa menampilkan `.mp4` di `shotFiles`. Hanya uji: naskah, antrean, jadwal, dan `main` tidak diubah, tidak ada yang diunggah. Tabel di bawah masih data 19 Des; untuk unggahan 20 sampai 23 Des lihat `uploaded/` dan `uploaded-drack/`. Klip Mixkit hanya boleh yang berlisensi "Stock Video Free" (yang "Restricted" dilarang untuk YouTube), dan Mixkit melarang unduhan massal otomatis.
+
 **Terakhir dikerjakan oleh:** akun B (dikonfirmasi pengguna), sesi Claude Code, Sabtu 19 Desember 2026 sekitar 18.30 WIB.
 Isi sesi itu: kunci upload dan kunci ElevenLabs cadangan di `daily-upload.yml` dan `drack-upload.yml`, membuat `STATUS.md` dan `CLAUDE.md`. Dikerjakan di branch `claude/jolly-pascal-obhzp8`, digabung ke `main` 19 Des 2026 atas persetujuan pengguna.
 
