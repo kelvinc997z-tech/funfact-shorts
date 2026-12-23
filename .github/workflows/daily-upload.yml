@@ -46,7 +46,7 @@ concurrency:
 jobs:
   upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120   # prosesor runner yang lambat butuh waktu lebih lama untuk gambar
     steps:
       - uses: actions/checkout@v4
 

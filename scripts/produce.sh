@@ -20,9 +20,14 @@ if [[ -n "${HOOK_EXPERIMENT_CHANNEL:-}" && "${PUBLISH_NOW:-}" != true && ( -z "$
   fi
 fi
 if [[ "${2:-}" != "--upload-only" ]]; then
+# Gambar AI dibuat lebih dulu daripada narasi, supaya kalau gagal tidak ada kredit ElevenLabs yang terbuang.
+timeout "${IMG_TIMEOUT:-4500}" $PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal atau melewati batas waktu"
+# Gaya film tidak punya adegan cadangan: tanpa gambar, layarnya hitam. Jadi berhenti di sini; run berikutnya mencoba lagi.
+if [[ "$(jq -r '.style // empty' "$C")" == film ]]; then
+  KURANG=$(jq -r '.segments|to_entries[]|.key as $n|(.value.shots//[])|keys[]|"img_\($n)_\(.).jpg"' "$C" | while read -r f; do [[ -s "public/$ID/$f" ]] || echo "$f"; done)
+  if [[ -n "$KURANG" ]]; then echo "::error::Gambar kurang ($(wc -l <<<"$KURANG") file), video tidak dirender dan tidak diunggah: $(tr '\n' ' ' <<<"$KURANG")"; exit 1; fi
+fi
 $PY scripts/make_audio.py "$C"
-# gambar AI gratis untuk layar penjelas; kalau gagal atau macet >25 menit (timeout), segmen itu kembali ke adegan kartun
-timeout 1500 $PY scripts/gen_images.py "$C" || echo "PERINGATAN: gambar AI gagal, pakai adegan kartun"
 # peta kedalaman untuk parallax 2.5D (gaya film); kalau gagal, gambar tetap tampil tanpa parallax
 [[ "$(jq -r '.style // empty' "$C")" == film ]] && { timeout 600 $PY scripts/gen_depth.py "$C" || echo "PERINGATAN: peta kedalaman gagal"; }
 $PY - "$ID" <<'PYEOF'

@@ -19,7 +19,8 @@ URLS=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$ID&per_page=20" 
 for U in $URLS; do
   rm -rf "$TMP/a"; mkdir "$TMP/a"
   gh api "$U" > "$TMP/a.zip" 2>/dev/null && unzip -qo "$TMP/a.zip" -d "$TMP/a" || continue
-  if [[ -s "$TMP/a/$ID.mp4" && -s "$TMP/a/$ID.jpg" && "$(cat "$TMP/a/$ID.render-key" 2>/dev/null)" == "$KEY" ]]; then
+  if [[ -s "$TMP/a/$ID.mp4" && -s "$TMP/a/$ID.jpg" && "$(cat "$TMP/a/$ID.render-key" 2>/dev/null)" == "$KEY" ]] \
+    && jq -e 'all(.segments[]; ((.shots//[])|length) == ((.shotFiles//[])|length))' "$TMP/a/$ID.props.json" >/dev/null 2>&1; then  # semua gambar lengkap
     cp "$TMP/a/$ID".* out/ && { echo "Hasil render siap pakai ditemukan untuk $ID." >&2; echo 1; exit 0; }
   fi
 done
