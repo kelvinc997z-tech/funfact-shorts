@@ -2,9 +2,11 @@ name: Daily Short (21:00 WIB)
 
 on:
   schedule:
-    - cron: "40 12 * * *"   # 19:40 WIB: cadangan awal (GitHub sering menunda jadwal)
-    - cron: "40 13 * * *"   # 20:40 WIB: render ±15 menit, upload sebelum/di sekitar 21:00 WIB
-    - cron: "40 14 * * *"   # 21:40 WIB: cadangan terakhir (tayang langsung)
+    # GitHub sering menunda jadwal sampai ±7 jam, jadi run dimulai pagi. Video diunggah terjadwal dan tetap tayang 21:00 WIB.
+    - cron: "12 1 * * *"    # 08:12 WIB
+    - cron: "12 4 * * *"    # 11:12 WIB: cadangan
+    - cron: "12 7 * * *"    # 14:12 WIB: cadangan
+    - cron: "42 12 * * *"   # 19:42 WIB: cadangan terakhir (tayang langsung bila 21:00 sudah lewat)
   workflow_dispatch:
     inputs:
       id:
@@ -31,12 +33,14 @@ on:
 
 permissions:
   contents: write
+  actions: read   # membaca hasil render (artifact) yang sudah ada
 
 # Kunci upload: hanya satu run channel ini yang jalan pada satu waktu.
 # Run yang datang belakangan menunggu (tidak membatalkan run yang sedang upload).
 # Catatan GitHub: bila sudah ada run yang menunggu, run menunggu yang lebih lama diganti yang terbaru.
 concurrency:
-  group: daily-upload
+  # Render tes (upload=false) tidak mengunggah apa pun, jadi memakai grup sendiri dan tidak menahan antrean upload.
+  group: daily-upload${{ github.event.inputs.upload == 'false' && format('-render-{0}', github.event.inputs.id || github.run_id) || '' }}
   cancel-in-progress: false
 
 jobs:
@@ -51,6 +55,9 @@ jobs:
         env:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVEN_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}  # opsional: kunci cadangan bila kuota kunci utama kurang
+          GH_TOKEN: ${{ github.token }}
+          HOOK_EXPERIMENT_CHANNEL: ${{ github.event_name == 'schedule' && 'kokoh' || '' }}
+          PUBLISH_DATE: ${{ github.event.inputs.publish_date }}
         run: |
           ID="${{ github.event.inputs.id }}"
           # Kunci slot: baca catatan upload terbaru dari branch utama. Run yang menunggu giliran
@@ -74,7 +81,11 @@ jobs:
           fi
           if [ -z "$ID" ] || { [ -f "$REC/$ID.txt" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; }; then echo "Tidak ada konten baru."; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
           # kuota ElevenLabs: lewati bila sisa tidak cukup (hindari suara cadangan berkualitas rendah)
-          if [ "${{ github.event.inputs.post_only }}" != "true" ] && [ -n "$ELEVEN_API_KEY" ]; then
+          # render di muka: kalau hasil render yang persis sama sudah ada, pakai itu (tanpa kredit ElevenLabs, tanpa render ulang)
+          REUSE=0
+          if [ "${{ github.event.inputs.post_only }}" != "true" ] && [ "${{ github.event.inputs.upload }}" != "false" ]; then REUSE=$(scripts/find_render.sh "content/$ID.json" | tail -1); fi
+          echo "reuse=$REUSE" >> $GITHUB_OUTPUT
+          if [ "$REUSE" != "1" ] && [ "${{ github.event.inputs.post_only }}" != "true" ] && [ -n "$ELEVEN_API_KEY" ]; then
             NEED=$(jq '[.segments[].say | length] | add' "content/$ID.json")
             sisa() { curl -s https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $1" | jq '.character_limit - .character_count' 2>/dev/null || echo ""; }
             LEFT=$(sisa "$ELEVEN_API_KEY")
@@ -93,21 +104,21 @@ jobs:
           echo "id=$ID" >> $GITHUB_OUTPUT; echo "Konten: $ID"
 
       - uses: actions/setup-node@v4
-        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true' && steps.pick.outputs.reuse != '1'
         with: {node-version: 22, cache: npm}
       - uses: actions/setup-python@v5
         if: steps.pick.outputs.skip != '1'
         with: {python-version: "3.12", cache: pip}
 
       - name: Cache model gambar AI
-        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true' && steps.pick.outputs.reuse != '1'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface/hub/models--stabilityai--sdxl-turbo
           key: sdxl-turbo-fp16-v1
 
       - name: Install
-        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true' && steps.pick.outputs.reuse != '1'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji jq
@@ -115,6 +126,12 @@ jobs:
           npm ci && npm i --no-save playwright && npx playwright install --with-deps chromium
           pip install -q -r requirements.txt
           (pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate) || echo "PERINGATAN: paket gambar AI gagal dipasang"
+
+      - name: Siapkan alat upload (hasil render dipakai ulang)
+        if: steps.pick.outputs.skip != '1' && steps.pick.outputs.reuse == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq
+          pip install -q -r requirements.txt
 
       - name: Ambil hasil render yang sudah ada
         if: steps.pick.outputs.skip != '1' && github.event.inputs.post_only == 'true'
@@ -136,17 +153,15 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          PUBLISH_AT_TIME: ${{ github.event_name == 'workflow_dispatch' && '21:00' || '' }}  # manual dari dasbor: tayang 21:00 WIB (run otomatis 20:40 tetap tayang langsung)
-          HOOK_EXPERIMENT_CHANNEL: ${{ github.event_name == 'schedule' && 'kokoh' || '' }}
+          PUBLISH_AT_TIME: '21:00'  # run otomatis dan manual sama-sama tayang 21:00 WIB
+          HOOK_EXPERIMENT_CHANNEL: ${{ (github.event_name == 'schedule' || (github.event.inputs.upload == 'false' && github.event.inputs.publish_date != '')) && 'kokoh' || '' }}
           PUBLISH_NOW: ${{ github.event.inputs.publish_now }}
           PUBLISH_DATE: ${{ github.event.inputs.publish_date }}
           PUBLISH_TIME: ${{ github.event.inputs.publish_time }}
         run: |
-          TODAY=$(TZ=Asia/Jakarta date +%F)
-          if [ "$TODAY" \> "2026-12-22" ] && [ "$TODAY" \< "2027-01-06" ]; then
-            export PUBLISH_AT_TIME=21:00
-          fi
           if [ "${{ github.event.inputs.post_only }}" = "true" ]; then
+            scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json" --upload-only
+          elif [ "${{ steps.pick.outputs.reuse }}" = "1" ]; then
             scripts/produce.sh "content/${{ steps.pick.outputs.id }}.json" --upload-only
           elif [ "${{ github.event.inputs.upload }}" = "false" ]; then
             test -n "$ELEVEN_API_KEY" && echo "ELEVENLABS_API_KEY: ada" || echo "ELEVENLABS_API_KEY: KOSONG"
@@ -182,5 +197,5 @@ jobs:
           echo "::error::Video $ID sudah terunggah tetapi catatan uploaded/$ID.txt gagal di-push. Catat manual sebelum run berikutnya."; exit 1
 
       - uses: actions/upload-artifact@v4
-        if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true'
+        if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true' && steps.pick.outputs.reuse != '1'
         with: {name: "${{ steps.pick.outputs.id }}", path: "out/${{ steps.pick.outputs.id }}.*", retention-days: 14}

@@ -157,5 +157,6 @@
  },
  "approved": true,
  "part": 5,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "antre": 10000
 }

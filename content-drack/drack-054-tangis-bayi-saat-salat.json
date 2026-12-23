@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-054-tangis-bayi-saat-salat",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Saat Bayi Menangis di Tengah Salat, Ini yang Rasulullah ﷺ Lakukan",
+  "title": "Saat Bayi Menangis di Tengah Salat, Ini yang Rasulullah ﷺ Lakukan | Drack Bercerita #shorts",
+  "hook": "BAYI MENANGIS SAAT SALAT",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pernah merasa bersalah saat anakmu menangis di masjid?",
+      "show": "Pernah merasa bersalah saat anakmu menangis di masjid?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "empty mosque prayer hall with soft carpet and morning light rays, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ juga pernah mendengar tangisan bayi saat sedang salat.",
+      "show": "Rasulullah ﷺ juga pernah mendengar tangisan bayi saat sedang salat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "simple ancient mudbrick mosque courtyard with palm trunks at dawn, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau bersabda: aku pernah ingin memanjangkan salat, lalu aku mendengar tangisan bayi.",
+      "show": "Beliau bersabda: aku pernah ingin memanjangkan salat, lalu aku mendengar tangisan bayi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "rows of empty prayer mats in warm light, cinematic original illustration, empty scene without people",
+        "a small empty wooden cradle beside a window, soft light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 707"
+    },
+    {
+      "speaker": "n",
+      "say": "Maka aku pendekkan salatku, karena khawatir memberatkan ibunya.",
+      "show": "Maka aku pendekkan salatku, karena khawatir memberatkan ibunya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "sunlight moving across a quiet mosque floor, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 707"
+    },
+    {
+      "speaker": "n",
+      "say": "Dalam riwayat lain, beliau tahu tangisan itu membuat hati ibunya susah.",
+      "show": "Dalam riwayat lain, beliau tahu tangisan itu membuat hati ibunya susah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a folded baby blanket on a prayer mat, tender light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 709"
+    },
+    {
+      "speaker": "n",
+      "say": "Perhatikan. Yang beliau ringankan adalah beban ibunya.",
+      "show": "Perhatikan. Yang beliau ringankan adalah beban ibunya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "light rays through an arched mosque window, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Jadi kalau ada anak menangis di dekatmu, jangan buru-buru menatap tajam. Tawarkan bantuan.",
+      "show": "Jadi kalau ada anak menangis di dekatmu, jangan buru-buru menatap tajam. Tawarkan bantuan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "small children's shoes neatly lined at a mosque entrance, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim ke ibu yang pernah pulang dari masjid sambil menahan malu.",
+      "show": "Kirim ke ibu yang pernah pulang dari masjid sambil menahan malu.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a quiet mosque at sunset with warm lanterns, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:707",
+    "https://sunnah.com/bukhari:709"
+  ],
+  "description": "Apa yang Rasulullah ﷺ lakukan saat mendengar bayi menangis di tengah salat? Beliau meringankan salatnya demi ibu si bayi.\n\nDalil:\n- HR. Bukhari no. 707, dari Abu Qatadah https://sunnah.com/bukhari:707\n- HR. Bukhari no. 709, dari Anas bin Malik https://sunnah.com/bukhari:709\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "bawa anak ke masjid",
+    "anak menangis di masjid",
+    "hadis tentang anak",
+    "hadis tentang ibu",
+    "keluarga sakinah",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Beliau memendekkan salatnya 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#07141a",
+    "bg2": "#1d4a5c",
+    "accent": "#9fd3e6",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "TANGIS BAYI DI MASJID"
+  },
+  "approved": false,
+  "antre": 11,
+  "planned_at": "2026-12-27T17:40:00+07:00",
+  "comment": "Pernah bawa anak kecil ke masjid? Ceritakan pengalamanmu 🤍",
+  "en": {
+    "title": "When a Baby Cried During Prayer: What the Prophet ﷺ Did #shorts",
+    "description": "From Sahih Bukhari 707 and 709: he shortened the prayer to ease the mother. No depiction of the Prophet."
+  }
+}

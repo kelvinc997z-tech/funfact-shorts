@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-056-pasangan-tempat-tenang",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Arti Pasangan dalam Al-Qur'an: Tempat Hatimu Tenang",
+  "title": "Arti Pasangan dalam Al-Qur'an: Tempat Hatimu Tenang | Drack Bercerita #shorts",
+  "hook": "TEMPAT HATIMU TENANG",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Siapa yang membuat rumahmu terasa tenang?",
+      "show": "Siapa yang membuat rumahmu terasa tenang?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a small house with warm lit windows in evening rain, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Al-Qur'an menyebut pasangan sebagai salah satu tanda kekuasaan Allah.",
+      "show": "Al-Qur'an menyebut pasangan sebagai salah satu tanda kekuasaan Allah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a wide starry sky over quiet hills, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AR-RUM : 21"
+    },
+    {
+      "speaker": "n",
+      "say": "Allah menciptakan pasangan untukmu, supaya kamu merasa tenteram kepadanya.",
+      "show": "Allah menciptakan pasangan untukmu, supaya kamu merasa tenteram kepadanya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a calm lake at sunrise with soft mist, cinematic original illustration, empty scene without people",
+        "two birds perched together on a branch at sunrise, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AR-RUM : 21"
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu Allah menjadikan di antara kalian rasa kasih dan sayang.",
+      "show": "Lalu Allah menjadikan di antara kalian rasa kasih dan sayang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two lanterns glowing side by side in the dark, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AR-RUM : 21"
+    },
+    {
+      "speaker": "n",
+      "say": "Jadi, yang dicari pertama dalam rumah tangga bukan mewah, tapi tenteram.",
+      "show": "Jadi, yang dicari pertama dalam rumah tangga bukan mewah, tapi tenteram.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple tidy bedroom with morning sunlight through curtains, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Dan tenteram dibangun dari hal kecil. Salam saat masuk. Suara yang pelan. Telinga yang mau mendengar.",
+      "show": "Dan tenteram dibangun dari hal kecil. Salam saat masuk. Suara yang pelan. Telinga yang mau mendengar.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a wooden front door slightly open with warm light inside, cinematic original illustration, empty scene without people",
+        "two cups of tea with steam on a small table at night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, sebelum membuka ponsel, sapa dulu orang di rumahmu.",
+      "show": "Malam ini, sebelum membuka ponsel, sapa dulu orang di rumahmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a phone lying face down on a wooden table beside a warm lamp, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim ke orang yang jadi tempat pulangmu.",
+      "show": "Kirim ke orang yang jadi tempat pulangmu.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a path leading to a warm lit house at dusk, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://quran.com/30/21"
+  ],
+  "description": "Al-Qur'an menyebut pasangan sebagai tempat merasa tenteram, dengan rasa kasih dan sayang di antara keduanya.\n\nDalil:\n- QS. Ar-Rum 30:21 https://quran.com/30/21\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "surat ar rum ayat 21",
+    "sakinah mawaddah warahmah",
+    "ayat tentang pernikahan",
+    "suami istri dalam islam",
+    "keluarga sakinah",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Bukan mewah yang disebut pertama 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "TEMPAT HATI TENANG"
+  },
+  "approved": false,
+  "antre": 13,
+  "planned_at": "2026-12-29T17:40:00+07:00",
+  "comment": "Hal kecil apa yang bikin rumahmu terasa tenang? 🤍",
+  "en": {
+    "title": "What the Qur'an Says About Your Spouse: A Place of Peace #shorts",
+    "description": "Qur'an 30:21: spouses as a source of tranquillity, affection and mercy."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-053-satu-sifat-pasangan",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Kesal dengan Sifat Pasangan? Ini Pesan Rasulullah ﷺ",
+  "title": "Kesal dengan Sifat Pasangan? Ini Pesan Rasulullah ﷺ | Drack Bercerita #shorts",
+  "hook": "KESAL SAMA PASANGAN?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Ada satu sifat pasanganmu yang bikin kesal?",
+      "show": "Ada satu sifat pasanganmu yang bikin kesal?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "two cups of tea on a small table in a quiet warm living room, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Untuk ini, Rasulullah ﷺ meninggalkan pesan yang sangat adil.",
+      "show": "Untuk ini, Rasulullah ﷺ meninggalkan pesan yang sangat adil.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "warm evening light through a window of a simple home, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau bersabda: janganlah seorang mukmin membenci seorang mukminah.",
+      "show": "Beliau bersabda: janganlah seorang mukmin membenci seorang mukminah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. MUSLIM NO. 1469"
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau ia tidak suka satu sifatnya, ia akan rida dengan sifatnya yang lain.",
+      "show": "Kalau ia tidak suka satu sifatnya, ia akan rida dengan sifatnya yang lain.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "one wilted flower among many fresh flowers in a vase, soft light, cinematic original illustration, empty scene without people",
+        "a vase full of fresh flowers by a sunny window, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. MUSLIM NO. 1469"
+    },
+    {
+      "speaker": "n",
+      "say": "Ini tentang kekurangan sehari-hari, bukan tentang kekerasan.",
+      "show": "Ini tentang kekurangan sehari-hari, bukan tentang kekerasan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a messy bedroom chair with folded clothes, soft morning light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Mungkin ia lupa merapikan handuk. Tapi siapa yang menyiapkan makan saat kamu pulang?",
+      "show": "Mungkin ia lupa merapikan handuk. Tapi siapa yang menyiapkan makan saat kamu pulang?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a warm bowl of soup and rice on a wooden table with steam, evening, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, sebelum menegur, ingat dulu tiga kebaikannya.",
+      "show": "Malam ini, sebelum menegur, ingat dulu tiga kebaikannya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "three small candles glowing on a wooden table at night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim ke pasanganmu, lalu sebutkan satu sifat yang paling kamu syukuri.",
+      "show": "Kirim ke pasanganmu, lalu sebutkan satu sifat yang paling kamu syukuri.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "two pairs of sandals side by side at a house doorway, golden light, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/muslim:1468b",
+    "https://islamqa.org/hanafi/hadithanswers/122073/a-believing-male-should-not-hate-his-wife-due-to-one-evil-characteristic-of-hers/"
+  ],
+  "description": "Kesal dengan satu sifat pasangan? Rasulullah ﷺ mengingatkan agar suami tidak hanya melihat satu kekurangan istrinya.\n\nDalil:\n- HR. Muslim no. 1469, dari Abu Hurairah (di sunnah.com tercatat sebagai 1468b) https://sunnah.com/muslim:1468b\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "hadis tentang istri",
+    "suami istri dalam islam",
+    "nasihat pernikahan islam",
+    "sabar dengan pasangan",
+    "keluarga sakinah",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Pesannya cuma satu kalimat 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "KESAL SAMA PASANGAN?"
+  },
+  "approved": false,
+  "antre": 10,
+  "planned_at": "2026-12-26T17:40:00+07:00",
+  "comment": "Satu sifat pasanganmu yang paling kamu syukuri apa? 🤍",
+  "en": {
+    "title": "Annoyed by Your Spouse? The Prophet's ﷺ Advice #shorts",
+    "description": "A short reminder from Sahih Muslim 1469: do not judge your spouse by a single flaw. No depiction of the Prophet."
+  }
+}

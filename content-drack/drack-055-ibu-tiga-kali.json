@@ -1,0 +1,165 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-055-ibu-tiga-kali",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Kenapa Ibu Disebut Tiga Kali? Hadis Bakti kepada Orang Tua",
+  "title": "Kenapa Ibu Disebut Tiga Kali? Hadis Bakti kepada Orang Tua | Drack Bercerita #shorts",
+  "hook": "IBU DISEBUT TIGA KALI",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Siapa yang paling berhak atas baktimu?",
+      "show": "Siapa yang paling berhak atas baktimu?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an old family house with a lit window at dusk, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Seorang laki-laki datang kepada Rasulullah ﷺ dengan satu pertanyaan.",
+      "show": "Seorang laki-laki datang kepada Rasulullah ﷺ dengan satu pertanyaan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an ancient desert town path at sunset, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa yang paling berhak aku perlakukan dengan baik?",
+      "show": "Siapa yang paling berhak aku perlakukan dengan baik?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a single oil lamp glowing on a wooden table, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5971"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau menjawab: ibumu.",
+      "show": "Beliau menjawab: ibumu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old kitchen with a clay stove and warm steam, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5971"
+    },
+    {
+      "speaker": "n",
+      "say": "Kemudian siapa? Ibumu. Kemudian siapa lagi? Ibumu.",
+      "show": "Kemudian siapa? Ibumu. Kemudian siapa lagi? Ibumu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a worn sewing basket with colorful threads by a window, cinematic original illustration, empty scene without people",
+        "a simple dining table set with a home cooked meal, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Baru pada pertanyaan keempat, beliau menjawab: kemudian ayahmu.",
+      "show": "Baru pada pertanyaan keempat, beliau menjawab: kemudian ayahmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a pair of old work sandals beside a farm hat at a doorway, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5971"
+    },
+    {
+      "speaker": "n",
+      "say": "Ayah tetap berhak atas baktimu. Tapi ibu disebut tiga kali lebih dulu.",
+      "show": "Ayah tetap berhak atas baktimu. Tapi ibu disebut tiga kali lebih dulu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two old wooden chairs side by side on a porch, golden light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau ibumu masih ada, telepon hari ini. Kalau sudah tiada, kirimkan doa.",
+      "show": "Kalau ibumu masih ada, telepon hari ini. Kalau sudah tiada, kirimkan doa.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old telephone on a small table beside a window at dusk, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim ke saudaramu, supaya kalian ingat bersama.",
+      "show": "Kirim ke saudaramu, supaya kalian ingat bersama.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a warm lit family house at night under stars, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5971"
+  ],
+  "description": "Seorang laki-laki bertanya siapa yang paling berhak atas baktinya. Rasulullah ﷺ menyebut ibu tiga kali, lalu ayah.\n\nDalil:\n- HR. Bukhari no. 5971, dari Abu Hurairah https://sunnah.com/bukhari:5971\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "hadis tentang ibu",
+    "berbakti kepada orang tua",
+    "birrul walidain",
+    "ibumu ibumu ibumu",
+    "keluarga sakinah",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Jawabannya diulang tiga kali 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#160d06",
+    "bg2": "#5a3618",
+    "accent": "#f0c08a",
+    "hl": "#ffd98a"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "IBUMU. IBUMU. IBUMU."
+  },
+  "approved": false,
+  "antre": 12,
+  "planned_at": "2026-12-28T17:40:00+07:00",
+  "comment": "Kapan terakhir kamu menelepon ibumu? 🤍",
+  "en": {
+    "title": "Why Is Mother Mentioned Three Times? #shorts",
+    "description": "Sahih Bukhari 5971: your mother, your mother, your mother, then your father. No depiction of the Prophet."
+  }
+}

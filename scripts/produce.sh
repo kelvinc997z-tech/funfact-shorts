@@ -6,7 +6,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 C="$1"; ID=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$C")
 PY=${PYTHON:-python3}
-if [[ -n "${HOOK_EXPERIMENT_CHANNEL:-}" && -z "${2:-}" && "${PUBLISH_NOW:-}" != true ]]; then
+# Pembuka uji dipakai untuk run harian, dan untuk render di muka (--no-upload dengan PUBLISH_DATE).
+if [[ -n "${HOOK_EXPERIMENT_CHANNEL:-}" && "${PUBLISH_NOW:-}" != true && ( -z "${2:-}" || ( "$2" == --no-upload && -n "${PUBLISH_DATE:-}" ) ) ]]; then
   EXP_DAY=${PUBLISH_DATE:-$(TZ=Asia/Jakarta date +%F)}
   EXP_CONTENT="out/$ID.experiment.json"
   mkdir -p out
@@ -39,10 +40,14 @@ PYEOF
 case "$(jq -r '.style // empty' "$C")" in horror) COMP=FaktaSeram;; film) COMP=Film;; *) COMP=FunFact;; esac
 npx remotion render src/index.ts $COMP "out/$ID.mp4" --props="public/$ID/props.json" --codec=h264 --crf=20 --audio-bitrate=256k && ffmpeg -loglevel error -y -i "out/$ID.mp4" -c:v libx264 -crf 27 -preset slow -c:a copy -movflags +faststart "out/$ID.small.mp4" && mv "out/$ID.small.mp4" "out/$ID.mp4"
 node scripts/thumbnail.js "$C" "out/$ID.jpg"
+# ikut disimpan di artifact: waktu kata untuk subtitle, dan sidik jari naskah supaya hasil ini bisa dipakai ulang
+cp "public/$ID/props.json" "out/$ID.props.json"
+$PY scripts/render_key.py "$C" > "out/$ID.render-key"
 fi
 if [[ "${2:-}" != "--no-upload" ]]; then
   ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
-  [[ -f "public/$ID/props.json" ]] && ARGS+=(--props "../public/$ID/props.json")
+  if [[ -f "public/$ID/props.json" ]]; then ARGS+=(--props "../public/$ID/props.json")
+  elif [[ -f "out/$ID.props.json" ]]; then ARGS+=(--props "../out/$ID.props.json"); fi
   PUB=$(jq -r '.publish_at // empty' "$C")
   [[ -z "$PUB" && -n "${PUBLISH_AT_TIME:-}" ]] && PUB="$(TZ=Asia/Jakarta date +%F)T${PUBLISH_AT_TIME}:00+07:00"  # jadwal tayang harian (Drack: 17:40)
   # tanggal/jam pilihan dari dasbor (WIB); kosong = jadwal harian

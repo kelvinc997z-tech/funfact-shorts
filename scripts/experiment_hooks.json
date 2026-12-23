@@ -80,7 +80,7 @@
     ["Bagaimana Tambora mengubah cuaca dunia?", "Tambora volcano with a column of ash in a historical illustration, no people"]
   ],
   "2026-12-25-pulau-kemaro": [
-    ["Pulau ini ada di tengah Musi.", "recognizable small Kemaro Island viewed across the Musi river, picture without people"],
+    ["Konon, dua kekasih dimakamkan di pulau ini.", "small river island with a tall pagoda at dusk in mist, dark water, no people"],
     ["Kenapa Kemaro dikaitkan dengan dua kekasih?", "gentle ripples at dusk on the Musi river, no people"]
   ],
   "2026-12-26-suanggi-papua-maluku": [
@@ -88,7 +88,7 @@
     ["Apa akibat dituduh suanggi?", "quiet village doorway at dusk without people, documentary illustration"]
   ],
   "2026-12-27-manene-toraja": [
-    ["Kain baru disiapkan untuk leluhur.", "carefully folded cloth in front of a Torajan tongkonan, respectful illustration, no people"],
+    ["Di sini, pakaian leluhur diganti kain baru.", "carefully folded cloth in front of a Torajan tongkonan, respectful illustration, no people"],
     ["Kenapa pakaian leluhur diganti?", "Torajan tongkonan roofs in soft morning mist, respectful illustration, no people"]
   ],
   "2026-12-28-merapi-mbah-maridjan": [
@@ -96,7 +96,7 @@
     ["Kenapa Mbah Maridjan tetap di Merapi?", "Mount Merapi from a hillside village at dusk, no people"]
   ],
   "2026-12-29-gunung-kemukus": [
-    ["Tangga ini menuju makam Pangeran Samodro.", "illustration of the stone stairway at the Gunung Kemukus pilgrimage site, no people"],
+    ["Di bukit ini, sebuah ritual dilarang pemerintah.", "illustration of the stone stairway at the Gunung Kemukus pilgrimage site, no people"],
     ["Mengapa ziarah Kemukus jadi kontroversial?", "Gunung Kemukus hill shrouded in early morning fog, no people"]
   ],
   "2026-12-30-batu-menangis": [
@@ -165,6 +165,56 @@
     [
       "Satu hadiah ada di meja.",
       "one paper-wrapped gift between two empty chairs, no visible faces"
+    ]
+  ],
+  "drack-053-satu-sifat-pasangan": [
+    [
+      "Ada satu sifat pasanganmu yang bikin kesal?",
+      "two cups of tea on opposite sides of a small table, no visible faces"
+    ],
+    [
+      "Handuk basah tergeletak lagi di kasur.",
+      "a damp towel left on a neatly made bed, morning light, no visible faces"
+    ]
+  ],
+  "drack-054-tangis-bayi-saat-salat": [
+    [
+      "Pernah merasa bersalah saat anakmu menangis di masjid?",
+      "empty mosque prayer hall, tiny shoes near the entrance, no visible faces"
+    ],
+    [
+      "Tangisan bayi terdengar di tengah salat.",
+      "rows of empty prayer mats in a mosque, soft light, no visible faces"
+    ]
+  ],
+  "drack-055-ibu-tiga-kali": [
+    [
+      "Siapa yang paling berhak atas baktimu?",
+      "an old family house with one lit window at dusk, no visible faces"
+    ],
+    [
+      "Telepon dari ibu kembali diabaikan.",
+      "a phone glowing unanswered on a dark bedside table, blank screen, no visible faces"
+    ]
+  ],
+  "drack-056-pasangan-tempat-tenang": [
+    [
+      "Siapa yang membuat rumahmu terasa tenang?",
+      "a small house with warm lit windows in evening rain, no visible faces"
+    ],
+    [
+      "Pintu terbuka. Yang ditunggu akhirnya pulang.",
+      "a wooden front door opening with warm light spilling out at night, no visible faces"
+    ]
+  ],
+  "drack-057-jangan-berkata-ah": [
+    [
+      "Pernah menjawab orang tua dengan nada kesal?",
+      "an old armchair by a window with a knitted blanket, no visible faces"
+    ],
+    [
+      "Ibu menanyakan hal yang sama lagi.",
+      "an old teapot and two cups on a kitchen table, one chair pulled out, no visible faces"
     ]
   ]
 }

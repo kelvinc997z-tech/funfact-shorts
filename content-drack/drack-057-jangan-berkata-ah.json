@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-057-jangan-berkata-ah",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Jangan Berkata Ah kepada Orang Tua: Pesan Al-Qur'an",
+  "title": "Jangan Berkata Ah kepada Orang Tua: Pesan Al-Qur'an | Drack Bercerita #shorts",
+  "hook": "JANGAN BERKATA AH",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pernah menjawab orang tua dengan nada kesal?",
+      "show": "Pernah menjawab orang tua dengan nada kesal?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an old armchair by a window with a knitted blanket, soft light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Untuk orang tua, satu kata pendek pun dijaga oleh Al-Qur'an.",
+      "show": "Untuk orang tua, satu kata pendek pun dijaga oleh Al-Qur'an.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed ornate book on a wooden stand in soft light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bila salah satu atau keduanya sampai berusia lanjut dalam pemeliharaanmu, jangan katakan: ah.",
+      "show": "Bila salah satu atau keduanya sampai berusia lanjut dalam pemeliharaanmu, jangan katakan: ah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old walking stick leaning on a wooden chair, cinematic original illustration, empty scene without people",
+        "a pair of old reading glasses on a small table, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AL-ISRA : 23"
+    },
+    {
+      "speaker": "n",
+      "say": "Jangan membentak mereka. Ucapkanlah perkataan yang mulia.",
+      "show": "Jangan membentak mereka. Ucapkanlah perkataan yang mulia.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a warm quiet living room with old wooden furniture at dusk, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AL-ISRA : 23"
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu Allah mengajarkan sebuah doa.",
+      "show": "Lalu Allah mengajarkan sebuah doa.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "golden light rays breaking through clouds, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AL-ISRA : 24"
+    },
+    {
+      "speaker": "n",
+      "say": "Wahai Tuhanku, kasihilah keduanya, sebagaimana mereka mendidik aku waktu kecil.",
+      "show": "Wahai Tuhanku, kasihilah keduanya, sebagaimana mereka mendidik aku waktu kecil.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small wooden toy horse beside an old photo frame turned away, warm light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AL-ISRA : 24"
+    },
+    {
+      "speaker": "n",
+      "say": "Dulu kita juga bertanya hal yang sama, berkali-kali. Dan mereka tetap menjawab.",
+      "show": "Dulu kita juga bertanya hal yang sama, berkali-kali. Dan mereka tetap menjawab.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "children's crayons and paper on a wooden floor, sunlight, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Hari ini, jawab mereka sekali lagi. Dengan suara yang lembut.",
+      "show": "Hari ini, jawab mereka sekali lagi. Dengan suara yang lembut.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "two cups of tea on a porch table at golden hour, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://quran.com/17/23-24"
+  ],
+  "description": "Al-Qur'an melarang berkata ah dan membentak orang tua, lalu mengajarkan doa untuk mereka.\n\nDalil:\n- QS. Al-Isra 17:23–24 https://quran.com/17/23-24\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "surat al isra ayat 23",
+    "doa untuk orang tua",
+    "berbakti kepada orang tua",
+    "birrul walidain",
+    "keluarga sakinah",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Ada satu kata yang dilarang 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#0b1410",
+    "bg2": "#24503c",
+    "accent": "#a9e0c0",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "JANGAN BERKATA AH"
+  },
+  "approved": false,
+  "antre": 14,
+  "planned_at": "2026-12-30T17:40:00+07:00",
+  "comment": "Doa apa yang paling sering kamu baca untuk orang tuamu? 🤍",
+  "en": {
+    "title": "Do Not Even Say 'Uff' to Your Parents #shorts",
+    "description": "Qur'an 17:23-24 on speaking gently to ageing parents, and the prayer for them."
+  }
+}
