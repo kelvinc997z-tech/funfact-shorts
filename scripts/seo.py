@@ -19,19 +19,58 @@ MAX_TAGS = 480
 PROFILES = {
     "kokoh": {"channel_id": CHANNEL_ID, "niche": NICHE, "hashtags": "#faktaseram #misteri #shorts",
               "playlist_label": "Semua video horor", "content_dir": "content", "uploaded_dir": "uploaded",
-              "query": ["{s}", "{s} adalah", "fakta {s}", "misteri {s}", "{s} di"], "recent_style": "horror"},
+              "query": ["{s}", "{s} adalah", "fakta {s}", "misteri {s}", "{s} di"]},
     "drack": {"channel_id": "UCxQpoLT-tHXdXhsB86zvozQ",
               "niche": ["kisah nabi", "kisah para nabi", "kisah islami", "cerita islami", "kisah nabi dan rasul",
-                        "kisah dalam al quran", "ilmu pengetahuan", "fakta sains", "edukasi islami", "shorts"],
+                        "kisah dalam al quran", "edukasi islami", "shorts"],
+              # tag dan kueri riset mengikuti seri, supaya video doa tidak diberi tag kisah nabi atau sains
+              "series_niche": {
+                  "Keluarga Sakinah": ["keluarga sakinah", "keluarga islami", "rumah tangga islami", "hadis nabi",
+                                       "sunnah rasulullah", "nasihat islami", "kajian islam singkat", "shorts"],
+                  "Doa Harian": ["doa harian", "doa sehari hari", "doa dan artinya", "doa rasulullah",
+                                 "sunnah rasulullah", "kajian islam singkat", "shorts"],
+                  "Sunnah Harian": ["sunnah rasulullah", "sunnah nabi", "hadis nabi", "adab islami",
+                                    "nasihat islami", "kajian islam singkat", "shorts"],
+                  "Gaya Hidup Nabi": ["sunnah rasulullah", "sunnah nabi", "hadis nabi", "adab islami", "thaharah",
+                                      "kajian islam singkat", "shorts"],
+                  "Ilmu di Zaman Nabi": ["ilmu di zaman nabi", "kisah nabi", "islam dan sains", "kisah islami",
+                                         "edukasi islami", "shorts"]},
+              "series_query": ["{s}", "{s} dalam islam", "{s} menurut islam", "hadis {s}", "{s} rasulullah"],
               "hashtags": "#kisahnabi #kisahislami #shorts", "playlist_label": "Semua kisah",
               "content_dir": "content-drack", "uploaded_dir": "uploaded-drack",
-              "query": ["{s}", "kisah {s}", "cerita {s}", "{s} adalah", "{s} dalam al quran"], "recent_style": None},
+              "query": ["{s}", "kisah {s}", "cerita {s}", "{s} adalah", "{s} dalam al quran"]},
 }
 GENERIC |= set("kisah nabi para rasul islami cerita al quran quran sains ilmu pengetahuan edukasi singkat lengkap".split())
 
 
 def profile(c):
     return PROFILES.get(c.get("channel", "kokoh"), PROFILES["kokoh"])
+
+
+def niche(c):
+    pr = profile(c)
+    return pr.get("series_niche", {}).get(c.get("series"), pr["niche"])
+
+
+def queries(c):
+    pr = profile(c)
+    return pr["series_query"] if c.get("series") in pr.get("series_niche", {}) else pr["query"]
+
+
+# kata pendek yang boleh ada di frasa pencarian walau tidak ada di naskah
+SHORT_OK = set("di ke al an ar as az ya ia vs".split())
+
+
+def relevant(k, text):
+    """Frasa pencarian hanya dipakai kalau semua kata pentingnya ada di naskah. Kata pendek dan angka yang tidak
+    dikenal ("tambora ul", "tambora g4"), tagar, dan kata berulang ("sumbawa sumbawa") ditolak."""
+    ws = _words(k)
+    if not ws or "#" in k or len(set(ws)) != len(ws):
+        return False
+    if any(w not in text and w not in SHORT_OK for w in ws if len(w) <= 2 or w.isdigit()):
+        return False
+    important = [w for w in ws if w not in GENERIC and len(w) > 2]
+    return bool(important) and all(w in text for w in important)
 
 
 def _words(s):
@@ -49,7 +88,7 @@ def subjects(c):
     subs = [slug] + [t for t in c.get("tags", [])[:6] if len(t) > 3]
     seen, out = set(), []
     for s in subs:
-        if s.lower() not in seen and not any(g == s.lower() for g in profile(c)["niche"]):
+        if s.lower() not in seen and not any(g == s.lower() for g in niche(c)):
             seen.add(s.lower()); out.append(s)
     return out[:3]
 
@@ -63,20 +102,19 @@ def research(c):
     text = set(_words(content_text(c)))
     score = {}
     for s in subjects(c):
-        for q in [t.format(s=s) for t in profile(c)["query"]]:
+        for q in [t.format(s=s) for t in queries(c)]:
             for rank, sug in enumerate(suggest(q)):
                 k = sug.lower().strip()
                 if any(b in k for b in BLOCK):
                     continue
-                important = [w for w in _words(k) if w not in GENERIC and len(w) > 2]
-                if important and all(w in text for w in important):  # jujur: semua kata penting ada di konten
+                if relevant(k, text):  # jujur: semua kata penting ada di konten
                     score[k] = score.get(k, 0) + 10 - rank
     return [k for k, _ in sorted(score.items(), key=lambda x: -x[1])]
 
 
 def build_tags(c, extra=None):
     tags, total = [], 0
-    for t in list(c.get("tags", [])) + list(extra or []) + profile(c)["niche"]:
+    for t in list(c.get("tags", [])) + list(extra or []) + niche(c):
         t = t.strip().lower()
         if not t or t in tags or any(b in t for b in BLOCK) or len(t) > 60:
             continue
@@ -87,25 +125,21 @@ def build_tags(c, extra=None):
     return tags
 
 
-def recent_videos(cur_id, n=3, pr=None):
-    pr = pr or PROFILES["kokoh"]
+def recent_videos(c, n=3):
+    """Video terkait: seri yang sama dulu, lalu yang terbaru menurut tanggal tayang."""
+    pr = profile(c)
     root = os.path.join(os.path.dirname(__file__), "..")
     out = []
-    for f in sorted(glob.glob(os.path.join(root, pr["uploaded_dir"], "*.txt")), reverse=True):
+    for f in glob.glob(os.path.join(root, pr["uploaded_dir"], "*.txt")):
         vid = os.path.basename(f)[:-4]
         cf = os.path.join(root, pr["content_dir"], vid + ".json")
-        if vid == cur_id or not os.path.exists(cf):
+        rec = open(f).read().split()
+        if vid == c["id"] or not os.path.exists(cf) or not rec or not rec[0].startswith("http"):
             continue
-        url = open(f).read().split()[0]
-        c = json.load(open(cf))
-        if pr["recent_style"] and c.get("style") != pr["recent_style"]:
-            continue
-        if not open(f).read().startswith("http"):
-            continue
-        out.append((re.sub(r"\s*#\w+", "", c["title"]).strip(), url))
-        if len(out) >= n:
-            break
-    return out
+        o = json.load(open(cf))
+        same = bool(c.get("series")) and o.get("series") == c.get("series")
+        out.append((same, rec[1] if len(rec) > 1 else "", vid, re.sub(r"\s*#\w+", "", o["title"]).strip(), rec[0]))
+    return [(t, u) for *_, t, u in sorted(out, reverse=True)[:n]]
 
 
 def build_description(c, playlist_id=None):
@@ -123,7 +157,7 @@ def build_description(c, playlist_id=None):
     body = "\n".join(lines).rstrip()
     extra = []
     pr = profile(c)
-    rv = recent_videos(c["id"], pr=pr)
+    rv = recent_videos(c)
     if rv:
         extra.append("▶️ Tonton juga:\n" + "\n".join(f"• {t}: {u}" for t, u in rv))
     if playlist_id:
@@ -131,6 +165,22 @@ def build_description(c, playlist_id=None):
     extra.append(f"🔔 Subscribe biar nggak ketinggalan: https://www.youtube.com/channel/{pr['channel_id']}?sub_confirmation=1")
     out = body + "\n\n" + "\n\n".join(extra) + ("\n\n" + tags_line if tags_line else "")
     return out[:4900]
+
+
+PLAYLISTS = {
+    "Kisah Para Nabi": "Kisah para nabi dari Al-Qur'an dan hadis, singkat dan lengkap dengan rujukan ayatnya.",
+    "Keluarga Sakinah": "Adab suami istri, orang tua, dan anak menurut Al-Qur'an dan hadis, lengkap dengan nomor hadisnya.",
+    "Doa Harian": "Doa sehari-hari dari Al-Qur'an, Rasulullah \ufdfa, dan para sahabat, dengan bacaan, arti, dan rujukannya.",
+    "Sunnah Harian": "Sunnah Rasulullah \ufdfa yang mudah diamalkan setiap hari, lengkap dengan nomor hadisnya.",
+    "Gaya Hidup Nabi": "Kebiasaan Rasulullah \ufdfa sehari-hari menurut hadis, lengkap dengan rujukannya.",
+    "Ilmu di Zaman Nabi": "Ilmu dan teknologi di zaman para nabi, dari Al-Qur'an dan sejarah.",
+}
+
+
+def playlist_description(c, name):
+    if c.get("channel") == "drack":
+        return PLAYLISTS.get(name, "Kisah dan ilmu Islam singkat dengan rujukan Al-Qur'an dan hadis.") + " Video baru setiap hari pukul 17.40 WIB."
+    return "Kumpulan fakta seram dan misteri nyata. Video baru setiap hari jam 21.00 WIB."
 
 
 def find_playlist(youtube, name="Fakta Seram"):

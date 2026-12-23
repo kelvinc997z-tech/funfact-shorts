@@ -38,6 +38,13 @@ Dibuat otomatis oleh `scripts/gen_images.py`; gaya "cinematic horror film still,
 - **Fakta seram**: fenomena/makhluk/tempat nyata, diceritakan seperti dokumenter horor.
 - **Kisah horor**: kisah NYATA terdokumentasi yang menyeramkan atau misterius (insiden, hilangnya kapal/orang, tempat terbengkalai, eksperimen ganjil) dengan sumber tepercaya; atau legenda/cerita rakyat yang JELAS disebut legenda ("konon", "menurut legenda") dan diakhiri fakta yang diketahui. Tanpa gore, tanpa merendahkan korban, tanpa menuduh orang nyata.
 
+### Judul (SEO)
+- Mulai dengan frasa yang benar-benar diketik orang (`python scripts/keywords.py "topik"`), baru sudut ceritanya. Contoh: "Hak Tetangga dalam Islam: Sebesar Apa?".
+- Maksimal sekitar 55 karakter sebelum `#shorts`. Jangan menambah nama channel di judul (sudah tampil di bawah video).
+- Kalimat pertama deskripsi mengulang topik itu dengan wajar. Isi `comment` dan `en` di setiap naskah.
+- Drack: `playlist` mengikuti seri (Keluarga Sakinah, Doa Harian, Sunnah Harian, Kisah Para Nabi).
+- Video yang sudah tayang: ubah naskahnya di repo, lalu jalankan workflow `seo-apply.yml` (pratinjau dulu, baru `apply`).
+
 ### SEO otomatis saat upload (scripts/seo.py)
 Uploader otomatis menambah tag dari riset kata kunci (hanya frasa yang semua kata pentingnya ada di naskah), tag niche channel, tautan "Tonton juga", playlist, link subscribe, dan #shorts. Jangan menaruh nama film/serial/game/merek di tags (dianggap menyesatkan).
 

@@ -117,7 +117,7 @@ def srt_from_props(props_path):
 
 def extras(youtube, vid, args, content):
     """Langkah SEO tambahan; butuh izin youtube.force-ssl. Dilewati dengan aman kalau izin belum ada."""
-    import io
+    import io, seo
     from googleapiclient.http import MediaIoBaseUpload
     def safe(name, fn):
         try:
@@ -138,7 +138,7 @@ def extras(youtube, vid, args, content):
             pl = next((x["id"] for x in pls if x["snippet"]["title"] == args.playlist), None)
             if not pl:
                 pl = youtube.playlists().insert(part="snippet,status", body={"snippet": {"title": args.playlist,
-                     "description": "Kumpulan fakta seram dan misteri nyata. Video baru setiap hari jam 21.00 WIB.", "defaultLanguage": "id"},
+                     "description": seo.playlist_description(content, args.playlist), "defaultLanguage": "id"},
                      "status": {"privacyStatus": "public"}}).execute()["id"]
                 time.sleep(5)  # playlist baru butuh waktu sebelum bisa diisi (409)
             youtube.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl,

@@ -1,0 +1,49 @@
+name: Terapkan SEO ke YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Channel
+        type: choice
+        options: [drack, kokoh]
+        default: drack
+      ids:
+        description: ID naskah yang sudah tayang, dipisah koma
+        type: string
+      teks_channel:
+        description: Perbarui deskripsi dan kata kunci channel
+        type: boolean
+        default: false
+      apply:
+        description: Terapkan (kalau tidak dicentang hanya pratinjau)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: seo-apply
+  cancel-in-progress: false
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - name: Bandingkan lalu terapkan
+        env:
+          CHANNEL: ${{ inputs.channel }}
+          IDS: ${{ inputs.ids }}
+          TEKS: ${{ inputs.teks_channel }}
+          APPLY: ${{ inputs.apply }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ inputs.channel == 'drack' && secrets.YT_REFRESH_TOKEN_DRACK || secrets.YT_REFRESH_TOKEN }}
+        run: |
+          ARGS=(--channel "$CHANNEL" --ids "$IDS")
+          [ "$TEKS" = true ] && ARGS+=(--teks-channel)
+          [ "$APPLY" = true ] && ARGS+=(--apply)
+          python scripts/seo_apply.py "${ARGS[@]}"
