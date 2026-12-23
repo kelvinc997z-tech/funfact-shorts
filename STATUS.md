@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 20.42 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 21.55 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -43,7 +43,9 @@ Catatan:
 - Render tanpa upload untuk tanggal tertentu: jalankan workflow dengan `id`, `upload=false`, dan `publish_date=YYYY-MM-DD`. Pembuka uji A/B hari itu ikut dipakai. Render tes tidak memakai kunci upload, jadi boleh beberapa sekaligus.
 - Run harian mencari artifact dengan nama ID yang sama (`scripts/find_render.sh`). Kalau sidik jari naskah dan pembukanya persis sama (`scripts/render_key.py`), video itu langsung diunggah tanpa kredit ElevenLabs dan tanpa render ulang. Kalau tidak sama, alur biasa (render ulang).
 - Mengubah `say`, `show`, `shots`, `hook`, `theme`, atau `thumbnail` membuat hasil render lama tidak dipakai. Judul, deskripsi, tag, `antre`, dan `approved` boleh diubah.
-- Artifact disimpan 14 hari.
+- Artifact disimpan 14 hari (Drack yang baru 30 hari).
+- **Thumbnail:** `scripts/thumbnail.js` tidak lagi menggambar siluet untuk kisah nabi (aturan channel), dan judul panjang otomatis dikecilkan supaya tidak terpotong. Thumbnail terbaru video terjadwal ada di `site/thumbs/`; saat memakai hasil render lama, `produce.sh --upload-only` mengganti thumbnail bawaan dengan yang di folder itu selama sidik jari naskahnya sama (`site/thumbs/kunci.json`).
+- Cover buatan khusus untuk Shorts yang sudah tayang ada di `site/covers/` dan dipasang lewat workflow `drack-covers.yml`. Enam yang gagal 21 Des (039, 042 sampai 046) sudah diterima YouTube 23 Des sekitar 21.45 WIB.
 - **Video tanpa gambar:** sebagian runner GitHub tidak punya bf16 bawaan, jadi gambar AI tidak selesai dalam 25 menit dan video tetap diunggah dengan layar hitam. Sejak 23 Des `gen_images.py` memakai fp32 di prosesor seperti itu, gambar dibuat sebelum narasi, dan `produce.sh` berhenti (tidak render, tidak unggah) kalau ada gambar yang kurang.
 - Prompt gambar Drack: hindari meja makan (`dining table`, `glass`), hasilnya sering menampilkan gelas mirip gelas anggur.
 - Dasbor: kalender Kokoh sekarang mengikuti tanggal di nama file (`scripts/build_dash_data.py`). Sebelumnya naskah yang terlewat (Alas Purwo) menggeser semua jadwal Kokoh satu hari.
@@ -149,7 +151,7 @@ Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama ya
 
 Pengguna minta 23 Des: Natal untuk 24 Des, petir dan banjir, serta 14 naskah baru. Menyisipkan dua video menggeser 051 sampai 057 tepat dua hari, jadi giliran uji A/B-nya sama dan hasil render lama tetap cocok (sudah dicek dengan `render_key.py`). Artifact render itu kedaluwarsa 6 Jan 2027.
 Naskah 058 sampai 073 disetujui pengguna lewat chat 23 Des ("kalau bisa kamu sudah render semua dan sudah jadwalkan"). Artifact render Drack yang baru disimpan 30 hari.
-Render 059, 063, 064, 065, 072 diulang 23 Des malam tanpa kredit ElevenLabs: petir memakai gaya gelap (`"img_style": "badai"` di `scripts/gen_images.py`), gelas mirip gelas anggur dan perahu bersiluet orang diganti. Hasil baru hanya cocok dengan naskah yang sudah memuat perubahan itu; selama belum ada di `main`, run harian memakai render lama.
+Render 059, 063, 064, 065, 072 diulang 23 Des malam tanpa kredit ElevenLabs: petir memakai gaya gelap (`"img_style": "badai"` di `scripts/gen_images.py`), gelas mirip gelas anggur dan perahu bersiluet orang diganti. Digabung ke `main` 23 Des sekitar 21.42 WIB atas persetujuan pengguna.
 Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/reuse_audio.py`); paksa suara baru dengan `FRESH_AUDIO=1`.
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
@@ -201,7 +203,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
 | 6 | Kuota ElevenLabs | Dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
-| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam dihapus pengguna di YouTube Studio dan diganti versi baru 23 Des. |
+| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam (TYKrIkX-cyQ) **masih publik** saat dicek 23 Des 21.44 WIB, bersamaan dengan versi baru (8z9bJn9gxTk). Perlu dihapus pengguna di YouTube Studio. Cover Drack 048 dan 050 menunggu persetujuan pengguna. |
 
 ## 7. Kuota YouTube API
 

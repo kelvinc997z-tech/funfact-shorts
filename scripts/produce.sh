@@ -50,6 +50,11 @@ cp "public/$ID/props.json" "out/$ID.props.json"
 $PY scripts/render_key.py "$C" > "out/$ID.render-key"
 fi
 if [[ "${2:-}" != "--no-upload" ]]; then
+  # thumbnail yang sudah diperbaiki di repo menggantikan thumbnail bawaan render lama, selama naskahnya masih sama
+  if [[ "${2:-}" == "--upload-only" && -s "site/thumbs/$ID.jpg" && -s "out/$ID.render-key" ]] \
+    && [[ "$(jq -r --arg i "$ID" '.[$i] // empty' site/thumbs/kunci.json 2>/dev/null)" == "$(cat "out/$ID.render-key")" ]]; then
+    cp "site/thumbs/$ID.jpg" "out/$ID.jpg"; echo "Thumbnail dari site/thumbs dipakai."
+  fi
   ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
   if [[ -f "public/$ID/props.json" ]]; then ARGS+=(--props "../public/$ID/props.json")
   elif [[ -f "out/$ID.props.json" ]]; then ARGS+=(--props "../out/$ID.props.json"); fi
