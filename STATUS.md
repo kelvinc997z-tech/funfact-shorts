@@ -4,11 +4,11 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 18.30 WIB, branch `claude/drack-klip-stok`.
-Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Belum digabung ke `main`: menunggu persetujuan pengguna.**
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 19.15 WIB, branch `claude/drack-klip-stok`.
+Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
 
-Data di bawah dicek per 23 Des 2026 sekitar 18.30 WIB.
+Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.
 
 ---
 
@@ -37,12 +37,14 @@ Catatan:
 - Suara yang dipakai: `eESTQeTcGUli0jYysKtx` (Senandika). Kalau itu suara dari Voice Library, suara itu harus ditambahkan dulu ke "My Voices" di akun ElevenLabs cadangan, kalau tidak pembuatan narasi gagal. Uji dulu dengan run manual `upload=false`.
 - Kartu kuota di dasbor hanya membaca kunci utama.
 
-## 2c. Render di muka (23 Des, branch `claude/drack-klip-stok`)
+## 2c. Render di muka (23 Des)
 
 - Render tanpa upload untuk tanggal tertentu: jalankan workflow dengan `id`, `upload=false`, dan `publish_date=YYYY-MM-DD`. Pembuka uji A/B hari itu ikut dipakai. Render tes tidak memakai kunci upload, jadi boleh beberapa sekaligus.
 - Run harian mencari artifact dengan nama ID yang sama (`scripts/find_render.sh`). Kalau sidik jari naskah dan pembukanya persis sama (`scripts/render_key.py`), video itu langsung diunggah tanpa kredit ElevenLabs dan tanpa render ulang. Kalau tidak sama, alur biasa (render ulang).
 - Mengubah `say`, `show`, `shots`, `hook`, `theme`, atau `thumbnail` membuat hasil render lama tidak dipakai. Judul, deskripsi, tag, `antre`, dan `approved` boleh diubah.
 - Artifact disimpan 14 hari.
+- **Video tanpa gambar:** sebagian runner GitHub tidak punya bf16 bawaan, jadi gambar AI tidak selesai dalam 25 menit dan video tetap diunggah dengan layar hitam. Sejak 23 Des `gen_images.py` memakai fp32 di prosesor seperti itu, gambar dibuat sebelum narasi, dan `produce.sh` berhenti (tidak render, tidak unggah) kalau ada gambar yang kurang.
+- Prompt gambar Drack: hindari meja makan (`dining table`, `glass`), hasilnya sering menampilkan gelas mirip gelas anggur.
 - Dasbor: kalender Kokoh sekarang mengikuti tanggal di nama file (`scripts/build_dash_data.py`). Sebelumnya naskah yang terlewat (Alas Purwo) menggeser semua jadwal Kokoh satu hari.
 - Klip Mixkit hanya boleh yang berlisensi "Stock Video Free" (yang "Restricted" dilarang untuk YouTube), dan Mixkit melarang unduhan massal otomatis.
 
@@ -108,12 +110,12 @@ Kolom "Render" = hasil render sudah tersimpan sebagai artifact dan akan dipakai 
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
 |---|---|---|---|---|
-| 24 Des | 2026-12-24-tambora-1815 | B | Bagaimana Tambora mengubah cuaca dunia? | belum |
-| 25 Des | 2026-12-25-pulau-kemaro | A | Konon, dua kekasih dimakamkan di pulau ini. | belum |
+| 24 Des | 2026-12-24-tambora-1815 | B | Bagaimana Tambora mengubah cuaca dunia? | siap |
+| 25 Des | 2026-12-25-pulau-kemaro | A | Konon, dua kekasih dimakamkan di pulau ini. | siap |
 | 26 Des | 2026-12-26-suanggi-papua-maluku | B | Apa akibat dituduh suanggi? | belum |
-| 27 Des | 2026-12-27-manene-toraja | A | Di sini, pakaian leluhur diganti kain baru. | belum |
+| 27 Des | 2026-12-27-manene-toraja | A | Di sini, pakaian leluhur diganti kain baru. | siap |
 | 28 Des | 2026-12-28-merapi-mbah-maridjan | B | Kenapa Mbah Maridjan tetap di Merapi? | belum |
-| 29 Des | 2026-12-29-gunung-kemukus | A | Di bukit ini, sebuah ritual dilarang pemerintah. | belum |
+| 29 Des | 2026-12-29-gunung-kemukus | A | Di bukit ini, sebuah ritual dilarang pemerintah. | siap |
 | 30 Des | 2026-12-30-batu-menangis | B | Kenapa batu ini disebut menangis? | belum |
 
 ### Kokoh Klepon, 31 Des dan seterusnya (belum dirender)
@@ -146,12 +148,12 @@ Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama ya
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
 |---|---|---|---|---|
-| 24 Des | drack-051-redakan-marah-di-rumah | B | Suara meninggi di meja makan. | belum |
-| 25 Des | drack-052-adil-memberi-hadiah-anak | A | Pernah bingung membagi hadiah anak? | belum |
-| 26 Des | drack-053-satu-sifat-pasangan | B | Handuk basah tergeletak lagi di kasur. | belum |
-| 27 Des | drack-054-tangis-bayi-saat-salat | A | Pernah merasa bersalah saat anakmu menangis di masjid? | belum |
-| 28 Des | drack-055-ibu-tiga-kali | B | Telepon dari ibu kembali diabaikan. | belum |
-| 29 Des | drack-056-pasangan-tempat-tenang | A | Siapa yang membuat rumahmu terasa tenang? | belum |
+| 24 Des | drack-051-redakan-marah-di-rumah | B | Suara meninggi di meja makan. | siap |
+| 25 Des | drack-052-adil-memberi-hadiah-anak | A | Pernah bingung membagi hadiah anak? | siap |
+| 26 Des | drack-053-satu-sifat-pasangan | B | Handuk basah tergeletak lagi di kasur. | siap |
+| 27 Des | drack-054-tangis-bayi-saat-salat | A | Pernah merasa bersalah saat anakmu menangis di masjid? | siap |
+| 28 Des | drack-055-ibu-tiga-kali | B | Telepon dari ibu kembali diabaikan. | siap |
+| 29 Des | drack-056-pasangan-tempat-tenang | A | Siapa yang membuat rumahmu terasa tenang? | siap |
 | 30 Des | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | belum |
 
 Setelah itu: drack-004f-nabi-ibrahim, 004g-nabi-yunus, 005 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
@@ -173,7 +175,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 
 ## 6. Masalah terbuka
 
-| No | Masalah | Status per 23 Des 18.30 WIB |
+| No | Masalah | Status per 23 Des 19.15 WIB |
 |---|---|---|
 | 1 | Mary Celeste dua kali di antrean (3 dan 16 Jan) | Belum diubah, menunggu keputusan mana yang dipertahankan. |
 | 2 | Fakta yang belum terverifikasi | Tambora 2004: **sudah dicek** (URI, Prof. Haraldur Sigurdsson). Merapi: urutan usia Mbah Maridjan **diperbaiki** (diangkat 1982, usia 83 pada 2010). Kamar 308 dan Sukhoi sudah tayang; sumbernya masih Wikipedia. |
@@ -182,6 +184,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
 | 6 | Kuota ElevenLabs | Dasbor 23 Des 16.38 WIB: terpakai 6.406 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
+| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna. Leak Bali versi hitam dihapus pengguna di YouTube Studio dan diganti versi baru 23 Des. |
 
 ## 7. Kuota YouTube API
 
