@@ -1,0 +1,152 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-070-berkata-baik-atau-diam",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Berkata Baik atau Diam: Pesan Sebelum Menekan Kirim",
+  "title": "Berkata Baik atau Diam: Pesan Sebelum Menekan Kirim | Drack Bercerita #shorts",
+  "hook": "JANGAN DIKIRIM DULU",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Pesan marah itu sudah diketik. Tinggal dikirim.",
+      "show": "Pesan marah itu sudah diketik. Tinggal dikirim.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a glowing smartphone on a dark desk at night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Berhenti sebentar. Ingat satu pesan Rasulullah ﷺ.",
+      "show": "Berhenti sebentar. Ingat satu pesan Rasulullah ﷺ.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.",
+      "show": "Siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a calm lake reflecting a starry night sky, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6018"
+    },
+    {
+      "speaker": "n",
+      "say": "Pilihannya cuma dua: baik, atau diam.",
+      "show": "Pilihannya cuma dua: baik, atau diam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two wooden doors side by side, one softly lit, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Itu juga berlaku di grup keluarga dan kolom komentar.",
+      "show": "Itu juga berlaku di grup keluarga dan kolom komentar.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a laptop and a phone on a messy desk, dim blue light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Sebelum mengirim, tanya: ini kebaikan, atau cuma pelampiasan?",
+      "show": "Sebelum mengirim, tanya: ini kebaikan, atau cuma pelampiasan?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a paper letter beside an ink pen, candle light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau ragu, simpan dulu. Besok pagi, baca lagi.",
+      "show": "Kalau ragu, simpan dulu. Besok pagi, baca lagi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed notebook on a desk at dawn, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas orang yang tinggal paling dekat denganmu.",
+      "show": "Subscribe, besok kita bahas orang yang tinggal paling dekat denganmu.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "neighboring houses with warm porch lights at dusk, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6018"
+  ],
+  "description": "Satu pesan Rasulullah ﷺ yang terasa sangat dekat dengan grup keluarga dan kolom komentar hari ini.\n\nDalil:\n- HR. Bukhari no. 6018, dari Abu Hurairah https://sunnah.com/bukhari:6018\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "berkata baik atau diam",
+    "hadis menjaga lisan",
+    "menjaga lisan",
+    "adab media sosial",
+    "adab berkomentar",
+    "sunnah nabi",
+    "hadis bukhari",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Pilihannya cuma dua",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#080c1a",
+    "bg2": "#1d2f5c",
+    "accent": "#9fc0ff",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "JANGAN DIKIRIM DULU"
+  },
+  "approved": false,
+  "antre": 25,
+  "planned_at": "2027-01-12T17:40:00+07:00",
+  "comment": "Pernah menyesal setelah menekan kirim?",
+  "en": {
+    "title": "Speak Good or Stay Silent #shorts",
+    "description": "From Sahih al-Bukhari 6018, for every message before you press send. No depiction of the Prophet."
+  }
+}

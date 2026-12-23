@@ -1,0 +1,153 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-061-dua-nikmat-tertipu",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Dua Nikmat yang Membuat Banyak Orang Tertipu",
+  "title": "Dua Nikmat yang Membuat Banyak Orang Tertipu | Drack Bercerita #shorts",
+  "hook": "DUA NIKMAT YANG MENIPU",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Berapa jam kamu habiskan di layar hari ini?",
+      "show": "Berapa jam kamu habiskan di layar hari ini?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a glowing smartphone lying on a dark bedside table at night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ menyebut dua nikmat yang membuat banyak orang tertipu.",
+      "show": "Rasulullah ﷺ menyebut dua nikmat yang membuat banyak orang tertipu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6412"
+    },
+    {
+      "speaker": "n",
+      "say": "Dua nikmat itu adalah kesehatan dan waktu luang.",
+      "show": "Dua nikmat itu adalah kesehatan dan waktu luang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an hourglass with falling sand beside a bowl of fresh fruit, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6412"
+    },
+    {
+      "speaker": "n",
+      "say": "Keduanya terasa biasa, sampai salah satunya hilang.",
+      "show": "Keduanya terasa biasa, sampai salah satunya hilang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an empty hospital corridor with soft morning light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Selagi sehat, kita merasa masih ada besok. Selagi luang, kita merasa masih lama.",
+      "show": "Selagi sehat, kita merasa masih ada besok. Selagi luang, kita merasa masih lama.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old brass clock on a wall, long evening shadows, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Coba hitung: siapa yang bisa kamu temui, selagi masih sempat?",
+      "show": "Coba hitung: siapa yang bisa kamu temui, selagi masih sempat?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two empty chairs on a wooden porch at golden hour, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, tukar setengah jam layar dengan satu kebaikan.",
+      "show": "Malam ini, tukar setengah jam layar dengan satu kebaikan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a phone turned face down beside a warm lamp and an ornate closed book, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas yang dibaca Nabi ﷺ sebelum tidur.",
+      "show": "Subscribe, besok kita bahas yang dibaca Nabi ﷺ sebelum tidur.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a neat simple bed in a dim room with moonlight through the window, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6412"
+  ],
+  "description": "Sehat dan punya waktu luang sering terasa biasa. Rasulullah ﷺ mengingatkan, justru di dua nikmat itu banyak orang tertipu.\n\nDalil:\n- HR. Bukhari no. 6412, dari Ibnu Abbas https://sunnah.com/bukhari:6412\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "dua nikmat",
+    "nikmat sehat dan waktu luang",
+    "waktu luang dalam islam",
+    "menghargai waktu",
+    "kecanduan hp",
+    "sunnah nabi",
+    "hadis bukhari",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Dua-duanya mungkin sedang kamu punya",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#080c1a",
+    "bg2": "#1d2f5c",
+    "accent": "#9fc0ff",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "DUA NIKMAT YANG MENIPU"
+  },
+  "approved": false,
+  "antre": 16,
+  "planned_at": "2027-01-03T17:40:00+07:00",
+  "comment": "Hari ini waktu luangmu paling banyak habis untuk apa?",
+  "en": {
+    "title": "Two Blessings Many People Waste #shorts",
+    "description": "From Sahih al-Bukhari 6412: health and free time. No depiction of the Prophet."
+  }
+}

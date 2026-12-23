@@ -1,0 +1,154 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-069-batas-saling-diam",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Batas Saling Diam Menurut Rasulullah ﷺ",
+  "title": "Batas Saling Diam Menurut Rasulullah ﷺ | Drack Bercerita #shorts",
+  "hook": "SUDAH BERAPA HARI DIAM?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Sudah berapa hari kalian saling diam?",
+      "show": "Sudah berapa hari kalian saling diam?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "two empty chairs facing away from each other in a dim room, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ memberi batas: tidak halal mendiamkan saudara lebih dari tiga malam.",
+      "show": "Rasulullah ﷺ memberi batas: tidak halal mendiamkan saudara lebih dari tiga malam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "three candles on a wooden table, one almost burned out, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6077"
+    },
+    {
+      "speaker": "n",
+      "say": "Bertemu, lalu yang satu berpaling, dan yang lain juga berpaling.",
+      "show": "Bertemu, lalu yang satu berpaling, dan yang lain juga berpaling.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a road splitting into two directions in the fog, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6077"
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa yang terbaik dari keduanya? Yang lebih dulu memberi salam.",
+      "show": "Siapa yang terbaik dari keduanya? Yang lebih dulu memberi salam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an open wooden door with warm light spilling onto a dark street, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6077"
+    },
+    {
+      "speaker": "n",
+      "say": "Bukan yang menang berdebat.",
+      "show": "Bukan yang menang berdebat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an empty debate table with two chairs, dim light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Gengsi berkata: tunggu dia dulu. Hadis ini berkata: kamu dulu.",
+      "show": "Gengsi berkata: tunggu dia dulu. Hadis ini berkata: kamu dulu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a phone on a dark table with soft light beside it, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu kalimat cukup untuk memulai: Assalamu'alaikum.",
+      "show": "Satu kalimat cukup untuk memulai: Assalamu'alaikum.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "sunrise light entering a quiet living room, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas pesan yang sebaiknya tidak jadi dikirim.",
+      "show": "Subscribe, besok kita bahas pesan yang sebaiknya tidak jadi dikirim.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a smartphone lying on a wooden desk at night, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6077"
+  ],
+  "description": "Saling diam ada batasnya. Rasulullah ﷺ juga menyebut siapa yang terbaik di antara dua orang yang sedang berselisih.\n\nDalil:\n- HR. Bukhari no. 6077, dari Abu Ayyub Al-Anshari https://sunnah.com/bukhari:6077\n\nHadis ini tentang perselisihan biasa. Menjaga jarak dari orang yang membahayakanmu adalah urusan yang berbeda.\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "mendiamkan saudara",
+    "hadis tiga hari",
+    "saling diam dalam islam",
+    "cara berbaikan",
+    "memaafkan",
+    "keluarga sakinah",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Yang terbaik bukan yang menang",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#080c1a",
+    "bg2": "#1d2f5c",
+    "accent": "#9fc0ff",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "SUDAH BERAPA HARI DIAM?"
+  },
+  "approved": false,
+  "antre": 24,
+  "planned_at": "2027-01-11T17:40:00+07:00",
+  "comment": "Lebih sulit mana: minta maaf, atau menyapa duluan?",
+  "en": {
+    "title": "How Long Can Two Muslims Stop Talking? #shorts",
+    "description": "From Sahih al-Bukhari 6077: no more than three nights, and the better one greets first. No depiction of the Prophet."
+  }
+}

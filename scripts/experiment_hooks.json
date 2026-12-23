@@ -216,5 +216,33 @@
       "Ibu menanyakan hal yang sama lagi.",
       "an old teapot and two cups on a kitchen table, one chair pulled out, no visible faces"
     ]
+  ],
+  "drack-058-natal-menurut-islam": [
+    ["Apa kata Al-Qur'an tentang kelahiran Nabi Isa?", "a quiet town with warm window lights on a rainy night, no people"],
+    ["Malam ini, umat Kristiani menyambut Natal.", "a quiet town street at night with warm window lights and light rain, no people"]
+  ],
+  "drack-059-petir-dan-banjir": [
+    ["Apa yang dibaca saat mendengar guntur?", "lightning over dark clouds above a quiet village at night, no people"],
+    ["Langit menyala. Sebentar lagi guntur.", "a bright lightning flash over dark village rooftops at night, no people"]
+  ],
+  "drack-060-amalan-kecil-rutin": [
+    ["Kenapa target awal tahun sering gagal?", "an open blank notebook and a pen on a wooden desk, morning light, no people"],
+    ["Baru tanggal tiga, targetmu sudah bolong.", "a paper wall calendar beside a dusty closed notebook, no people"]
+  ],
+  "drack-061-dua-nikmat-tertipu": [
+    ["Berapa jam kamu habiskan di layar hari ini?", "a glowing smartphone lying on a dark bedside table at night, no people"],
+    ["Lima menit saja. Ternyata sudah tengah malam.", "a glowing smartphone beside an alarm clock on a dark bedside table, no people"]
+  ],
+  "drack-062-bacaan-sebelum-tidur": [
+    ["Apa yang dibaca Nabi ﷺ sebelum tidur?", "a neat simple bed in a dim room with moonlight through the window, no people"],
+    ["Lampu sudah mati, pikiranmu masih ramai.", "a dark bedroom with thin moonlight across an empty bed, no people"]
+  ],
+  "drack-063-bangun-pagi-tiga-ikatan": [
+    ["Kenapa bangun pagi terasa begitu berat?", "an old alarm clock on a bedside table before dawn, no people"],
+    ["Alarm berbunyi. Kamu tunda lagi.", "a ringing alarm clock beside a rumpled empty bed before dawn, no people"]
+  ],
+  "drack-064-tidak-mencela-makanan": [
+    ["Masakan di rumah hari ini keasinan?", "a steaming pot of soup on a wooden kitchen table, no people"],
+    ["Satu suapan, lalu wajahmu berubah.", "a spoon resting in a bowl of soup on a dining table, no people"]
   ]
 }

@@ -1,0 +1,165 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-065-adab-makan-anak",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Cara Rasulullah ﷺ Menegur Anak Saat Makan",
+  "title": "Cara Rasulullah ﷺ Menegur Anak Saat Makan | Drack Bercerita #shorts",
+  "hook": "ANAK MAKAN BERANTAKAN?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Anakmu makan berantakan ke mana-mana?",
+      "show": "Anakmu makan berantakan ke mana-mana?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a messy low dining table with rice crumbs and a small bowl, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Waktu kecil, Umar bin Abi Salamah diasuh oleh Rasulullah ﷺ.",
+      "show": "Waktu kecil, Umar bin Abi Salamah diasuh oleh Rasulullah ﷺ.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple clay house interior with a woven mat, soft daylight, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5376"
+    },
+    {
+      "speaker": "n",
+      "say": "Saat makan, tangannya ke sana kemari di nampan.",
+      "show": "Saat makan, tangannya ke sana kemari di nampan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a large round tray of food on a woven mat, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5376"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau menegurnya dengan tiga pesan pendek.",
+      "show": "Beliau menegurnya dengan tiga pesan pendek.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "three dates in a row on a wooden plate, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Sebut nama Allah. Makan dengan tangan kananmu. Makan yang ada di dekatmu.",
+      "show": "Sebut nama Allah. Makan dengan tangan kananmu. Makan yang ada di dekatmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a plate of bread and dates on a woven mat, warm light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5376"
+    },
+    {
+      "speaker": "n",
+      "say": "Hasilnya? Ia bercerita, sejak itu begitulah cara makannya.",
+      "show": "Hasilnya? Ia bercerita, sejak itu begitulah cara makannya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a tidy round tray and clay cups on a woven mat, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5376"
+    },
+    {
+      "speaker": "n",
+      "say": "Tegurannya pendek, dan langsung memberi tahu caranya.",
+      "show": "Tegurannya pendek, dan langsung memberi tahu caranya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a sunlit simple room with a low wooden table, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Di meja makan malam ini, coba satu pesan, bukan satu ceramah.",
+      "show": "Di meja makan malam ini, coba satu pesan, bukan satu ceramah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a family dining table with several plates in warm evening light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas burung kecil milik seorang anak.",
+      "show": "Subscribe, besok kita bahas burung kecil milik seorang anak.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a small bird perched on a window sill at morning, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5376"
+  ],
+  "description": "Tiga pesan pendek Rasulullah ﷺ kepada seorang anak di meja makan, dan anak itu mengingatnya sampai dewasa.\n\nDalil:\n- HR. Bukhari no. 5376, dari Umar bin Abi Salamah https://sunnah.com/bukhari:5376\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "adab makan anak",
+    "cara mendidik anak islami",
+    "menegur anak",
+    "parenting islami",
+    "sunnah makan",
+    "keluarga sakinah",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Tiga pesan, diingat sampai dewasa",
+    "segment": 4
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "ANAK MAKAN BERANTAKAN?"
+  },
+  "approved": false,
+  "antre": 20,
+  "planned_at": "2027-01-07T17:40:00+07:00",
+  "comment": "Pesan orang tua di meja makan yang masih kamu ingat apa?",
+  "en": {
+    "title": "How the Prophet ﷺ Corrected a Child at Meals #shorts",
+    "description": "From Sahih al-Bukhari 5376: three short instructions a child never forgot. No depiction of the Prophet."
+  }
+}

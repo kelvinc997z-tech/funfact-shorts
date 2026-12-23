@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-068-menyambung-silaturahmi",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Ingin Rezeki Lapang? Ini Pesan Rasulullah ﷺ",
+  "title": "Ingin Rezeki Lapang? Ini Pesan Rasulullah ﷺ | Drack Bercerita #shorts",
+  "hook": "SUDAH LAMA TAK BERKABAR?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Siapa keluarga yang sudah lama tidak kamu kabari?",
+      "show": "Siapa keluarga yang sudah lama tidak kamu kabari?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an old rotary telephone on a dusty table by a window, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ bersabda: siapa ingin rezekinya lapang dan umurnya panjang,",
+      "show": "Rasulullah ﷺ bersabda: siapa ingin rezekinya lapang dan umurnya panjang,",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5986"
+    },
+    {
+      "speaker": "n",
+      "say": "hendaklah ia menyambung silaturahmi.",
+      "show": "hendaklah ia menyambung silaturahmi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a wooden bridge connecting two green river banks at sunrise, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5986"
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu, siapa penyambung yang sebenarnya?",
+      "show": "Lalu, siapa penyambung yang sebenarnya?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old rope bridge over a misty valley, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bukan yang sekadar membalas kebaikan.",
+      "show": "Bukan yang sekadar membalas kebaikan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two teacups on a small table, one full and one empty, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5991"
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi yang tetap menyambung, saat hubungannya diputus.",
+      "show": "Tapi yang tetap menyambung, saat hubungannya diputus.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a mended rope with a strong knot on a wooden table, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5991"
+    },
+    {
+      "speaker": "n",
+      "say": "Memang berat. Jadi mulai dari yang ringan: apa kabar, sehat?",
+      "show": "Memang berat. Jadi mulai dari yang ringan: apa kabar, sehat?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a phone on a wooden table beside a cup of tea, morning, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim pesan itu sekarang. Subscribe, besok kita bahas batas waktu saling diam.",
+      "show": "Kirim pesan itu sekarang. Subscribe, besok kita bahas batas waktu saling diam.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an open front door with warm light and sandals outside, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5986",
+    "https://sunnah.com/bukhari:5991"
+  ],
+  "description": "Rasulullah ﷺ menyebut dua hal yang didapat orang yang menyambung silaturahmi, dan siapa penyambung yang sebenarnya.\n\nDalil:\n- HR. Bukhari no. 5986, dari Anas bin Malik https://sunnah.com/bukhari:5986\n- HR. Bukhari no. 5991, dari Abdullah bin Amr https://sunnah.com/bukhari:5991\n\nKalau sebuah hubungan membahayakan keselamatanmu, jaga dirimu lebih dulu dan mintalah bantuan orang yang kamu percaya.\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "silaturahmi",
+    "hadis silaturahmi",
+    "pembuka rezeki",
+    "menyambung silaturahmi",
+    "keluarga dalam islam",
+    "keluarga sakinah",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Penyambung yang sebenarnya itu...",
+    "segment": 5
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "SUDAH LAMA TAK BERKABAR?"
+  },
+  "approved": false,
+  "antre": 23,
+  "planned_at": "2027-01-10T17:40:00+07:00",
+  "comment": "Siapa yang mau kamu kabari hari ini? 🤍",
+  "en": {
+    "title": "Want More Provision? Keep Family Ties #shorts",
+    "description": "From Sahih al-Bukhari 5986 and 5991 on maintaining family ties. No depiction of the Prophet."
+  }
+}

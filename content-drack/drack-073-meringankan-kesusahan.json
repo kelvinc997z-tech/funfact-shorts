@@ -1,0 +1,155 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-073-meringankan-kesusahan",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Balasan Meringankan Kesusahan Orang Lain",
+  "title": "Balasan Meringankan Kesusahan Orang Lain | Drack Bercerita #shorts",
+  "hook": "BANTU SATU ORANG",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Ada orang di sekitarmu yang sedang susah?",
+      "show": "Ada orang di sekitarmu yang sedang susah?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an empty bench under a street lamp on a rainy evening, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ bersabda: seorang muslim adalah saudara bagi muslim lainnya.",
+      "show": "Rasulullah ﷺ bersabda: seorang muslim adalah saudara bagi muslim lainnya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 2442"
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa membantu kebutuhan saudaranya, Allah membantu kebutuhannya.",
+      "show": "Siapa membantu kebutuhan saudaranya, Allah membantu kebutuhannya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a basket of rice and vegetables at a wooden doorstep, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 2442"
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa melepaskan satu kesusahannya, Allah melepaskan satu kesusahan darinya di hari kiamat.",
+      "show": "Siapa melepaskan satu kesusahannya, Allah melepaskan satu kesusahan darinya di hari kiamat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "sunlight breaking through heavy clouds over a green valley, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 2442"
+    },
+    {
+      "speaker": "n",
+      "say": "Siapa menutupi aibnya, Allah menutupi aibnya di hari kiamat.",
+      "show": "Siapa menutupi aibnya, Allah menutupi aibnya di hari kiamat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a curtain softly covering a window with warm light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 2442"
+    },
+    {
+      "speaker": "n",
+      "say": "Jadi, bantu orangnya, dan jaga ceritanya.",
+      "show": "Jadi, bantu orangnya, dan jaga ceritanya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed wooden box with a small lock on a table, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Hari ini, pilih satu orang. Tanya: ada yang bisa saya bantu?",
+      "show": "Hari ini, pilih satu orang. Tanya: ada yang bisa saya bantu?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a warm porch with two cups of tea on a small table, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, setiap sore ada satu pelajaran baru untukmu.",
+      "show": "Subscribe, setiap sore ada satu pelajaran baru untukmu.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "golden sunset over a quiet village and rice fields, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:2442"
+  ],
+  "description": "Tiga janji dalam satu hadis untuk orang yang membantu, melepaskan kesusahan, dan menutupi aib saudaranya.\n\nDalil:\n- HR. Bukhari no. 2442, dari Abdullah bin Umar https://sunnah.com/bukhari:2442\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "membantu orang lain",
+    "hadis tolong menolong",
+    "menutup aib",
+    "meringankan beban",
+    "sedekah",
+    "sunnah nabi",
+    "hadis bukhari",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Tiga janji dalam satu hadis",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#160f06",
+    "bg2": "#5a3a14",
+    "accent": "#ffcf8a",
+    "hl": "#ffe3a3"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "BANTU SATU ORANG"
+  },
+  "approved": false,
+  "antre": 28,
+  "planned_at": "2027-01-15T17:40:00+07:00",
+  "comment": "Kebaikan kecil yang pernah menolongmu apa? 🤍",
+  "en": {
+    "title": "The Reward for Easing Someone's Hardship #shorts",
+    "description": "From Sahih al-Bukhari 2442: three promises in one hadith. No depiction of the Prophet."
+  }
+}

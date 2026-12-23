@@ -1,0 +1,173 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-059-petir-dan-banjir",
+  "kind": "gayahidup",
+  "series": "Doa Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Doa Saat Petir dan Hujan Deras Menurut Hadis",
+  "title": "Doa Saat Petir dan Hujan Deras Menurut Hadis | Drack Bercerita #shorts",
+  "hook": "DOA SAAT PETIR",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Apa yang dibaca saat mendengar guntur?",
+      "show": "Apa yang dibaca saat mendengar guntur?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "lightning over dark clouds above a quiet village at night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Al-Qur'an menyebut, guruh bertasbih memuji Allah.",
+      "show": "Al-Qur'an menyebut, guruh bertasbih memuji Allah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "massive storm clouds lit from inside by lightning, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AR-RA'D : 13"
+    },
+    {
+      "speaker": "n",
+      "say": "Sahabat Nabi, Abdullah bin Zubair, berhenti bicara saat mendengar guntur.",
+      "show": "Sahabat Nabi, Abdullah bin Zubair, berhenti bicara saat mendengar guntur.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "rain running down a wooden window at night, dim room, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "AL-ADAB AL-MUFRAD NO. 723"
+    },
+    {
+      "speaker": "n",
+      "say": "Ia membaca: Subhanalladzi yusabbihur ra'du bihamdihi, wal malaikatu min khifatih.",
+      "show": "Ia membaca: Subhanalladzi yusabbihur ra'du bihamdihi, wal malaikatu min khifatih.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a prayer mat near a window during a night storm, warm lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "AL-ADAB AL-MUFRAD NO. 723"
+    },
+    {
+      "speaker": "n",
+      "say": "Saat hujan terlalu deras, Rasulullah ﷺ berdoa: Allahumma hawalaina wa la 'alaina.",
+      "show": "Saat hujan terlalu deras, Rasulullah ﷺ berdoa: Allahumma hawalaina wa la 'alaina.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "heavy rain falling on rooftops and palm trees, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1014"
+    },
+    {
+      "speaker": "n",
+      "say": "Artinya: Ya Allah, turunkan di sekitar kami, bukan di atas kami.",
+      "show": "Artinya: Ya Allah, turunkan di sekitar kami, bukan di atas kami.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "rain falling over distant green hills while the foreground is clear, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1014"
+    },
+    {
+      "speaker": "n",
+      "say": "Sambil berdoa, tetap berikhtiar. Masuk ke dalam ruangan, jauhi pohon dan tiang.",
+      "show": "Sambil berdoa, tetap berikhtiar. Masuk ke dalam ruangan, jauhi pohon dan tiang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a lone tall tree in an open field under a thunderstorm, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "ANJURAN BMKG"
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau banjir datang, jangan berjalan di arus deras, dan patuhi perintah evakuasi.",
+      "show": "Kalau banjir datang, jangan berjalan di arus deras, dan patuhi perintah evakuasi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a flooded empty village street with brown water, overcast sky, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "ANJURAN BNPB"
+    },
+    {
+      "speaker": "n",
+      "say": "Kirim ke keluargamu di daerah rawan banjir, dan subscribe untuk doa berikutnya.",
+      "show": "Kirim ke keluargamu di daerah rawan banjir, dan subscribe untuk doa berikutnya.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "sunlight breaking through clouds over a wet village road, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Doa Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://quran.com/13/13",
+    "https://sunnah.com/adab:723",
+    "https://sunnah.com/bukhari:1014",
+    "https://islamqa.info/id/answers/195085",
+    "https://news.detik.com/berita/d-7233851/9-tips-menghindari-sambaran-petir-ini-penjelasan-bmkg",
+    "https://www.nu.or.id/nasional/pentingnya-masyarakat-siap-siaga-hadapi-banjir-dari-pra-bencana-hingga-pemulihan-ypK4O"
+  ],
+  "description": "Zikir saat mendengar guntur, doa saat hujan terlalu deras, dan langkah keselamatan saat petir dan banjir.\n\nDalil:\n- QS. Ar-Ra'd ayat 13 https://quran.com/13/13\n- Al-Adab Al-Mufrad no. 723, amalan sahabat Abdullah bin Zubair (bukan sabda Nabi), sanadnya disahihkan An-Nawawi dan Al-Albani https://sunnah.com/adab:723\n- HR. Bukhari no. 1014, dari Anas bin Malik https://sunnah.com/bukhari:1014\n\nDoa hujan deras selengkapnya: Allahumma hawalaina wa la 'alaina, Allahumma 'alal akami wazh zhirabi, wa buthunil audiyati, wa manabitisy syajar.\n\nKeselamatan: ikuti info resmi BMKG dan arahan BNPB/BPBD setempat.\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#DoaHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "doa saat petir",
+    "doa mendengar petir",
+    "doa hujan deras",
+    "doa banjir",
+    "doa saat hujan lebat",
+    "sunnah nabi",
+    "doa harian",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Hafalkan, lagi musim petir ⛈️",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#07131a",
+    "bg2": "#17455a",
+    "accent": "#8fd6ea",
+    "hl": "#f3d27a"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "DOA HARIAN",
+    "big": "DOA SAAT PETIR"
+  },
+  "approved": false,
+  "antre": 7,
+  "planned_at": "2026-12-25T17:40:00+07:00",
+  "comment": "Daerahmu lagi hujan? Tulis kotanya, kita saling mendoakan 🤍",
+  "en": {
+    "title": "Duas for Thunder and Heavy Rain #shorts",
+    "description": "What Abdullah ibn az-Zubayr said when he heard thunder, the Prophet's ﷺ dua in heavy rain (Bukhari 1014), and storm safety. No depiction of the Prophet."
+  }
+}

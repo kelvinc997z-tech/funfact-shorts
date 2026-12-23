@@ -1,0 +1,155 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-071-hak-tetangga",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Sebesar Apa Hak Tetangga dalam Islam?",
+  "title": "Sebesar Apa Hak Tetangga dalam Islam? | Drack Bercerita #shorts",
+  "hook": "KENAL TETANGGAMU?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kamu tahu nama tetangga sebelah rumahmu?",
+      "show": "Kamu tahu nama tetangga sebelah rumahmu?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "two neighboring houses with warm porch lights at dusk, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ bersabda, Jibril terus-menerus berpesan tentang tetangga.",
+      "show": "Rasulullah ﷺ bersabda, Jibril terus-menerus berpesan tentang tetangga.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6015"
+    },
+    {
+      "speaker": "n",
+      "say": "Sampai beliau mengira, tetangga akan ikut mendapat warisan.",
+      "show": "Sampai beliau mengira, tetangga akan ikut mendapat warisan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old key and folded papers on a wooden table, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6015"
+    },
+    {
+      "speaker": "n",
+      "say": "Sebesar itu hak tetangga.",
+      "show": "Sebesar itu hak tetangga.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a narrow village lane between houses, golden hour, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau juga bersabda: siapa beriman, janganlah ia mengganggu tetangganya.",
+      "show": "Beliau juga bersabda: siapa beriman, janganlah ia mengganggu tetangganya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a low wooden fence with flowers between two houses, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6018"
+    },
+    {
+      "speaker": "n",
+      "say": "Mulai dari yang kecil: pelankan suara di malam hari, parkir tanpa menghalangi jalan.",
+      "show": "Mulai dari yang kecil: pelankan suara di malam hari, parkir tanpa menghalangi jalan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a quiet residential street at night with parked motorbikes, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Atau antar sepiring masakan sore ini.",
+      "show": "Atau antar sepiring masakan sore ini.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a covered plate of food on a porch table, afternoon light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas doa saat pikiran penuh tagihan.",
+      "show": "Subscribe, besok kita bahas doa saat pikiran penuh tagihan.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a stack of paper bills and a calculator on a table, lamp light, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6015",
+    "https://sunnah.com/bukhari:6018"
+  ],
+  "description": "Pesan tentang tetangga begitu sering disampaikan, sampai Rasulullah ﷺ mengira tetangga akan mendapat bagian warisan.\n\nDalil:\n- HR. Bukhari no. 6015, dari Ibnu Umar https://sunnah.com/bukhari:6015\n- HR. Bukhari no. 6018, dari Abu Hurairah https://sunnah.com/bukhari:6018\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "hak tetangga",
+    "hadis tentang tetangga",
+    "adab bertetangga",
+    "tetangga dalam islam",
+    "berbuat baik kepada tetangga",
+    "sunnah nabi",
+    "hadis bukhari",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Hampir seperti keluarga sendiri",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "KENAL TETANGGAMU?"
+  },
+  "approved": false,
+  "antre": 26,
+  "planned_at": "2027-01-13T17:40:00+07:00",
+  "comment": "Kebaikan tetangga yang tidak kamu lupakan apa? 🤍",
+  "en": {
+    "title": "The Rights of a Neighbor in Islam #shorts",
+    "description": "From Sahih al-Bukhari 6015 and 6018 on treating neighbors well. No depiction of any person."
+  }
+}

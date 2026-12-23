@@ -1,0 +1,155 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-066-burung-kecil-abu-umair",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Rasulullah ﷺ dan Burung Kecil Abu Umair",
+  "title": "Rasulullah ﷺ dan Burung Kecil Abu Umair | Drack Bercerita #shorts",
+  "hook": "HAL KECIL BAGI ANAK",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Hari ini, sudah bertanya soal mainan anakmu?",
+      "show": "Hari ini, sudah bertanya soal mainan anakmu?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "wooden toys scattered on a sunny floor, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Anas punya adik kecil yang dipanggil Abu Umair.",
+      "show": "Anas punya adik kecil yang dipanggil Abu Umair.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple clay house courtyard in morning light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6203"
+    },
+    {
+      "speaker": "n",
+      "say": "Ia suka bermain dengan seekor burung kecil.",
+      "show": "Ia suka bermain dengan seekor burung kecil.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small brown bird perched on a branch, soft morning light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6203"
+    },
+    {
+      "speaker": "n",
+      "say": "Saat bertemu, Rasulullah ﷺ menyapanya: wahai Abu Umair, bagaimana si burung kecil?",
+      "show": "Saat bertemu, Rasulullah ﷺ menyapanya: wahai Abu Umair, bagaimana si burung kecil?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small bird on a window sill with golden sunlight, cinematic original illustration, empty scene without people",
+        "an open wooden door of a clay house with sunlight streaming in, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6203"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau memimpin umat, tapi ingat burung kesayangan seorang anak.",
+      "show": "Beliau memimpin umat, tapi ingat burung kesayangan seorang anak.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small bird silhouetted against a wide sunrise sky, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bagi orang dewasa itu sepele. Bagi anak, itu dunianya.",
+      "show": "Bagi orang dewasa itu sepele. Bagi anak, itu dunianya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a paper boat floating in a small puddle, reflections of sky, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, tanya satu hal yang ia suka. Dengarkan sampai selesai.",
+      "show": "Malam ini, tanya satu hal yang ia suka. Dengarkan sampai selesai.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a child's drawing papers and crayons on a table, warm lamp, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas satu kurma untuk dua anak perempuan.",
+      "show": "Subscribe, besok kita bahas satu kurma untuk dua anak perempuan.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a single date on a small clay plate, soft light, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Keluarga Sakinah · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6203"
+  ],
+  "description": "Rasulullah ﷺ menyapa seorang anak kecil dengan menanyakan burung yang biasa ia ajak bermain.\n\nDalil:\n- HR. Bukhari no. 6203, dari Anas bin Malik https://sunnah.com/bukhari:6203\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KeluargaSakinah #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "nabi dan anak kecil",
+    "abu umair",
+    "parenting islami",
+    "akhlak nabi",
+    "cara dekat dengan anak",
+    "keluarga sakinah",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Beliau ingat hal sekecil ini 🐦",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#160f06",
+    "bg2": "#5a3a14",
+    "accent": "#ffcf8a",
+    "hl": "#ffe3a3"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KELUARGA SAKINAH",
+    "big": "HAL KECIL BAGI ANAK"
+  },
+  "approved": false,
+  "antre": 21,
+  "planned_at": "2027-01-08T17:40:00+07:00",
+  "comment": "Mainan kesayanganmu waktu kecil apa? 🐦",
+  "en": {
+    "title": "The Prophet ﷺ and a Child's Little Bird #shorts",
+    "description": "From Sahih al-Bukhari 6203: how he greeted young Abu Umair. No depiction of the Prophet."
+  }
+}

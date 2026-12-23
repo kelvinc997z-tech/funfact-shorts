@@ -1,0 +1,166 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-062-bacaan-sebelum-tidur",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Yang Dibaca Rasulullah ﷺ Sebelum Tidur Setiap Malam",
+  "title": "Yang Dibaca Rasulullah ﷺ Sebelum Tidur Setiap Malam | Drack Bercerita #shorts",
+  "hook": "BACA INI SEBELUM TIDUR",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Apa yang dibaca Nabi ﷺ sebelum tidur?",
+      "show": "Apa yang dibaca Nabi ﷺ sebelum tidur?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a neat simple bed in a dim room with moonlight through the window, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Aisyah menceritakan kebiasaan Rasulullah ﷺ setiap malam.",
+      "show": "Aisyah menceritakan kebiasaan Rasulullah ﷺ setiap malam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an oil lamp glowing on a wooden shelf in a simple clay room, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5017"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau menyatukan kedua telapak tangan, lalu meniupnya.",
+      "show": "Beliau menyatukan kedua telapak tangan, lalu meniupnya.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "soft moonlight falling on a woven mat in a quiet room, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5017"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau membaca Al-Ikhlas, Al-Falaq, dan An-Nas.",
+      "show": "Beliau membaca Al-Ikhlas, Al-Falaq, dan An-Nas.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an ornate closed book on a wooden stand under a starry window, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5017"
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu mengusapkannya ke tubuh, dimulai dari kepala dan wajah.",
+      "show": "Lalu mengusapkannya ke tubuh, dimulai dari kepala dan wajah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a folded blanket on a simple bed, warm lamp light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5017"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau mengulanginya tiga kali.",
+      "show": "Beliau mengulanginya tiga kali.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "three small oil lamps glowing in a row in the dark, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5017"
+    },
+    {
+      "speaker": "n",
+      "say": "Tiga surah pendek. Mungkin anakmu pun sudah hafal.",
+      "show": "Tiga surah pendek. Mungkin anakmu pun sudah hafal.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a child's small bed with a soft blanket and a night lamp, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, baca bersama sebelum lampu dimatikan.",
+      "show": "Malam ini, baca bersama sebelum lampu dimatikan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a bedroom doorway with warm light fading into the dark, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas kenapa bangun pagi terasa berat.",
+      "show": "Subscribe, besok kita bahas kenapa bangun pagi terasa berat.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "first light of dawn through a bedroom curtain, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5017"
+  ],
+  "description": "Aisyah radhiyallahu 'anha menceritakan apa yang dilakukan Rasulullah ﷺ setiap malam sebelum tidur. Ringan, dan bisa diajarkan ke anak.\n\nDalil:\n- HR. Bukhari no. 5017, dari Aisyah https://sunnah.com/bukhari:5017\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "bacaan sebelum tidur",
+    "doa sebelum tidur",
+    "sunnah sebelum tidur",
+    "al ikhlas al falaq an nas",
+    "tiga qul",
+    "doa anak",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Tiga surah, setiap malam 🌙",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#080c1a",
+    "bg2": "#1d2f5c",
+    "accent": "#9fc0ff",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "BACA INI SEBELUM TIDUR"
+  },
+  "approved": false,
+  "antre": 17,
+  "planned_at": "2027-01-04T17:40:00+07:00",
+  "comment": "Siapa yang dulu mengajarimu tiga surah ini? 🤍",
+  "en": {
+    "title": "What the Prophet ﷺ Recited Before Sleep #shorts",
+    "description": "From Sahih al-Bukhari 5017: Al-Ikhlas, Al-Falaq and An-Nas, three times each night. No depiction of the Prophet."
+  }
+}

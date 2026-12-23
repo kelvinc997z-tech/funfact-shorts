@@ -1,0 +1,154 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-064-tidak-mencela-makanan",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Nabi ﷺ Tidak Pernah Mencela Makanan",
+  "title": "Nabi ﷺ Tidak Pernah Mencela Makanan | Drack Bercerita #shorts",
+  "hook": "MASAKANNYA KEASINAN?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Masakan di rumah hari ini keasinan?",
+      "show": "Masakan di rumah hari ini keasinan?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a steaming pot of soup on a wooden kitchen table, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Sebelum berkomentar, dengar cerita Abu Hurairah ini.",
+      "show": "Sebelum berkomentar, dengar cerita Abu Hurairah ini.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Nabi ﷺ tidak pernah mencela makanan sekali pun.",
+      "show": "Nabi ﷺ tidak pernah mencela makanan sekali pun.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a simple clay plate with bread and dates on a woven mat, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5409"
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau suka, beliau makan. Kalau tidak suka, beliau tinggalkan.",
+      "show": "Kalau suka, beliau makan. Kalau tidak suka, beliau tinggalkan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a wooden bowl of dates beside a clay cup of water, cinematic original illustration, empty scene without people",
+        "an untouched plate of bread on a woven mat, soft light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 5409"
+    },
+    {
+      "speaker": "n",
+      "say": "Padahal di balik satu piring, ada yang belanja, memotong, dan berdiri di depan kompor.",
+      "show": "Padahal di balik satu piring, ada yang belanja, memotong, dan berdiri di depan kompor.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "vegetables and a knife on a wooden cutting board in a warm kitchen, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Memberi masukan boleh. Tapi sampaikan baik-baik, bukan dengan celaan.",
+      "show": "Memberi masukan boleh. Tapi sampaikan baik-baik, bukan dengan celaan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two plates of food on a small dining table, evening light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Malam ini, ucapkan terima kasih sebelum suapan pertama.",
+      "show": "Malam ini, ucapkan terima kasih sebelum suapan pertama.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a warm bowl of rice and soup with steam on a wooden table, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas cara menegur anak saat makan.",
+      "show": "Subscribe, besok kita bahas cara menegur anak saat makan.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a small colorful bowl and spoon on a low wooden table, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:5409"
+  ],
+  "description": "Masakan hari ini kurang pas? Abu Hurairah menceritakan bagaimana sikap Rasulullah ﷺ terhadap makanan yang tidak beliau sukai.\n\nDalil:\n- HR. Bukhari no. 5409, dari Abu Hurairah https://sunnah.com/bukhari:5409\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "adab makan",
+    "nabi tidak mencela makanan",
+    "masakan istri",
+    "adab makan nabi",
+    "sunnah makan",
+    "rumah tangga islami",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Sekali pun tidak pernah 🍲",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "MASAKANNYA KEASINAN?"
+  },
+  "approved": false,
+  "antre": 19,
+  "planned_at": "2027-01-06T17:40:00+07:00",
+  "comment": "Masakan rumah yang paling kamu rindukan apa? 🍲",
+  "en": {
+    "title": "The Prophet ﷺ Never Criticized Food #shorts",
+    "description": "From Sahih al-Bukhari 5409: he ate what he liked and left what he did not. No depiction of the Prophet."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-058-natal-menurut-islam",
+  "kind": "kisah",
+  "series": "Kisah Para Nabi",
+  "playlist": "Kisah Para Nabi",
+  "subject": "Natal Menurut Islam: Kelahiran Nabi Isa dalam Al-Qur'an",
+  "title": "Natal Menurut Islam: Kelahiran Nabi Isa dalam Al-Qur'an | Drack Bercerita #shorts",
+  "hook": "NATAL MENURUT ISLAM",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Apa kata Al-Qur'an tentang kelahiran Nabi Isa?",
+      "show": "Apa kata Al-Qur'an tentang kelahiran Nabi Isa?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a quiet town with warm window lights on a rainy night, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kelahiran Nabi Isa diceritakan di surah yang dinamai dari ibunya: Maryam.",
+      "show": "Kelahiran Nabi Isa diceritakan di surah yang dinamai dari ibunya: Maryam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an ornate closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "SURAH KE-19 : MARYAM"
+    },
+    {
+      "speaker": "n",
+      "say": "Maryam menjauh dari kaumnya, lalu melahirkan di dekat pohon kurma.",
+      "show": "Maryam menjauh dari kaumnya, lalu melahirkan di dekat pohon kurma.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a lone date palm tree in a wide quiet desert valley at dawn, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. MARYAM : 22-23"
+    },
+    {
+      "speaker": "n",
+      "say": "Saat ia sedih, ada yang menyeru: jangan bersedih, ada aliran air di bawahmu.",
+      "show": "Saat ia sedih, ada yang menyeru: jangan bersedih, ada aliran air di bawahmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small clear stream flowing past the roots of a palm tree, golden light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. MARYAM : 24"
+    },
+    {
+      "speaker": "n",
+      "say": "Nabi Isa yang masih bayi berkata: sesungguhnya aku hamba Allah, dan Dia menjadikanku nabi.",
+      "show": "Nabi Isa yang masih bayi berkata: sesungguhnya aku hamba Allah, dan Dia menjadikanku nabi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a bright star over silent desert hills at night, cinematic original illustration, empty scene without people",
+        "soft light rays over calm desert dunes at sunrise, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. MARYAM : 30"
+    },
+    {
+      "speaker": "n",
+      "say": "Maka bagi Muslim, beliau rasul yang mulia, bukan anak Tuhan.",
+      "show": "Maka bagi Muslim, beliau rasul yang mulia, bukan anak Tuhan.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "old handwritten parchment pages on a wooden desk, candle light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AN-NISA : 171"
+    },
+    {
+      "speaker": "n",
+      "say": "Karena itu Islam tidak merayakan Natal. Di sini keyakinan kita memang berbeda.",
+      "show": "Karena itu Islam tidak merayakan Natal. Di sini keyakinan kita memang berbeda.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an empty mosque courtyard at night with soft lamps, wet floor reflections, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Soal mengucapkan selamat, para ulama berbeda pendapat.",
+      "show": "Soal mengucapkan selamat, para ulama berbeda pendapat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "several old books stacked on a wooden table near a window, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi Allah tidak melarang kita berbuat baik dan adil kepada yang hidup damai dengan kita.",
+      "show": "Tapi Allah tidak melarang kita berbuat baik dan adil kepada yang hidup damai dengan kita.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "two neighboring houses with warm porch lights on a peaceful evening, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "QS. AL-MUMTAHANAH : 8"
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas doa saat petir dan banjir.",
+      "show": "Subscribe, besok kita bahas doa saat petir dan banjir.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "dark rain clouds over a calm village at dusk, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Kisah Para Nabi · 17.40 WIB"
+  },
+  "sources": [
+    "https://quran.com/19",
+    "https://quran.com/4/171",
+    "https://quran.com/60/8",
+    "https://kumparan.com/kumparannews/mui-tegaskan-tak-larang-umat-muslim-ucapkan-selamat-natal"
+  ],
+  "description": "Bagaimana Al-Qur'an menceritakan kelahiran Nabi Isa 'alaihissalam, dan bagaimana Islam memandang Natal? Dijelaskan singkat, dengan tetap menghormati saudara kita yang merayakannya.\n\nDalil:\n- QS. Maryam ayat 22-24 dan 30 https://quran.com/19/22-30\n- QS. An-Nisa ayat 171 https://quran.com/4/171\n- QS. Al-Mumtahanah ayat 8 https://quran.com/60/8\n\nFatwa MUI 7 Maret 1981 membahas keikutsertaan dalam upacara Natal bersama. Tentang ucapan selamat, ulama berbeda pendapat dan MUI mempersilakan mengikuti pendapat ulama yang diyakini. Mohon jaga sopan santun di kolom komentar.\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#KisahParaNabi #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "natal menurut islam",
+    "kelahiran nabi isa",
+    "kisah maryam",
+    "surah maryam",
+    "nabi isa dalam al quran",
+    "toleransi dalam islam",
+    "kisah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Ada satu surah khusus untuk kisah ini 🤍",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#080c1a",
+    "bg2": "#1d2f5c",
+    "accent": "#9fc0ff",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "KISAH PARA NABI",
+    "big": "NATAL MENURUT ISLAM"
+  },
+  "approved": false,
+  "antre": 6,
+  "planned_at": "2026-12-24T17:40:00+07:00",
+  "comment": "Bagian mana dari kisah Maryam yang paling menyentuh buatmu? Yuk jaga komentar tetap sopan 🤍",
+  "en": {
+    "title": "Christmas in Islam: The Birth of Isa in the Qur'an #shorts",
+    "description": "How the Qur'an tells the birth of Isa (Jesus), peace be upon him, and how Islam views Christmas, with respect. No depiction of any prophet."
+  }
+}

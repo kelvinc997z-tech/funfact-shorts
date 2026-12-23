@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-060-amalan-kecil-rutin",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Amalan yang Paling Dicintai Allah: Sedikit tapi Rutin",
+  "title": "Amalan yang Paling Dicintai Allah: Sedikit tapi Rutin | Drack Bercerita #shorts",
+  "hook": "SEDIKIT TAPI RUTIN",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kenapa target awal tahun sering gagal?",
+      "show": "Kenapa target awal tahun sering gagal?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an open blank notebook and a pen on a wooden desk, morning light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bisa jadi karena kita mulai dari yang terlalu berat.",
+      "show": "Bisa jadi karena kita mulai dari yang terlalu berat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a tall stack of thick books on a small desk, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Nabi ﷺ pernah ditanya: amalan apa yang paling dicintai Allah?",
+      "show": "Nabi ﷺ pernah ditanya: amalan apa yang paling dicintai Allah?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a closed old book on a wooden stand beside a lit oil lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6465"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau menjawab: yang terus-menerus, walaupun sedikit.",
+      "show": "Beliau menjawab: yang terus-menerus, walaupun sedikit.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "water drops falling one by one into a clay bowl, cinematic original illustration, empty scene without people",
+        "a clay bowl slowly filled with clear water, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6465"
+    },
+    {
+      "speaker": "n",
+      "say": "Beliau juga berpesan: kerjakan amalan yang kalian sanggupi.",
+      "show": "Beliau juga berpesan: kerjakan amalan yang kalian sanggupi.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a narrow stone path with small steps climbing a green hill, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6465"
+    },
+    {
+      "speaker": "n",
+      "say": "Contohnya, satu halaman Al-Qur'an setiap hari, bukan satu juz lalu berhenti.",
+      "show": "Contohnya, satu halaman Al-Qur'an setiap hari, bukan satu juz lalu berhenti.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an ornate closed book on a wooden stand by a sunny window, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Pilih satu amalan kecil, lalu jaga di jam yang sama setiap hari.",
+      "show": "Pilih satu amalan kecil, lalu jaga di jam yang sama setiap hari.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "an old brass clock on a shelf in warm morning light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Tulis amalanmu di komentar, dan subscribe supaya kita jaga bersama.",
+      "show": "Tulis amalanmu di komentar, dan subscribe supaya kita jaga bersama.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a small green sprout growing from soil in a clay pot, sunlight, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6465",
+    "https://sunnah.com/bukhari:6464"
+  ],
+  "description": "Target ibadah yang terlalu berat sering berhenti di tengah jalan. Rasulullah ﷺ menyebut amalan yang paling dicintai Allah: yang terus-menerus, walaupun sedikit.\n\nDalil:\n- HR. Bukhari no. 6465, dari Aisyah https://sunnah.com/bukhari:6465\n- HR. Bukhari no. 6464, dari Aisyah https://sunnah.com/bukhari:6464\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "amalan yang dicintai allah",
+    "amalan ringan",
+    "istiqomah",
+    "resolusi tahun baru islam",
+    "amalan harian",
+    "sunnah nabi",
+    "hadis bukhari",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Tidak harus banyak 🤍",
+    "segment": 3
+  },
+  "theme": {
+    "bg1": "#160f06",
+    "bg2": "#5a3a14",
+    "accent": "#ffcf8a",
+    "hl": "#ffe3a3"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "SEDIKIT TAPI RUTIN"
+  },
+  "approved": false,
+  "antre": 15,
+  "planned_at": "2027-01-02T17:40:00+07:00",
+  "comment": "Satu amalan kecil yang mau kamu jaga tahun ini apa? 🤍",
+  "en": {
+    "title": "The Deeds Allah Loves Most: Small but Constant #shorts",
+    "description": "From Sahih al-Bukhari 6465: the most beloved deeds are the constant ones, even if few. No depiction of the Prophet."
+  }
+}

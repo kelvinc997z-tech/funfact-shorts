@@ -1,0 +1,156 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-072-doa-cemas-dan-utang",
+  "kind": "gayahidup",
+  "series": "Doa Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Doa Rasulullah ﷺ dari Cemas, Malas, dan Lilitan Utang",
+  "title": "Doa Rasulullah ﷺ dari Cemas, Malas, dan Lilitan Utang | Drack Bercerita #shorts",
+  "hook": "DOA DARI CEMAS DAN UTANG",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Malam ini pikiranmu penuh tagihan?",
+      "show": "Malam ini pikiranmu penuh tagihan?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a stack of paper bills and a calculator on a table, lamp light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Ada doa yang biasa dibaca Rasulullah ﷺ.",
+      "show": "Ada doa yang biasa dibaca Rasulullah ﷺ.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a prayer mat in a quiet room at night, soft lamp, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6369"
+    },
+    {
+      "speaker": "n",
+      "say": "Allahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal,",
+      "show": "Allahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal,",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "rain on a dark window with a warm candle inside, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6369"
+    },
+    {
+      "speaker": "n",
+      "say": "wal jubni wal bukhl, wa dhala'id daini wa ghalabatir rijal.",
+      "show": "wal jubni wal bukhl, wa dhala'id daini wa ghalabatir rijal.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "dark clouds slowly opening over calm sea, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6369"
+    },
+    {
+      "speaker": "n",
+      "say": "Artinya: Ya Allah, aku berlindung kepada-Mu dari cemas dan sedih, lemah dan malas,",
+      "show": "Artinya: Ya Allah, aku berlindung kepada-Mu dari cemas dan sedih, lemah dan malas,",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a small boat resting safely in a calm harbor at dawn, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6369"
+    },
+    {
+      "speaker": "n",
+      "say": "pengecut dan kikir, lilitan utang, dan penindasan orang.",
+      "show": "pengecut dan kikir, lilitan utang, dan penindasan orang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a heavy rope loosened on a wooden pier, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 6369"
+    },
+    {
+      "speaker": "n",
+      "say": "Di dalamnya kita minta dijauhkan dari malas. Jadi berdoa, lalu bergerak.",
+      "show": "Di dalamnya kita minta dijauhkan dari malas. Jadi berdoa, lalu bergerak.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a pair of work boots by an open door at sunrise, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Simpan untuk dihafal, dan subscribe. Besok kita bahas cara meringankan beban orang.",
+      "show": "Simpan untuk dihafal, dan subscribe. Besok kita bahas cara meringankan beban orang.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a wooden bucket beside a village well, morning light, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Doa Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:6369"
+  ],
+  "description": "Doa yang biasa dibaca Rasulullah ﷺ: berlindung dari cemas dan sedih, lemah dan malas, sampai lilitan utang.\n\nDalil:\n- HR. Bukhari no. 6369, dari Anas bin Malik https://sunnah.com/bukhari:6369\n\nAllahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal, wal jubni wal bukhl, wa dhala'id daini wa ghalabatir rijal.\n\nKalau rasa cemas berlangsung lama dan mengganggu keseharian, jangan ragu bicara dengan tenaga kesehatan.\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#DoaHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "doa cemas",
+    "doa bebas utang",
+    "doa dari utang",
+    "doa hati gelisah",
+    "doa malas",
+    "doa harian",
+    "doa nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Simpan, lalu hafalkan pelan-pelan",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#07131a",
+    "bg2": "#17455a",
+    "accent": "#8fd6ea",
+    "hl": "#f3d27a"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "DOA HARIAN",
+    "big": "DOA DARI CEMAS DAN UTANG"
+  },
+  "approved": false,
+  "antre": 27,
+  "planned_at": "2027-01-14T17:40:00+07:00",
+  "comment": "Tulis aamiin, dan doakan satu orang yang sedang berat bebannya 🤍",
+  "en": {
+    "title": "A Dua for Worry, Laziness and Debt #shorts",
+    "description": "From Sahih al-Bukhari 6369, a dua the Prophet ﷺ used to say. No depiction of the Prophet."
+  }
+}

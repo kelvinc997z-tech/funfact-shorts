@@ -1,0 +1,157 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-063-bangun-pagi-tiga-ikatan",
+  "kind": "gayahidup",
+  "series": "Sunnah Harian",
+  "playlist": "Gaya Hidup Nabi",
+  "subject": "Kenapa Bangun Pagi Terasa Berat? Ini Kata Hadis",
+  "title": "Kenapa Bangun Pagi Terasa Berat? Ini Kata Hadis | Drack Bercerita #shorts",
+  "hook": "KENAPA PAGI TERASA BERAT?",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kenapa bangun pagi terasa begitu berat?",
+      "show": "Kenapa bangun pagi terasa begitu berat?",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "an old alarm clock on a bedside table before dawn, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah ﷺ bersabda, setan mengikat tiga ikatan di tengkuk orang yang tidur.",
+      "show": "Rasulullah ﷺ bersabda, setan mengikat tiga ikatan di tengkuk orang yang tidur.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "three knots tied in an old rope on a dark wooden table, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1142"
+    },
+    {
+      "speaker": "n",
+      "say": "Ia berbisik: malammu masih panjang, tidurlah.",
+      "show": "Ia berbisik: malammu masih panjang, tidurlah.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a dark bedroom with heavy curtains and a rumpled empty bed, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1142"
+    },
+    {
+      "speaker": "n",
+      "say": "Bangun lalu mengingat Allah, satu ikatan lepas.",
+      "show": "Bangun lalu mengingat Allah, satu ikatan lepas.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a loosened rope knot on a wooden table, first light, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1142"
+    },
+    {
+      "speaker": "n",
+      "say": "Berwudu, lepas lagi satu. Lalu salat, lepas yang ketiga.",
+      "show": "Berwudu, lepas lagi satu. Lalu salat, lepas yang ketiga.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "clear water pouring from a clay jug into a basin, cinematic original illustration, empty scene without people",
+        "a prayer mat facing a window at dawn, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1142"
+    },
+    {
+      "speaker": "n",
+      "say": "Paginya, ia bersemangat dan jiwanya terasa baik.",
+      "show": "Paginya, ia bersemangat dan jiwanya terasa baik.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "golden sunrise over quiet rice fields, cinematic original illustration, empty scene without people"
+      ],
+      "caption": "HR. BUKHARI NO. 1142"
+    },
+    {
+      "speaker": "n",
+      "say": "Besok pagi, coba urutannya: ingat Allah, wudu, salat. Baru buka ponsel.",
+      "show": "Besok pagi, coba urutannya: ingat Allah, wudu, salat. Baru buka ponsel.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "a phone face down beside a folded prayer mat, dawn light, cinematic original illustration, empty scene without people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Subscribe, besok kita bahas adab di meja makan.",
+      "show": "Subscribe, besok kita bahas adab di meja makan.",
+      "label": "",
+      "sfx": "boom",
+      "shots": [
+        "a simple wooden dining table with plates in morning light, cinematic original illustration, empty scene without people"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Sunnah Harian · 17.40 WIB"
+  },
+  "sources": [
+    "https://sunnah.com/bukhari:1142"
+  ],
+  "description": "Rasulullah ﷺ menjelaskan kenapa bangun terasa berat, dan tiga langkah yang membuat pagi terasa ringan.\n\nDalil:\n- HR. Bukhari no. 1142, dari Abu Hurairah https://sunnah.com/bukhari:1142\n\nVideo ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi. Video tidak menggambarkan sosok nabi, keluarga, maupun sahabat beliau.\nVideo baru setiap hari pukul 17.40 WIB.\n\n#SunnahHarian #DrackBercerita #sunnahnabi #shorts",
+  "tags": [
+    "bangun pagi",
+    "cara bangun subuh",
+    "tiga ikatan setan",
+    "salat subuh",
+    "malas bangun pagi",
+    "sunnah bangun tidur",
+    "sunnah nabi",
+    "kajian islam singkat",
+    "edukasi islami",
+    "drack bercerita"
+  ],
+  "teaser": {
+    "text": "Tiga langkah sebelum buka ponsel ☀️",
+    "segment": 6
+  },
+  "theme": {
+    "bg1": "#160f06",
+    "bg2": "#5a3a14",
+    "accent": "#ffcf8a",
+    "hl": "#ffe3a3"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SUNNAH HARIAN",
+    "big": "KENAPA PAGI TERASA BERAT?"
+  },
+  "approved": false,
+  "antre": 18,
+  "planned_at": "2027-01-05T17:40:00+07:00",
+  "comment": "Jam berapa alarm subuhmu? ⏰",
+  "en": {
+    "title": "Why Is It So Hard to Wake Up? #shorts",
+    "description": "From Sahih al-Bukhari 1142: three knots, and how each one is undone. No depiction of the Prophet."
+  }
+}
