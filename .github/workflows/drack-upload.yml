@@ -214,4 +214,4 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.post_only != 'true' && steps.pick.outputs.reuse != '1'
-        with: {name: "${{ steps.pick.outputs.id }}", path: "out/${{ steps.pick.outputs.id }}.*", retention-days: 14}
+        with: {name: "${{ steps.pick.outputs.id }}", path: "out/${{ steps.pick.outputs.id }}.*", retention-days: 30}

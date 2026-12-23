@@ -104,7 +104,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "a family dining table with several plates in warm evening light, cinematic original illustration, empty scene without people"
+        "an empty dining table with several plates in warm evening light, cinematic original illustration, empty scene without people"
       ]
     },
     {
@@ -154,7 +154,7 @@
     "top": "KELUARGA SAKINAH",
     "big": "ANAK MAKAN BERANTAKAN?"
   },
-  "approved": false,
+  "approved": true,
   "antre": 20,
   "planned_at": "2027-01-07T17:40:00+07:00",
   "comment": "Pesan orang tua di meja makan yang masih kamu ingat apa?",

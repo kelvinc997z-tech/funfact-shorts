@@ -73,7 +73,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "an empty debate table with two chairs, dim light, cinematic original illustration, empty scene without people"
+        "an empty wooden table with two chairs, dim light, cinematic original illustration, empty scene without people"
       ]
     },
     {
@@ -143,7 +143,7 @@
     "top": "KELUARGA SAKINAH",
     "big": "SUDAH BERAPA HARI DIAM?"
   },
-  "approved": false,
+  "approved": true,
   "antre": 24,
   "planned_at": "2027-01-11T17:40:00+07:00",
   "comment": "Lebih sulit mana: minta maaf, atau menyapa duluan?",

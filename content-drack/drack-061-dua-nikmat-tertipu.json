@@ -62,7 +62,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "an empty hospital corridor with soft morning light, cinematic original illustration, empty scene without people"
+        "an empty white corridor with soft morning light, cinematic original illustration, empty scene without people"
       ]
     },
     {
@@ -142,7 +142,7 @@
     "top": "SUNNAH HARIAN",
     "big": "DUA NIKMAT YANG MENIPU"
   },
-  "approved": false,
+  "approved": true,
   "antre": 16,
   "planned_at": "2027-01-03T17:40:00+07:00",
   "comment": "Hari ini waktu luangmu paling banyak habis untuk apa?",

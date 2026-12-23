@@ -95,7 +95,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "a child's small bed with a soft blanket and a night lamp, cinematic original illustration, empty scene without people"
+        "a small empty bed with a soft blanket and a night lamp, cinematic original illustration, empty scene without people"
       ]
     },
     {
@@ -155,7 +155,7 @@
     "top": "SUNNAH HARIAN",
     "big": "BACA INI SEBELUM TIDUR"
   },
-  "approved": false,
+  "approved": true,
   "antre": 17,
   "planned_at": "2027-01-04T17:40:00+07:00",
   "comment": "Siapa yang dulu mengajarimu tiga surah ini? 🤍",
