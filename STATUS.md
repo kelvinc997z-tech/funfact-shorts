@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 21.55 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 22.26 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -203,7 +203,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
 | 6 | Kuota ElevenLabs | Dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
-| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam (TYKrIkX-cyQ) **masih publik** saat dicek 23 Des 21.44 WIB, bersamaan dengan versi baru (8z9bJn9gxTk). Perlu dihapus pengguna di YouTube Studio. Cover Drack 048 dan 050 menunggu persetujuan pengguna. |
+| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam (TYKrIkX-cyQ) **masih publik** saat dicek 23 Des 21.44 WIB, bersamaan dengan versi baru (8z9bJn9gxTk). Perlu dihapus pengguna di YouTube Studio. Cover baru Drack 048 dan 050 disetujui pengguna dan dikirim ke YouTube 23 Des malam. |
 
 ## 7. Kuota YouTube API
 
