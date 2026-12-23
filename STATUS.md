@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 19.42 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 20.42 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -149,11 +149,13 @@ Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama ya
 
 Pengguna minta 23 Des: Natal untuk 24 Des, petir dan banjir, serta 14 naskah baru. Menyisipkan dua video menggeser 051 sampai 057 tepat dua hari, jadi giliran uji A/B-nya sama dan hasil render lama tetap cocok (sudah dicek dengan `render_key.py`). Artifact render itu kedaluwarsa 6 Jan 2027.
 Naskah 058 sampai 073 disetujui pengguna lewat chat 23 Des ("kalau bisa kamu sudah render semua dan sudah jadwalkan"). Artifact render Drack yang baru disimpan 30 hari.
+Render 059, 063, 064, 065, 072 diulang 23 Des malam tanpa kredit ElevenLabs: petir memakai gaya gelap (`"img_style": "badai"` di `scripts/gen_images.py`), gelas mirip gelas anggur dan perahu bersiluet orang diganti. Hasil baru hanya cocok dengan naskah yang sudah memuat perubahan itu; selama belum ada di `main`, run harian memakai render lama.
+Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/reuse_audio.py`); paksa suara baru dengan `FRESH_AUDIO=1`.
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
 |---|---|---|---|---|
-| 24 Des | drack-058-natal-menurut-islam | B | Malam ini, umat Kristiani menyambut Natal. | sedang dirender |
-| 25 Des | drack-059-petir-dan-banjir | A | Apa yang dibaca saat mendengar guntur? | sedang dirender |
+| 24 Des | drack-058-natal-menurut-islam | B | Malam ini, umat Kristiani menyambut Natal. | siap |
+| 25 Des | drack-059-petir-dan-banjir | A | Apa yang dibaca saat mendengar guntur? | siap (gambar baru, lihat catatan) |
 | 26 Des | drack-051-redakan-marah-di-rumah | B | Suara meninggi di meja makan. | siap |
 | 27 Des | drack-052-adil-memberi-hadiah-anak | A | Pernah bingung membagi hadiah anak? | siap |
 | 28 Des | drack-053-satu-sifat-pasangan | B | Handuk basah tergeletak lagi di kasur. | siap |
@@ -161,20 +163,20 @@ Naskah 058 sampai 073 disetujui pengguna lewat chat 23 Des ("kalau bisa kamu sud
 | 30 Des | drack-055-ibu-tiga-kali | B | Telepon dari ibu kembali diabaikan. | siap |
 | 31 Des | drack-056-pasangan-tempat-tenang | A | Siapa yang membuat rumahmu terasa tenang? | siap |
 | 1 Jan | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | siap |
-| 2 Jan | drack-060-amalan-kecil-rutin | A | Kenapa target awal tahun sering gagal? | sedang dirender |
-| 3 Jan | drack-061-dua-nikmat-tertipu | B | Lima menit saja. Ternyata sudah tengah malam. | sedang dirender |
-| 4 Jan | drack-062-bacaan-sebelum-tidur | A | Apa yang dibaca Nabi ﷺ sebelum tidur? | sedang dirender |
-| 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Kamu tunda lagi. | sedang dirender |
-| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | sedang dirender |
-| 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | sedang dirender |
-| 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | sedang dirender |
-| 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | sedang dirender |
-| 10 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | sedang dirender |
-| 11 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | sedang dirender |
-| 12 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | sedang dirender |
-| 13 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | sedang dirender |
-| 14 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | sedang dirender |
-| 15 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | sedang dirender |
+| 2 Jan | drack-060-amalan-kecil-rutin | A | Kenapa target awal tahun sering gagal? | siap |
+| 3 Jan | drack-061-dua-nikmat-tertipu | B | Lima menit saja. Ternyata sudah tengah malam. | siap |
+| 4 Jan | drack-062-bacaan-sebelum-tidur | A | Apa yang dibaca Nabi ﷺ sebelum tidur? | siap |
+| 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Kamu tunda lagi. | siap (gambar baru, lihat catatan) |
+| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | siap (gambar baru, lihat catatan) |
+| 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | siap (gambar baru, lihat catatan) |
+| 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | siap |
+| 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
+| 10 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
+| 11 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
+| 12 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | siap |
+| 13 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | siap |
+| 14 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
+| 15 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
 
 Setelah itu: drack-004f-nabi-ibrahim, 004g-nabi-yunus, 005 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
