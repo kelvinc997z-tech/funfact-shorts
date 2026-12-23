@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 19.15 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 19.30 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
 
@@ -72,7 +72,7 @@ Catatan:
 | 2026-12-19-pulau-onrust | 2026-12-19 | https://youtube.com/shorts/Dzp_ThKjwCE |
 | 2026-12-21-sukhoi-gunung-salak | 2026-12-21 | https://youtube.com/shorts/fLNDo9ALV8k |
 | 2026-12-22-orang-pendek-sumatra | 2026-12-22 | https://youtube.com/shorts/LDUxm_1tp8M |
-| 2026-12-23-leak-bali | 2026-12-23 | https://youtube.com/shorts/TYKrIkX-cyQ |
+| 2026-12-23-leak-bali | 2026-12-23 | https://youtube.com/shorts/8z9bJn9gxTk |
 
 Alas Purwo (slot 20 Des, 708 karakter) terlewat dan belum terunggah; ia baru terpilih kalau tidak ada naskah bertanggal hari itu.
 
@@ -157,7 +157,7 @@ Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama ya
 | 30 Des | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | belum |
 
 Setelah itu: drack-004f-nabi-ibrahim, 004g-nabi-yunus, 005 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
-Kalau 053 sampai 057 belum disetujui, run harian melompat ke drack-004f-nabi-ibrahim dan seterusnya.
+Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
 
 Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts/upload_long.py`).
 
@@ -165,11 +165,6 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 
 | Naskah | Dalil | Status |
 |---|---|---|
-| drack-053-satu-sifat-pasangan | HR. Muslim 1469 | Dalil sudah dicek 23 Des |
-| drack-054-tangis-bayi-saat-salat | HR. Bukhari 707 dan 709 | Dalil sudah dicek 23 Des |
-| drack-055-ibu-tiga-kali | HR. Bukhari 5971 | Dalil sudah dicek 23 Des |
-| drack-056-pasangan-tempat-tenang | QS. Ar-Rum: 21 | Dalil sudah dicek 23 Des |
-| drack-057-jangan-berkata-ah | QS. Al-Isra: 23, 24 | Dalil sudah dicek 23 Des |
 | drack-040-doa-keluar-rumah | lihat naskah | Dibatalkan pengguna |
 | drack-041-senyum-sedekah | lihat naskah | Dibatalkan pengguna |
 
@@ -184,7 +179,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
 | 6 | Kuota ElevenLabs | Dasbor 23 Des 16.38 WIB: terpakai 6.406 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
-| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna. Leak Bali versi hitam dihapus pengguna di YouTube Studio dan diganti versi baru 23 Des. |
+| 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam dihapus pengguna di YouTube Studio dan diganti versi baru 23 Des. |
 
 ## 7. Kuota YouTube API
 
