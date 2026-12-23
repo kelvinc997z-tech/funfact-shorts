@@ -27,7 +27,7 @@ if [[ "$(jq -r '.style // empty' "$C")" == film ]]; then
   KURANG=$(jq -r '.segments|to_entries[]|.key as $n|(.value.shots//[])|keys[]|"img_\($n)_\(.).jpg"' "$C" | while read -r f; do [[ -s "public/$ID/$f" ]] || echo "$f"; done)
   if [[ -n "$KURANG" ]]; then echo "::error::Gambar kurang ($(wc -l <<<"$KURANG") file), video tidak dirender dan tidak diunggah: $(tr '\n' ' ' <<<"$KURANG")"; exit 1; fi
 fi
-$PY scripts/make_audio.py "$C"
+$PY scripts/reuse_audio.py "$C" || $PY scripts/make_audio.py "$C"
 # peta kedalaman untuk parallax 2.5D (gaya film); kalau gagal, gambar tetap tampil tanpa parallax
 [[ "$(jq -r '.style // empty' "$C")" == film ]] && { timeout 600 $PY scripts/gen_depth.py "$C" || echo "PERINGATAN: peta kedalaman gagal"; }
 $PY - "$ID" <<'PYEOF'

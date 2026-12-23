@@ -1,6 +1,7 @@
 {
   "style": "film",
   "mood": "calm",
+  "img_style": "badai",
   "brand": "DRACK BERCERITA",
   "cast": {
     "n": {
@@ -30,7 +31,7 @@
       "label": "",
       "sfx": "boom",
       "shots": [
-        "lightning over dark clouds above a quiet village at night, cinematic original illustration, empty scene without people"
+        "huge branching white lightning bolt striking down across the whole sky, small kampung houses and coconut palms below, no people"
       ]
     },
     {
@@ -40,7 +41,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "massive storm clouds lit from inside by lightning, cinematic original illustration, empty scene without people"
+        "multiple bright white lightning bolts inside giant black storm clouds, tiny coconut palms at the bottom, no people"
       ],
       "caption": "QS. AR-RA'D : 13"
     },
@@ -51,7 +52,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "rain running down a wooden window at night, dim room, cinematic original illustration, empty scene without people"
+        "old wooden shutter window of a Javanese house at night, raindrops streaming down, dark room, no people"
       ],
       "caption": "AL-ADAB AL-MUFRAD NO. 723"
     },
@@ -62,7 +63,8 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "a prayer mat near a window during a night storm, warm lamp, cinematic original illustration, empty scene without people"
+        "a prayer mat on a woven mat beside a rain covered window, dim blue light, one small oil lamp, no people",
+        "rain water pouring from the edge of an old clay tile roof, close view, thick grey clouds, no people"
       ],
       "caption": "AL-ADAB AL-MUFRAD NO. 723"
     },
@@ -73,7 +75,8 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "heavy rain falling on rooftops and palm trees, cinematic original illustration, empty scene without people"
+        "traditional Javanese village mosque with tiered roof in pouring rain, palm trees bending in the wind, no people",
+        "muddy kampung path in pouring rain, banana trees and bamboo fence, no people"
       ],
       "caption": "HR. BUKHARI NO. 1014"
     },
@@ -84,7 +87,7 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "rain falling over distant green hills while the foreground is clear, cinematic original illustration, empty scene without people"
+        "rain falling over distant dark green hills, wide wet rice terraces in front, low grey clouds, no people"
       ],
       "caption": "HR. BUKHARI NO. 1014"
     },
@@ -95,7 +98,8 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "a lone tall tree in an open field under a thunderstorm, cinematic original illustration, empty scene without people"
+        "small wooden kampung house with one lit window in pouring rain, no people",
+        "a bright lightning bolt striking behind a lone tall tree in an open rice field, no people"
       ],
       "caption": "ANJURAN BMKG"
     },
@@ -106,7 +110,8 @@
       "label": "",
       "sfx": "",
       "shots": [
-        "a flooded empty village street with brown water, overcast sky, cinematic original illustration, empty scene without people"
+        "deep flood water covering a kampung, muddy brown water reaching the windows of low clay tile houses, no people",
+        "fast muddy brown river current carrying broken branches, riverbank with coconut palms, no people"
       ],
       "caption": "ANJURAN BNPB"
     },
@@ -117,7 +122,7 @@
       "label": "",
       "sfx": "boom",
       "shots": [
-        "sunlight breaking through clouds over a wet village road, cinematic original illustration, empty scene without people"
+        "wet kampung road after the storm, puddles, clay tile houses, pale light behind grey clouds, no people"
       ],
       "endcard": true
     }
@@ -157,7 +162,7 @@
     "accent": "#8fd6ea",
     "hl": "#f3d27a"
   },
-  "atmos": "glow",
+  "atmos": "rain",
   "thumbnail": {
     "top": "DOA HARIAN",
     "big": "DOA SAAT PETIR"

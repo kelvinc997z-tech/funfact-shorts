@@ -149,6 +149,7 @@ jobs:
       - name: Buat, render, upload
         if: steps.pick.outputs.skip != '1'
         env:
+          GH_TOKEN: ${{ github.token }}  # untuk memakai ulang suara dari hasil render lama
           ELEVEN_API_KEY: ${{ steps.pick.outputs.eleven == '2' && secrets.ELEVENLABS_API_KEY_2 || secrets.ELEVENLABS_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

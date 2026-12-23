@@ -6,7 +6,7 @@ import json
 import sys
 
 FIELDS = ("id", "style", "mood", "brand", "cast", "series", "hook", "segments", "endcard", "teaser",
-          "theme", "atmos", "thumbnail", "kind", "ayat_penutup")
+          "theme", "atmos", "thumbnail", "kind", "ayat_penutup", "img_style")
 
 
 def render_key(content):

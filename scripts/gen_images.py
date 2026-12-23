@@ -10,6 +10,11 @@ FILM_STYLE = ("cinematic horror film still, stylized 3d animated feature film, r
               "deep shadows, volumetric fog, cold color grade, vertical composition, ")
 CALM_STYLE = ("cinematic film still, stylized 3d animated feature film, warm golden light, soft volumetric light rays, "
               "serene peaceful atmosphere, rich warm colors, vertical composition, ")
+# Gaya khusus per naskah (field "img_style"), misalnya untuk topik yang tidak cocok dengan cahaya keemasan.
+IMG_STYLES = {
+    "badai": ("dark stormy night in rural Indonesia, cold blue grey light, heavy rain, cinematic film still, "
+              "stylized 3d animated feature film, moody, vertical composition, "),
+}
 CALM_EMPTY = "empty scene without people, "  # kecuali prompt sengaja meminta siluet
 NEG_WORDS = ("blood", "gore", "corpse", "dead body", "skeleton", "wound")
 
@@ -53,7 +58,8 @@ def main(path):
     pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", variant="fp16", torch_dtype=torch.bfloat16)  # bobot fp16 (±7 GB), hitung bf16 di CPU (hemat RAM)
     pipe.set_progress_bar_config(disable=True)
     wide = c.get("format") == "long"
-    full = {i: ((CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr for i, pr in todo}
+    khusus = IMG_STYLES[c["img_style"]] if c.get("img_style") else None
+    full = {i: ((khusus or (CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE)) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr for i, pr in todo}
     embeds = None
     if not native:
         # RAM runner hanya 16 GB: hitung semua prompt dulu lalu buang text encoder. Bobot UNet tetap disimpan bf16
