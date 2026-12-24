@@ -25,7 +25,7 @@
  "atmos": "glow",
  "thumbnail": {
   "top": "SIRAH NABAWIYAH",
-  "big": "ISRA MIKRAJ NABI ﷺ"
+  "big": "ISRA MIKRAJ"
  },
  "teaser": {
   "text": "Mengapa shalat jadi lima waktu?",
@@ -39,7 +39,7 @@
    "label": "",
    "sfx": "boom",
    "shots": [
-    "a vast starry night sky over a quiet ancient desert town, milky way, deep blue, no people"
+    "a vast starry night sky with the milky way over a quiet ancient desert town, moonlight, no people"
    ]
   },
   {
@@ -49,9 +49,8 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "moonlight over rocky mountains around an ancient desert valley, calm night, no people"
-   ],
-   "caption": "ISRA MIKRAJ NABI ﷺ"
+    "moonlight over dark rocky mountains around an ancient desert valley at night, stars, no people"
+   ]
   },
   {
    "speaker": "n",
@@ -71,7 +70,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "ancient stone city walls of old Jerusalem on a hill at night, olive trees, full moon, no people"
+    "ancient stone city walls on a hill at night under a full moon, olive trees, small warm lamps, no people"
    ],
    "caption": "QS. AL-ISRA : 1"
   },
@@ -82,7 +81,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "an empty ancient stone prayer hall with arches, moonlight on the floor, no people"
+    "an empty ancient stone prayer hall with arches at night, moonlight on the floor, no people"
    ],
    "caption": "HR. MUSLIM NO. 162"
   },
@@ -93,7 +92,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "a bright column of golden light rising from the clouds into a starry sky, no people"
+    "a bright column of white light rising from the clouds into a starry night sky, no people"
    ],
    "caption": "HR. MUSLIM NO. 162"
   },
@@ -104,8 +103,8 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "layers of glowing clouds stretching to the horizon under bright stars, no people",
-    "soft golden light breaking through high clouds at night, no people"
+    "view high above a sea of clouds at night, bright stars, moonlight, no people",
+    "soft silver light breaking through high clouds at night, seen from above, no people"
    ],
    "caption": "HR. BUKHARI NO. 3887"
   },
@@ -116,8 +115,8 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "a deep blue starry sky with bands of luminous clouds, serene, no people",
-    "a brilliant field of stars and golden nebula clouds, no people"
+    "layers of luminous blue clouds under a field of stars, high above the earth, no people",
+    "a brilliant galaxy with golden and blue nebula clouds, deep space, no people"
    ],
    "caption": "HR. BUKHARI NO. 3887"
   },
@@ -128,7 +127,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "an immense ancient tree glowing with golden light under a starry sky, no people"
+    "an immense ancient tree with glowing golden leaves under a starry night sky, no people"
    ],
    "caption": "QS. AN-NAJM : 14"
   },
@@ -139,7 +138,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "rows of empty prayer rugs in a dim quiet mosque hall, warm lamps, no people"
+    "rows of empty prayer rugs in a dim quiet mosque hall at night, warm lamps, no people"
    ],
    "caption": "HR. MUSLIM NO. 162"
   },
@@ -150,7 +149,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "a staircase of light through dark blue clouds, stars above, no people"
+    "a path of soft light across a sea of clouds under a starry night sky, no people"
    ],
    "caption": "HR. MUSLIM NO. 162"
   },
@@ -161,8 +160,8 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "glowing clouds parting again and again under a starry sky, no people",
-    "five glowing oil lamps in a row on a dark stone wall, no people"
+    "glowing clouds parting under a starry night sky, moonlight, no people",
+    "five small glowing oil lamps in a row on a dark stone ledge at night, no people"
    ],
    "caption": "HR. BUKHARI NO. 3887"
   },
@@ -173,7 +172,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "warm sunrise light entering a quiet stone mosque through arches, no people"
+    "first light of dawn entering a quiet stone mosque through arches, no people"
    ],
    "caption": "HR. MUSLIM NO. 162"
   },
@@ -184,7 +183,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "an empty prayer rug beside a window at dawn, soft light, no people"
+    "an empty prayer rug beside a window at dawn, soft blue light, no people"
    ]
   },
   {
@@ -194,7 +193,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "a calm starry night sky over desert dunes, no people"
+    "a calm starry night sky over desert dunes, moonlight, no people"
    ],
    "endcard": true
   }
@@ -235,5 +234,6 @@
    }
   }
  },
- "approved": true
+ "approved": true,
+ "img_style": "malam"
 }

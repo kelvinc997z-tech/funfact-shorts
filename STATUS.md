@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 13.00 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 13.30 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -192,7 +192,7 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
 | 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | sedang dirender (kalimat ke-7 diganti atas persetujuan pengguna 24 Des) |
 | 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | render ulang gambar (siluet orang diganti) |
-| 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | render ulang gambar (cerobong pabrik diganti) |
+| 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
 | 13 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
 | 14 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
 | 15 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | siap |
@@ -210,7 +210,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 
 | Tanggal | Video regular | Status |
 |---|---|---|
-| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | disetujui, sedang dirender lokal, belum diunggah |
+| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | naskah disetujui, video 128,5 detik sudah jadi dan dikirim ke pengguna 24 Des, belum diunggah (menunggu persetujuan pengguna). Gaya gambar `"img_style": "malam"`, sampul 16:9 dari `scripts/thumbnail.js` |
 | 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | menunggu persetujuan |
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
@@ -230,7 +230,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 | 3 | Naskah Kokoh di atas 650 karakter | 1 sampai 8 Jan, lihat tabel. Belum diubah. |
 | 4 | Naskah Drack lama masih menulis "06.30 & 17.40" di endcard dan deskripsi | 004f, 004g, 006 sudah diperbaiki 24 Des. Sisanya (005, 007 dan seterusnya) belum diubah. |
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
-| 6 | Kuota ElevenLabs | Dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
+| 6 | Kuota ElevenLabs | **Kunci yang tersambung di kontainer sesi ini bukan akun Creator**, melainkan akun Starter lama (30.021 per bulan, sisa 85 pada 24 Des 13.20 WIB, reset 8 Jan 11.19 WIB). Suara Isra Mikraj 2 menit dibuat dari akun itu (606 kredit), jadi kuota Creator tidak terpakai. Untuk video regular berikutnya, buat suara lewat GitHub Actions (akun Creator). Cek `/v1/user/subscription` sebelum membuat suara di kontainer. Akun Creator: dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
 | 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam (TYKrIkX-cyQ) sempat publik bersama versi baru (8z9bJn9gxTk) mulai 21.00 WIB, dan sudah tidak publik saat dicek 22.27 WIB. Cover baru Drack 048 dan 050 disetujui pengguna dan dikirim ke YouTube 23 Des malam. |
 

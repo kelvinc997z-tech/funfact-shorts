@@ -47,7 +47,17 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
     font-size:${fs1}px;line-height:1.04;font-weight:900;letter-spacing:-2px;text-shadow:0 4px 26px rgba(0,0,0,.75)">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
   <div style="position:absolute;left:64px;bottom:92px;display:flex;align-items:center;gap:22px">${LOGO}<div style="font-size:42px;font-weight:800;letter-spacing:1px">Drack Bercerita</div></div>
   </body></html>`;
-  const html = drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
+  // Video regular 16:9 (format long): rata kiri, pojok kanan bawah dikosongkan karena YouTube menaruh label durasi di sana.
+  const long = c.format === 'long';
+  const longHtml = `<html><body style="margin:0;width:1280px;height:720px;overflow:hidden;font-family:Inter,'Noto Naskh Arabic',sans-serif;background:#000;color:#fff">
+  <div style="position:absolute;inset:0;background:${bg} center/cover;filter:contrast(1.05) brightness(.95)"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.08) 100%)"></div>
+  <div style="position:absolute;top:52px;left:60px;font-size:34px;font-weight:700;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.8)">${esc(top)}</div>
+  <div id="judul" style="position:absolute;top:120px;left:56px;right:56px;height:470px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+    font-size:${Math.floor(Math.min(190, 1080 / (longest * 0.62), 450 / n))}px;line-height:1.04;font-weight:900;letter-spacing:-2px;text-shadow:0 4px 22px rgba(0,0,0,.75)">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
+  <div style="position:absolute;left:60px;bottom:44px;display:flex;align-items:center;gap:18px">${LOGO}<div style="font-size:34px;font-weight:800;letter-spacing:1px">Drack Bercerita</div></div>
+  </body></html>`;
+  const html = drack && long ? longHtml : drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
   <div style="position:absolute;inset:0;background:${bg} center/cover;filter:${calm ? 'saturate(1.05) contrast(1.08) brightness(.92)' : 'saturate(1) contrast(1.15) brightness(1.0)'}"></div>
   ${hasImg ? '' : `<div style="position:absolute;top:520px;left:0;right:0;text-align:center;font-size:460px;filter:drop-shadow(0 0 60px ${T.hl}) drop-shadow(0 30px 30px #000)">${esc(th.emoji || (c.segments && c.segments[0].emoji) || '')}</div>`}
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 50%,rgba(0,0,0,.78) 100%)"></div>
@@ -65,13 +75,13 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
     <div style="flex:1;height:4px;background:${calm ? '#f3c969' : '#ff3b4d'};border-radius:2px;opacity:.8"></div>
     <div style="font-size:34px;font-weight:700;letter-spacing:3px;opacity:.85">${drack ? 'KISAH & ILMU' : 'FAKTA SERAM'}</div></div>
   </body></html>`;
-  const b = await chromium.launch(); const p = await b.newPage({viewport: {width: 1080, height: 1920}});
+  const b = await chromium.launch(); const p = await b.newPage({viewport: long ? {width: 1280, height: 720} : {width: 1080, height: 1920}});
   await p.setContent(html); await p.waitForTimeout(400);
   // kecilkan huruf bila baris terlebar melewati 940 px, supaya judul tidak terpotong di tepi
-  await p.evaluate(() => {
+  await p.evaluate((maks) => {
     const j = document.getElementById('judul'), lebar = () => Math.max(...[...j.children].map(d => { const g = document.createRange(); g.selectNodeContents(d); return g.getBoundingClientRect().width; }));
     let f = parseFloat(getComputedStyle(j).fontSize); const w = lebar();
-    if (w > 940) { f = Math.floor(f * 940 / w); j.style.fontSize = f + 'px'; if (parseFloat(getComputedStyle(j).webkitTextStrokeWidth) > 0) j.style.webkitTextStrokeWidth = Math.round(f / 18) + 'px'; }
-  });
+    if (w > maks) { f = Math.floor(f * maks / w); j.style.fontSize = f + 'px'; if (parseFloat(getComputedStyle(j).webkitTextStrokeWidth) > 0) j.style.webkitTextStrokeWidth = Math.round(f / 18) + 'px'; }
+  }, long ? 1140 : 940);
   await p.screenshot({path: process.argv[3], type: 'jpeg', quality: 90}); await b.close();
 })();

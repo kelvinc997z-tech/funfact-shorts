@@ -14,6 +14,8 @@ CALM_STYLE = ("cinematic film still, stylized 3d animated feature film, warm gol
 IMG_STYLES = {
     "badai": ("dark stormy night in rural Indonesia, cold blue grey light, heavy rain, cinematic film still, "
               "stylized 3d animated feature film, moody, vertical composition, "),
+    "malam": ("deep night, soft blue moonlight, starry dark sky, cinematic film still, "
+              "stylized 3d animated feature film, calm serene atmosphere, vertical composition, "),
 }
 CALM_EMPTY = "empty scene without people, "  # kecuali prompt sengaja meminta siluet
 NEG_WORDS = ("blood", "gore", "corpse", "dead body", "skeleton", "wound")
@@ -59,6 +61,7 @@ def main(path):
     pipe.set_progress_bar_config(disable=True)
     wide = c.get("format") == "long"
     khusus = IMG_STYLES[c["img_style"]] if c.get("img_style") else None
+    if khusus and wide: khusus = khusus.replace("vertical", "wide horizontal")
     full = {i: ((khusus or (CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE)) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr for i, pr in todo}
     embeds = None
     if not native:
