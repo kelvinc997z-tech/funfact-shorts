@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.05 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.35 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -211,8 +211,13 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 
 | Tanggal | Video regular | Status |
 |---|---|---|
-| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | naskah disetujui, video 128,5 detik sudah jadi dan dikirim ke pengguna 24 Des, disetujui pengguna 24 Des, dirender ulang di GitHub atas pilihan pengguna (`drack-long.yml` mode render), lalu dijadwalkan dari hasil render itu (mode jadwalkan). Gaya gambar `"img_style": "malam"`, sampul 16:9 dari `scripts/thumbnail.js` |
+| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | **Sudah terjadwal di YouTube** (`nF1TOyhRbdk`, privat sampai 5 Jan 06.00 WIB). Dirender di GitHub (run 51580566925, 130,5 detik), sampul, subtitle, playlist Sirah Nabawiyah, dan daftar bab terpasang 24 Des. Komentar pertama menyusul otomatis setelah tayang |
 | 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | naskah disetujui pengguna 24 Des, dirender di GitHub (`drack-long.yml`), belum diunggah |
+
+
+**Dasbor (24 Des, atas permintaan pengguna):** detail naskah menampilkan tanya jawab deskripsi, sampul 16:9, dan status video regular (bukan tombol slot 17.40). Setujui/tolak dari dasbor sekarang juga berlaku untuk `content-long/`. `dash-data.yml` ikut jalan saat `content-long/**` berubah. `news.json` memuat Reel 24 dan 25 Des; `scripts/build_news_data.py` menimpa judul yang sudah dirapikan, jadi gabungkan hasilnya, jangan ditimpa mentah.
+
+**Catatan jadwal otomatis Drack (24 Des, belum diubah, menunggu keputusan pengguna):** cron Drack 16.00, 17.00, dan 18.00 WIB biasanya baru dijalankan GitHub sekitar 23.00 sampai 00.40 WIB. Upload hari berikutnya berhasil karena salah satunya jatuh lewat tengah malam. Kalau ketiganya jatuh sebelum tengah malam, slot besoknya baru terisi malam hari dan tayang terlambat. Usulan: tambah cron pagi seperti `daily-upload.yml`.
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
 
