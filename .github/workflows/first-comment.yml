@@ -1,12 +1,7 @@
 name: Komentar pertama setelah tayang
 on:
-  schedule: # UTC. Drack tayang 10.40 (17.40 WIB), Kokoh 14.00 (21.00 WIB). Beberapa kali karena GitHub sering terlambat.
-    - cron: "47 10 * * *"
-    - cron: "37 11 * * *"
-    - cron: "17 13 * * *"
-    - cron: "7 14 * * *"
-    - cron: "7 15 * * *"
-    - cron: "17 17 * * *"
+  push:
+    branches: [claude/uji-komentar]
   workflow_dispatch:
     inputs:
       days:
@@ -27,8 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
-      DAYS: ${{ inputs.days || '2' }}
-      APPLY: ${{ (github.event_name == 'schedule' || inputs.apply) && '--apply' || '' }}
+      DAYS: ${{ inputs.days || '14' }}
+      APPLY: ''
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
     steps:
