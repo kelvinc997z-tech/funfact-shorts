@@ -190,7 +190,7 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | siap (gambar baru, lihat catatan) |
 | 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | siap |
 | 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | gambar sudah dicek, suara menunggu keputusan satu kalimat |
+| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | sedang dirender (kalimat ke-7 diganti atas persetujuan pengguna 24 Des) |
 | 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | render ulang gambar (siluet orang diganti) |
 | 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | render ulang gambar (cerobong pabrik diganti) |
 | 13 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
@@ -206,7 +206,12 @@ Setelah itu: 005, 007 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
 
 Video panjang (`content-long/`, regular 16:9, bukan Short) di luar slot 17.40 dan diunggah manual (`scripts/upload_long.py`).
-Pengguna minta 24 Des: video regular sekitar 5 menit, dua kali seminggu, khusus Drack. Usulan slot Selasa dan Sabtu 06.00 WIB (jarak 11 jam lebih ke Short 17.40), belum dikonfirmasi. Naskah dikirim ke pengguna dulu; suara baru dibuat sesudah disetujui.
+Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (menggantikan rencana 5 menit dua kali seminggu). Slot yang dipakai: Selasa 06.00 WIB, lebih dari 11 jam sebelum Short 17.40. Naskah dikirim ke pengguna dulu, dan hasil videonya ditunjukkan sebelum dijadwalkan di YouTube.
+
+| Tanggal | Video regular | Status |
+|---|---|---|
+| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | disetujui, sedang dirender lokal, belum diunggah |
+| 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | menunggu persetujuan |
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
 
@@ -214,8 +219,7 @@ Pengguna minta 24 Des: video regular sekitar 5 menit, dua kali seminggu, khusus 
 |---|---|---|
 | drack-040-doa-keluar-rumah | lihat naskah | Dibatalkan pengguna |
 | drack-041-senyum-sedekah | lihat naskah | Dibatalkan pengguna |
-| drack-long-003-isra-mikraj (regular, 3.566 karakter) | lihat naskah | Menunggu pengguna, usulan 5 Jan 06.00 (libur Isra Mikraj) |
-| drack-long-004-nabi-adam (regular, 4.058 karakter) | lihat naskah | Menunggu pengguna, usulan 9 Jan 06.00 |
+| drack-long-004-adam-dan-iblis (regular 2 menit, 1.516 karakter) | lihat naskah | Menunggu pengguna, usulan 12 Jan 06.00 |
 
 ## 6. Masalah terbuka
 

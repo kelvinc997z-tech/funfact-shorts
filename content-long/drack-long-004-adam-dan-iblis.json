@@ -1,0 +1,214 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "format": "long",
+ "brand": "DRACK BERCERITA",
+ "channel": "drack",
+ "id": "drack-long-004-adam-dan-iblis",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi adam dan iblis",
+ "title": "Beda Nabi Adam dan Iblis: Sama-Sama Melanggar, Kenapa Hanya Satu yang Diampuni?",
+ "hook": "BEDA ADAM DAN IBLIS",
+ "planned_at": "2027-01-12T06:00:00+07:00",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah berikutnya · setiap hari 17.40 WIB"
+ },
+ "theme": {
+  "bg1": "#120b05",
+  "bg2": "#5a3a18",
+  "accent": "#e8c56a",
+  "hl": "#f3d98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "BEDA ADAM DAN IBLIS"
+ },
+ "teaser": {
+  "text": "Apa beda Adam dan Iblis?",
+  "segment": 2
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Adam dan Iblis sama-sama melanggar perintah Allah. Yang satu diampuni, yang satu diusir. Apa bedanya?",
+   "show": "Adam dan Iblis sama-sama melanggar perintah Allah. Yang satu diampuni, yang satu diusir. Apa bedanya?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone path splitting in two in a misty valley at dawn, one side bright, one side dark, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Adam diciptakan dari tanah liat kering, yang berasal dari lumpur hitam yang diberi bentuk. Setelah sempurna, Allah meniupkan ruh ciptaan-Nya kepadanya.",
+   "show": "Adam diciptakan dari tanah liat kering, yang berasal dari lumpur hitam yang diberi bentuk. Setelah sempurna, Allah meniupkan ruh ciptaan-Nya kepadanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "cracked dry clay earth beside dark wet mud, close view, warm light, no people"
+   ],
+   "caption": "QS. AL-HIJR : 28–29"
+  },
+  {
+   "speaker": "n",
+   "say": "Para malaikat diperintah sujud kepada Adam. Semuanya sujud, kecuali Iblis. Ia enggan dan menyombongkan diri.",
+   "show": "Para malaikat diperintah sujud kepada Adam. Semuanya sujud, kecuali Iblis. Ia enggan dan menyombongkan diri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single dark smoking ember on pale stone, surrounded by light, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 34"
+  },
+  {
+   "speaker": "n",
+   "say": "Alasannya: aku lebih baik darinya. Engkau ciptakan aku dari api, dan dia dari tanah.",
+   "show": "Alasannya: aku lebih baik darinya. Engkau ciptakan aku dari api, dan dia dari tanah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a sharp flame burning beside a mound of brown clay, dark background, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 12"
+  },
+  {
+   "speaker": "n",
+   "say": "Iblis tidak meminta ampun. Ia meminta waktu sampai hari kebangkitan, lalu bersumpah akan menghalangi manusia dari jalan yang lurus.",
+   "show": "Iblis tidak meminta ampun. Ia meminta waktu sampai hari kebangkitan, lalu bersumpah akan menghalangi manusia dari jalan yang lurus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long straight road through a dark misty plain, faint light at the end, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 14–17"
+  },
+  {
+   "speaker": "n",
+   "say": "Adam dan istrinya tinggal di surga. Semuanya boleh dimakan, kecuali satu: jangan dekati pohon ini.",
+   "show": "Adam dan istrinya tinggal di surga. Semuanya boleh dimakan, kecuali satu: jangan dekati pohon ini.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "one solitary large tree in the middle of a bright garden, mist around it, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 35"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi setan membisikkan: maukah aku tunjukkan pohon keabadian, dan kerajaan yang tidak akan binasa?",
+   "show": "Tapi setan membisikkan: maukah aku tunjukkan pohon keabadian, dan kerajaan yang tidak akan binasa?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "thin dark smoke drifting between the leaves of a large tree, no people"
+   ],
+   "caption": "QS. THAHA : 120"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia bahkan bersumpah bahwa ia hanya menasihati. Keduanya tertipu, lalu memakan buahnya. Seketika aurat mereka tampak, dan mereka menutupinya dengan daun-daun surga.",
+   "show": "Ia bahkan bersumpah bahwa ia hanya menasihati. Keduanya tertipu, lalu memakan buahnya. Seketika aurat mereka tampak, dan mereka menutupinya dengan daun-daun surga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "large green leaves scattered on the ground beneath a tree, dim light, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 21–22"
+  },
+  {
+   "speaker": "n",
+   "say": "Perhatikan, Al-Qur'an mengatakan keduanya digelincirkan setan. Tidak ada ayat yang menyalahkan Hawa seorang diri.",
+   "show": "Perhatikan, Al-Qur'an mengatakan keduanya digelincirkan setan. Tidak ada ayat yang menyalahkan Hawa seorang diri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "two trees standing side by side in fading evening light, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 36"
+  },
+  {
+   "speaker": "n",
+   "say": "Iblis membela diri. Adam dan istrinya mengaku. Mereka berdoa: Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan merahmati kami, pastilah kami termasuk orang yang rugi.",
+   "show": "Iblis membela diri. Adam dan istrinya mengaku. Mereka berdoa: Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan merahmati kami, pastilah kami termasuk orang yang rugi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "gentle rain falling on dry earth, soft light, no people",
+    "a quiet valley after rain with golden light, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 23"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memilihnya, menerima taubatnya, dan memberinya petunjuk.",
+   "show": "Allah memilihnya, menerima taubatnya, dan memberinya petunjuk.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "bright golden sunlight breaking over green hills after rain, no people"
+   ],
+   "caption": "QS. THAHA : 122"
+  },
+  {
+   "speaker": "n",
+   "say": "Setiap kita pasti pernah salah. Yang menentukan adalah langkah setelahnya: membela diri seperti Iblis, atau bertaubat seperti Adam.",
+   "show": "Setiap kita pasti pernah salah. Yang menentukan adalah langkah setelahnya: membela diri seperti Iblis, atau bertaubat seperti Adam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bright path leading toward sunrise through a green valley, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "show": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm golden evening light over mountains and plains, no people"
+   ],
+   "endcard": true
+  }
+ ],
+ "sources": [
+  "https://quran.com/15/28-29",
+  "https://quran.com/2/34-36",
+  "https://quran.com/7/12-23",
+  "https://quran.com/20/120-122"
+ ],
+ "tags": [
+  "nabi adam",
+  "nabi adam dan iblis",
+  "iblis menolak sujud",
+  "taubat nabi adam",
+  "kisah nabi adam",
+  "nabi adam dan hawa",
+  "doa taubat nabi adam",
+  "kisah para nabi",
+  "drack bercerita"
+ ],
+ "comment": "Doa Nabi Adam ada di QS. Al-A'raf ayat 23. Sudah hafal? Tulis di bawah 🤍",
+ "en": {
+  "title": "Adam and Iblis: Both Disobeyed, So Why Was Only One Forgiven?",
+  "description": "The story of Prophet Adam and Iblis from the Qur'an: the refusal to prostrate, the tree in Paradise, and the repentance of Adam. No depiction of prophets or angels."
+ },
+ "description": "Nabi Adam dan Iblis sama-sama melanggar perintah Allah. Yang satu diampuni, yang satu diusir. Apa bedanya? Kisahnya dalam 2 menit, disusun dari Al-Qur'an, tanpa gambar Nabi.\n\nSumber Al-Qur'an (quran.com):\n- QS. Al-Hijr 15:28-29: diciptakan dari tanah liat kering\n- QS. Al-Baqarah 2:34-36: perintah sujud, larangan mendekati pohon, keduanya digelincirkan\n- QS. Al-A'raf 7:12-23: alasan Iblis, tipu dayanya, dan doa taubat Adam\n- QS. Thaha 20:120-122: bisikan setan dan diterimanya taubat Adam\n\nCatatan: Al-Qur'an tidak menyebut jenis pohon yang dilarang.\n\nTidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan benda. Video ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.\n\nSubscribe Drack Bercerita, Short baru setiap hari pukul 17.40 WIB.\n\n#kisahnabiadam #kisahparanabi #nabiadam #taubat #drackbercerita",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "approved": false
+}
