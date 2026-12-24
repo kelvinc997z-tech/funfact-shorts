@@ -112,6 +112,31 @@ def make_private(yt, channel, cid, channel_id, apply):
         print("  DITERAPKAN")
 
 
+def publish_now(yt, channel, cid, channel_id, apply):
+    """Tayangkan sekarang video yang sudah terjadwal (jadwal lamanya hilang). Hanya untuk naskah yang disetujui."""
+    f = next((f for d in (seo.PROFILES[channel]["content_dir"], "content-long", "content-kokoh-long") if (f := ROOT / d / f"{cid}.json").is_file()), None)
+    c = json.loads(f.read_text()) if f else {}
+    if c.get("approved") is not True or c.get("percobaan") or c.get("privat"):
+        raise SystemExit(f"{cid} belum disetujui tayang.")
+    vid = video_url_id(channel, cid)
+    get = lambda: yt.videos().list(part="snippet,status", id=vid).execute().get("items", [])
+    items = get()
+    if not items or items[0]["snippet"]["channelId"] != channel_id:
+        raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
+    st = items[0]["status"]
+    print(f"== {cid} {vid}: {st['privacyStatus']}, jadwal {st.get('publishAt')}, {st.get('uploadStatus')} -> public")
+    if st["privacyStatus"] == "public":
+        print("  sudah tayang"); return
+    if not st.get("publishAt") or st.get("uploadStatus") != "processed":
+        raise SystemExit(f"{cid} tidak sedang terjadwal atau belum selesai diproses YouTube.")
+    if apply:
+        body = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        yt.videos().update(part="status", body={"id": vid, "status": {**body, "privacyStatus": "public"}}).execute()
+        now = get()[0]
+        print("  DITERAPKAN, status sekarang:", now["status"]["privacyStatus"], now["snippet"]["publishedAt"])
+
+
 def update_channel(yt, channel, channel_id, apply):
     new = json.loads((ROOT / CHANNEL_FILE[channel]).read_text())
     item = yt.channels().list(part="brandingSettings", id=channel_id).execute()["items"][0]
@@ -136,6 +161,7 @@ def main():
     p.add_argument("--teks-channel", action="store_true")
     p.add_argument("--playlist", action="store_true", help="masukkan juga ke playlist serinya")
     p.add_argument("--privat", default="", help="ID naskah yang videonya disembunyikan dari publik")
+    p.add_argument("--tayang", default="", help="ID naskah terjadwal yang ditayangkan sekarang")
     p.add_argument("--apply", action="store_true")
     a = p.parse_args()
     yt = build("youtube", "v3", credentials=load_credentials("/dev/null"))
@@ -147,6 +173,8 @@ def main():
         update_channel(yt, a.channel, want, a.apply)
     for cid in filter(None, (x.strip() for x in a.privat.split(","))):
         make_private(yt, a.channel, cid, want, a.apply)
+    for cid in filter(None, (x.strip() for x in a.tayang.split(","))):
+        publish_now(yt, a.channel, cid, want, a.apply)
     for cid in filter(None, (x.strip() for x in a.ids.split(","))):
         update_video(yt, a.channel, cid, want, a.apply, a.playlist)
     print("Selesai." if a.apply else "Pratinjau saja, tidak ada yang diubah.")
