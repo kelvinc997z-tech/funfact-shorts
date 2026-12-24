@@ -212,7 +212,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 | Tanggal | Video regular | Status |
 |---|---|---|
 | 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | **Sudah terjadwal di YouTube** (`nF1TOyhRbdk`, privat sampai 5 Jan 06.00 WIB). Dirender di GitHub (run 51580566925, 130,5 detik), sampul, subtitle, playlist Sirah Nabawiyah, dan daftar bab terpasang 24 Des. Komentar pertama menyusul otomatis setelah tayang |
-| 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | naskah disetujui pengguna 24 Des, dirender di GitHub (`drack-long.yml`), belum diunggah |
+| 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | naskah disetujui pengguna 24 Des, dirender di GitHub (run 51583190021, 125,1 detik) dan lolos pemeriksaan, dijadwalkan dari hasil render itu |
 
 
 **Dasbor (24 Des, atas permintaan pengguna):** detail naskah menampilkan tanya jawab deskripsi, sampul 16:9, dan status video regular (bukan tombol slot 17.40). Setujui/tolak dari dasbor sekarang juga berlaku untuk `content-long/`. `dash-data.yml` ikut jalan saat `content-long/**` berubah. `news.json` memuat Reel 24 dan 25 Des; `scripts/build_news_data.py` menimpa judul yang sudah dirapikan, jadi gabungkan hasilnya, jangan ditimpa mentah.
