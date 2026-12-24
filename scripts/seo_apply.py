@@ -96,6 +96,22 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
         add_to_playlist(yt, c, vid, apply)
 
 
+def make_private(yt, channel, cid, channel_id, apply):
+    """Sembunyikan video dari publik. Video tidak dihapus dan bisa dibuka lagi dari YouTube Studio."""
+    vid = video_url_id(channel, cid)
+    items = yt.videos().list(part="snippet,status", id=vid).execute().get("items", [])
+    if not items or items[0]["snippet"]["channelId"] != channel_id:
+        raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
+    st = items[0]["status"]
+    print(f"== {cid} {vid}: {st['privacyStatus']} -> private")
+    if apply and st["privacyStatus"] != "private":
+        # pengaturan lain dikirim balik apa adanya; yang tidak dikirim akan direset YouTube
+        body = {k: st[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        yt.videos().update(part="status", body={"id": vid, "status": {**body, "privacyStatus": "private"}}).execute()
+        print("  DITERAPKAN")
+
+
 def update_channel(yt, channel, channel_id, apply):
     new = json.loads((ROOT / CHANNEL_FILE[channel]).read_text())
     item = yt.channels().list(part="brandingSettings", id=channel_id).execute()["items"][0]
@@ -119,6 +135,7 @@ def main():
     p.add_argument("--ids", default="")
     p.add_argument("--teks-channel", action="store_true")
     p.add_argument("--playlist", action="store_true", help="masukkan juga ke playlist serinya")
+    p.add_argument("--privat", default="", help="ID naskah yang videonya disembunyikan dari publik")
     p.add_argument("--apply", action="store_true")
     a = p.parse_args()
     yt = build("youtube", "v3", credentials=load_credentials("/dev/null"))
@@ -128,6 +145,8 @@ def main():
         raise SystemExit("Token ini bukan untuk channel yang dipilih. Tidak ada yang diubah.")
     if a.teks_channel:
         update_channel(yt, a.channel, want, a.apply)
+    for cid in filter(None, (x.strip() for x in a.privat.split(","))):
+        make_private(yt, a.channel, cid, want, a.apply)
     for cid in filter(None, (x.strip() for x in a.ids.split(","))):
         update_video(yt, a.channel, cid, want, a.apply, a.playlist)
     print("Selesai." if a.apply else "Pratinjau saja, tidak ada yang diubah.")

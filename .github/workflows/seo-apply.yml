@@ -18,6 +18,9 @@ on:
         description: Masukkan juga ke playlist serinya
         type: boolean
         default: false
+      privat:
+        description: ID naskah yang videonya disembunyikan dari publik (dipisah koma)
+        type: string
       apply:
         description: Terapkan (kalau tidak dicentang hanya pratinjau)
         type: boolean
@@ -43,12 +46,13 @@ jobs:
           IDS: ${{ inputs.ids }}
           TEKS: ${{ inputs.teks_channel }}
           PLAYLIST: ${{ inputs.playlist }}
+          PRIVAT: ${{ inputs.privat }}
           APPLY: ${{ inputs.apply }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ inputs.channel == 'drack' && secrets.YT_REFRESH_TOKEN_DRACK || secrets.YT_REFRESH_TOKEN }}
         run: |
-          ARGS=(--channel "$CHANNEL" --ids "$IDS")
+          ARGS=(--channel "$CHANNEL" --ids "$IDS" --privat "$PRIVAT")
           [ "$TEKS" = true ] && ARGS+=(--teks-channel)
           [ "$PLAYLIST" = true ] && ARGS+=(--playlist)
           [ "$APPLY" = true ] && ARGS+=(--apply)
