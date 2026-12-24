@@ -1,4 +1,4 @@
-// Cloudflare Pages Function: Setujui/Tolak naskah Drack -> ubah content-drack/<id>.json di GitHub.
+// Cloudflare Pages Function: Setujui/Tolak naskah Drack -> ubah content-drack/<id>.json (atau content-long/ untuk video regular) di GitHub.
 // Env (secret/variable di Cloudflare Pages): GITHUB_TOKEN (fine-grained, Contents: write, repo ini saja),
 // (login dijaga functions/_middleware.js), GITHUB_REPO (default kelvinc997z-tech/funfact-shorts), GITHUB_BRANCH (default main).
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
@@ -20,7 +20,7 @@ async function handle({ request, env }) {
   const up = await api(`uploaded-drack/${id}.txt?ref=${br}`);
   if (up.status === 200) return json({ error: "Naskah ini sudah diunggah, tidak bisa diubah" }, 409);
 
-  const path = `content-drack/${id}.json`;
+  const path = `${id.startsWith("drack-long-") ? "content-long" : "content-drack"}/${id}.json`;
   const r = await api(`${path}?ref=${br}`);
   if (r.status !== 200) return json({ error: "Naskah tidak ditemukan" }, 404);
   const f = await r.json();

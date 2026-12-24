@@ -57,6 +57,7 @@ def build_scripts():
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
                 "uploaded": up, "url": url, "narration": nar,
                 **({"plannedAt": plan} if plan else {}),
+                **({"tanya": d["tanya"]} if d.get("tanya") else {}),
                 "comment": d.get("comment", ""), "playlist": d.get("playlist", ""), "thumb": thumb(cid),
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
                 "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []) + (["video panjang 16:9"] if d.get("format") == "long" else []),
