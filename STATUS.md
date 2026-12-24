@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 07.55 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 07.57 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -50,7 +50,7 @@ Catatan:
 - Prompt gambar Drack: hindari meja makan (`dining table`, `glass`), hasilnya sering menampilkan gelas mirip gelas anggur.
 - Dasbor: kalender Kokoh sekarang mengikuti tanggal di nama file (`scripts/build_dash_data.py`). Sebelumnya naskah yang terlewat (Alas Purwo) menggeser semua jadwal Kokoh satu hari.
 - **SEO (disetujui pengguna, di `main` dan YouTube sejak 24 Des sekitar 07.50 WIB):** pencarian baru menyumbang 3,9% views Drack. Judul 051 sampai 073 diawali frasa pencarian dan tanpa nama channel; tag mengikuti seri; "Tonton juga" memakai seri yang sama; playlist baru Keluarga Sakinah, Doa Harian, dan Sunnah Harian dibuat otomatis saat unggah pertama. Video yang sudah tayang (047 sampai 050) dan teks channel Drack (`branding/drack-bercerita/channel.json`) sudah diterapkan lewat workflow `seo-apply.yml`. Natal (058) dan Tambora terunggah sebelum SEO masuk `main`, jadi disusulkan lewat workflow yang sama; jadwal tayangnya tetap.
-- **Komentar pertama:** YouTube menolak komentar (403) di video terjadwal karena masih privat. Sejak 24 Des dipasang setelah tayang oleh `first-comment.yml` (`scripts/first_comment.py`), untuk video 2 hari terakhir; video yang sudah dikomentari channel dilewati. API tidak bisa menyematkan komentar. Belum masuk `main`, menunggu persetujuan pengguna.
+- **Komentar pertama:** YouTube menolak komentar (403) di video terjadwal karena masih privat. Sejak 24 Des dipasang setelah tayang oleh `first-comment.yml` (`scripts/first_comment.py`), untuk video 2 hari terakhir; video yang sudah dikomentari channel dilewati. API tidak bisa menyematkan komentar. Disetujui pengguna dan masuk `main` 24 Des.
 - Klip Mixkit hanya boleh yang berlisensi "Stock Video Free" (yang "Restricted" dilarang untuk YouTube), dan Mixkit melarang unduhan massal otomatis.
 
 ## 3. Sudah terunggah
