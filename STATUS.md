@@ -7,6 +7,7 @@
 **Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 08.13 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
+Setelah itu (24 Des pagi, branch saja, belum digabung ke `main`): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
 
 Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.

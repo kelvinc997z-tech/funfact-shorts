@@ -14,6 +14,10 @@ on:
         description: Perbarui deskripsi dan kata kunci channel
         type: boolean
         default: false
+      playlist:
+        description: Masukkan juga ke playlist serinya
+        type: boolean
+        default: false
       apply:
         description: Terapkan (kalau tidak dicentang hanya pratinjau)
         type: boolean
@@ -38,6 +42,7 @@ jobs:
           CHANNEL: ${{ inputs.channel }}
           IDS: ${{ inputs.ids }}
           TEKS: ${{ inputs.teks_channel }}
+          PLAYLIST: ${{ inputs.playlist }}
           APPLY: ${{ inputs.apply }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -45,5 +50,6 @@ jobs:
         run: |
           ARGS=(--channel "$CHANNEL" --ids "$IDS")
           [ "$TEKS" = true ] && ARGS+=(--teks-channel)
+          [ "$PLAYLIST" = true ] && ARGS+=(--playlist)
           [ "$APPLY" = true ] && ARGS+=(--apply)
           python scripts/seo_apply.py "${ARGS[@]}"

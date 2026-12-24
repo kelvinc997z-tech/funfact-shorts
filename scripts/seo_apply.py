@@ -1,8 +1,9 @@
 """Terapkan SEO dari repo ke YouTube untuk video yang SUDAH tayang dan teks channel. Tanpa --apply hanya pratinjau.
-Pakai: python scripts/seo_apply.py --channel drack [--ids drack-049-...,drack-050-...] [--teks-channel] [--apply]
+Pakai: python scripts/seo_apply.py --channel drack [--ids drack-049-...,drack-050-...] [--teks-channel] [--playlist] [--apply]
 Judul, deskripsi, tag, dan terjemahan diambil dari content JSON; teks channel dari branding/<nama>/channel.json."""
 import argparse
 import json
+import time
 from pathlib import Path
 
 from googleapiclient.discovery import build
@@ -11,6 +12,7 @@ import seo
 from upload_short import load_credentials
 
 ROOT = Path(__file__).resolve().parents[1]
+PLAYLIST_IDS, NEW_PLAYLISTS = {}, {}
 CHANNEL_FILE = {"drack": "branding/drack-bercerita/channel.json"}
 
 
@@ -21,18 +23,61 @@ def video_url_id(channel, cid):
     return rec.read_text().split()[0].rstrip("/").split("/")[-1]
 
 
+def load(channel, cid):
+    """Naskah Short, atau video panjang dari content-long/."""
+    for d in (seo.PROFILES[channel]["content_dir"], "content-long"):
+        f = ROOT / d / f"{cid}.json"
+        if f.is_file():
+            return json.loads(f.read_text())
+    raise SystemExit(f"Naskah {cid} tidak ditemukan.")
+
+
+def add_to_playlist(yt, c, vid, apply):
+    """Pastikan video ada di playlist serinya. Playlist lain tidak diubah dan video tidak dikeluarkan dari mana pun."""
+    name = c.get("playlist")
+    if not name:
+        return
+    if name not in PLAYLIST_IDS:
+        page = None
+        while True:
+            r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=page).execute()
+            PLAYLIST_IDS.update({p["snippet"]["title"]: p["id"] for p in r.get("items", [])})
+            page = r.get("nextPageToken")
+            if not page:
+                break
+    pid = PLAYLIST_IDS.get(name)
+    if pid and (pid in NEW_PLAYLISTS and vid in NEW_PLAYLISTS[pid] or pid not in NEW_PLAYLISTS and yt.playlistItems().list(
+            part="id", playlistId=pid, videoId=vid).execute().get("items")):
+        print(f"  playlist: tetap ({name})")
+        return
+    print(f"  playlist: masuk ke {name}" + ("" if pid else " (playlist baru)"))
+    if not apply:
+        return
+    if not pid:
+        pid = yt.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": name, "description": seo.playlist_description(c, name), "defaultLanguage": "id"},
+            "status": {"privacyStatus": "public"}}).execute()["id"]
+        PLAYLIST_IDS[name], NEW_PLAYLISTS[pid] = pid, set()
+        time.sleep(5)
+    yt.playlistItems().insert(part="snippet", body={"snippet": {
+        "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+    if pid in NEW_PLAYLISTS:
+        NEW_PLAYLISTS[pid].add(vid)
+
+
 def show(name, old, new):
     print(f"  {name}: tetap" if old == new else f"  {name}:\n    lama: {old}\n    baru: {new}")
 
 
-def update_video(yt, channel, cid, channel_id, apply):
-    c = json.loads((ROOT / seo.PROFILES[channel]["content_dir"] / f"{cid}.json").read_text())
+def update_video(yt, channel, cid, channel_id, apply, playlist=False):
+    c = load(channel, cid)
     vid = video_url_id(channel, cid)
     items = yt.videos().list(part="snippet,localizations,status", id=vid).execute().get("items", [])
     if not items or items[0]["snippet"]["channelId"] != channel_id:
         raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
     sn, loc = items[0]["snippet"], items[0].get("localizations", {})
-    desc, tags = seo.enrich(c, yt)
+    # video panjang memakai deskripsi dan tag apa adanya, sama seperti upload_long.py (tanpa #shorts)
+    desc, tags = (c["description"], c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
     st = items[0]["status"]
     print(f"== {cid} {vid} ({st['privacyStatus']}{', tayang ' + st['publishAt'] if st.get('publishAt') else ''})")
     show("judul", sn["title"], c["title"])
@@ -47,6 +92,8 @@ def update_video(yt, channel, cid, channel_id, apply):
     if apply:
         yt.videos().update(part="snippet,localizations", body={"id": vid, "snippet": body, "localizations": loc}).execute()
         print("  DITERAPKAN")
+    if playlist:
+        add_to_playlist(yt, c, vid, apply)
 
 
 def update_channel(yt, channel, channel_id, apply):
@@ -71,6 +118,7 @@ def main():
     p.add_argument("--channel", choices=sorted(seo.PROFILES), required=True)
     p.add_argument("--ids", default="")
     p.add_argument("--teks-channel", action="store_true")
+    p.add_argument("--playlist", action="store_true", help="masukkan juga ke playlist serinya")
     p.add_argument("--apply", action="store_true")
     a = p.parse_args()
     yt = build("youtube", "v3", credentials=load_credentials("/dev/null"))
@@ -81,7 +129,7 @@ def main():
     if a.teks_channel:
         update_channel(yt, a.channel, want, a.apply)
     for cid in filter(None, (x.strip() for x in a.ids.split(","))):
-        update_video(yt, a.channel, cid, want, a.apply)
+        update_video(yt, a.channel, cid, want, a.apply, a.playlist)
     print("Selesai." if a.apply else "Pratinjau saja, tidak ada yang diubah.")
 
 
