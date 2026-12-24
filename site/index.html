@@ -232,6 +232,9 @@ tr.rise{animation-duration:.4s}
 .chart.big{height:170px}
 .doc h2{font:700 20px/1.3 var(--sans)}
 .doc .mt{font-size:12px;color:var(--mute);margin:6px 0 10px}
+.dpack{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin:14px 0}
+.dpack img{width:112px;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;background:var(--card2)}
+.dpack b{font-size:12px;color:var(--mute);font-weight:600}.dpack p{margin:2px 0 10px;max-width:60ch}.dpack .hint{margin:0}
 .beat{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
 .beat .i{font-size:12px;color:var(--mute);padding-top:2px}
 .beat .c{display:block;font-weight:700;font-size:11.5px;color:var(--org);margin-bottom:2px}
@@ -687,6 +690,7 @@ const fmt=n=>Number(n).toLocaleString("id-ID");
 const clean=t=>String(t).replace(/#\w+/g,"").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,"").replace(/\s+/g," ").trim();
 const list=ch=>Object.values(docs).filter(d=>d.channel===ch).sort((a,b)=>a.order-b.order);
 function state(d){
+  if(d.uploaded&&d.channel!=="ig"&&!isLive(d)&&vidOf(d))return ["Terjadwal","p-warn"];
   if(d.uploaded)return["Sudah tayang","p-ok"];
   if(d.rejected)return["Ditolak","p-bad"];
   if(d.approved)return["Antre tayang","p-blue"];
@@ -873,8 +877,7 @@ function Rows(){
           d.channel==="drack"&&!d.approved&&!d.rejected&&RE("button",{className:"btn "+(armedId===d.id?"arm":"go"),disabled:!!busy[d.id],onClick:()=>{if(armedId===d.id){setArmed("");decide(d,"approve")}else setArmed(d.id)}},armedId===d.id?"Yakin? Tekan lagi":"Setujui terbit"))));})))));
 }
 /* ---- Ringkasan gaya baru: kartu platform, pertumbuhan, aktivitas, pos teratas ---- */
-const drackCovers=new Set(["drack-001-nabi-adam","drack-004a-adam-part-1","drack-004b-adam-part-2","drack-004c-adam-part-3","drack-004d-adam-part-4","drack-025-nabi-nuh-lengkap","drack-036-hijrah-allah-bersama-kita","drack-037-wahyu-pertama-iqra","drack-039-hujan-adab-larangan","drack-042-istri-1-suami-terbaik","drack-043-istri-2-romantis-aisyah","drack-044-istri-3-setia-khadijah","drack-045-istri-4-cemburu-marah","drack-046-istri-5-adil","drack-047-nafkah-keluarga"]);
-const YTI=(id,size="mqdefault")=>{const sid=VID[id]?.sid;return drackCovers.has(sid)?"/covers/"+sid+".jpg":"https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/"+size+".jpg"};
+const YTI=(id,size="mqdefault")=>{const th=docs[VID[id]?.sid]?.thumb;return th?"/"+th:"https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/"+size+".jpg"};
 const PAL=["var(--lav)","var(--org)","#d65b93","#5b8dd6","#f3c969","#9aa0aa"];
 function wibStr(t){return new Date(new Date(t).getTime()+7*36e5)}
 function growthSeries(k){
@@ -897,7 +900,7 @@ const LOGO={
 function PlatCard({k}){
   let fol=null,sub="",vw=null,vwl="Tayangan 7 hari",live=false;
   if(k==="ig"){live=!!IGL;fol=live?IGL.followers:NEWS&&NEWS.followers;vw=igSum("views");vwl="Tayangan 12 post";sub="@drack.news"}
-  else{const c=chanLive(k);if(c){fol=c.subs;vw=c.wk;live=c.live}sub=k==="kokoh"?"Fakta Seram":"Kisah Para Nabi"}
+  else{const c=chanLive(k);if(c){fol=c.subs;vw=c.wk;live=c.live}sub=k==="kokoh"?"Fakta Seram":"Sunnah, doa, dan kisah nabi"}
   const s=growthSeries(k);let d=null;if(s.length>=2)d=s[s.length-1].v-s[Math.max(0,s.length-8)].v;
   return RE("section",{className:"card pc rise c4",style:{"--i":+({kokoh:0,drack:1,ig:2}[k])}},
     RE("div",{className:"pch"},LOGO[k],RE("div",null,RE("b",null,NAME[k]),RE("div",{className:"sub"},sub)),live&&RE("span",{className:"lv on"},"LIVE")),
@@ -1054,7 +1057,7 @@ function renderJadwal(v){
     reserved.add(d.id);
   });
   // 2) proyeksi antrean mulai sekarang
-  const qd=list("drack").filter(d=>!d.uploaded&&d.approved&&!reserved.has(d.id)),qk=list("kokoh").filter(d=>!d.uploaded);
+  const qd=list("drack").filter(d=>!d.uploaded&&d.approved&&!reserved.has(d.id)),qk=list("kokoh").filter(d=>!d.uploaded&&!reserved.has(d.id));
   let di=0,ki=0;
   const last=new Date(Date.UTC(calM.y,calM.m+1,0));
   const span=Math.max(0,Math.round((last-new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())))/864e5));
@@ -1196,7 +1199,13 @@ function schedOf(d){
   let x=SCHED[d.id];
   if(!x){
     const n=wibNow(),today=n.toISOString().slice(0,10),hm=n.toISOString().slice(11,16),sl=SLOTJAM[d.channel]||["21:00"];
-    const nx=sl.find(t=>t>hm);x=SCHED[d.id]={date:nx?today:new Date(n.getTime()+864e5).toISOString().slice(0,10),time:nx||sl[0]};
+    const pl=d.plannedAt?new Date(Date.parse(d.plannedAt)+7*36e5).toISOString():"",pd=pl.slice(0,10),pt=pl.slice(11,16);
+    // naskah yang punya tanggal rencana memakai tanggal itu, supaya tidak menabrak slot terdekat yang sudah terisi
+    if(sl.includes(pt)&&(pd>today||(pd===today&&pt>hm)))return SCHED[d.id]={date:pd,time:pt};
+    // tanpa tanggal rencana: slot kosong pertama (belum diisi video terunggah atau naskah lain yang bertanggal)
+    const isi=new Set();Object.values(docs).forEach(o=>{if(o.channel!==d.channel||o.id===d.id)return;const at=o.uploaded?(vidOf(o)||{}).at:o.approved?o.plannedAt:"";if(at)isi.add(new Date(Date.parse(at)+7*36e5).toISOString().slice(0,16))});
+    for(let i=0;i<120&&!x;i++){const dt=new Date(n.getTime()+i*864e5).toISOString().slice(0,10),tm=sl.find(t=>(i>0||t>hm)&&!isi.has(dt+"T"+t));if(tm)x=SCHED[d.id]={date:dt,time:tm}}
+    if(!x)x=SCHED[d.id]={date:new Date(n.getTime()+864e5).toISOString().slice(0,10),time:sl[0]};
   }
   return x;
 }
@@ -1258,7 +1267,7 @@ function renderBox(d){
   }else{
     bx.append(schedRow(d));
     row.append(bRe,mk(k,"Render dan posting (sesuai jadwal)","Yakin? Tekan lagi: render, tayang "+tg,"post","go"));
-    bx.append(row,el("p","hint","Render saja membuat video tanpa mengunggah; setelah selesai muncul pilihan Posting sekarang. Render dan posting mengunggah otomatis dan tayang sesuai jadwal ("+(d.channel==="drack"?"Drack 12:00 atau 17:40 WIB":"Kokoh 21:00 WIB")+")."));
+    bx.append(row,el("p","hint","Render saja membuat video tanpa mengunggah; setelah selesai muncul pilihan Posting sekarang. Render dan posting mengunggah otomatis dan tayang sesuai jadwal ("+(d.channel==="drack"?"Drack 17:40 WIB":"Kokoh 21:00 WIB")+")."));
   }
   return bx;
 }
@@ -1282,7 +1291,15 @@ function docCard(d){
       if(clip){p.style.cursor="pointer";p.style.border="0";p.title="Klik untuk mendengarkan";p.onclick=()=>{bx.scrollIntoView({behavior:"smooth",block:"center"});const f1=bx.querySelector("audio");f1.play().catch(()=>{})}}
       st.append(p)});doc.append(st);
     if(bx)doc.append(bx);
-    doc.append(actions(d));doc.append(renderBox(d));doc.append(postBox(d));if(d.uploaded)doc.append(metrics(d));
+    if(d.thumb||d.comment){
+      const pk=el("div","dpack");
+      if(d.thumb){const im=el("img");im.src="/"+d.thumb;im.alt="Sampul "+d.title;im.loading="lazy";pk.append(im)}
+      const tx=el("div");
+      if(d.playlist)tx.append(el("b",null,"Playlist"),el("p",null,d.playlist));
+      if(d.comment)tx.append(el("b",null,"Komentar pertama"),el("p",null,d.comment),isLive(d)?"":el("p","hint","Akan dipasang otomatis setelah tayang."));
+      pk.append(tx);doc.append(pk);
+    }
+    doc.append(actions(d));const rb=renderBox(d);if(rb.childNodes.length)doc.append(rb);doc.append(postBox(d));if(d.uploaded)doc.append(metrics(d));
     (d.narration||[]).forEach((n,i)=>{
       const b=el("div","beat");b.append(el("div","i",String(i+1).padStart(2,"0")));
       const x=el("div");if(n.cap)x.append(el("span","c",n.cap));x.append(el("p",null,n.say));b.append(x);doc.append(b);
@@ -1495,13 +1512,14 @@ function renderAnalitik(v){
 }
 
 /* ---- usulan ---- */
-const IDEAS=[
- ["Kokoh: naskah baru",["Antrean habis 22 Des; perlu 7 naskah per minggu","Tema: tempat angker dunia, misteri laut, kejadian aneh sejarah, fenomena alam","Minimal 2 sumber tepercaya per naskah"],"Minta 7 naskah Kokoh untuk minggu depan"],
- ["Drack: kisah nabi berikutnya",["Hud, Shalih, Luth, Syuaib","Ismail dan kurban, Ishaq, Yaqub","Zakariya, Yahya, Isa, Harun","Setiap kisah wajib ada ayat; nabi tidak digambarkan"],"Tulis kisah nabi berikutnya untuk Drack"],
- ["Drack: Gaya Hidup Nabi, lanjutan",["Mandi wajib dan tayamum","Adab buang hajat dan istinja","Salat, puasa, akhlak sehari-hari","Hadis sahih atau hasan dengan nomor yang diverifikasi"],"Tambah bab thaharah lanjutan"],
- ["Drack: Ilmu di Zaman Nabi",["Irigasi dan pertanian Mesir kuno","Bintang dan navigasi","Obat-obatan herbal kuno","Bangunan batu, tulisan, dan tinta"],"Tambah naskah Ilmu di Zaman Nabi"],
- ["Bacaan ayat asli (CC0)",["Hanya surah 1 dan 93 sampai 114 yang tersedia","Bisa ditambahkan sebagai penutup naskah lain","Setiap klip perlu didengar dulu"],"Pilih ayat penutup untuk naskah lain"],
- ["Teknis dan biaya",["Kuota suara ElevenLabs habis sekitar 23 Des","Subtitle dan komentar pertama otomatis","Pemeriksaan thumbnail tiap video","TikTok otomatis (perlu akun layanan)"],"Bahas kuota dan paket suara"],
+const sampai=ch=>{const p=list(ch).filter(d=>!d.uploaded&&d.approved&&d.plannedAt).map(d=>d.plannedAt).sort().pop();return p?"Jadwal terisi sampai "+new Date(p).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric",timeZone:"Asia/Jakarta"}):"Belum ada naskah yang terjadwal"};
+const IDEAS=()=>[
+ ["Drack: naskah berikutnya",[sampai("drack"),"Fokus: sunnah harian, doa harian, adab keluarga","Judul diawali frasa yang orang ketik di pencarian","Dalil sahih atau hasan dengan nomor yang diverifikasi"],"Tulis naskah Drack untuk minggu berikutnya"],
+ ["Drack: kisah nabi yang sudah siap",["Hud, Shalih, Luth, Syuaib, Zakariya, dan lainnya sudah disetujui, belum diberi tanggal","Nabi tidak digambarkan","Bisa diselipkan di antara video keluarga"],"Selipkan kisah nabi ke jadwal Drack"],
+ ["Drack: video panjang",["Video panjang menambah jam tonton untuk syarat YPP","Pakai menu Video terkait di YouTube Studio untuk menautkan Shorts yang ramai"],"Usulkan video panjang Drack berikutnya"],
+ ["Kokoh: naskah baru",[sampai("kokoh"),"Fokus: Misteri Nusantara, tempat angker, sejarah aneh","Minimal 2 sumber tepercaya per naskah"],"Tulis naskah Kokoh untuk minggu berikutnya"],
+ ["Kokoh: video panjang percobaan",["Kenapa Pantai Selatan menelan banyak korban, legenda Nyi Roro Kidul lewat kacamata sains","Sekitar 8 menit, sekitar 5.000 karakter suara"],"Tulis naskah video panjang Pantai Selatan untuk Kokoh"],
+ ["SEO video lama",["Judul dan tag video Drack sebelum Nafkah masih gaya lama","Pratinjau dulu, baru diterapkan ke YouTube"],"Rapikan SEO video Drack yang lama"],
 ];
 let CM=null,cmErr="",cmLoading=false,cmCh="semua";
 async function loadCm(){
@@ -1537,7 +1555,7 @@ function renderKomentar(v){
 function renderUsulan(v){
   v.append(el("p","hint","Tekan tombol untuk menyalin permintaan, lalu kirim ke Claude di sesi obrolan."));
   const g=el("div","grid");
-  IDEAS.forEach(([h,items,req])=>{
+  IDEAS().forEach(([h,items,req])=>{
     const c=el("section","card idea c4");c.append(el("h2",null,h));const u=el("ul");items.forEach(x=>u.append(el("li",null,x)));c.append(u);
     const b=el("button","btn","Salin permintaan");b.onclick=async()=>{try{await navigator.clipboard.writeText(req);toast("Tersalin: "+req)}catch(e){toast("Salin manual: "+req)}};
     c.append(b);g.append(c);

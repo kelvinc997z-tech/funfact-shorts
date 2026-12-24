@@ -12,6 +12,10 @@ def marker(folder, cid):
     t = open(p, encoding="utf-8").read().split()
     return True, next((x for x in t if x.startswith("http")), "")
 
+def thumb(cid):
+    """Sampul di repo: covers/ (sudah dipasang di YouTube) lalu thumbs/ (video yang belum tayang)."""
+    return next((f"{d}/{cid}.jpg" for d in ("covers", "thumbs") if os.path.exists(J("site", d, cid + ".jpg"))), "")
+
 def build_scripts():
     out = []
     for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("drack", "content-long", "uploaded-drack"), ("kokoh", "content", "uploaded")):
@@ -53,6 +57,7 @@ def build_scripts():
                 "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
                 "uploaded": up, "url": url, "narration": nar,
                 **({"plannedAt": plan} if plan else {}),
+                "comment": d.get("comment", ""), "playlist": d.get("playlist", ""), "thumb": thumb(cid),
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],
                 "flags": (["ayat penutup CC0 (dengarkan klip)"] if d.get("ayat_penutup") else []) + (["versi diperpanjang"] if d.get("lengthened") else []) + (["video panjang 16:9"] if d.get("format") == "long" else []),
             })
