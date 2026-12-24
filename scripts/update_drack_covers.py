@@ -16,7 +16,7 @@ videos = json.loads((site / "data" / "videos.json").read_text())
 targets = {}
 for video_id, row in videos.items():
     sid = row.get("sid", "")
-    if not re.fullmatch(r"drack-[a-z0-9-]+", sid) or sid == "drack-047-nafkah-keluarga":
+    if not re.fullmatch(r"drack-[a-z0-9-]+", sid) or (sid == "drack-047-nafkah-keluarga" and video_id not in os.environ.get("COVER_VIDEO_IDS", "").split(",")):
         continue
     cover = site / "covers" / f"{sid}.jpg"
     if not cover.is_file():
