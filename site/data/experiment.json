@@ -34,7 +34,17 @@
       "day": "2026-12-23",
       "channel": "drack",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 23.238,
+          "at": "2026-12-24T09:54:17.444530+00:00",
+          "metrics": {
+            "views": 988,
+            "likes": 18,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/1IYf0hXdflM",
       "published": "2026-12-23T10:40:01+00:00",
       "on_time": true
