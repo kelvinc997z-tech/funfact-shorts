@@ -1,0 +1,424 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "format": "long",
+ "brand": "DRACK BERCERITA",
+ "channel": "drack",
+ "id": "drack-long-003-isra-mikraj",
+ "kind": "kisah",
+ "series": "Sirah Nabawiyah",
+ "playlist": "Sirah Nabawiyah",
+ "subject": "isra mikraj",
+ "title": "Kisah Isra Mikraj Nabi Muhammad ﷺ Lengkap: dari Makkah ke Sidratul Muntaha",
+ "hook": "ISRA MIKRAJ NABI ﷺ",
+ "planned_at": "2027-01-05T06:00:00+07:00",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah berikutnya · setiap hari 17.40 WIB"
+ },
+ "theme": {
+  "bg1": "#050a18",
+  "bg2": "#1c3266",
+  "accent": "#e8c56a",
+  "hl": "#f3d98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "SIRAH NABAWIYAH",
+  "big": "ISRA MIKRAJ NABI ﷺ"
+ },
+ "teaser": {
+  "text": "Mengapa shalat jadi lima waktu?",
+  "segment": 2
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Dalam satu malam, beliau sampai ke Baitul Maqdis, lalu naik menembus tujuh langit. Beliau pulang membawa satu perintah yang kita kerjakan setiap hari.",
+   "show": "Dalam satu malam, beliau sampai ke Baitul Maqdis, lalu naik menembus tujuh langit. Beliau pulang membawa satu perintah yang kita kerjakan setiap hari.",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a vast starry night sky over a quiet ancient desert town, milky way, deep blue, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Inilah kisah Isra Mikraj Nabi Muhammad, shallallahu ‘alaihi wa sallam, dari Al-Qur'an dan hadis sahih.",
+   "show": "Inilah kisah Isra Mikraj Nabi Muhammad, shallallahu ‘alaihi wa sallam, dari Al-Qur'an dan hadis sahih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "moonlight over rocky mountains around an ancient desert valley, calm night, no people"
+   ],
+   "caption": "ISRA MIKRAJ NABI ﷺ"
+  },
+  {
+   "speaker": "n",
+   "say": "Semuanya bermula di Makkah, pada suatu malam di dekat Ka'bah.",
+   "show": "Semuanya bermula di Makkah, pada suatu malam di dekat Ka'bah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an ancient quiet valley town of stone houses at night under the stars, warm lamps in windows, no people"
+   ],
+   "caption": "BAB 1 · DARI MAKKAH KE BAITUL MAQDIS"
+  },
+  {
+   "speaker": "n",
+   "say": "Dada beliau dibelah. Hatinya dicuci dengan air zamzam, lalu dipenuhi hikmah dan iman.",
+   "show": "Dada beliau dibelah. Hatinya dicuci dengan air zamzam, lalu dipenuhi hikmah dan iman.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "clear spring water flowing over smooth stones at night, soft golden reflections, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3207"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu didatangkan Buraq, tunggangan berwarna putih. Satu langkahnya sejauh mata memandang.",
+   "show": "Lalu didatangkan Buraq, tunggangan berwarna putih. Satu langkahnya sejauh mata memandang.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long streak of white light crossing a dark desert horizon at night, stars, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Al-Qur'an mengabadikannya. Mahasuci Allah, yang memperjalankan hamba-Nya pada suatu malam, dari Masjidil Haram ke Masjidil Aqsa, yang telah Kami berkahi sekelilingnya.",
+   "show": "Al-Qur'an mengabadikannya. Mahasuci Allah, yang memperjalankan hamba-Nya pada suatu malam, dari Masjidil Haram ke Masjidil Aqsa, yang telah Kami berkahi sekelilingnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "ancient stone city walls of old Jerusalem on a hill at night, olive trees, full moon, no people"
+   ],
+   "caption": "QS. AL-ISRA : 1"
+  },
+  {
+   "speaker": "n",
+   "say": "Di Baitul Maqdis, beliau masuk ke masjid dan shalat dua rakaat.",
+   "show": "Di Baitul Maqdis, beliau masuk ke masjid dan shalat dua rakaat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty ancient stone prayer hall with arches, moonlight on the floor, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Setelah itu Jibril membawakan dua bejana. Satu berisi khamar, satu berisi susu. Beliau memilih susu. Kata Jibril: engkau telah memilih fitrah.",
+   "show": "Setelah itu Jibril membawakan dua bejana. Satu berisi khamar, satu berisi susu. Beliau memilih susu. Kata Jibril: engkau telah memilih fitrah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a simple clay bowl of fresh white milk on a stone ledge, soft moonlight, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Dari sana, perjalanan berlanjut ke atas. Inilah yang disebut Mikraj.",
+   "show": "Dari sana, perjalanan berlanjut ke atas. Inilah yang disebut Mikraj.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bright column of golden light rising from the clouds into a starry sky, no people"
+   ],
+   "caption": "BAB 2 · TUJUH LANGIT"
+  },
+  {
+   "speaker": "n",
+   "say": "Di setiap langit, Jibril meminta pintunya dibukakan. Ada yang bertanya: siapa bersamamu? Jibril menjawab: Muhammad. Lalu pintu dibuka, dan beliau disambut.",
+   "show": "Di setiap langit, Jibril meminta pintunya dibukakan. Ada yang bertanya: siapa bersamamu? Jibril menjawab: Muhammad. Lalu pintu dibuka, dan beliau disambut.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a great arch of clouds opening to golden light high in the night sky, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Di langit pertama, beliau bertemu Nabi Adam. Di langit kedua, Nabi Yahya dan Nabi Isa. Di langit ketiga, Nabi Yusuf.",
+   "show": "Di langit pertama, beliau bertemu Nabi Adam. Di langit kedua, Nabi Yahya dan Nabi Isa. Di langit ketiga, Nabi Yusuf.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "layers of glowing clouds stretching to the horizon under bright stars, no people",
+    "soft golden light breaking through high clouds at night, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Di langit keempat, Nabi Idris. Di langit kelima, Nabi Harun. Di langit keenam, Nabi Musa. Dan di langit ketujuh, Nabi Ibrahim.",
+   "show": "Di langit keempat, Nabi Idris. Di langit kelima, Nabi Harun. Di langit keenam, Nabi Musa. Dan di langit ketujuh, Nabi Ibrahim.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a deep blue starry sky with bands of luminous clouds, serene, no people",
+    "a brilliant field of stars and golden nebula clouds, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau memberi salam kepada mereka satu per satu. Mereka menjawab, dan menyambutnya sebagai nabi yang saleh.",
+   "show": "Beliau memberi salam kepada mereka satu per satu. Mereka menjawab, dan menyambutnya sebagai nabi yang saleh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm golden light glowing between calm clouds at night, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Ibrahim sedang bersandar di Baitul Makmur. Setiap hari, tujuh puluh ribu malaikat masuk ke sana, dan tidak kembali lagi.",
+   "show": "Nabi Ibrahim sedang bersandar di Baitul Makmur. Setiap hari, tujuh puluh ribu malaikat masuk ke sana, dan tidak kembali lagi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "countless tiny points of white light moving slowly through a dark blue sky, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Perjalanan itu sampai ke Sidratul Muntaha, pohon bidara di batas tertinggi.",
+   "show": "Perjalanan itu sampai ke Sidratul Muntaha, pohon bidara di batas tertinggi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an immense ancient tree glowing with golden light under a starry sky, no people"
+   ],
+   "caption": "BAB 3 · SIDRATUL MUNTAHA"
+  },
+  {
+   "speaker": "n",
+   "say": "Daunnya selebar telinga gajah, dan buahnya sebesar tempayan.",
+   "show": "Daunnya selebar telinga gajah, dan buahnya sebesar tempayan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "huge broad green leaves glowing with golden light, close view, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Di sanalah beliau melihat Jibril dalam rupa aslinya. Al-Qur'an menyebut: sungguh, ia telah melihat sebagian tanda-tanda Tuhannya yang paling besar.",
+   "show": "Di sanalah beliau melihat Jibril dalam rupa aslinya. Al-Qur'an menyebut: sungguh, ia telah melihat sebagian tanda-tanda Tuhannya yang paling besar.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden light filling the whole horizon above the clouds, majestic, no people"
+   ],
+   "caption": "QS. AN-NAJM : 13–18"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu turunlah perintah yang paling kita kenal dari malam itu.",
+   "show": "Lalu turunlah perintah yang paling kita kenal dari malam itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty prayer rug on a stone floor under a beam of moonlight, no people"
+   ],
+   "caption": "BAB 4 · PERINTAH SHALAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mewajibkan shalat. Mulanya lima puluh kali, setiap hari dan malam.",
+   "show": "Allah mewajibkan shalat. Mulanya lima puluh kali, setiap hari dan malam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rows of empty prayer rugs in a dim quiet mosque hall, warm lamps, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika turun, beliau bertemu Nabi Musa. Nabi Musa berkata: kembalilah kepada Tuhanmu, mintalah keringanan. Umatmu tidak akan sanggup.",
+   "show": "Ketika turun, beliau bertemu Nabi Musa. Nabi Musa berkata: kembalilah kepada Tuhanmu, mintalah keringanan. Umatmu tidak akan sanggup.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a staircase of light through dark blue clouds, stars above, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Beliau pun kembali dan memohon. Dikurangi. Bertemu Nabi Musa lagi, sarannya tetap sama. Begitu berulang kali, sampai tersisa lima.",
+   "show": "Beliau pun kembali dan memohon. Dikurangi. Bertemu Nabi Musa lagi, sarannya tetap sama. Begitu berulang kali, sampai tersisa lima.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "glowing clouds parting again and again under a starry sky, no people",
+    "five glowing oil lamps in a row on a dark stone wall, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Nabi Musa masih menyarankan untuk meminta lagi. Tapi beliau menjawab: aku sudah meminta kepada Tuhanku sampai aku malu. Kini aku ridha dan berserah.",
+   "show": "Nabi Musa masih menyarankan untuk meminta lagi. Tapi beliau menjawab: aku sudah meminta kepada Tuhanku sampai aku malu. Kini aku ridha dan berserah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm sea of clouds under the moon, very quiet, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3887"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah berfirman: itulah lima shalat dalam sehari semalam. Setiap shalat bernilai sepuluh. Jadi nilainya tetap lima puluh.",
+   "show": "Allah berfirman: itulah lima shalat dalam sehari semalam. Setiap shalat bernilai sepuluh. Jadi nilainya tetap lima puluh.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "warm sunrise light entering a quiet stone mosque through arches, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 162"
+  },
+  {
+   "speaker": "n",
+   "say": "Malam itu beliau diberi tiga hal: shalat lima waktu, ayat-ayat penutup surah Al-Baqarah, dan ampunan dosa besar bagi umatnya yang tidak menyekutukan Allah.",
+   "show": "Malam itu beliau diberi tiga hal: shalat lima waktu, ayat-ayat penutup surah Al-Baqarah, dan ampunan dosa besar bagi umatnya yang tidak menyekutukan Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an open old book on a wooden stand with warm candle light, dark room, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 173"
+  },
+  {
+   "speaker": "n",
+   "say": "Paginya, kabar itu sampai ke kaum Quraisy. Mereka tidak percaya.",
+   "show": "Paginya, kabar itu sampai ke kaum Quraisy. Mereka tidak percaya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "early morning light over an ancient stone town in a desert valley, no people"
+   ],
+   "caption": "BAB 5 · PAGI HARINYA"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka menanyakan ciri-ciri Baitul Maqdis, sampai beliau merasa sangat berat. Lalu Allah menampakkannya di hadapan beliau. Semua pertanyaan mereka pun terjawab.",
+   "show": "Mereka menanyakan ciri-ciri Baitul Maqdis, sampai beliau merasa sangat berat. Lalu Allah menampakkannya di hadapan beliau. Semua pertanyaan mereka pun terjawab.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "old Jerusalem stone walls and gates in morning haze, wide view, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 172"
+  },
+  {
+   "speaker": "n",
+   "say": "Al-Qur'an menyebut apa yang diperlihatkan malam itu sebagai ujian bagi manusia. Ibnu Abbas menjelaskan: itu penglihatan nyata, dengan mata.",
+   "show": "Al-Qur'an menyebut apa yang diperlihatkan malam itu sebagai ujian bagi manusia. Ibnu Abbas menjelaskan: itu penglihatan nyata, dengan mata.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single oil lamp burning on a stone window sill at dawn, no people"
+   ],
+   "caption": "QS. AL-ISRA : 60 · HR. BUKHARI NO. 3888"
+  },
+  {
+   "speaker": "n",
+   "say": "Kapan tanggal pastinya? Ulama berbeda pendapat, bahkan tentang bulannya. Yang pasti, peristiwanya disebut dalam Al-Qur'an dan hadis sahih.",
+   "show": "Kapan tanggal pastinya? Ulama berbeda pendapat, bahkan tentang bulannya. Yang pasti, peristiwanya disebut dalam Al-Qur'an dan hadis sahih.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a thin crescent moon over desert hills at dusk, no people"
+   ],
+   "caption": "ULAMA BERBEDA PENDAPAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu apa yang tersisa untuk kita? Shalat. Rasulullah mengumpamakannya seperti sungai di depan pintu rumah. Mandi di sana lima kali sehari, masih adakah kotoran yang tersisa? Begitulah shalat lima waktu. Allah menghapus dosa dengannya.",
+   "show": "Lalu apa yang tersisa untuk kita? Shalat. Rasulullah mengumpamakannya seperti sungai di depan pintu rumah. Mandi di sana lima kali sehari, masih adakah kotoran yang tersisa? Begitulah shalat lima waktu. Allah menghapus dosa dengannya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear river flowing past the door of a simple stone house in morning light, no people",
+    "clean river water over smooth stones, sunlight, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 528"
+  },
+  {
+   "speaker": "n",
+   "say": "Dari lima puluh menjadi lima, dan nilainya tetap lima puluh. Shalat mana yang paling berat kamu jaga?",
+   "show": "Dari lima puluh menjadi lima, dan nilainya tetap lima puluh. Shalat mana yang paling berat kamu jaga?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty prayer rug beside a window at dawn, soft light, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "show": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm starry night sky over desert dunes, no people"
+   ],
+   "endcard": true
+  }
+ ],
+ "sources": [
+  "https://quran.com/17/1",
+  "https://quran.com/17/60",
+  "https://quran.com/53/13-18",
+  "https://sunnah.com/bukhari:3207",
+  "https://sunnah.com/bukhari:3887",
+  "https://sunnah.com/bukhari:3888",
+  "https://sunnah.com/bukhari:3234",
+  "https://sunnah.com/bukhari:528",
+  "https://sunnah.com/muslim:162a",
+  "https://sunnah.com/muslim:172",
+  "https://sunnah.com/muslim:173",
+  "https://nu.or.id/nasional/8-ragam-pendapat-ulama-mengenai-waktu-peristiwa-isra-miraj-YCGzX"
+ ],
+ "tags": [
+  "isra mikraj",
+  "kisah isra mikraj",
+  "isra miraj nabi muhammad",
+  "sidratul muntaha",
+  "sejarah shalat lima waktu",
+  "buraq",
+  "baitul maqdis",
+  "sirah nabawiyah",
+  "tujuh langit",
+  "drack bercerita"
+ ],
+ "comment": "Shalat mana yang paling berat kamu jaga? Tulis di bawah, semoga kita saling mendoakan 🤍",
+ "en": {
+  "title": "The Night Journey of Prophet Muhammad ﷺ: From Makkah to Sidrat al-Muntaha",
+  "description": "The story of Isra and Mi'raj from the Qur'an and authentic hadith: the night journey, the seven heavens, and how the five daily prayers were prescribed. No depiction of the Prophet or angels."
+ },
+ "description": "Kisah Isra Mikraj Nabi Muhammad ﷺ dari Makkah ke Baitul Maqdis, naik ke tujuh langit, sampai Sidratul Muntaha, dan bagaimana shalat lima puluh waktu menjadi lima. Disusun dari Al-Qur'an dan hadis sahih, tanpa gambar Nabi.\n\nPlaylist Sirah Nabawiyah: https://www.youtube.com/playlist?list=PLfVeFY7UEVYY\n\nDaftar bab:\n{{BAB}}\n\nSumber Al-Qur'an: QS. Al-Isra 17:1 dan 17:60, QS. An-Najm 53:13-18 (quran.com)\n\nDalil hadis (sunnah.com):\n- HR. Bukhari no. 3207: hati dicuci dengan zamzam\n- HR. Bukhari no. 3887: para nabi di tujuh langit, Sidratul Muntaha, shalat 50 menjadi 5\n- HR. Muslim no. 162: Buraq, dua bejana, Baitul Makmur, \"nilainya tetap lima puluh\"\n- HR. Bukhari no. 3234: yang dilihat adalah Jibril dalam rupa aslinya (dari Aisyah)\n- HR. Muslim no. 173: tiga pemberian pada malam itu\n- HR. Muslim no. 172 dan Bukhari no. 3886: Baitul Maqdis ditampakkan kepada beliau\n- HR. Bukhari no. 3888: penjelasan Ibnu Abbas tentang QS. Al-Isra 17:60\n- HR. Bukhari no. 528: perumpamaan sungai di depan pintu\n\nCatatan: tanggal dan bulan Isra Mikraj diperselisihkan ulama. Peringatan 27 Rajab mengikuti salah satu pendapat.\n\nTidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan benda. Video ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.\n\nSubscribe Drack Bercerita, Short baru setiap hari pukul 17.40 WIB.\n\n#isramikraj #kisahnabimuhammad #sirahnabawiyah #shalat #drackbercerita",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "approved": false
+}

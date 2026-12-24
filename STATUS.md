@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 09.00 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 13.00 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -164,7 +164,7 @@ Kolom "Render" = hasil render sudah tersimpan sebagai artifact dan akan dipakai 
 
 Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama yang belum terunggah.
 
-### Drack Bercerita, 17.40 WIB, 24 Des sampai 15 Jan
+### Drack Bercerita, 17.40 WIB, 24 Des sampai 18 Jan
 
 Pengguna minta 23 Des: Natal untuk 24 Des, petir dan banjir, serta 14 naskah baru. Menyisipkan dua video menggeser 051 sampai 057 tepat dua hari, jadi giliran uji A/B-nya sama dan hasil render lama tetap cocok (sudah dicek dengan `render_key.py`). Artifact render itu kedaluwarsa 6 Jan 2027.
 Naskah 058 sampai 073 disetujui pengguna lewat chat 23 Des ("kalau bisa kamu sudah render semua dan sudah jadwalkan"). Artifact render Drack yang baru disimpan 30 hari.
@@ -190,17 +190,23 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | siap (gambar baru, lihat catatan) |
 | 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | siap |
 | 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 10 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
-| 11 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
-| 12 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | siap |
-| 13 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | siap |
-| 14 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
-| 15 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
+| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | gambar sudah dicek, suara menunggu keputusan satu kalimat |
+| 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | render ulang gambar (siluet orang diganti) |
+| 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | render ulang gambar (cerobong pabrik diganti) |
+| 13 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
+| 14 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
+| 15 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | siap |
+| 16 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | siap |
+| 17 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
+| 18 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
 
-Setelah itu: drack-004f-nabi-ibrahim, 004g-nabi-yunus, 005 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
+Tiga kisah nabi disisipkan 24 Des atas permintaan pengguna ("Selipkan 3 kisah nabi"). Tempatnya sesudah 067 karena video sebelum itu saling menyambung lewat kalimat "besok kita bahas"; 068 sampai 073 mundur tiga hari, kunci rendernya tidak berubah.
+
+Setelah itu: 005, 007 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
 
-Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts/upload_long.py`).
+Video panjang (`content-long/`, regular 16:9, bukan Short) di luar slot 17.40 dan diunggah manual (`scripts/upload_long.py`).
+Pengguna minta 24 Des: video regular sekitar 5 menit, dua kali seminggu, khusus Drack. Usulan slot Selasa dan Sabtu 06.00 WIB (jarak 11 jam lebih ke Short 17.40), belum dikonfirmasi. Naskah dikirim ke pengguna dulu; suara baru dibuat sesudah disetujui.
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
 
@@ -208,6 +214,8 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 |---|---|---|
 | drack-040-doa-keluar-rumah | lihat naskah | Dibatalkan pengguna |
 | drack-041-senyum-sedekah | lihat naskah | Dibatalkan pengguna |
+| drack-long-003-isra-mikraj (regular, 3.566 karakter) | lihat naskah | Menunggu pengguna, usulan 5 Jan 06.00 (libur Isra Mikraj) |
+| drack-long-004-nabi-adam (regular, 4.058 karakter) | lihat naskah | Menunggu pengguna, usulan 9 Jan 06.00 |
 
 ## 6. Masalah terbuka
 
@@ -216,7 +224,7 @@ Video panjang (`content-long/`) di luar slot 17.40 dan diunggah manual (`scripts
 | 1 | Mary Celeste dua kali di antrean (3 dan 16 Jan) | Belum diubah, menunggu keputusan mana yang dipertahankan. |
 | 2 | Fakta yang belum terverifikasi | Tambora 2004: **sudah dicek** (URI, Prof. Haraldur Sigurdsson). Merapi: urutan usia Mbah Maridjan **diperbaiki** (diangkat 1982, usia 83 pada 2010). Kamar 308 dan Sukhoi sudah tayang; sumbernya masih Wikipedia. |
 | 3 | Naskah Kokoh di atas 650 karakter | 1 sampai 8 Jan, lihat tabel. Belum diubah. |
-| 4 | Naskah Drack lama masih menulis "06.30 & 17.40" di endcard dan deskripsi | 004f dan seterusnya. Belum diubah. |
+| 4 | Naskah Drack lama masih menulis "06.30 & 17.40" di endcard dan deskripsi | 004f, 004g, 006 sudah diperbaiki 24 Des. Sisanya (005, 007 dan seterusnya) belum diubah. |
 | 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
 | 6 | Kuota ElevenLabs | Dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |

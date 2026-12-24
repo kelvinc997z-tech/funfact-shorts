@@ -1,0 +1,445 @@
+{
+ "style": "film",
+ "mood": "calm",
+ "format": "long",
+ "brand": "DRACK BERCERITA",
+ "channel": "drack",
+ "id": "drack-long-004-nabi-adam",
+ "kind": "kisah",
+ "series": "Kisah Para Nabi",
+ "playlist": "Kisah Para Nabi",
+ "subject": "nabi adam",
+ "title": "Kisah Nabi Adam Lengkap: dari Tanah, Surga, sampai Dua Putranya",
+ "hook": "KISAH NABI ADAM",
+ "planned_at": "2027-01-09T06:00:00+07:00",
+ "endcard": {
+  "title": "DRACK BERCERITA",
+  "sub": "Kisah berikutnya · setiap hari 17.40 WIB"
+ },
+ "theme": {
+  "bg1": "#120b05",
+  "bg2": "#5a3a18",
+  "accent": "#e8c56a",
+  "hl": "#f3d98a"
+ },
+ "atmos": "glow",
+ "thumbnail": {
+  "top": "KISAH PARA NABI",
+  "big": "KISAH NABI ADAM"
+ },
+ "teaser": {
+  "text": "Apa beda Adam dan Iblis?",
+  "segment": 19
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Adam dan Iblis sama-sama melanggar perintah Allah. Yang satu diampuni, yang satu diusir. Apa bedanya?",
+   "show": "Adam dan Iblis sama-sama melanggar perintah Allah. Yang satu diampuni, yang satu diusir. Apa bedanya?",
+   "label": "",
+   "sfx": "boom",
+   "shots": [
+    "a lone path splitting in two in a misty valley at dawn, one side bright, one side dark, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Inilah kisah Nabi Adam, ‘alaihis salam, dari awal penciptaan sampai kedua putranya. Dari Al-Qur'an dan hadis Nabi.",
+   "show": "Inilah kisah Nabi Adam, ‘alaihis salam, dari awal penciptaan sampai kedua putranya. Dari Al-Qur'an dan hadis Nabi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "golden sunrise over untouched mountains and valleys, wide view, no people"
+   ],
+   "caption": "KISAH NABI ADAM"
+  },
+  {
+   "speaker": "n",
+   "say": "Kisahnya dimulai sebelum Adam ada.",
+   "show": "Kisahnya dimulai sebelum Adam ada.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty pristine earth landscape at first light, mist over plains, no people"
+   ],
+   "caption": "BAB 1 · DARI TANAH"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memberi tahu para malaikat: Aku hendak menjadikan seorang khalifah di bumi. Mereka bertanya: apakah Engkau akan menjadikan yang membuat kerusakan dan menumpahkan darah? Allah menjawab: Aku mengetahui apa yang tidak kalian ketahui.",
+   "show": "Allah memberi tahu para malaikat: Aku hendak menjadikan seorang khalifah di bumi. Mereka bertanya: apakah Engkau akan menjadikan yang membuat kerusakan dan menumpahkan darah? Allah menjawab: Aku mengetahui apa yang tidak kalian ketahui.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "bright rays of light descending through high clouds over an empty land, no people",
+    "a wide green valley with a river under golden clouds, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 30"
+  },
+  {
+   "speaker": "n",
+   "say": "Adam lalu diciptakan dari tanah liat kering, yang berasal dari lumpur hitam yang diberi bentuk. Setelah sempurna, Allah meniupkan ruh ciptaan-Nya kepadanya.",
+   "show": "Adam lalu diciptakan dari tanah liat kering, yang berasal dari lumpur hitam yang diberi bentuk. Setelah sempurna, Allah meniupkan ruh ciptaan-Nya kepadanya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "cracked dry clay earth beside dark wet mud, close view, warm light, no people"
+   ],
+   "caption": "QS. AL-HIJR : 28–29"
+  },
+  {
+   "speaker": "n",
+   "say": "Tanahnya diambil dari seluruh penjuru bumi. Karena itu anak cucunya beragam. Ada yang merah, putih, hitam, dan di antaranya. Ada yang lembut, ada yang keras.",
+   "show": "Tanahnya diambil dari seluruh penjuru bumi. Karena itu anak cucunya beragam. Ada yang merah, putih, hitam, dan di antaranya. Ada yang lembut, ada yang keras.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "piles of red, white, black and brown soil side by side on stone, natural light, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 2955"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia diciptakan pada hari Jumat. Dimasukkan ke surga pada hari Jumat. Dan dikeluarkan darinya, juga pada hari Jumat.",
+   "show": "Ia diciptakan pada hari Jumat. Dimasukkan ke surga pada hari Jumat. Dan dikeluarkan darinya, juga pada hari Jumat.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "the sun rising over calm hills, soft golden sky, no people"
+   ],
+   "caption": "HR. MUSLIM NO. 854"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah mengajarinya nama-nama segala sesuatu. Saat para malaikat ditanya, mereka menjawab: Mahasuci Engkau, kami tidak tahu selain yang Engkau ajarkan. Lalu Adam yang menyebutkan nama-nama itu.",
+   "show": "Allah mengajarinya nama-nama segala sesuatu. Saat para malaikat ditanya, mereka menjawab: Mahasuci Engkau, kami tidak tahu selain yang Engkau ajarkan. Lalu Adam yang menyebutkan nama-nama itu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a rich landscape with trees, birds in the sky, a river and mountains at morning, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 31–33"
+  },
+  {
+   "speaker": "n",
+   "say": "Adam diperintah memberi salam kepada sekelompok malaikat. Ia berkata: assalamu ‘alaikum. Mereka menjawab: assalamu ‘alaika wa rahmatullah. Salam itulah yang kita ucapkan sampai hari ini.",
+   "show": "Adam diperintah memberi salam kepada sekelompok malaikat. Ia berkata: assalamu ‘alaikum. Mereka menjawab: assalamu ‘alaika wa rahmatullah. Salam itulah yang kita ucapkan sampai hari ini.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "soft white light glowing through a garden of tall trees, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3326"
+  },
+  {
+   "speaker": "n",
+   "say": "Kemudian datang satu perintah, dan satu penolakan.",
+   "show": "Kemudian datang satu perintah, dan satu penolakan.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "dark storm clouds meeting golden light in a wide sky, no people"
+   ],
+   "caption": "BAB 2 · IBLIS MENOLAK"
+  },
+  {
+   "speaker": "n",
+   "say": "Para malaikat diperintah sujud kepada Adam. Semuanya sujud, kecuali Iblis. Ia enggan dan menyombongkan diri.",
+   "show": "Para malaikat diperintah sujud kepada Adam. Semuanya sujud, kecuali Iblis. Ia enggan dan menyombongkan diri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single dark smoking ember on pale stone, surrounded by light, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 34"
+  },
+  {
+   "speaker": "n",
+   "say": "Alasannya: aku lebih baik darinya. Engkau ciptakan aku dari api, dan dia dari tanah.",
+   "show": "Alasannya: aku lebih baik darinya. Engkau ciptakan aku dari api, dan dia dari tanah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a sharp flame burning beside a mound of brown clay, dark background, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 12"
+  },
+  {
+   "speaker": "n",
+   "say": "Iblis tidak meminta ampun. Ia meminta waktu sampai hari kebangkitan, lalu bersumpah akan menghalangi manusia dari jalan yang lurus.",
+   "show": "Iblis tidak meminta ampun. Ia meminta waktu sampai hari kebangkitan, lalu bersumpah akan menghalangi manusia dari jalan yang lurus.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a long straight road through a dark misty plain, faint light at the end, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 14–17"
+  },
+  {
+   "speaker": "n",
+   "say": "Adam tidak sendirian. Allah menciptakan pasangannya, yang kita kenal dengan nama Hawa.",
+   "show": "Adam tidak sendirian. Allah menciptakan pasangannya, yang kita kenal dengan nama Hawa.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a lush garden with clear streams and flowering trees in golden light, no people"
+   ],
+   "caption": "BAB 3 · DI SURGA"
+  },
+  {
+   "speaker": "n",
+   "say": "Di surga, semuanya boleh dimakan. Hanya satu yang dilarang: jangan dekati pohon ini. Pohon apa? Al-Qur'an tidak menyebut jenisnya, jadi kita tidak menebaknya.",
+   "show": "Di surga, semuanya boleh dimakan. Hanya satu yang dilarang: jangan dekati pohon ini. Pohon apa? Al-Qur'an tidak menyebut jenisnya, jadi kita tidak menebaknya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "one solitary large tree in the middle of a bright garden, mist around it, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 35"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah juga sudah mengingatkan: Iblis ini musuh bagimu dan bagi istrimu. Jangan sampai ia mengeluarkan kalian dari surga.",
+   "show": "Allah juga sudah mengingatkan: Iblis ini musuh bagimu dan bagi istrimu. Jangan sampai ia mengeluarkan kalian dari surga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a dark shadow of branches falling over a bright garden path, no people"
+   ],
+   "caption": "QS. THAHA : 117"
+  },
+  {
+   "speaker": "n",
+   "say": "Tapi setan membisikkan: maukah aku tunjukkan pohon keabadian, dan kerajaan yang tidak akan binasa?",
+   "show": "Tapi setan membisikkan: maukah aku tunjukkan pohon keabadian, dan kerajaan yang tidak akan binasa?",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "thin dark smoke drifting between the leaves of a large tree, no people"
+   ],
+   "caption": "QS. THAHA : 120"
+  },
+  {
+   "speaker": "n",
+   "say": "Ia bahkan bersumpah bahwa ia hanya menasihati. Keduanya tertipu, lalu memakan buahnya. Seketika aurat mereka tampak, dan mereka menutupinya dengan daun-daun surga.",
+   "show": "Ia bahkan bersumpah bahwa ia hanya menasihati. Keduanya tertipu, lalu memakan buahnya. Seketika aurat mereka tampak, dan mereka menutupinya dengan daun-daun surga.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "large green leaves scattered on the ground beneath a tree, dim light, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 21–22"
+  },
+  {
+   "speaker": "n",
+   "say": "Perhatikan, Al-Qur'an mengatakan keduanya digelincirkan setan. Tidak ada ayat yang menyalahkan Hawa seorang diri.",
+   "show": "Perhatikan, Al-Qur'an mengatakan keduanya digelincirkan setan. Tidak ada ayat yang menyalahkan Hawa seorang diri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "two trees standing side by side in fading evening light, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 36"
+  },
+  {
+   "speaker": "n",
+   "say": "Di sinilah bedanya Adam dan Iblis.",
+   "show": "Di sinilah bedanya Adam dan Iblis.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "rain clouds opening to a warm ray of light over a valley, no people"
+   ],
+   "caption": "BAB 4 · TAUBAT"
+  },
+  {
+   "speaker": "n",
+   "say": "Iblis membela diri. Adam dan istrinya mengaku. Mereka berdoa: Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan merahmati kami, pastilah kami termasuk orang yang rugi.",
+   "show": "Iblis membela diri. Adam dan istrinya mengaku. Mereka berdoa: Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan merahmati kami, pastilah kami termasuk orang yang rugi.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "gentle rain falling on dry earth, soft light, no people",
+    "a quiet valley after rain with golden light, no people"
+   ],
+   "caption": "QS. AL-A'RAF : 23"
+  },
+  {
+   "speaker": "n",
+   "say": "Allah memilihnya, menerima taubatnya, dan memberinya petunjuk.",
+   "show": "Allah memilihnya, menerima taubatnya, dan memberinya petunjuk.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "bright golden sunlight breaking over green hills after rain, no people"
+   ],
+   "caption": "QS. THAHA : 122"
+  },
+  {
+   "speaker": "n",
+   "say": "Mereka turun ke bumi, dengan satu janji. Siapa yang mengikuti petunjuk Allah, tidak ada rasa takut atasnya, dan ia tidak bersedih hati.",
+   "show": "Mereka turun ke bumi, dengan satu janji. Siapa yang mengikuti petunjuk Allah, tidak ada rasa takut atasnya, dan ia tidak bersedih hati.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a wide empty earth landscape with mountains and a river at sunrise, no people"
+   ],
+   "caption": "QS. AL-BAQARAH : 36–38"
+  },
+  {
+   "speaker": "n",
+   "say": "Di bumi, ujian berikutnya datang dari dalam rumahnya sendiri.",
+   "show": "Di bumi, ujian berikutnya datang dari dalam rumahnya sendiri.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "two simple stone altars on a windy hill under a grey sky, no people"
+   ],
+   "caption": "BAB 5 · DUA PUTRA ADAM"
+  },
+  {
+   "speaker": "n",
+   "say": "Dua putranya mempersembahkan kurban. Yang satu diterima, yang satu tidak. Yang ditolak mengancam: aku pasti membunuhmu.",
+   "show": "Dua putranya mempersembahkan kurban. Yang satu diterima, yang satu tidak. Yang ditolak mengancam: aku pasti membunuhmu.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "sheaves of dry grain on a flat stone beside another empty stone, storm light, no people"
+   ],
+   "caption": "QS. AL-MA'IDAH : 27"
+  },
+  {
+   "speaker": "n",
+   "say": "Saudaranya menjawab: kalau engkau mengulurkan tangan untuk membunuhku, aku tidak akan membalasnya. Aku takut kepada Allah.",
+   "show": "Saudaranya menjawab: kalau engkau mengulurkan tangan untuk membunuhku, aku tidak akan membalasnya. Aku takut kepada Allah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a calm lone olive tree on a hill while dark clouds gather, no people"
+   ],
+   "caption": "QS. AL-MA'IDAH : 28"
+  },
+  {
+   "speaker": "n",
+   "say": "Pembunuhan itu tetap terjadi. Lalu Allah mengirim seekor gagak yang menggali tanah, untuk menunjukkan cara menguburkan jenazah. Barulah ia menyesal.",
+   "show": "Pembunuhan itu tetap terjadi. Lalu Allah mengirim seekor gagak yang menggali tanah, untuk menunjukkan cara menguburkan jenazah. Barulah ia menyesal.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a black crow standing on dry brown soil at dusk, no people"
+   ],
+   "caption": "QS. AL-MA'IDAH : 30–31"
+  },
+  {
+   "speaker": "n",
+   "say": "Rasulullah bersabda: setiap ada orang yang dibunuh secara zalim, putra Adam yang pertama ikut menanggung dosanya, karena dialah yang memulai.",
+   "show": "Rasulullah bersabda: setiap ada orang yang dibunuh secara zalim, putra Adam yang pertama ikut menanggung dosanya, karena dialah yang memulai.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "an empty barren plain with a small mound of earth at dusk, quiet, no people"
+   ],
+   "caption": "HR. BUKHARI NO. 3335"
+  },
+  {
+   "speaker": "n",
+   "say": "Ada satu kisah lagi tentang Adam, dan ini tentang kita.",
+   "show": "Ada satu kisah lagi tentang Adam, dan ini tentang kita.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a clear night sky full of stars over quiet hills, no people"
+   ],
+   "caption": "BAB 6 · YANG DIWARISKAN KEPADA KITA"
+  },
+  {
+   "speaker": "n",
+   "say": "Adam pernah diperlihatkan seluruh keturunannya. Ia takjub pada satu cahaya di antara mereka. Itu Nabi Dawud, umurnya enam puluh tahun. Adam meminta: tambahkan empat puluh tahun dari umurku untuknya.",
+   "show": "Adam pernah diperlihatkan seluruh keturunannya. Ia takjub pada satu cahaya di antara mereka. Itu Nabi Dawud, umurnya enam puluh tahun. Adam meminta: tambahkan empat puluh tahun dari umurku untuknya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "countless small warm lights across a dark plain, one light brighter than the others, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 3076"
+  },
+  {
+   "speaker": "n",
+   "say": "Ketika malaikat maut datang, Adam lupa akan pemberian itu. Rasulullah bersabda: Adam lupa, maka anak cucunya pun lupa. Adam berbuat salah, maka anak cucunya pun berbuat salah.",
+   "show": "Ketika malaikat maut datang, Adam lupa akan pemberian itu. Rasulullah bersabda: Adam lupa, maka anak cucunya pun lupa. Adam berbuat salah, maka anak cucunya pun berbuat salah.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a single oil lamp burning low in a quiet dark stone room, no people"
+   ],
+   "caption": "HR. TIRMIDZI NO. 3076"
+  },
+  {
+   "speaker": "n",
+   "say": "Setiap kita pasti pernah salah. Yang menentukan adalah langkah setelahnya: membela diri seperti Iblis, atau bertaubat seperti Adam.",
+   "show": "Setiap kita pasti pernah salah. Yang menentukan adalah langkah setelahnya: membela diri seperti Iblis, atau bertaubat seperti Adam.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "a bright path leading toward sunrise through a green valley, no people"
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "show": "Wallahu a‘lam. Ikuti Drack Bercerita, untuk kisah para nabi berikutnya.",
+   "label": "",
+   "sfx": "",
+   "shots": [
+    "calm golden evening light over mountains and plains, no people"
+   ],
+   "endcard": true
+  }
+ ],
+ "sources": [
+  "https://quran.com/2/30-38",
+  "https://quran.com/15/28-29",
+  "https://quran.com/7/12-24",
+  "https://quran.com/20/117-122",
+  "https://quran.com/5/27-31",
+  "https://quran.com/4/1",
+  "https://sunnah.com/tirmidhi:2955",
+  "https://sunnah.com/abudawud:4693",
+  "https://sunnah.com/muslim:854a",
+  "https://sunnah.com/bukhari:3326",
+  "https://sunnah.com/bukhari:3330",
+  "https://sunnah.com/bukhari:3335",
+  "https://sunnah.com/tirmidhi:3076"
+ ],
+ "tags": [
+  "kisah nabi adam",
+  "nabi adam",
+  "nabi adam dan hawa",
+  "kisah nabi adam lengkap",
+  "iblis menolak sujud",
+  "taubat nabi adam",
+  "kisah habil dan qabil",
+  "manusia pertama dalam islam",
+  "kisah para nabi",
+  "drack bercerita"
+ ],
+ "comment": "Bagian mana dari kisah Nabi Adam yang paling mengena buatmu? Tulis di bawah 🤍",
+ "en": {
+  "title": "The Full Story of Prophet Adam: From Clay to Paradise to His Two Sons",
+  "description": "The story of Prophet Adam from the Qur'an and hadith: his creation, the refusal of Iblis, life in Paradise, repentance, and his two sons. No depiction of prophets or angels."
+ },
+ "description": "Kisah Nabi Adam lengkap dalam satu video: diciptakan dari tanah, Iblis yang menolak sujud, kehidupan di surga, taubatnya, sampai kisah kedua putranya. Disusun dari Al-Qur'an dan hadis, tanpa gambar Nabi.\n\nDaftar bab:\n{{BAB}}\n\nSumber Al-Qur'an: QS. Al-Baqarah 2:30-38, QS. Al-Hijr 15:28-29, QS. Al-A'raf 7:12-24, QS. Thaha 20:117-122, QS. Al-Ma'idah 5:27-31, QS. An-Nisa 4:1 (quran.com)\n\nDalil hadis (sunnah.com):\n- HR. Tirmidzi no. 2955 dan Abu Dawud no. 4693: diciptakan dari segenggam tanah seluruh bumi (sahih, Al-Albani)\n- HR. Muslim no. 854: hari Jumat\n- HR. Bukhari no. 3326: asal ucapan salam\n- HR. Bukhari no. 3330: nama Hawa\n- HR. Bukhari no. 3335: putra Adam yang pertama ikut menanggung dosa pembunuhan\n- HR. Tirmidzi no. 3076: Adam, Dawud, dan umur empat puluh tahun (hasan sahih menurut Tirmidzi)\n\nCatatan: Al-Qur'an tidak menyebut jenis pohon yang dilarang, dan tidak menyebut nama kedua putra Adam. Nama Habil dan Qabil berasal dari kitab tafsir.\n\nTidak ada gambar Nabi, para sahabat, maupun malaikat dalam video ini; visual hanya suasana dan benda. Video ini penjelasan umum, bukan fatwa. Kalau ada yang keliru, tulis di komentar, kami koreksi.\n\nSubscribe Drack Bercerita, Short baru setiap hari pukul 17.40 WIB.\n\n#kisahnabiadam #kisahparanabi #nabiadam #taubat #drackbercerita",
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffd98a",
+   "voice": {
+    "pitch": 1.0,
+    "speed": 0.9,
+    "stability": 0.7,
+    "style": 0.25
+   }
+  }
+ },
+ "approved": false
+}
