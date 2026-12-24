@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Rabu 23 Desember 2026 sekitar 22.32 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 07.52 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -49,7 +49,8 @@ Catatan:
 - **Video tanpa gambar:** sebagian runner GitHub tidak punya bf16 bawaan, jadi gambar AI tidak selesai dalam 25 menit dan video tetap diunggah dengan layar hitam. Sejak 23 Des `gen_images.py` memakai fp32 di prosesor seperti itu, gambar dibuat sebelum narasi, dan `produce.sh` berhenti (tidak render, tidak unggah) kalau ada gambar yang kurang.
 - Prompt gambar Drack: hindari meja makan (`dining table`, `glass`), hasilnya sering menampilkan gelas mirip gelas anggur.
 - Dasbor: kalender Kokoh sekarang mengikuti tanggal di nama file (`scripts/build_dash_data.py`). Sebelumnya naskah yang terlewat (Alas Purwo) menggeser semua jadwal Kokoh satu hari.
-- **SEO (23 Des, menunggu persetujuan pengguna untuk masuk `main`):** pencarian baru menyumbang 3,9% views Drack. Judul 051 sampai 073 diawali frasa pencarian dan tanpa nama channel; tag mengikuti seri; "Tonton juga" memakai seri yang sama; playlist baru Keluarga Sakinah, Doa Harian, dan Sunnah Harian dibuat otomatis saat unggah pertama. Video yang sudah tayang (047 sampai 050) dan teks channel Drack (`branding/drack-bercerita/channel.json`) diterapkan lewat workflow `seo-apply.yml`.
+- **SEO (disetujui pengguna, di `main` dan YouTube sejak 24 Des sekitar 07.50 WIB):** pencarian baru menyumbang 3,9% views Drack. Judul 051 sampai 073 diawali frasa pencarian dan tanpa nama channel; tag mengikuti seri; "Tonton juga" memakai seri yang sama; playlist baru Keluarga Sakinah, Doa Harian, dan Sunnah Harian dibuat otomatis saat unggah pertama. Video yang sudah tayang (047 sampai 050) dan teks channel Drack (`branding/drack-bercerita/channel.json`) sudah diterapkan lewat workflow `seo-apply.yml`. Natal (058) dan Tambora terunggah sebelum SEO masuk `main`, jadi disusulkan lewat workflow yang sama; jadwal tayangnya tetap.
+- **Komentar pertama gagal (403) untuk video yang diunggah terjadwal**, karena videonya masih privat saat diunggah. Hanya berhasil kalau video tayang langsung. Belum diperbaiki.
 - Klip Mixkit hanya boleh yang berlisensi "Stock Video Free" (yang "Restricted" dilarang untuk YouTube), dan Mixkit melarang unduhan massal otomatis.
 
 ## 3. Sudah terunggah
@@ -77,6 +78,7 @@ Catatan:
 | 2026-12-21-sukhoi-gunung-salak | 2026-12-21 | https://youtube.com/shorts/fLNDo9ALV8k |
 | 2026-12-22-orang-pendek-sumatra | 2026-12-22 | https://youtube.com/shorts/LDUxm_1tp8M |
 | 2026-12-23-leak-bali | 2026-12-23 | https://youtube.com/shorts/8z9bJn9gxTk |
+| 2026-12-24-tambora-1815 | 2026-12-24 | https://youtube.com/shorts/fQZEvE8P-3o |
 
 Alas Purwo (slot 20 Des, 708 karakter) terlewat dan belum terunggah; ia baru terpilih kalau tidak ada naskah bertanggal hari itu.
 
@@ -104,6 +106,7 @@ Alas Purwo (slot 20 Des, 708 karakter) terlewat dan belum terunggah; ia baru ter
 | drack-047-nafkah-keluarga | 2026-12-22 | https://youtube.com/shorts/x5Prt5f7xCA |
 | drack-049-bantu-pekerjaan-rumah | 2026-12-22 | https://youtube.com/shorts/qCegJ_YIG_A |
 | drack-050-kasih-sayang-anak | 2026-12-23 | https://youtube.com/shorts/1IYf0hXdflM |
+| drack-058-natal-menurut-islam | 2026-12-24 | https://youtube.com/shorts/8o-vm5i2AGA |
 | drack-long-002-harta-rasulullah | tayang 2026-12-17 00:00 WIB (video panjang, di luar slot 06:30/17:40) | https://youtu.be/VPZERl4YMJg |
 
 ## 4. Jadwal ke depan (per slot)
@@ -114,7 +117,7 @@ Kolom "Render" = hasil render sudah tersimpan sebagai artifact dan akan dipakai 
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
 |---|---|---|---|---|
-| 24 Des | 2026-12-24-tambora-1815 | B | Bagaimana Tambora mengubah cuaca dunia? | siap |
+| 24 Des | 2026-12-24-tambora-1815 | B | Bagaimana Tambora mengubah cuaca dunia? | terunggah, terjadwal 21.00 |
 | 25 Des | 2026-12-25-pulau-kemaro | A | Konon, dua kekasih dimakamkan di pulau ini. | siap |
 | 26 Des | 2026-12-26-suanggi-papua-maluku | B | Apa akibat dituduh suanggi? | siap |
 | 27 Des | 2026-12-27-manene-toraja | A | Di sini, pakaian leluhur diganti kain baru. | siap |
@@ -157,7 +160,7 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 
 | Tanggal | Naskah | Uji | Pembuka yang dipakai | Render |
 |---|---|---|---|---|
-| 24 Des | drack-058-natal-menurut-islam | B | Malam ini, umat Kristiani menyambut Natal. | siap |
+| 24 Des | drack-058-natal-menurut-islam | B | Malam ini, umat Kristiani menyambut Natal. | terunggah, terjadwal 17.40 |
 | 25 Des | drack-059-petir-dan-banjir | A | Apa yang dibaca saat mendengar guntur? | siap (gambar baru, lihat catatan) |
 | 26 Des | drack-051-redakan-marah-di-rumah | B | Suara meninggi di meja makan. | siap |
 | 27 Des | drack-052-adil-memberi-hadiah-anak | A | Pernah bingung membagi hadiah anak? | siap |
