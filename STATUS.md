@@ -4,10 +4,18 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 08.13 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 08.30 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
-Setelah itu (24 Des pagi, branch saja, belum digabung ke `main`): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
+Setelah itu (24 Des pagi, kode dan naskahnya di branch, belum digabung ke `main`): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
+SEO itu **sudah diterapkan ke YouTube** 24 Des sekitar 08.25 WIB (20 dari 20 judul publik cocok) dan playlist "Keluarga Sakinah" dibuat (042 sampai 050).
+Temuan 24 Des yang menunggu keputusan pengguna:
+- **036 (Hijrah, publik, LjdUEPgh5m8) menampilkan siluet manusia** sekitar detik 26 dan 36, saat narasi menyebut Nabi ﷺ dan Abu Bakar. Melanggar aturan channel.
+- **051 (tayang 26 Des) menampilkan gelas berkaki mirip gelas anggur** di adegan pertama dan di sampulnya.
+- Sampul Drack satu warna: `scripts/thumbnail.js` di branch ini, belum disetujui. Sampul di `site/thumbs/` belum dibuat ulang.
+- Video film dibuka dengan frame hitam sekitar 0,5 detik (`src/Film.tsx`). Jangan diubah sebelum eksperimen pembuka selesai 5 Jan.
+- Sampul khusus Shorts di YouTube baru untuk anggota YPP; tab Shorts tampaknya memakai potongan tengah video (043, 046, 047, 050 hitam).
+- Syarat YPP penuh naik mulai 1 Feb 2027: 1.000 subscriber + 8.000 jam atau 20 juta views Shorts (support.google.com/youtube/answer/12843009).
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
 
 Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.

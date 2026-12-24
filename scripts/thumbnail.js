@@ -1,6 +1,7 @@
 // Thumbnail Short 1080x1920 dari content JSON: node scripts/thumbnail.js content/<id>.json out/<id>.jpg
 // Desain: gambar adegan sebagai latar penuh, judul besar di pita tengah (aman untuk potongan 16:9 di
-// hasil pencarian dan halaman channel), kata kunci berwarna, lencana kategori, dan strip merek di bawah.
+// hasil pencarian dan halaman channel), lencana kategori, dan strip merek di bawah.
+// Kokoh: kata kunci berwarna. Drack: permintaan pemilik 24 Des 2026, satu warna dan tanpa hiasan (lihat drackHtml).
 const {chromium} = require('playwright');
 const fs = require('fs');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -33,7 +34,20 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
   const head = L.map(l => `<div>${l.map(x => `<span style="color:${hot(x) && !calm ? hotC : (calm && x === L[n - 1][L[n - 1].length - 1] ? hotC : '#fff')}">${esc(x)}</span>`).join(' ')}</div>`).join('');
   const chipBg = calm ? 'rgba(20,14,6,.62)' : 'rgba(8,8,10,.66)', chipBd = calm ? '#f3c969' : '#ff3b4d';
   const brand = drack ? 'DRACK BERCERITA' : 'KOKOH KLEPON';
-  const html = `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
+  // Alasan tiap pilihan (aturan antislop: teknik harus punya tujuan):
+  // - judul putih semua: kontras tertinggi di atas foto gelap, dan mata membaca satu kalimat utuh, bukan dua potong
+  // - pita gelap di belakang judul menggantikan garis tepi tebal, bayangan keras, dan pendar: satu cara untuk satu tujuan (terbaca)
+  // - nama seri berupa teks biasa: tanpa kapsul, garis tepi, dan titik menyala, karena bukan tombol atau status
+  // - merek cukup logo dan nama: garis hias dan slogan tidak menambah informasi
+  const drackHtml = `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;background:#000;color:#fff">
+  <div style="position:absolute;inset:0;background:${bg} center/cover;filter:contrast(1.05) brightness(.9)"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.18) 20%,rgba(0,0,0,.5) 36%,rgba(0,0,0,.6) 50%,rgba(0,0,0,.5) 64%,rgba(0,0,0,.2) 80%,rgba(0,0,0,.85) 100%)"></div>
+  <div style="position:absolute;top:160px;left:64px;right:64px;font-size:46px;font-weight:700;letter-spacing:1px;text-shadow:0 2px 14px rgba(0,0,0,.8)">${esc(top)}</div>
+  <div id="judul" style="position:absolute;top:660px;left:50px;right:50px;height:600px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+    font-size:${fs1}px;line-height:1.04;font-weight:900;letter-spacing:-2px;text-shadow:0 4px 26px rgba(0,0,0,.75)">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
+  <div style="position:absolute;left:64px;bottom:92px;display:flex;align-items:center;gap:22px">${LOGO}<div style="font-size:42px;font-weight:800;letter-spacing:1px">Drack Bercerita</div></div>
+  </body></html>`;
+  const html = drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
   <div style="position:absolute;inset:0;background:${bg} center/cover;filter:${calm ? 'saturate(1.05) contrast(1.08) brightness(.92)' : 'saturate(1) contrast(1.15) brightness(1.0)'}"></div>
   ${hasImg ? '' : `<div style="position:absolute;top:520px;left:0;right:0;text-align:center;font-size:460px;filter:drop-shadow(0 0 60px ${T.hl}) drop-shadow(0 30px 30px #000)">${esc(th.emoji || (c.segments && c.segments[0].emoji) || '')}</div>`}
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 50%,rgba(0,0,0,.78) 100%)"></div>
@@ -57,7 +71,7 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
   await p.evaluate(() => {
     const j = document.getElementById('judul'), lebar = () => Math.max(...[...j.children].map(d => { const g = document.createRange(); g.selectNodeContents(d); return g.getBoundingClientRect().width; }));
     let f = parseFloat(getComputedStyle(j).fontSize); const w = lebar();
-    if (w > 940) { f = Math.floor(f * 940 / w); j.style.fontSize = f + 'px'; j.style.webkitTextStrokeWidth = Math.round(f / 18) + 'px'; }
+    if (w > 940) { f = Math.floor(f * 940 / w); j.style.fontSize = f + 'px'; if (parseFloat(getComputedStyle(j).webkitTextStrokeWidth) > 0) j.style.webkitTextStrokeWidth = Math.round(f / 18) + 'px'; }
   });
   await p.screenshot({path: process.argv[3], type: 'jpeg', quality: 90}); await b.close();
 })();
