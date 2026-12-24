@@ -26,7 +26,7 @@ Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.
 ---
 
 
-**Video regular Kokoh (percobaan, 24 Des):** "Pantai Selatan" memakai komposisi baru `Dokumenter` (cuplikan NOAA, peta, grafik). Naskah di `content-kokoh-long/`, dirender dengan `drack-long.yml` `mode=render` id `kokoh-long-001-pantai-selatan` dari branch `claude/drack-klip-stok`. Belum disetujui tayang dan belum ada jalur unggah ke Kokoh. Permintaan pemilik untuk gaya ini: tulisan putih polos di latar rata (tanpa gradasi, bayangan, atau kata berwarna) dan ikon mata Kokoh yang bergerak (`src/Mata.tsx`) di pojok, kartu bab, penutup, dan sampul.
+**Video regular Kokoh (percobaan, 24 Des):** "Pantai Selatan" memakai komposisi baru `Dokumenter` (cuplikan NOAA, peta, grafik). Naskah di `content-kokoh-long/`, dirender dengan `drack-long.yml` `mode=render` id `kokoh-long-001-pantai-selatan` dari branch `claude/drack-klip-stok`. Belum disetujui tayang dan belum ada jalur unggah ke Kokoh. Di dasbor tampil sebagai "Percobaan" (`"percobaan": true` di naskah): tidak dihitung antrean dan tidak mengisi slot. Hapus tanda itu kalau videonya disetujui tayang. Permintaan pemilik untuk gaya ini: tulisan putih polos di latar rata (tanpa gradasi, bayangan, atau kata berwarna) dan ikon mata Kokoh yang bergerak (`src/Mata.tsx`) di pojok, kartu bab, penutup, dan sampul.
 
 ## 1. Aturan slot
 
