@@ -2,8 +2,13 @@ name: Drack Bercerita (17:40 WIB, 1 video/hari)
 
 on:
   schedule:
-    - cron: "0 9 * * *"    # 16:00 WIB: cadangan awal (GitHub sering menunda jadwal); video dijadwalkan tayang 17:40
-    - cron: "0 10 * * *"   # 17:00 WIB: render ±20 menit, tayang 17:40 WIB (1 video/hari)
+    # GitHub sering menunda jadwal beberapa jam, jadi run dimulai pagi. Video diunggah terjadwal dan tetap tayang 17:40 WIB.
+    # Slot yang sudah terisi dilewati, jadi run tambahan tidak menambah video.
+    - cron: "27 1 * * *"   # 08:27 WIB
+    - cron: "27 4 * * *"   # 11:27 WIB: cadangan
+    - cron: "27 7 * * *"   # 14:27 WIB: cadangan
+    - cron: "0 9 * * *"    # 16:00 WIB: cadangan
+    - cron: "0 10 * * *"   # 17:00 WIB: cadangan
     - cron: "0 11 * * *"   # 18:00 WIB: cadangan terakhir (tayang langsung bila 17:40 sudah lewat)
   workflow_dispatch:
     inputs:

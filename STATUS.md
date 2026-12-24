@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.35 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.50 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -30,7 +30,7 @@ Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.
 | Channel | Workflow | Slot | Cara slot dianggap terisi |
 |---|---|---|---|
 | Kokoh Klepon, Fakta Seram | `daily-upload.yml` | 1 video/hari, tayang 21.00 WIB. Cron 08.12, 11.12, 14.12, 19.42 WIB (GitHub pernah menunda sampai sekitar 7 jam; video diunggah terjadwal dan tetap tayang 21.00) | Ada file `uploaded/*.txt` yang baris tanggalnya = hari ini (WIB). Naskah dipilih dari nama file `content/YYYY-MM-DD-*.json` untuk hari ini, kalau sudah terunggah dipilih naskah terlama yang belum terunggah. |
-| Drack Bercerita | `drack-upload.yml` | **1 video/hari, tayang 17.40 WIB** (sejak commit `557209f`, 17 Des). Cron 16.00, 17.00, 18.00 WIB | Ada file `uploaded-drack/*.txt` yang baris tanggalnya = hari ini. Hanya naskah `"approved": true`. Urutan: kolom `antre` (kecil dulu), lalu nama file. |
+| Drack Bercerita | `drack-upload.yml` | **1 video/hari, tayang 17.40 WIB** (sejak commit `557209f`, 17 Des). Cron 08.27, 11.27, 14.27 (cadangan pagi sejak 24 Des), 16.00, 17.00, 18.00 WIB | Ada file `uploaded-drack/*.txt` yang baris tanggalnya = hari ini. Hanya naskah `"approved": true`. Urutan: kolom `antre` (kecil dulu), lalu nama file. |
 
 Catatan:
 - Brief lama menyebut Drack tayang 06.30 dan 17.40. Workflow saat ini **hanya 17.40** (naskah 047 ke atas sudah menulis 17.40). Deskripsi dan endcard naskah Drack masih menulis "setiap hari 06.30 & 17.40 WIB". Perlu keputusan pengguna (lihat masalah no. 5).
@@ -217,7 +217,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 
 **Dasbor (24 Des, atas permintaan pengguna):** detail naskah menampilkan tanya jawab deskripsi, sampul 16:9, dan status video regular (bukan tombol slot 17.40). Setujui/tolak dari dasbor sekarang juga berlaku untuk `content-long/`. `dash-data.yml` ikut jalan saat `content-long/**` berubah. `news.json` memuat Reel 24 dan 25 Des; `scripts/build_news_data.py` menimpa judul yang sudah dirapikan, jadi gabungkan hasilnya, jangan ditimpa mentah.
 
-**Catatan jadwal otomatis Drack (24 Des, belum diubah, menunggu keputusan pengguna):** cron Drack 16.00, 17.00, dan 18.00 WIB biasanya baru dijalankan GitHub sekitar 23.00 sampai 00.40 WIB. Upload hari berikutnya berhasil karena salah satunya jatuh lewat tengah malam. Kalau ketiganya jatuh sebelum tengah malam, slot besoknya baru terisi malam hari dan tayang terlambat. Usulan: tambah cron pagi seperti `daily-upload.yml`.
+**Cadangan pagi Drack (24 Des, disetujui pengguna):** `drack-upload.yml` sekarang juga jalan 08.27, 11.27, dan 14.27 WIB. Sebelumnya hanya 16.00 sampai 18.00 WIB, yang biasanya baru dijalankan GitHub sekitar 23.00 sampai 00.40 WIB. Jam tayang tetap 17.40 WIB dan tetap satu Short per hari: run yang menemukan slot hari itu sudah terisi langsung berhenti.
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
 
@@ -235,7 +235,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 | 2 | Fakta yang belum terverifikasi | Tambora 2004: **sudah dicek** (URI, Prof. Haraldur Sigurdsson). Merapi: urutan usia Mbah Maridjan **diperbaiki** (diangkat 1982, usia 83 pada 2010). Kamar 308 dan Sukhoi sudah tayang; sumbernya masih Wikipedia. |
 | 3 | Naskah Kokoh di atas 650 karakter | 1 sampai 8 Jan, lihat tabel. Belum diubah. |
 | 4 | Naskah Drack lama masih menulis "06.30 & 17.40" di endcard dan deskripsi | 004f, 004g, 006 sudah diperbaiki 24 Des. Sisanya (005, 007 dan seterusnya) belum diubah. |
-| 5 | Jam cron Drack masih 16.00, 17.00, 18.00 WIB | GitHub bisa menunda sampai lewat 17.40. Jadwal Kokoh sudah dimajukan, Drack belum. |
+| 5 | Jam cron Drack | Selesai 24 Des: cadangan pagi 08.27, 11.27, 14.27 WIB ditambahkan. Pantau beberapa hari pertama. |
 | 6 | Kuota ElevenLabs | **Kunci yang tersambung di kontainer sesi ini bukan akun Creator**, melainkan akun Starter lama (30.021 per bulan, sisa 85 pada 24 Des 13.20 WIB, reset 8 Jan 11.19 WIB). Suara Isra Mikraj 2 menit dibuat dari akun itu (606 kredit), jadi kuota Creator tidak terpakai. Untuk video regular berikutnya, buat suara lewat GitHub Actions (akun Creator). Cek `/v1/user/subscription` sebelum membuat suara di kontainer. Akun Creator: dasbor 23 Des 19.17 WIB: terpakai 10.486 dari 37.646, reset 19 Jan 2027 sekitar 21.33 WIB. Render 24 sampai 30 Des memakai sekitar 6.900 karakter. |
 | 7 | Laporan analitik harian otomatis | Mati sejak 19 Des. |
 | 8 | Video yang sudah tayang tanpa gambar (layar hitam) | Drack 043, 046, 047, 050 hitam; Drack 045 dan Pulau Onrust mengulang satu gambar. Menunggu keputusan pengguna (biarkan atau unggah ulang). Hati-hati membaca uji pembuka A/B: Drack 050 (23 Des, A) tayang tanpa gambar. Leak Bali versi hitam (TYKrIkX-cyQ) sempat publik bersama versi baru (8z9bJn9gxTk) mulai 21.00 WIB, dan sudah tidak publik saat dicek 22.27 WIB. Cover baru Drack 048 dan 050 disetujui pengguna dan dikirim ke YouTube 23 Des malam. |
