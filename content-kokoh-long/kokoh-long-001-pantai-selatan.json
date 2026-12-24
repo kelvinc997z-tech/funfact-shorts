@@ -63,10 +63,10 @@
  "thumbnail": {
   "top": "NYI RORO KIDUL",
   "big": "ATAU ARUS INI?",
-  "topUkuran": 58,
+  "topUkuran": 57,
   "klip": "noaa",
-  "detik": 33.5,
-  "potong": "scale=1536:864:flags=lanczos,crop=1280:720:0:40,eq=contrast=1.12:saturation=1.35:brightness=0.05"
+  "detik": 35.5,
+  "potong": "crop=720:720:380:0,scale=1080:1080:flags=lanczos,eq=contrast=1.06:saturation=1.15"
  },
  "cast": {
   "n": {
@@ -226,12 +226,15 @@
   {
    "speaker": "n",
    "say": "Satu catatan penting. Banyak orang menyamakan Ratu Kidul dengan Nyi Roro Kidul. Dalam sebagian kepercayaan Kejawen, keduanya tokoh yang berbeda.",
-   "shots": [
-    "two separate columns of pale mist standing apart above a dark calm sea, one tinted green and one tinted gold, moonlight, empty scene"
-   ],
    "adegan": [
     {
-     "gambar": 0
+     "grafis": "duaNama",
+     "mode": "Ratu Kidul|Nyi Roro Kidul|Dua tokoh berbeda dalam sebagian kepercayaan Kejawen",
+     "tanda": [
+      "Ratu Kidul",
+      "Nyi Roro",
+      "keduanya tokoh"
+     ]
     }
    ]
   },
@@ -278,7 +281,7 @@
   },
   {
    "speaker": "n",
-   "say": "Dari 2016 sampai 2022, jumlahnya lebih dari dua ratus orang. Sebagian selamat. Sebagian luka. Dan ada yang tidak pernah pulang.",
+   "say": "Hitung dari tahun dua ribu enam belas sampai dua ribu dua puluh dua. Jumlahnya lebih dari dua ratus orang. Sebagian selamat. Sebagian luka. Dan ada yang tidak pernah pulang.",
    "adegan": [
     {
      "grafis": "angka",
@@ -348,14 +351,8 @@
    "say": "Kecepatannya bisa mencapai dua koma empat meter per detik. Itu lebih cepat daripada perenang Olimpiade. Satu penelitian mengukur arus ini di sepuluh pantai selatan Yogyakarta, termasuk Parangtritis. Hasil tertingginya satu meter per detik.",
    "adegan": [
     {
-     "klip": "noaa",
-     "dari": 14.1,
-     "sampai": 25.1
-    },
-    {
      "grafis": "batang",
      "mode": "Seberapa cepat arusnya?|Tertinggi yang dicatat NOAA;2,4;meter per detik|Tertinggi di sepuluh pantai selatan Yogyakarta;1;meter per detik",
-     "di": "mencapai dua koma",
      "tanda": [
       "dua koma empat",
       "Hasil tertingginya"
@@ -571,16 +568,18 @@
    "speaker": "n",
    "say": "Dua hari kemudian, peneliti LIPI Eko Yulianto datang ke lokasi. Di sana ia menemukan lapisan yang diduga endapan tsunami purba.",
    "shots": [
-    "a quiet coastal village road covered with wet sand and fallen palm leaves under grey sky, empty scene",
-    "close view of a clean cut soil trench wall showing horizontal layers of pale sand between dark mud, daylight, empty scene"
+    "a quiet coastal village road covered with wet sand and fallen palm leaves under grey sky, empty scene"
    ],
    "adegan": [
     {
      "gambar": 0
     },
     {
-     "gambar": 1,
-     "di": "Di sana ia"
+     "grafis": "lapisan",
+     "di": "Di sana ia",
+     "tanda": [
+      "menemukan lapisan"
+     ]
     }
    ]
   },
@@ -601,8 +600,8 @@
    "speaker": "n",
    "say": "Dalam kisah lama, laut selatan digambarkan mendidih. Pohon tumbang, dan gelombang datang setinggi gunung.",
    "shots": [
-    "a violent dark sea with steam rising and churning white water under black storm clouds, wide view, empty scene",
-    "one gigantic dark wave as tall as a mountain rising behind small coconut palms bent by storm wind, night, wide view, empty scene"
+    "a boiling ocean surface with thick rising vapor and bursting white foam, black stormy sky, dramatic backlight, low angle view, empty scene",
+    "a colossal towering ocean wave wall curling high above a tiny row of coconut palms on the shore, foam crest, storm sky, extreme scale, low angle view, empty scene"
    ],
    "adegan": [
     {

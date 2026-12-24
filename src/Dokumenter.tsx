@@ -3,6 +3,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import peta from './data/peta.json';
+import {Mata} from './Mata';
 
 type Word = {w: string; s: number; e: number};
 export type Adegan = {a: number; b: number; jenis: 'klip' | 'gambar' | 'grafis'; src?: string; grafis?: string; mode?: string; kredit?: string; teks?: string; gelap?: number; gerak?: number; tanda?: number[]; lingkar?: {x: number; y: number; rx: number; ry: number; di: number}};
@@ -18,7 +19,9 @@ const TINTA = '#f4f7f6', TINTA2 = '#b9c6c4', DASAR = '#04141a', AIR = '#0b3a47',
 const XF = 0.45;
 const J = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const naik = (t: number, a: number, d = 0.6) => interpolate(t, [a, a + d], [0, 1], {...J, easing: Easing.out(Easing.cubic)});
-const label: React.CSSProperties = {fontFamily: FONT, color: TINTA, fontWeight: 700, textShadow: '0 2px 12px rgba(0,0,0,.85)'};
+// Permintaan pemilik 24 Des 2026: tulisan polos. Tidak ada gradasi, bayangan, atau kata berwarna; keterbacaan datang dari latar rata.
+const label: React.CSSProperties = {fontFamily: FONT, color: TINTA, fontWeight: 700};
+const KOTAK = 'rgba(3,12,16,.72)';
 
 /* ---------- grafik penjelas ---------- */
 type G = {t: number; d: number; mode?: string; tanda?: number[]};   // tanda: detik saat kata kunci diucapkan narator
@@ -75,7 +78,7 @@ const PetaSamudra: React.FC<G> = ({t, d, tanda = [0.8, 2.2]}) => {
           <circle cx={jx} cy={jy} r={13} fill={AWAS} stroke={DASAR} strokeWidth={4} opacity={naik(t, 0.4)} />
           <text x={jx + 30} y={jy + 44} style={{...label, fontSize: 44}} fill={TINTA} opacity={naik(t, 0.4)}>Selatan Jawa</text>
           <text x={bx + 92} y={by + 26} style={{...label, fontSize: 44}} fill={TINTA} opacity={naik(t, tanda[0])}>Badai</text>
-          <text x={P.antartika[0]} y={P.antartika[1] - 4} style={{...label, fontSize: 40, textShadow: 'none'}} fill={DASAR} textAnchor="middle" opacity={naik(t, 0.8)}>Antartika</text>
+          <text x={P.antartika[0]} y={P.antartika[1] - 14} style={{...label, fontSize: 40}} fill={DASAR} textAnchor="middle" opacity={naik(t, 0.8)}>Antartika</text>
           <text x={P.samudra[0] - 110} y={P.samudra[1] + 40} style={{fontFamily: FONT, fontSize: 40, fontWeight: 500, letterSpacing: 12}} fill="#7fb3bf" textAnchor="middle">SAMUDRA HINDIA</text>
         </g>
         <text x={1840} y={86} textAnchor="end" style={{fontFamily: FONT, fontSize: 28, fontWeight: 500}} fill={TINTA2}>Letak badai hanya contoh</text>
@@ -104,12 +107,8 @@ const DiagramArus: React.FC<G> = ({t, d, mode = 'arus', tanda = []}) => {
   return (
     <AbsoluteFill style={{background: '#0a3946'}}>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080">
-        <defs>
-          <linearGradient id="laut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#072a36" /><stop offset=".72" stopColor="#17788a" /><stop offset="1" stopColor="#37a3a8" /></linearGradient>
-          <linearGradient id="alur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#062530" stopOpacity="0" /><stop offset=".25" stopColor="#062530" stopOpacity=".85" /><stop offset="1" stopColor="#0a4452" stopOpacity=".85" /></linearGradient>
-        </defs>
-        <rect width={1920} height={1080} fill="url(#laut)" />
-        <path d={`M${cx - L - 60} 180 C ${cx - L} 330 ${cx - L} 560 ${cx - L - 10} 800 L ${cx + L + 10} 800 C ${cx + L} 560 ${cx + L} 330 ${cx + L + 60} 180 Z`} fill="url(#alur)" />
+        <rect width={1920} height={1080} fill="#0b4352" /><path d="M0 420 C 400 396 800 440 1200 418 S 1700 400 1920 424 V1080 H0 Z" fill="#11596a" /><path d="M0 640 C 400 612 800 662 1200 636 S 1700 618 1920 646 V1080 H0 Z" fill="#17707f" />
+        <path d={`M${cx - L - 60} 180 C ${cx - L} 330 ${cx - L} 560 ${cx - L - 10} 800 L ${cx + L + 10} 800 C ${cx + L} 560 ${cx + L} 330 ${cx + L + 60} 180 Z`} fill="#06303c" />
         <path d="M0 800 C 320 770 640 822 960 806 C 1280 790 1600 826 1920 790 L1920 1080 L0 1080 Z" fill="#c9ad78" />
         <path d="M0 800 C 320 770 640 822 960 806 C 1280 790 1600 826 1920 790" fill="none" stroke="#fff" strokeWidth={10 + 4 * Math.sin(t * 2)} opacity={0.85} />
         {[0, 1, 2, 3].map((i) => {
@@ -119,7 +118,7 @@ const DiagramArus: React.FC<G> = ({t, d, mode = 'arus', tanda = []}) => {
         {!pilih && !selamat && <>
           {[...kiri, ...kanan].map((x, i) => panah(x, 420, 640, 16, TINTA, naik(t, (mode === 'lebar' ? 0 : t1) + i * 0.12) * (0.75 + 0.25 * Math.sin(t * 3)), `m${i}`))}
           {panah(cx, 740, 250, 34, AWAS, naik(t, mode === 'lebar' ? 0 : t2), 'k')}
-          <g opacity={naik(t, mode === 'lebar' ? 0 : t1)}><text x={90} y={286} style={{...label, fontSize: 44}} fill={TINTA}>Ombak mendorong air ke pantai</text></g>
+          <g opacity={naik(t, mode === 'lebar' ? 0 : t1)}><text x={60} y={286} style={{...label, fontSize: 44}} fill={TINTA}>Ombak mendorong air ke pantai</text></g>
           {mode === 'arus' && <g opacity={naik(t, t2 + 0.2)}><text x={cx} y={200} textAnchor="middle" style={{...label, fontSize: 48}} fill={TINTA}>Air kembali ke laut lewat celah</text></g>}
           {mode === 'lebar' && <g opacity={naik(t, 0.5)}><path d={`M${cx - L} 600 v-26 M${cx + L} 600 v-26 M${cx - L} 587 H${cx + L}`} stroke={TINTA} strokeWidth={5} /><rect x={cx - 150} y={612} width={300} height={74} rx={6} fill={DASAR} opacity={0.82} /><text x={cx} y={664} textAnchor="middle" style={{...label, fontSize: 46}} fill={TINTA}>15–30 meter</text></g>}
         </>}
@@ -132,7 +131,7 @@ const DiagramArus: React.FC<G> = ({t, d, mode = 'arus', tanda = []}) => {
           <path d={`M${cx} 330 H1400 Q1440 330 1432 420 L1430 740`} fill="none" stroke={AKSEN} strokeWidth={10} strokeDasharray="4 26" strokeLinecap="round" opacity={naik(t, t1 - 0.4)} />
           <circle cx={px} cy={py + 6 * Math.sin(t * 3)} r={26} fill={TINTA} stroke={DASAR} strokeWidth={6} />
           <text x={cx + 230} y={280} style={{...label, fontSize: 46}} fill={TINTA} opacity={naik(t, t1)}>Menyamping, sejajar pantai</text>
-          <text x={1480} y={610} style={{...label, fontSize: 46}} fill={TINTA} opacity={naik(t, t2)}>Baru ke darat</text>
+          <g opacity={naik(t, t2)}><rect x={1466} y={556} width={350} height={76} rx={6} fill={DASAR} /><text x={1490} y={610} style={{...label, fontSize: 46}} fill={TINTA}>Baru ke darat</text></g>
         </>}
       </svg>
     </AbsoluteFill>
@@ -140,7 +139,7 @@ const DiagramArus: React.FC<G> = ({t, d, mode = 'arus', tanda = []}) => {
 };
 
 const Panggung: React.FC<{children: React.ReactNode}> = ({children}) => (
-  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 35%, #0c2f3a 0%, ${DASAR} 75%)`, padding: '150px 170px 230px', justifyContent: 'center'}}>{children}</AbsoluteFill>
+  <AbsoluteFill style={{background: DASAR, padding: '150px 170px 230px', justifyContent: 'center'}}>{children}</AbsoluteFill>
 );
 
 const Angka: React.FC<G> = ({t, mode}) => {
@@ -182,7 +181,7 @@ const Warna: React.FC<G> = ({t, mode, tanda = [1.2]}) => {
   const data: [string, string, boolean][] = terang ? [['Hijau tua', '#2f6b5a', true], ['Hijau neon', '#6dff2f', false], ['Oranye neon', '#ff7a1a', false]] : [['Biru muda', '#6fb6c9', true], ['Abu-abu', '#7f979c', true], ['Hijau', '#3b8a76', true]];
   const pudar = interpolate(t, [tanda[0], tanda[0] + 2], [1, 0.42], J);
   return (
-    <AbsoluteFill style={{background: 'linear-gradient(180deg,#125565,#2b8c93)'}}>
+    <AbsoluteFill style={{background: '#1b6b78'}}>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080">
         {Array.from({length: 15}, (_, i) => <path key={i} d={`M-100 ${40 + i * 74} ${Array.from({length: 14}, (_, k) => `q 40 ${(k % 2 ? 16 : -16) * Math.sin(t * 1.3 + i)} 160 0`).join(' ')}`} fill="none" stroke="#bfe6e6" strokeWidth={4} opacity={0.16 + 0.08 * Math.sin(t + i)} />)}
         {data.map(([nama, w, redup], i) => {
@@ -205,7 +204,7 @@ const LiniMasa: React.FC<G> = ({t, tanda = [1.2, 2.4]}) => {
       <text x={x(th)} y={atas ? 340 : 720} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 800, fontSize: 54}} fill={TINTA}>{a}</text>
       <text x={x(th)} y={atas ? 392 : 774} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 500, fontSize: 38}} fill={TINTA2}>{b}</text></g>);
   return (
-    <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 35%, #0c2f3a 0%, ${DASAR} 75%)`}}>
+    <AbsoluteFill style={{background: DASAR}}>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080">
         <line x1={260} x2={260 + 1400 * k} y1={540} y2={540} stroke="#3c6570" strokeWidth={6} />
         <rect x={x(1577)} y={522} width={(x(1637) - x(1577)) * naik(t, tanda[0], 1)} height={36} rx={4} fill={AKSEN} opacity={0.85} />
@@ -217,7 +216,46 @@ const LiniMasa: React.FC<G> = ({t, tanda = [1.2, 2.4]}) => {
   );
 };
 
-const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa};
+// Penampang tanah pantai: satu lapisan pasir terjepit di antara lumpur. tanda[0] = saat lapisan itu disebut.
+const Lapisan: React.FC<G> = ({t, d, tanda = [1.5]}) => {
+  const z = interpolate(t, [0, d], [1, 1.06], J), k = naik(t, tanda[0], 0.8);
+  const tepi = (y: number, f: number, a = 14) => Array.from({length: 25}, (_, i) => `${i ? 'L' : 'M'}${i * 80} ${y + a * Math.sin(i * 0.9 + f) + a * 0.5 * Math.sin(i * 2.3 + f * 2)}`).join(' ');
+  const isi = (y: number, f: number, warna: string, a?: number) => <path d={`${tepi(y, f, a)} L1920 1080 L0 1080 Z`} fill={warna} />;
+  return (
+    <AbsoluteFill style={{background: '#9fb4b3', overflow: 'hidden'}}>
+      <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{transform: `scale(${z})`}}>
+        {isi(170, 0, '#6b5a3c')}{isi(300, 1.4, '#4a3f30')}{isi(520, 2.6, '#d9bf86', 18)}{isi(650, 0.7, '#3d352b', 22)}{isi(850, 2, '#2b2621')}
+        {Array.from({length: 150}, (_, i) => { const x = (i * 397) % 1920, y = 560 + ((i * 53) % 70); return <circle key={i} cx={x} cy={y} r={2 + (i % 3)} fill={i % 2 ? '#b89a5e' : '#f0dcae'} />; })}
+        {Array.from({length: 90}, (_, i) => { const x = (i * 613) % 1920, y = 350 + ((i * 97) % 140); return <circle key={i} cx={x} cy={y} r={2 + (i % 4)} fill="#5d5040" />; })}
+        <g opacity={k}><path d="M1210 520 V670 M1190 520 H1230 M1190 670 H1230" stroke={TINTA} strokeWidth={6} fill="none" /></g>
+      </svg>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 170, background: '#8aa5a7'}} />
+      <div style={{...label, position: 'absolute', left: 170, top: 372, fontSize: 44, opacity: naik(t, 0.2)}}>Lumpur</div>
+      <div style={{position: 'absolute', left: 1262, top: 538, opacity: k, background: KOTAK, padding: '14px 24px', borderRadius: 6, fontFamily: FONT, color: TINTA}}>
+        <div style={{fontSize: 44, fontWeight: 800}}>Lapisan pasir</div><div style={{fontSize: 34, fontWeight: 500, color: TINTA2}}>diduga endapan tsunami</div>
+      </div>
+      <div style={{position: 'absolute', right: 80, top: 56, fontFamily: FONT, fontSize: 28, fontWeight: 600, color: DASAR}}>Ilustrasi, bukan foto lokasi</div>
+    </AbsoluteFill>
+  );
+};
+
+// Dua istilah yang sering disamakan, berdampingan. mode "Nama A|Nama B|keterangan"; tanda: saat A, B, dan keterangan diucapkan
+const DuaNama: React.FC<G> = ({t, mode = '', tanda = [0.4, 1.2, 2.4]}) => {
+  const [a, b, ket] = mode.split('|'); const pisah = 60 * naik(t, tanda[2] ?? 2.4, 1);
+  const nama = (x: string, di: number, geser: number): React.ReactNode => <div style={{flex: 1, textAlign: geser < 0 ? 'right' : 'left', opacity: naik(t, di), transform: `translateX(${geser * pisah}px)`, fontFamily: FONT, fontWeight: 800, fontSize: 108, lineHeight: 1.08, letterSpacing: -2, color: TINTA}}>{x.split(' ').length > 2 ? <>{x.split(' ').slice(0, 2).join(' ')}<br />{x.split(' ').slice(2).join(' ')}</> : <>{x.split(' ')[0]}<br />{x.split(' ')[1]}</>}</div>;
+  return (
+    <AbsoluteFill style={{background: DASAR, justifyContent: 'center', paddingBottom: 120}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 110, padding: '0 150px'}}>
+        {nama(a, tanda[0], -1)}
+        <div style={{width: 4, height: 260 * naik(t, tanda[2] ?? 2.4, 0.8), background: AKSEN}} />
+        {nama(b, tanda[1], 1)}
+      </div>
+      <div style={{textAlign: 'center', marginTop: 60, fontFamily: FONT, fontWeight: 500, fontSize: 40, color: TINTA2, opacity: naik(t, (tanda[2] ?? 2.4) + 0.4)}}>{ket}</div>
+    </AbsoluteFill>
+  );
+};
+
+const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama};
 
 /* ---------- lapisan gambar ---------- */
 const Lapis: React.FC<{s: Adegan; i: number; t: number}> = ({s, i, t}) => {
@@ -238,18 +276,18 @@ const Lapis: React.FC<{s: Adegan; i: number; t: number}> = ({s, i, t}) => {
   );
 };
 
-const Takarir: React.FC<{words: Word[]; t: number; hl: string}> = ({words, t, hl}) => {
+const Takarir: React.FC<{words: Word[]; t: number}> = ({words, t}) => {
   const baris = React.useMemo(() => {
     // potong per tanda baca, lalu frasa panjang dibagi rata supaya tidak ada sisa satu-dua kata di baris berikutnya
     const frasa: Word[][] = [[]]; words.forEach((w) => { frasa[frasa.length - 1].push(w); if (/[.,!?…:]$/.test(w.w)) frasa.push([]); });
-    return frasa.filter((f) => f.length).flatMap((f) => { const n = Math.ceil(f.length / 7), k = Math.ceil(f.length / n); return Array.from({length: n}, (_, i) => f.slice(i * k, (i + 1) * k)).filter((g) => g.length); });
+    return frasa.filter((f) => f.length).flatMap((f) => { const n = Math.max(Math.ceil(f.length / 7), Math.ceil(f.map((w) => w.w).join(' ').length / 48)), k = Math.ceil(f.length / n); return Array.from({length: n}, (_, i) => f.slice(i * k, (i + 1) * k)).filter((g) => g.length); });
   }, [words]);
   let i = baris.findIndex((_, n) => t < (baris[n + 1]?.[0].s ?? Infinity)); if (i < 0) i = baris.length - 1;
   const g = baris[i]; if (!g || t < g[0].s - 0.15 || t > g[g.length - 1].e + 0.6) return null;
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, bottom: 74, textAlign: 'center', padding: '0 200px', fontFamily: FONT, fontWeight: 700, fontSize: 52, lineHeight: 1.3}}>
-      <span style={{background: 'rgba(3,12,16,.62)', padding: '10px 26px', borderRadius: 6, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>
-        {g.map((w, n) => <span key={n} style={{color: t >= w.s && t < (g[n + 1]?.s ?? w.e + 0.05) ? hl : '#fff'}}>{w.w}{n < g.length - 1 ? ' ' : ''}</span>)}
+    <div style={{position: 'absolute', left: 0, right: 0, bottom: 74, textAlign: 'center', padding: '0 200px', fontFamily: FONT, fontWeight: 700, fontSize: 52, lineHeight: 1.3, color: '#fff'}}>
+      <span style={{background: KOTAK, padding: '10px 26px', borderRadius: 6, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>
+        {g.map((w) => w.w).join(' ')}
       </span>
     </div>
   );
@@ -263,6 +301,8 @@ export const Dokumenter: React.FC<DokumenterProps> = (p) => {
   const babA = interpolate(ta, [0.1, 0.6, 3, 3.6], [0, 1, 1, 0], J);
   const cur = p.adegan.find((s) => t >= s.a && t < s.b);
   const akhir = p.endcard && seg.endcard ? naik(t, tm.end - 2.6, 0.6) : 0;
+  // mata kecil di pojok menatap lingkaran penanda selama lingkaran itu tampil
+  const L = cur?.lingkar, lihat: [number, number] = L ? [Math.max(-1, (L.x * 1920 - 1806) / 900), Math.max(-1, (L.y * 1080 - 960) / 500)] : [0, 0];
   const redup = Math.max(interpolate(frame, [0, 8], [0.6, 0], J), interpolate(frame, [durationInFrames - 24, durationInFrames - 1], [0, 1], J));
   return (
     <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
@@ -275,21 +315,23 @@ export const Dokumenter: React.FC<DokumenterProps> = (p) => {
           </Sequence>
         );
       })}
-      {cur && cur.jenis !== 'grafis' && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(2,10,14,.5) 0%, transparent 22%, transparent 62%, rgba(2,10,14,.72) 100%)'}} />}
       {cur && (cur.kredit || cur.teks) && (
-        <div style={{position: 'absolute', left: 72, top: 60, opacity: naik(t, cur.a, 0.4), fontFamily: FONT, color: '#fff', textShadow: '0 2px 10px rgba(0,0,0,.9)'}}>
+        <div style={{position: 'absolute', left: 72, top: 60, opacity: naik(t, cur.a, 0.4), fontFamily: FONT, color: '#fff', background: KOTAK, padding: '10px 18px', borderRadius: 6}}>
           {cur.teks && <div style={{fontSize: 38, fontWeight: 700}}>{cur.teks}</div>}
-          {cur.kredit && <div style={{fontSize: 27, fontWeight: 500, opacity: 0.88, marginTop: cur.teks ? 8 : 0}}>{cur.kredit}</div>}
+          {cur.kredit && <div style={{fontSize: 26, fontWeight: 500, marginTop: cur.teks ? 8 : 0}}>{cur.kredit}</div>}
         </div>
       )}
       {bab && bi > 0 && babA > 0 && (
         <AbsoluteFill style={{background: `rgba(3,14,18,${0.66 * babA})`, justifyContent: 'center', padding: '0 170px'}}>
+          <div style={{opacity: babA, marginBottom: 34}}><Mata t={ta + bi * 7} lebar={250} buka={interpolate(ta, [0.35, 0.8, 2.9, 3.2], [0, 1, 1, 0], J)} arah={[0.75, 0.6]} kuat={interpolate(ta, [1, 1.25, 2.2, 2.4], [0, 1, 1, 0], J)} /></div>
           <div style={{opacity: babA, fontFamily: FONT, fontWeight: 800, fontSize: 104, lineHeight: 1.12, letterSpacing: -2, color: '#fff', maxWidth: 1400}}>{bab}</div>
         </AbsoluteFill>
       )}
-      {tm.words && tm.words.length > 0 && akhir < 0.5 && <Takarir words={tm.words} t={t} hl={p.theme.hl} />}
+      {tm.words && tm.words.length > 0 && akhir < 0.5 && <Takarir words={tm.words} t={t} />}
+      <div style={{position: 'absolute', right: 48, bottom: 72, opacity: (1 - (bi > 0 ? babA : 0)) * (1 - akhir)}}><Mata t={t} lebar={132} arah={lihat} kuat={L && t - cur!.a > L.di ? 1 : 0} /></div>
       {akhir > 0 && (
         <AbsoluteFill style={{background: `rgba(3,14,18,${0.72 * akhir})`, justifyContent: 'center', padding: '0 170px'}}>
+          <div style={{opacity: akhir, marginBottom: 40}}><Mata t={t - tm.end + 2.6} lebar={420} buka={interpolate(akhir, [0.3, 1], [0, 1], J)} kedipDi={[1.15, 1.45, 3]} arah={[interpolate(t - tm.end + 2.6, [1.75, 1.9, 2.55, 2.7], [0, 0.6, 0.6, 0], J), interpolate(t - tm.end + 2.6, [1.75, 1.9, 2.55, 2.7], [0, 0.8, 0.8, 0], J)]} /></div>
           <div style={{opacity: akhir, fontFamily: FONT, color: '#fff'}}>
             <div style={{fontWeight: 800, fontSize: 116, letterSpacing: -2}}>{p.endcard!.title}</div>
             {p.endcard!.sub && <div style={{fontWeight: 500, fontSize: 46, color: TINTA2, marginTop: 18}}>{p.endcard!.sub}</div>}

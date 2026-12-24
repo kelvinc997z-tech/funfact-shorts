@@ -1,98 +1,157 @@
-# Kokoh Klepon, video regular 1: Pantai Selatan (naskah final untuk video percobaan)
+# Kokoh Klepon, video regular 1 (naskah draf, belum disetujui)
 
-**Judul:** Kenapa Pantai Selatan Berbahaya? Nyi Roro Kidul di Mata Sains
+**Judul:** Kenapa Pantai Selatan Menelan Banyak Korban? Nyi Roro Kidul Lewat Kacamata Sains
 
-Dibuat dari `content-kokoh-long/kokoh-long-001-pantai-selatan.json`. Fakta diperiksa ulang ke sumbernya pada 24 Des 2026 sebelum suara dibuat.
+**Panjang:** 4871 karakter, sekitar 7.7 menit dengan tempo suara Kokoh. **Format:** 16:9, cuplikan asli dibahas dengan suara sendiri.
 
+**Cuplikan:** "Rip Current B-Roll" dari NOAA (lembaga pemerintah Amerika), dibuat untuk dipakai media. Kredit NOAA ditulis di layar dan di deskripsi.
 
-## Pembuka
+## 0:00 Pembuka
 
-Perhatikan warna hijau di air ini. Peneliti sengaja mewarnai laut, lalu merekamnya dari udara. Lihat ke mana warnanya lari. Bukan ke pantai. Warnanya ditarik ke tengah laut.  
-Rekaman ini dari Amerika. Tetapi arus yang sama ada di Pantai Selatan Jawa. Di sana, tarikan seperti ini sering dikaitkan dengan satu nama. Nyi Roro Kidul.  
-Jadi, kenapa Pantai Selatan menelan begitu banyak korban? Kita bedah pelan-pelan. Legendanya dulu, lalu sainsnya.  
+*Gambar: NOAA: zat hijau dari udara (27–46 dtk)*
 
-## Legenda Ratu Laut Selatan
+Perhatikan warna hijau di air ini.  
+Peneliti sengaja mewarnai laut, lalu merekamnya dari udara.  
+Lihat ke mana warnanya lari. Bukan ke pantai.  
+Warnanya ditarik ke tengah laut.  
+Rekaman ini dari Amerika. Tetapi arus yang sama ada di Pantai Selatan Jawa.  
+Di sana, tarikan seperti ini sering dikaitkan dengan satu nama. Nyi Roro Kidul.  
+Jadi, kenapa Pantai Selatan menelan begitu banyak korban?  
+Kita bedah pelan-pelan. Legendanya dulu, lalu sainsnya.
+
+## 0:41 Legenda Ratu Laut Selatan
+
+*Gambar: Ilustrasi buatan sendiri: pantai malam, keraton, sesaji labuhan. Sosok ratu hanya siluet kain di kabut*
 
 Kisah ini tua sekali. Jejaknya tercatat dalam Babad Tanah Jawi.  
-Diceritakan, Panembahan Senopati bertapa di tepi laut selatan. Ia adalah pendiri Kerajaan Mataram Islam.  
-Di sana, ia bertemu Ratu Kidul, penguasa laut selatan. Keduanya mengikat janji. Sang ratu akan membantu kerajaan itu.  
-Ini legenda. Tetapi tradisinya masih hidup sampai sekarang. Keraton Yogyakarta masih menggelar upacara labuhan di Pantai Parangkusumo.  
-Satu catatan penting. Banyak orang menyamakan Ratu Kidul dengan Nyi Roro Kidul. Dalam sebagian kepercayaan Kejawen, keduanya tokoh yang berbeda.  
-Di sekitar kisah ini, hidup satu pantangan yang sangat terkenal. Jangan memakai baju hijau di Pantai Selatan. Konon, pemakainya akan dibawa menjadi pengikut penguasa laut selatan.  
+Diceritakan, Panembahan Senopati bertapa di tepi laut selatan.  
+Ia adalah pendiri Kerajaan Mataram Islam.  
+Di sana, ia bertemu Ratu Kidul, penguasa laut selatan.  
+Keduanya mengikat janji. Sang ratu akan membantu kerajaan itu.  
+Ini legenda. Tetapi tradisinya masih hidup sampai sekarang.  
+Keraton Yogyakarta masih menggelar upacara labuhan di Pantai Parangkusumo.  
+Satu catatan penting. Banyak orang menyamakan Ratu Kidul dengan Nyi Roro Kidul.  
+Dalam kepercayaan Kejawen, keduanya tokoh yang berbeda.  
+Dari kisah inilah muncul satu pantangan yang sangat terkenal.  
+Jangan memakai baju hijau di Pantai Selatan.  
+Konon, pemakainya akan dibawa menjadi pengikut sang ratu.
 
-## Angka yang nyata
+## 1:49 Angka yang nyata
 
-Sekarang kita tinggalkan legenda sebentar. Kita lihat datanya. Tim SAR Parangtritis mencatat korban arus balik setiap tahun.  
-Dari 2016 sampai 2022, jumlahnya lebih dari dua ratus orang. Sebagian selamat. Sebagian luka. Dan ada yang tidak pernah pulang.  
-Perhatikan namanya. Arus balik. Dalam bahasa Inggris, rip current. Inilah yang tadi ditunjukkan oleh warna hijau itu.  
+*Gambar: NOAA: ombak dan garis pantai (8–24 dtk), peta Parangtritis buatan sendiri*
 
-## Cara arus balik bekerja
+Sekarang kita tinggalkan legenda sebentar. Kita lihat datanya.  
+Tim SAR Parangtritis mencatat korban arus balik setiap tahun.  
+Dari 2016 sampai 2022, jumlahnya lebih dari dua ratus orang.  
+Sebagian selamat. Sebagian luka. Dan ada yang tidak pernah pulang.  
+Perhatikan namanya. Arus balik. Dalam bahasa Inggris, rip current.  
+Inilah yang tadi ditunjukkan oleh warna hijau itu.
 
-Begini cara kerjanya. Ombak terus mendorong air ke pantai. Air yang menumpuk itu harus kembali ke laut. Ia mencari celah yang paling mudah, lalu keluar lewat situ.  
-Terbentuklah jalur sempit, seperti sungai di dalam laut. Lebarnya biasanya sekitar lima belas sampai tiga puluh meter.  
-Kecepatannya bisa mencapai dua koma empat meter per detik. Itu lebih cepat daripada perenang Olimpiade. Satu penelitian mengukur arus ini di sepuluh pantai selatan Yogyakarta, termasuk Parangtritis. Hasil tertingginya satu meter per detik.  
-Kedengarannya pelan. Tetapi bayangkan melawannya sambil dihantam ombak. Arus ini juga lebih sering muncul saat air laut surut.  
+## 2:24 Cara arus balik bekerja
 
-## Jebakan yang terlihat tenang
+*Gambar: NOAA: zat hijau (27–46 dtk), pantai dari udara (47–57 dtk), panah buatan sendiri*
 
-Sekarang bagian yang paling menipu. Lihat gambar ini. Di kiri dan kanan, ombak pecah dan berbuih putih. Di tengahnya ada air yang lebih gelap dan tampak tenang.  
-Menurutmu, mana tempat yang paling aman untuk berenang? Banyak orang memilih yang tenang. Padahal di situlah arusnya.  
-Peneliti di Parangtritis juga menyoroti kebiasaan ini. Pengunjung yang belum paham bahayanya cenderung memilih air yang tenang.  
-Jadi laut tidak memanggil siapa pun. Ia hanya terlihat ramah di tempat yang salah.  
+Begini cara kerjanya. Ombak terus mendorong air ke pantai.  
+Air yang menumpuk itu harus kembali ke laut.  
+Ia mencari celah yang paling mudah, lalu keluar lewat situ.  
+Terbentuklah jalur sempit, seperti sungai di dalam laut.  
+Lebarnya biasanya sekitar lima belas sampai tiga puluh meter.  
+Kecepatannya bisa mencapai dua koma empat meter per detik.  
+Itu lebih cepat daripada perenang Olimpiade.  
+Di Parangtritis, satu penelitian mengukur arusnya di sepuluh titik.  
+Hasil tertingginya satu meter per detik.  
+Kedengarannya pelan. Tetapi bayangkan melawannya sambil dihantam ombak.  
+Arus ini juga lebih sering muncul saat air laut surut.
 
-## Ombak dari ujung dunia
+## 3:23 Jebakan yang terlihat tenang
 
-Lalu kenapa ombak di selatan Jawa begitu besar? Pantai ini berhadapan langsung dengan Samudra Hindia. Sebagian ombaknya lahir dari badai ribuan kilometer jauhnya, di perairan ke arah Antartika. Ombak itu berjalan berhari-hari sebelum sampai ke Jawa.  
-Jadi langit di pantai bisa cerah, tetapi ombaknya tetap berbahaya.  
+*Gambar: NOAA: celah tanpa buih dari udara (6–13 dtk), pantai (60–73 dtk)*
 
-## Benarkah baju hijau berbahaya?
+Sekarang bagian yang paling menipu. Lihat gambar ini.  
+Di kiri dan kanan, ombak pecah dan berbuih putih.  
+Di tengahnya ada air yang lebih gelap dan tampak tenang.  
+Menurutmu, mana tempat yang paling aman untuk berenang?  
+Banyak orang memilih yang tenang. Padahal di situlah arusnya.  
+Penelitian di Parangtritis menemukan kebiasaan yang sama.  
+Mayoritas pengunjung yang tidak paham bahaya memilih permukaan air yang tenang.  
+Jadi laut tidak memanggil siapa pun. Ia hanya terlihat ramah di tempat yang salah.
 
-Sekarang soal baju hijau. Ada yang bilang, warnanya sulit terlihat di laut. Ada benarnya, tetapi tidak sesederhana itu.  
-Pakar keselamatan renang Amerika menyarankan menghindari biru muda, abu-abu, dan hijau. Warna itu mudah menyatu dengan air.  
-Tetapi dalam uji di danau, hijau neon justru termasuk yang paling terlihat. Jadi yang menentukan adalah seberapa kontras warna itu dengan air di sekitarnya.  
-Saya belum menemukan uji serupa di Pantai Selatan. Yang jelas, baju warna apa pun tidak menghentikan arus.  
+## 4:10 Ombak dari ujung dunia
 
-## Legenda yang menyimpan tsunami?
+*Gambar: Peta Samudra Hindia buatan sendiri, NOAA: ombak (15–24 dtk)*
 
-Masih ada satu kemungkinan yang lebih mengejutkan. Tahun 2006, tsunami menghantam Pangandaran dan pesisir di sekitarnya. Lebih dari enam ratus orang meninggal.  
-Dua hari kemudian, peneliti LIPI Eko Yulianto datang ke lokasi. Di sana ia menemukan lapisan yang diduga endapan tsunami purba.  
-Belakangan, uji laboratorium memperkirakan umurnya sekitar empat ratus tahun. Itu kira-kira masa awal Kerajaan Mataram. Masa Panembahan Senopati.  
-Dalam kisah lama, laut selatan digambarkan mendidih. Pohon tumbang, dan gelombang datang setinggi gunung.  
-Eko menduga, legenda itu menyimpan ingatan tentang tsunami. Ini masih dugaan, belum kepastian. Tetapi sulit untuk melupakannya.  
+Lalu kenapa ombak di selatan Jawa begitu besar?  
+Pantai ini berhadapan langsung dengan Samudra Hindia.  
+Sebagian ombaknya lahir dari badai ribuan kilometer jauhnya, di dekat Antartika.  
+Ombak itu berjalan berhari-hari sebelum sampai ke Jawa.  
+Jadi langit di pantai bisa cerah, tetapi ombaknya tetap berbahaya.
 
-## Kalau kamu terseret
+## 4:39 Benarkah baju hijau berbahaya?
 
-Terakhir, bagian yang bisa menyelamatkan nyawa. Kalau terseret arus, jangan panik. Arus ini tidak menarikmu ke dasar. Ia hanya membawamu menjauh dari pantai.  
-Jangan melawan arus. Mengapunglah dan simpan tenagamu. Lalu berenanglah menyamping, sejajar dengan garis pantai. Setelah lepas, baru kembali ke darat.  
+*Gambar: Grafik warna buatan sendiri, NOAA: perenang dari udara (95 dtk)*
+
+Sekarang soal baju hijau. Ada yang bilang, warnanya sulit terlihat di laut.  
+Ada benarnya, tetapi tidak sesederhana itu.  
+Pakar keselamatan renang Amerika menyarankan menghindari biru muda, abu-abu, dan hijau.  
+Warna itu mudah menyatu dengan air.  
+Tetapi dalam uji di danau, hijau neon justru termasuk yang paling terlihat.  
+Jadi yang menentukan adalah terang atau tidaknya warna itu.  
+Saya belum menemukan uji serupa di Pantai Selatan.  
+Yang jelas, baju warna apa pun tidak menghentikan arus.
+
+## 5:25 Legenda yang menyimpan tsunami?
+
+*Gambar: NOAA: animasi tsunami Jawa 17 Juli 2006, foto satelit NASA*
+
+Masih ada satu kemungkinan yang lebih mengejutkan.  
+Tahun 2006, tsunami menghantam Pangandaran. Lebih dari enam ratus orang meninggal.  
+Dua hari kemudian, peneliti LIPI Eko Yulianto datang ke lokasi.  
+Di sana ia menemukan lapisan yang diduga endapan tsunami purba.  
+Umurnya sekitar empat ratus tahun.  
+Itu kira-kira masa awal Kerajaan Mataram. Masa Panembahan Senopati.  
+Dalam kisah lama, laut selatan digambarkan mendidih.  
+Pohon tumbang, dan gelombang datang setinggi gunung.  
+Eko menduga, legenda itu menyimpan ingatan tentang tsunami.  
+Ini masih dugaan, belum kepastian. Tetapi sulit untuk melupakannya.
+
+## 6:21 Kalau kamu terseret
+
+*Gambar: NOAA: animasi cara keluar dari arus (75–97 dtk), menara penjaga (101 dtk)*
+
+Terakhir, bagian yang bisa menyelamatkan nyawa.  
+Kalau terseret arus, jangan panik. Arus ini tidak menarikmu ke dasar.  
+Ia hanya membawamu menjauh dari pantai.  
+Jangan melawan arus. Mengapunglah dan simpan tenagamu.  
+Lalu berenanglah menyamping, sejajar dengan garis pantai.  
+Setelah lepas, baru kembali ke darat.  
 Kalau tidak sanggup, tetap mengapung dan lambaikan tangan.  
-Kalau melihat orang terseret, jangan langsung ikut terjun. Banyak penolong justru ikut menjadi korban. Panggil petugas, dan lemparkan benda yang bisa mengapung.  
+Kalau melihat orang terseret, jangan langsung ikut terjun.  
+Banyak penolong justru ikut menjadi korban.  
+Panggil petugas, dan lemparkan benda yang bisa mengapung.
 
-## Dua cerita, satu pesan
+## 7:11 Penutup
 
-Legenda meminta kita menghormati laut selatan. Sains menjelaskan alasannya. Dan keduanya memberi pesan yang sama. Kalau petugas bilang jangan berenang, dengarkan.  
-Pantangan apa yang pernah kamu dengar di Pantai Selatan? Tulis di komentar. Kalau kamu suka misteri yang dibedah sampai tuntas, Follow!  
+*Gambar: NOAA: pantai dari udara (47–57 dtk)*
 
-## Perubahan dari draf setelah pemeriksaan fakta
-
-- 1 meter per detik adalah hasil tertinggi dari sepuluh pantai (di Pantai Samas), bukan sepuluh titik di Parangtritis.
-- "Mayoritas pengunjung" dihapus karena sumbernya tidak punya survei.
-- Warna baju: yang menentukan adalah kontras dengan air, bukan terang atau tidaknya.
-- Umur endapan tsunami ditulis sebagai perkiraan uji laboratorium.
-- Korban 2006 mencakup pesisir di sekitar Pangandaran.
-- Dua tokoh yang berbeda: "dalam sebagian kepercayaan Kejawen", karena para peneliti belum sepakat.
-- Sumber "lebih sering saat surut": tesis UGM 724612 (pengamatan kamera di Parangtritis).
+Legenda meminta kita menghormati laut selatan.  
+Sains menjelaskan alasannya. Dan keduanya memberi pesan yang sama.  
+Kalau petugas bilang jangan berenang, dengarkan.  
+Pantangan apa yang pernah kamu dengar di Pantai Selatan? Tulis di komentar.  
+Kalau kamu suka misteri yang dibedah sampai tuntas, Follow!
 
 ## Sumber
 
-- Data korban arus balik Parangtritis dan perilaku pengunjung: https://eprints.ums.ac.id/118155/1/Naskah%20Publikasi%20%282%29.pdf
-- Pengukuran kecepatan arus di sepuluh pantai selatan Yogyakarta: https://ejournal3.undip.ac.id/index.php/joce/article/download/9683/9406
-- Cara kerja rip current: https://www.weather.gov/safety/ripcurrent-science
-- Cara menyelamatkan diri dari rip current: https://oceantoday.noaa.gov/ripcurrentfeature/
-- Panembahan Senopati dan Ratu Kidul: https://sonobudoyo.jogjaprov.go.id/en/tulisan/read/cepuri-parangkusumo-jejak-senopati--janji-ratu-kidul--dan-hajad-dalem-di-tepi-laut
-- Labuhan di Pantai Parangkusumo: https://jogja.antaranews.com/berita/732086/keraton-ngayogyakarta-gelar-labuhan-di-pantai-parangkusumo-bantul
-- Pantangan baju hijau: https://www.detik.com/jogja/plesir/d-8283861/ke-pantai-parangtritis-tidak-boleh-pakai-baju-warna-apa-ini-mitosnya
-- Uji warna baju renang: https://www.ksl.com/article/51037537/
-- Asal ombak dari arah Antartika: https://mongabay.co.id/2026/10/26/bisa-setinggi-23-meter-mengapa-gelombang-tertinggi-dunia-ada-di-samudra-selatan/amp/
-- Korban tsunami Pangandaran: https://www.unescap.org/blog/twenty-years-after-pangandaran-tsunami-and-need-local-preparedness
-- Endapan tsunami purba dan legenda Ratu Kidul: https://sains.kompas.com/read/2019/07/21/170700423/potensi-tsunami-selatan-jawa-bagaimana-kisah-nyi-roro-kidul-beri-petunjuk
-- Kisah laut selatan yang mendidih: https://www.kompas.id/baca/english/2017/07/28/traces-of-queen-of-the-south-in-south-of-java
+- [Data korban SAR Parangtritis 2016–2022 (naskah yang sama menulis 216 dan 208, jadi dipakai "lebih dari dua ratus"); pengunjung memilih air yang tenang](https://eprints.ums.ac.id/118155/1/Naskah%20Publikasi%20%282%29.pdf)
+- [Kecepatan arus Parangtritis 0,08 sampai 1 m/detik di sepuluh titik](https://ejournal3.undip.ac.id/index.php/joce/article/download/9683/9406)
+- [Arus lebih sering saat surut di pantai DIY](https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/895672)
+- [Kecepatan sampai 8 kaki/detik (2,4 m/detik)](https://www.weather.gov/safety/ripcurrent-science)
+- [Lebar arus, saat surut, cara menyelamatkan diri, penolong yang ikut jadi korban (video NOAA)](https://oceantoday.noaa.gov/ripcurrentfeature/)
+- [Babad Tanah Jawi, Senopati, Cepuri Parangkusumo](https://sonobudoyo.jogjaprov.go.id/en/tulisan/read/cepuri-parangkusumo-jejak-senopati--janji-ratu-kidul--dan-hajad-dalem-di-tepi-laut)
+- [Labuhan Keraton Yogyakarta di Parangkusumo](https://jogja.antaranews.com/berita/732086/keraton-ngayogyakarta-gelar-labuhan-di-pantai-parangkusumo-bantul)
+- [Pantangan baju hijau](https://www.detik.com/jogja/plesir/d-8283861/ke-pantai-parangtritis-tidak-boleh-pakai-baju-warna-apa-ini-mitosnya)
+- [Ombak dari badai dekat Antartika](https://mongabay.co.id/2026/10/26/bisa-setinggi-23-meter-mengapa-gelombang-tertinggi-dunia-ada-di-samudra-selatan/)
+- [Uji warna baju renang dan saran American Lifeguard Association](https://www.ksl.com/article/51037537/)
+- [Tsunami Pangandaran 2006: M 7,7](https://earthquake.usgs.gov/earthquakes/eventpage/usp000ensm)
+- [Korban Pangandaran: 668 meninggal, 65 hilang](https://www.unescap.org/blog/twenty-years-after-pangandaran-tsunami-and-need-local-preparedness)
+- [Eko Yulianto: endapan sekitar 400 tahun dan mitos Ratu Kidul](https://sains.kompas.com/read/2019/07/21/170700423/potensi-tsunami-selatan-jawa-bagaimana-kisah-nyi-roro-kidul-beri-petunjuk?page=all)
+- [Kutipan kisah laut mendidih dan gelombang setinggi gunung](https://www.kompas.id/baca/english/2017/07/28/traces-of-queen-of-the-south-in-south-of-java)

@@ -57,7 +57,18 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
     font-size:${Math.floor(Math.min(190, 1080 / (longest * 0.62), 450 / n))}px;line-height:1.04;font-weight:900;letter-spacing:-2px;text-shadow:0 4px 22px rgba(0,0,0,.75)">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
   <div style="position:absolute;left:60px;bottom:44px;display:flex;align-items:center;gap:18px">${drack ? LOGO : ''}<div style="font-size:34px;font-weight:800;letter-spacing:1px">${drack ? 'Drack Bercerita' : 'Kokoh Klepon'}</div></div>
   </body></html>`;
-  const html = long ? longHtml : drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
+  // Video regular Kokoh: tulisan putih polos di panel warna rata, foto utuh di sebelahnya. Tanpa gradasi dan bayangan (permintaan pemilik 24 Des 2026).
+  const panelHtml = `<html><body style="margin:0;width:1280px;height:720px;overflow:hidden;font-family:Inter,sans-serif;background:#04141a;color:#fff">
+  <div style="position:absolute;top:0;right:0;bottom:0;width:720px;background:${bg} center/cover"></div>
+  <div style="position:absolute;top:0;left:0;bottom:0;width:560px;background:#04141a"></div>
+  <div style="position:absolute;top:62px;left:56px;font-size:${th.topUkuran || 44}px;font-weight:800">${esc(top)}</div>
+  <div id="judul" style="position:absolute;top:140px;left:52px;width:480px;height:440px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+    font-size:${Math.floor(Math.min(150, 480 / (longest * 0.62), 430 / n))}px;line-height:1.04;font-weight:900;letter-spacing:-3px">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
+  <div style="position:absolute;left:52px;bottom:44px;display:flex;align-items:center;gap:20px;font-size:38px;font-weight:700">
+    <svg width="124" height="58" viewBox="70 250 660 300" style="overflow:visible"><defs><clipPath id="m"><path d="M90 400 Q400 150 710 400 Q400 650 90 400 Z"/></clipPath></defs><path d="M90 400 Q400 150 710 400 Q400 650 90 400 Z" fill="#f2e6d8"/>
+      <g clip-path="url(#m)"><circle cx="480" cy="395" r="144" fill="#7a0d08"/><circle cx="480" cy="395" r="120" fill="#e8341c"/><circle cx="480" cy="395" r="76" fill="#ff8a3a"/><ellipse cx="480" cy="395" rx="38" ry="116"/><circle cx="535" cy="340" r="22" fill="#fff"/></g></svg>Kokoh Klepon</div>
+  </body></html>`;
+  const html = long && !drack ? panelHtml : long ? longHtml : drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
   <div style="position:absolute;inset:0;background:${bg} center/cover;filter:${calm ? 'saturate(1.05) contrast(1.08) brightness(.92)' : 'saturate(1) contrast(1.15) brightness(1.0)'}"></div>
   ${hasImg ? '' : `<div style="position:absolute;top:520px;left:0;right:0;text-align:center;font-size:460px;filter:drop-shadow(0 0 60px ${T.hl}) drop-shadow(0 30px 30px #000)">${esc(th.emoji || (c.segments && c.segments[0].emoji) || '')}</div>`}
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 50%,rgba(0,0,0,.78) 100%)"></div>
@@ -82,6 +93,6 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
     const j = document.getElementById('judul'), lebar = () => Math.max(...[...j.children].map(d => { const g = document.createRange(); g.selectNodeContents(d); return g.getBoundingClientRect().width; }));
     let f = parseFloat(getComputedStyle(j).fontSize); const w = lebar();
     if (w > maks) { f = Math.floor(f * maks / w); j.style.fontSize = f + 'px'; if (parseFloat(getComputedStyle(j).webkitTextStrokeWidth) > 0) j.style.webkitTextStrokeWidth = Math.round(f / 18) + 'px'; }
-  }, long ? 1140 : 940);
+  }, long && !drack ? 480 : long ? 1140 : 940);
   await p.screenshot({path: process.argv[3], type: 'jpeg', quality: 90}); await b.close();
 })();
