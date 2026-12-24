@@ -137,6 +137,8 @@ def recent_videos(c, n=3):
         if vid == c["id"] or not os.path.exists(cf) or not rec or not rec[0].startswith("http"):
             continue
         o = json.load(open(cf))
+        if o.get("privat"):  # video disembunyikan dari publik: jangan ditautkan
+            continue
         same = bool(c.get("series")) and o.get("series") == c.get("series")
         out.append((same, rec[1] if len(rec) > 1 else "", vid, re.sub(r"\s*#\w+", "", o["title"]).strip(), rec[0]))
     return [(t, u) for *_, t, u in sorted(out, reverse=True)[:n]]
