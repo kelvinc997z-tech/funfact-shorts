@@ -691,7 +691,9 @@ function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const fmt=n=>Number(n).toLocaleString("id-ID");
 const clean=t=>String(t).replace(/#\w+/g,"").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,"").replace(/\s+/g," ").trim();
 const list=ch=>Object.values(docs).filter(d=>d.channel===ch).sort((a,b)=>a.order-b.order);
+const antreKokoh=()=>list("kokoh").filter(d=>!d.uploaded&&!d.trial);
 function state(d){
+  if(d.trial&&!d.uploaded)return["Percobaan","p-warn"];
   if(d.uploaded&&d.channel!=="ig"&&!isLive(d)&&vidOf(d))return ["Terjadwal","p-warn"];
   if(d.uploaded)return["Sudah tayang","p-ok"];
   if(d.rejected)return["Ditolak","p-bad"];
@@ -853,7 +855,7 @@ function Line({ch,set}){
   return RE("section",{className:"card c3 rise",style:{"--i":3}},RE(Hd,{t:"Tren subscriber",s:"Dibaca tiap jam",r:RE(Seg,{v:ch,set})}),body);
 }
 function Donut(){
-  const qd=list("drack").filter(d=>!d.uploaded&&d.approved).length,qk=list("kokoh").filter(d=>!d.uploaded).length;
+  const qd=list("drack").filter(d=>!d.uploaded&&d.approved).length,qk=antreKokoh().length;
   const fd=Math.min(qd,14),fk=Math.min(qk,7),tot=21,go=useGo(fd+"-"+fk),pct=useCount(Math.round((fd+fk)/tot*100));
   const R=52,C=2*Math.PI*R,a1=fd/tot*C,a2=fk/tot*C;
   const arc=(len,off,col)=>RE("circle",{cx:70,cy:70,r:R,fill:"none",stroke:col,strokeWidth:13,strokeLinecap:"round",transform:"rotate(-90 70 70)",className:"arc",style:{strokeDasharray:(go?len:0)+" "+C,strokeDashoffset:-off}});
@@ -865,7 +867,7 @@ function Donut(){
 }
 function Rows(){
   const [armedId,setArmed]=useState("");
-  const rows=list("drack").filter(d=>!d.uploaded&&!d.approved).concat(list("drack").filter(d=>!d.uploaded&&d.approved).slice(0,3),list("kokoh").filter(d=>!d.uploaded).slice(0,2));
+  const rows=list("kokoh").filter(d=>d.trial&&!d.uploaded).concat(list("drack").filter(d=>!d.uploaded&&!d.approved),list("drack").filter(d=>!d.uploaded&&d.approved).slice(0,3),antreKokoh().slice(0,2));
   return RE("section",{className:"card c8 rise",style:{"--i":3}},RE(Hd,{t:"Naskah terbaru",s:"Drack yang belum tayang dan Kokoh dalam antrean"}),
     !rows.length?RE("div",{className:"empty"},"Tidak ada naskah dalam antrean."):
     RE("div",{className:"wrapx"},RE("table",{className:"tbl"},RE("thead",null,RE("tr",null,["Judul","Channel","Karakter","Status","Aksi"].map(x=>RE("th",{key:x},x)))),
@@ -1059,7 +1061,7 @@ function renderJadwal(v){
     reserved.add(d.id);
   });
   // 2) proyeksi antrean mulai sekarang
-  const qd=list("drack").filter(d=>!d.uploaded&&d.approved&&!reserved.has(d.id)),qk=list("kokoh").filter(d=>!d.uploaded&&!reserved.has(d.id));
+  const qd=list("drack").filter(d=>!d.uploaded&&d.approved&&!reserved.has(d.id)),qk=antreKokoh().filter(d=>!reserved.has(d.id));
   let di=0,ki=0;
   const last=new Date(Date.UTC(calM.y,calM.m+1,0));
   const span=Math.max(0,Math.round((last-new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())))/864e5));
@@ -1150,7 +1152,7 @@ async function setMark(d,done,url){
 }
 function postBox(d){
   const bx=el("div","rbox");
-  if(d.channel==="drack"&&!d.approved)return document.createDocumentFragment();
+  if(d.channel==="drack"&&!d.approved||d.trial&&!d.uploaded)return document.createDocumentFragment();
   const m=MARKS[d.id],lk=postLink(d),live=isLive(d),bu=!!busy["mk"+d.id];
   const ln=el("div","rst");ln.textContent=m?"Ditandai sudah tayang"+(m.at?", "+whenTxt(m.at):"")+".":live?"Sudah tayang.":"Belum tayang.";bx.append(ln);
   if(lk&&live){const p=el("div","rlast"),a=el("a",null,"Buka postingan");a.href=lk;a.target="_blank";a.rel="noopener";p.append(a);bx.append(p)}
@@ -1227,8 +1229,8 @@ function renderBox(d){
   const bx=el("div","rbox"),ln=el("div","rst");
   if((d.flags||[]).some(f=>/16:9/.test(f))){
     const x=vidOf(d);if(d.uploaded&&!x)return bx;
-    ln.textContent=isLive(d)?"Video regular ini sudah tayang.":d.uploaded?"Sudah di YouTube, tayang otomatis "+whenTxt(x.at)+".":d.approved&&d.plannedAt?"Disetujui untuk "+whenTxt(d.plannedAt)+". Belum diunggah ke YouTube.":"Belum disetujui.";
-    bx.append(ln,el("p","hint","Video regular 16:9 dirender dan dijadwalkan lewat jalur sendiri, di luar slot Short 17.40 WIB."));return bx;
+    ln.textContent=isLive(d)?"Video regular ini sudah tayang.":d.uploaded?"Sudah di YouTube, tayang otomatis "+whenTxt(x.at)+".":d.approved&&d.plannedAt?"Disetujui untuk "+whenTxt(d.plannedAt)+". Belum diunggah ke YouTube.":d.trial?"Video percobaan. Tidak masuk antrean dan tidak akan tayang sebelum kamu setujui.":"Belum disetujui.";
+    bx.append(ln,el("p","hint","Video regular 16:9 dirender dan dijadwalkan lewat jalur sendiri, di luar slot Short harian."));return bx;
   }
   if(d.channel==="ig"){
     const rn=RS&&(RS.running||[]).filter(x=>x.ch==="ig")[0],run=!!rn;
@@ -1530,7 +1532,7 @@ const IDEAS=()=>[
  ["Drack: kisah nabi yang sudah siap",["Hud, Shalih, Luth, Syuaib, Zakariya, dan lainnya sudah disetujui, belum diberi tanggal","Nabi tidak digambarkan","Bisa diselipkan di antara video keluarga"],"Selipkan kisah nabi ke jadwal Drack"],
  ["Drack: video regular berikutnya",[regular(),"Satu video 2 menit per minggu, Selasa 06.00 WIB","Menambah jam tonton untuk syarat YPP"],"Usulkan video regular Drack berikutnya"],
  ["Kokoh: naskah baru",[sampai("kokoh"),"Fokus: Misteri Nusantara, tempat angker, sejarah aneh","Minimal 2 sumber tepercaya per naskah"],"Tulis naskah Kokoh untuk minggu berikutnya"],
- ["Kokoh: video panjang percobaan",["Kenapa Pantai Selatan menelan banyak korban, legenda Nyi Roro Kidul lewat kacamata sains","Sekitar 8 menit, sekitar 5.000 karakter suara"],"Tulis naskah video panjang Pantai Selatan untuk Kokoh"],
+ ["Kokoh: video regular percobaan",["Pantai Selatan: legenda Nyi Roro Kidul lewat kacamata sains, sekitar 7 menit","Naskah, sampul, dan videonya sudah dibuat","Belum tayang, menunggu keputusan kamu"],"Jadwalkan video Pantai Selatan di Kokoh"],
  ["Drack: hasil SEO, AEO, dan GEO",["Tanya jawab bersumber dalil terpasang di 20 video publik sejak 24 Desember","Nilai hasilnya mulai pertengahan Januari dari porsi penonton yang datang lewat pencarian"],"Cek hasil SEO, AEO, dan GEO Drack"],
 ];
 let CM=null,cmErr="",cmLoading=false,cmCh="semua";

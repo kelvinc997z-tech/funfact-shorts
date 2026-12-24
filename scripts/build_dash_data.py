@@ -18,7 +18,7 @@ def thumb(cid):
 
 def build_scripts():
     out = []
-    for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("drack", "content-long", "uploaded-drack"), ("kokoh", "content", "uploaded")):
+    for ch, folder, mk in (("drack", "content-drack", "uploaded-drack"), ("drack", "content-long", "uploaded-drack"), ("kokoh", "content", "uploaded"), ("kokoh", "content-kokoh-long", "uploaded")):
         for i, f in enumerate(sorted(glob.glob(J(folder, "*.json")))):
             d = json.load(open(f, encoding="utf-8"))
             cid = d.get("id") or os.path.basename(f)[:-5]
@@ -45,6 +45,8 @@ def build_scripts():
                     if not os.path.exists(dst): shutil.copyfile(src, dst)
                     ay.append({"ref": "%d:%d" % (sr, ayn), "file": "audio/%03d%03d.mp3" % (sr, ayn)})
             plan = d.get("planned_at")
+            # video percobaan: tampil di dasbor, tetapi tidak dihitung antrean dan tidak mengisi slot kalender
+            coba = bool(d.get("percobaan")) and not up
             # Kokoh: naskah bertanggal tayang pada tanggal di nama filenya (sama dengan cara daily-upload.yml memilih).
             # Yang tanggalnya sudah lewat tidak dikunci, supaya mengisi slot kosong berikutnya.
             m = re.match(r"(\d{4}-\d{2}-\d{2})-", cid)
@@ -54,9 +56,10 @@ def build_scripts():
                 "id": cid, "channel": ch, "ayah": ay, "order": i, "_antre": d.get("antre", 9999), "_rank": 1 if folder == "content-long" else 0, "title": d.get("title", cid),
                 "series": d.get("series", ""), "kind": d.get("kind", ""),
                 "chars": sum(len(n["say"]) for n in nar),
-                "approved": bool(d.get("approved", ch == "kokoh")), "rejected": bool(d.get("rejected")),
+                "approved": bool(d.get("approved", ch == "kokoh")) and not coba, "rejected": bool(d.get("rejected")),
                 "uploaded": up, "url": url, "narration": nar,
                 **({"plannedAt": plan} if plan else {}),
+                **({"trial": True} if coba else {}),
                 **({"tanya": d["tanya"]} if d.get("tanya") else {}),
                 "comment": d.get("comment", ""), "playlist": d.get("playlist", ""), "thumb": thumb(cid),
                 "dalil": d.get("sources", []) if isinstance(d.get("sources"), list) else [],

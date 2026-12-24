@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["content/**", "content-drack/**", "content-long/**", "uploaded/**", "uploaded-drack/**"]
+    paths: ["content/**", "content-drack/**", "content-long/**", "content-kokoh-long/**", "uploaded/**", "uploaded-drack/**"]
 permissions:
   contents: write
 concurrency: dash-data
