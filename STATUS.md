@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 13.30 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 13.50 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -190,8 +190,8 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | siap (gambar baru, lihat catatan) |
 | 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | siap |
 | 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | sedang dirender (kalimat ke-7 diganti atas persetujuan pengguna 24 Des) |
-| 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | render ulang gambar (siluet orang diganti) |
+| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
+| 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
 | 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
 | 13 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
 | 14 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
