@@ -212,7 +212,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 | Tanggal | Video regular | Status |
 |---|---|---|
 | 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | naskah disetujui, video 128,5 detik sudah jadi dan dikirim ke pengguna 24 Des, disetujui pengguna 24 Des, dirender ulang di GitHub atas pilihan pengguna (`drack-long.yml` mode render), lalu dijadwalkan dari hasil render itu (mode jadwalkan). Gaya gambar `"img_style": "malam"`, sampul 16:9 dari `scripts/thumbnail.js` |
-| 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | menunggu persetujuan |
+| 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | naskah disetujui pengguna 24 Des, dirender di GitHub (`drack-long.yml`), belum diunggah |
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)
 
@@ -220,7 +220,7 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 |---|---|---|
 | drack-040-doa-keluar-rumah | lihat naskah | Dibatalkan pengguna |
 | drack-041-senyum-sedekah | lihat naskah | Dibatalkan pengguna |
-| drack-long-004-adam-dan-iblis (regular 2 menit, 1.516 karakter) | lihat naskah | Menunggu pengguna, usulan 12 Jan 06.00 |
+| drack-long-004-adam-dan-iblis (regular 2 menit, 1.516 karakter) | lihat naskah | Naskah disetujui 24 Des, jadwal 12 Jan 06.00 |
 
 ## 6. Masalah terbuka
 
