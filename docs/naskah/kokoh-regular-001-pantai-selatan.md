@@ -65,7 +65,7 @@ Arus ini juga lebih sering muncul saat air laut surut.
 
 ## 3:23 Jebakan yang terlihat tenang
 
-*Gambar: NOAA: celah tanpa buih (60–66 dtk), pantai (68–73 dtk)*
+*Gambar: NOAA: celah tanpa buih dari udara (6–13 dtk), pantai (60–73 dtk)*
 
 Sekarang bagian yang paling menipu. Lihat gambar ini.  
 Di kiri dan kanan, ombak pecah dan berbuih putih.  
