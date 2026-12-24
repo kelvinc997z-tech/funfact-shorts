@@ -129,7 +129,9 @@ def extras(youtube, vid, args, content):
         safe("Subtitle Indonesia", lambda: youtube.captions().insert(part="snippet",
              body={"snippet": {"videoId": vid, "language": "id", "name": "Indonesia", "isDraft": False}},
              media_body=MediaIoBaseUpload(io.BytesIO(srt.encode()), mimetype="application/octet-stream")).execute())
-    if content.get("comment"):
+    if content.get("comment") and args.publish_at:
+        print("Komentar pertama: menyusul otomatis setelah video tayang (first-comment.yml)")
+    elif content.get("comment"):
         safe("Komentar pertama", lambda: youtube.commentThreads().insert(part="snippet",
              body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": content["comment"]}}}}).execute())
     if args.playlist:

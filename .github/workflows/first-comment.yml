@@ -1,0 +1,48 @@
+name: Komentar pertama setelah tayang
+on:
+  schedule: # UTC. Drack tayang 10.40 (17.40 WIB), Kokoh 14.00 (21.00 WIB). Beberapa kali karena GitHub sering terlambat.
+    - cron: "47 10 * * *"
+    - cron: "37 11 * * *"
+    - cron: "17 13 * * *"
+    - cron: "7 14 * * *"
+    - cron: "7 15 * * *"
+    - cron: "17 17 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Berapa hari ke belakang
+        type: string
+        default: "2"
+      apply:
+        description: Kirim komentar (kalau tidak dicentang hanya pratinjau)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: first-comment
+  cancel-in-progress: false
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      DAYS: ${{ inputs.days || '2' }}
+      APPLY: ${{ (github.event_name == 'schedule' || inputs.apply) && '--apply' || '' }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - name: Drack Bercerita
+        env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
+        run: python scripts/first_comment.py --channel drack --days "$DAYS" $APPLY
+      - name: Kokoh Klepon
+        if: always()
+        env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/first_comment.py --channel kokoh --days "$DAYS" $APPLY
