@@ -58,7 +58,7 @@ def sfx(kind):
         n = int(0.12 * SR); t = np.arange(n) / SR
         return 0.35 * np.exp(-t * 40) * np.sin(2*np.pi*(600 - 2500*t)*t)
 
-VOICE_ID = os.environ.get("ELEVEN_VOICE_ID", "eESTQeTcGUli0jYysKtx")  # Senandika (Indonesia)
+VOICE_ID = os.environ.get("ELEVEN_VOICE_ID", "eESTQeTcGUli0jYysKtx")  # Senandika (Indonesia); suara lain per naskah lewat cast.<nama>.voice.id
 
 def eleven(text, prev="", nxt="", voice=None):
     """ElevenLabs TTS + timestamp per kata, dengan cache lokal (hemat kuota saat revisi)."""
@@ -70,12 +70,25 @@ def eleven(text, prev="", nxt="", voice=None):
     y, words = _eleven(text, prev, nxt, voice)
     np.savez(cf, y=y, words=np.array(words, dtype=object)); return y, words
 
+def pastikan_suara(voice):
+    """Suara dari Voice Library harus ada di "My Voices" dulu. Tambahkan kalau belum ada (tidak memakai kredit)."""
+    import urllib.request, urllib.error, urllib.parse
+    vid, nama = voice["id"], voice.get("nama", "")
+    kunci = {"xi-api-key": os.environ.get("ELEVEN_API_KEY", "proxy-injected"), "Content-Type": "application/json"}
+    api = lambda jalur, isi=None: json.load(urllib.request.urlopen(urllib.request.Request("https://api.elevenlabs.io" + jalur, data=isi, headers=kunci), timeout=40))
+    try:
+        if any(v["voice_id"] == vid for v in api("/v1/voices")["voices"]): print("Suara", nama or vid, "sudah ada di akun"); return
+        ada = [v for v in api("/v1/shared-voices?page_size=100&" + urllib.parse.urlencode({"search": nama}))["voices"] if v["voice_id"] == vid]
+        api(f"/v1/voices/add/{ada[0]['public_owner_id']}/{vid}", json.dumps({"new_name": ada[0]["name"]}).encode()); print("Suara", ada[0]["name"], "ditambahkan ke akun")
+    except (urllib.error.HTTPError, IndexError) as e:
+        print("::warning::Suara", nama or vid, "tidak bisa ditambahkan ke akun:", e, e.read()[:200].decode("utf-8", "replace") if hasattr(e, "read") else "")
+
 def _eleven(text, prev="", nxt="", voice=None):
     import base64, subprocess, urllib.request
     body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev, "next_text": nxt,
                        "voice_settings": {"stability": (voice or {}).get("stability", 0.4), "similarity_boost": 0.8, "style": (voice or {}).get("style", 0.35),
                                           "use_speaker_boost": True, "speed": min(1.2, max(0.7, (voice or {}).get("speed", 1.05)))}}).encode()
-    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}/with-timestamps?output_format=mp3_44100_128",
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{(voice or {}).get('id', VOICE_ID)}/with-timestamps?output_format=mp3_44100_128",
         data=body, headers={"Content-Type": "application/json", "xi-api-key": os.environ.get("ELEVEN_API_KEY", "proxy-injected")})
     d = json.load(urllib.request.urlopen(req, timeout=120))
     pitch = (voice or {}).get("pitch", 1.0)
@@ -390,6 +403,9 @@ def main(path):
     use_eleven = os.environ.get("TTS", "eleven") == "eleven"
     kosong = os.environ.get("TTS") == "kosong"  # uji tata letak tanpa suara dan tanpa kredit: waktu kata diperkirakan dari jumlah huruf
     if not use_eleven and not kosong: m, tk = tts_model()
+    if use_eleven:
+        for x in (c.get("cast") or {}).values():
+            if (x.get("voice") or {}).get("id"): pastikan_suara(x["voice"])
     parts = [np.zeros(int(LEAD * SR))]; cur = LEAD; timings = []; segs = c["segments"]
     for i, s in enumerate(segs):
         if use_eleven:

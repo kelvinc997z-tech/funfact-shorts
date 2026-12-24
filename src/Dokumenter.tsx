@@ -4,6 +4,8 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import peta from './data/peta.json';
 import {Mata} from './Mata';
+import {AIR, AKSEN, AWAS, DARAT, DASAR, FONT, G, J, KOTAK, label, naik, TINTA, TINTA2} from './gayaDokumenter';
+import {GRAFIS_KUANTUM} from './GrafikKuantum';
 
 type Word = {w: string; s: number; e: number};
 export type Adegan = {a: number; b: number; jenis: 'klip' | 'gambar' | 'grafis'; src?: string; grafis?: string; mode?: string; kredit?: string; teks?: string; gelap?: number; gerak?: number; tanda?: number[]; lingkar?: {x: number; y: number; rx: number; ry: number; di: number}};
@@ -14,17 +16,9 @@ export type DokumenterProps = {
   adegan: Adegan[]; endcard?: {title: string; sub?: string};
 };
 
-const FONT = 'Inter, "Noto Color Emoji", sans-serif';
-const TINTA = '#f4f7f6', TINTA2 = '#b9c6c4', DASAR = '#04141a', AIR = '#0b3a47', DARAT = '#8a7a58', AKSEN = '#36d6b0', AWAS = '#ffb35c';
 const XF = 0.45;
-const J = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
-const naik = (t: number, a: number, d = 0.6) => interpolate(t, [a, a + d], [0, 1], {...J, easing: Easing.out(Easing.cubic)});
-// Permintaan pemilik 24 Des 2026: tulisan polos. Tidak ada gradasi, bayangan, atau kata berwarna; keterbacaan datang dari latar rata.
-const label: React.CSSProperties = {fontFamily: FONT, color: TINTA, fontWeight: 700};
-const KOTAK = 'rgba(3,12,16,.72)';
 
 /* ---------- grafik penjelas ---------- */
-type G = {t: number; d: number; mode?: string; tanda?: number[]};   // tanda: detik saat kata kunci diucapkan narator
 
 const PetaJawa: React.FC<G> = ({t, d, mode}) => {
   const P = peta.jawa.titik as unknown as Record<string, [number, number]>;
@@ -255,7 +249,7 @@ const DuaNama: React.FC<G> = ({t, mode = '', tanda = [0.4, 1.2, 2.4]}) => {
   );
 };
 
-const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama};
+const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama, ...GRAFIS_KUANTUM};
 
 /* ---------- lapisan gambar ---------- */
 const Lapis: React.FC<{s: Adegan; i: number; t: number}> = ({s, i, t}) => {

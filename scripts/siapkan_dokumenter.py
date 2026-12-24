@@ -4,7 +4,7 @@ python scripts/siapkan_dokumenter.py unduh  content-kokoh-long/<id>.json   # seb
 python scripts/siapkan_dokumenter.py potong content-kokoh-long/<id>.json   # sesudah suara dibuat: hitung waktu adegan, potong cuplikan
 
 Tiap segmen punya "adegan": daftar {"klip": kunci sumber, "dari": dtk, "sampai": dtk} | {"foto": kunci sumber} | {"gambar": nomor shot} | {"grafis": nama, "mode": ...}.
-"di" berisi potongan kalimat narasi: adegan dimulai tepat saat kata itu diucapkan. Tanpa "di", waktunya dibagi rata."""
+"di" berisi potongan kalimat narasi: adegan dimulai tepat saat kata itu diucapkan. Tanpa "di", waktunya dibagi rata. "potong" di adegan menggantikan "potong" di sumbernya."""
 import concurrent.futures as cf
 import hashlib
 import json
@@ -89,7 +89,7 @@ def potong(c):
             s = c["sumber_klip"][a["klip"]]; perlu = a["b"] - a["a"] + XF + 0.1; ada = a["sampai"] - a["dari"]; laju = min(a.get("laju", 1.0), ada / perlu)
             if laju < min(MIN_LAJU, a.get("laju", 1)) * 0.9: salah.append(f"segmen {a['_n']} butuh {perlu:.1f} dtk, cuplikan hanya {ada:.1f} dtk")
             if laju < 0.98: print(f"  {a['_n']}: {a['klip']} {a['dari']}-{a['sampai']} diperlambat {laju:.2f}")
-            f = f"{d}/klip_{a['_n']}.mp4"; vf = ([s["potong"]] if s.get("potong") else []) + \
+            f = f"{d}/klip_{a['_n']}.mp4"; pot = a.get("potong", s.get("potong")); vf = ([pot] if pot else []) + \
                 [f"setpts=PTS/{laju:.4f}", "minterpolate=fps=30:mi_mode=blend" if laju < 0.98 and not UJI else "fps=30", *(["scale=960:540:force_original_aspect_ratio=increase", "crop=960:540"] if UJI else ["scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos", "crop=1920:1080"]), s.get("warna", "eq=contrast=1.06:saturation=0.92:brightness=-0.03"), "setsar=1", "format=yuv420p"]
             kerja.append((f, ["ffmpeg", "-v", "error", "-y", "-ss", str(a["dari"]), "-t", f"{perlu * laju + 0.2:.3f}", "-i", berkas(a["klip"], s), "-an",
                               "-vf", ",".join(vf), "-c:v", "libx264", "-preset", "ultrafast" if UJI else "veryfast", "-crf", "17", "-g", "15", f]))

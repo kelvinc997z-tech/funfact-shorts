@@ -1,0 +1,903 @@
+{
+ "id": "kokoh-long-002-fisika-kuantum",
+ "planned_at": "2026-12-25T10:00:00+07:00",
+ "format": "long",
+ "komposisi": "Dokumenter",
+ "channel": "kokoh",
+ "kind": "misteri",
+ "style": "film",
+ "mood": "dokumenter",
+ "img_style": "dokumenter",
+ "series": "Misteri Sains",
+ "brand": "KOKOH KLEPON",
+ "approved": true,
+ "hook": "Satu Atom di Dua Tempat Sekaligus",
+ "title": "5 Keanehan Fisika Kuantum yang Sudah Terbukti Nyata",
+ "description": "Satu atom bisa berada di dua tempat sekaligus, dan partikel bisa menembus dinding. Video ini membahas 5 keanehan fisika kuantum yang sudah diuji di laboratorium.\nDibuka dengan rekaman asli satu atom yang menyala dan padam.\n\nIsinya lompatan kuantum, percobaan dua celah, superposisi dan kucing Schrödinger, efek terowongan yang membuat Matahari menyala, sampai keterikatan kuantum yang disindir Albert Einstein. Ada juga bagian tentang kuantum di ponselmu, dan klaim kuantum yang sering dipakai untuk berjualan.\n\nIsi video:\n{{BAB}}\n\nTanya jawab singkat:\nApa itu fisika kuantum?\nCabang fisika yang menjelaskan perilaku benda yang sangat kecil, seperti atom, elektron, dan cahaya. Di ukuran itu, aturannya berbeda dengan yang kita lihat sehari-hari.\n\nApa itu superposisi kuantum?\nKeadaan ketika satu partikel memiliki beberapa kemungkinan sekaligus. Tahun 1996, peneliti NIST membuat satu atom berada di dua posisi yang terpisah sekitar 80 nanometer.\n\nApakah elektron tahu kalau sedang diamati?\nTidak. Mengamati di sini artinya partikel meninggalkan jejak pada alat atau lingkungannya. Pola garisnya hilang karena jejak itu, bukan karena mata atau pikiran manusia.\n\nApa maksud kucing Schrödinger?\nPercobaan dalam pikiran tahun 1935 tentang kucing yang hidup dan mati sekaligus di dalam kotak. Erwin Schrödinger membuatnya untuk menyindir, dan tidak pernah dilakukan pada kucing sungguhan.\n\nApakah keterikatan kuantum lebih cepat dari cahaya?\nTidak bisa dipakai mengirim pesan. Hasil ukur di kedua sisi berpasangan, tetapi urutannya acak.\n\nCatatan: grafik penjelas di video ini disederhanakan. Percobaan Hitachi tahun 1989 memakai biprisma elektron, alat yang setara dengan dua celah.\n\nCuplikan dan animasi:\nNIST (National Institute of Standards and Technology)\nNASA, NASA/JPL-Caltech, NASA/SDO\nMixkit (kucing)\nFoto Albert Einstein: Orren Jack Turner, 1947, Library of Congress\n\nSumber:\n- Rekaman lompatan kuantum: https://www.nist.gov/video/first-nist-video-ion-jumps\n- Percobaan dua celah satu per satu: https://physicsworld.com/a/the-double-slit-experiment/\n- Alat pencatat memudarkan pola: https://doi.org/10.1038/36057\n- Molekul panas kehilangan pola: https://arxiv.org/abs/quant-ph/0402146\n- Satu atom di dua posisi, NIST 1996: https://webarchive.library.unt.edu/eot2008/20080923070053/http://www.nist.gov/public_affairs/releases/n96-18.htm\n- Kucing Schrödinger: https://www.aps.org/apsnews/2002/03/march-1935-schroedingers-paradoxical-cat\n- Efek terowongan di Matahari: https://www.astronomy.com/science/nuclear-fusion-of-hydrogen-into-helium-powers-stars-but-fusion-requires-a-lot-of-energy-where-does-this-energy-come-from/\n- Nobel Fisika 2025: https://www.nobelprize.org/prizes/physics/2025/press-release/\n- Nobel Fisika 2022: https://www.nobelprize.org/prizes/physics/2022/press-release/\n- Surat Einstein 1947: https://www.wissenschaft.de/astronomie-physik/einsteins-spuk-2/\n- Satelit Micius, 1.200 kilometer: https://www.sciencenews.org/article/quantum-satellite-shatters-entanglement-record\n- Keterikatan tidak bisa mengirim pesan: https://scienceexchange.caltech.edu/topics/quantum-science-explained/entanglement\n- Jam atom NIST-F4: https://www.nist.gov/news-events/news/2025/04/new-atomic-fountain-clock-joins-elite-group-keeps-world-time\n- Pengamatan tidak butuh kesadaran: https://arxiv.org/abs/1009.2404\n- Survei Nature 2025: https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/\n\nSubscribe Kokoh Klepon untuk misteri yang dibedah sampai tuntas.\n\n#FisikaKuantum #KucingSchrodinger #Sains",
+ "tags": [
+  "fisika kuantum",
+  "apa itu fisika kuantum",
+  "keanehan fisika kuantum",
+  "mekanika kuantum",
+  "superposisi kuantum",
+  "kucing schrodinger",
+  "percobaan celah ganda",
+  "double slit experiment",
+  "efek pengamat",
+  "keterikatan kuantum",
+  "quantum entanglement",
+  "lompatan kuantum",
+  "efek terowongan kuantum",
+  "dekoherensi",
+  "albert einstein kuantum",
+  "jam atom",
+  "misteri sains",
+  "fakta sains"
+ ],
+ "tanya": [
+  [
+   "Apa itu fisika kuantum?",
+   "Cabang fisika yang menjelaskan perilaku benda yang sangat kecil, seperti atom, elektron, dan cahaya. Di ukuran itu, aturannya berbeda dengan yang kita lihat sehari-hari."
+  ],
+  [
+   "Apa itu superposisi kuantum?",
+   "Keadaan ketika satu partikel memiliki beberapa kemungkinan sekaligus. Tahun 1996, peneliti NIST membuat satu atom berada di dua posisi yang terpisah sekitar 80 nanometer."
+  ],
+  [
+   "Apakah elektron tahu kalau sedang diamati?",
+   "Tidak. Mengamati di sini artinya partikel meninggalkan jejak pada alat atau lingkungannya. Pola garisnya hilang karena jejak itu, bukan karena mata atau pikiran manusia."
+  ],
+  [
+   "Apa maksud kucing Schrödinger?",
+   "Percobaan dalam pikiran tahun 1935 tentang kucing yang hidup dan mati sekaligus di dalam kotak. Erwin Schrödinger membuatnya untuk menyindir, dan tidak pernah dilakukan pada kucing sungguhan."
+  ],
+  [
+   "Apakah keterikatan kuantum lebih cepat dari cahaya?",
+   "Tidak bisa dipakai mengirim pesan. Hasil ukur di kedua sisi berpasangan, tetapi urutannya acak."
+  ]
+ ],
+ "comment": "Nomor berapa yang paling sulit kamu percaya: atom melompat, dua celah, satu atom di dua tempat, menembus dinding, atau terhubung dari jauh? Tulis nomornya dan alasannya ya.",
+ "en": {
+  "title": "5 Strange Facts of Quantum Physics That Are Proven Real",
+  "description": "One atom in two places at once, particles that pass through walls, and pairs that stay linked across 1,200 kilometers. This video explains five strange facts of quantum physics that have been tested in the lab, opens with real footage of a single atom blinking, and clears up common myths about observation and consciousness.\n\nFootage: NIST, NASA, NASA/JPL-Caltech, NASA/SDO, Mixkit. Photo of Albert Einstein: Orren Jack Turner, 1947, Library of Congress. Narration in Indonesian."
+ },
+ "thumbnail": {
+  "top": "FISIKA KUANTUM",
+  "big": "HIDUP DAN MATI SEKALIGUS?",
+  "topUkuran": 52,
+  "klip": "kucingkotak",
+  "detik": 9.6,
+  "potong": "crop=1080:1080:0:330,eq=contrast=1.05"
+ },
+ "cast": {
+  "n": {
+   "name": "Narator",
+   "color": "#ffcf7a",
+   "voice": {
+    "id": "DxHSoSfqjcPfPbzWJ8Va",
+    "nama": "Vik",
+    "speed": 0.98,
+    "stability": 0.5,
+    "style": 0.3
+   }
+  }
+ },
+ "theme": {
+  "bg1": "#04141a",
+  "bg2": "#0b3a47",
+  "accent": "#36d6b0",
+  "hl": "#8ff0d8"
+ },
+ "sumber_klip": {
+  "lompat": {
+   "url": "https://www.kaltura.com/p/684682/sp/68468200/raw/entry_id/0_94q2oxur",
+   "sha256": "c2087df9acfb24d769f929c5b2ea47d454ffad07681528387cec2ac56bde256b",
+   "kredit": "Cuplikan: NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber"
+  },
+  "f4": {
+   "url": "https://cdnapisec.kaltura.com/p/684682/sp/68468200/playManifest/entryId/1_6f1znuly/flavorParamIds/487071/format/url/protocol/https/a.mp4",
+   "sha256": "0dc9c3b26103184a56417dde2bd55ba82875dc4c5f661dbf3e3158d9ea67e7d2",
+   "kredit": "Cuplikan: NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber"
+  },
+  "ikat": {
+   "url": "https://www.kaltura.com/p/684682/sp/68468200/raw/entry_id/1_yw8ahu6g",
+   "sha256": "2898363a574d7372c2ad3d65eeb51a35c4a586a887187ca2a2c7636b0dc64c3b",
+   "kredit": "Animasi: NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber"
+  },
+  "angkut": {
+   "url": "https://www.kaltura.com/p/684682/sp/68468200/raw/entry_id/0_ifu5rr22",
+   "sha256": "7bf060dd29143b961613490362ad68cfbe6664f6f1164d089e89ff59fb3f7343",
+   "kredit": "Cuplikan: NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber",
+   "potong": "scale=640:480,setsar=1,crop=640:360:0:55"
+  },
+  "pudar": {
+   "url": "https://cdnapisec.kaltura.com/p/684682/sp/68468200/playManifest/entryId/1_0d616oug/flavorParamIds/487071/format/url/protocol/https/a.mp4",
+   "sha256": "1f9d20ebc5ececf9462f1ecf63aa4a2fb979ebc552c06e6ad033bdc23f4b4b5e",
+   "kredit": "NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber",
+   "potong": "crop=720:405:0:415"
+  },
+  "nanofab": {
+   "url": "https://cdnapisec.kaltura.com/p/684682/sp/68468200/playManifest/entryId/0_emhevqw5/flavorParamIds/487071/format/url/protocol/https/a.mp4",
+   "sha256": "0c04c3697965db480b814883cc67f535d4d1d12a8fcbe661f89a7bb3e665fc7b",
+   "kredit": "Cuplikan: NIST",
+   "lisensi": "Informasi publik NIST, boleh disalin dengan mencantumkan sumber"
+  },
+  "mr": {
+   "url": "https://images-assets.nasa.gov/video/JPL-20211025-CALf-0001-Mixed%20Reality%20Meets%20Quantum%20Science-2160/JPL-20211025-CALf-0001-Mixed%20Reality%20Meets%20Quantum%20Science-2160~large.mp4",
+   "sha256": "8035bf78fd7640f7e3c55dab576afffeddc2856c948c7a2d244655f1f01acf10",
+   "kredit": "Animasi: NASA/JPL-Caltech",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "jamluar": {
+   "url": "https://images-assets.nasa.gov/video/JPL-20190610-TECHf-0001-Time%20Flies%20Deep%20Space%20Atomic%20Clock/JPL-20190610-TECHf-0001-Time%20Flies%20Deep%20Space%20Atomic%20Clock~large.mp4",
+   "sha256": "664f6a60c8448ad24c3b5d14c43b87884597452691cb969b0fd4ca3003e87140",
+   "kredit": "NASA/JPL-Caltech",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "satelit": {
+   "url": "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel%206%20Animation%20Reel%20UHD%20YT/JPL-20200929-SENT6f-0001-Sentinel%206%20Animation%20Reel%20UHD%20YT~medium.mp4",
+   "sha256": "ff0e603045c859a5f08ee07df2b15a4cb30a32b8996b8d0d143ea73be74261ea",
+   "kredit": "NASA/JPL-Caltech",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "sdo1": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_TwistingSolarMaterial/GSFC_20160624_SDO_m12292_TwistingSolarMaterial~orig.mp4",
+   "sha256": "9601de722a3ced19913ada9870d17baea688c8e164042f2fe8e60f1c6dac00bd",
+   "kredit": "Cuplikan: NASA/SDO",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "sdo2": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_Bursts/GSFC_20160624_SDO_m12292_Bursts~orig.mp4",
+   "sha256": "fce8bd6c860f3ab8c34f1acfd96b3996cfbee01f1656f056c4ea07efa2951e45",
+   "kredit": "Cuplikan: NASA/SDO",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "parker": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20171206_Parker_m12795_LaserTesting_BROLL/GSFC_20171206_Parker_m12795_LaserTesting_BROLL~medium.mp4",
+   "sha256": "285e905322b6e55869516d88a1a808b261dcf665800c91fbec47c359689f7ece",
+   "kredit": "Cuplikan: NASA, uji laser",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "malam": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~medium.mp4",
+   "sha256": "7e7836a0c748902c82a9e7ec3e14a5ad852d2c93feb002e1c93779f396239ea8",
+   "kredit": "NASA",
+   "lisensi": "Karya pemerintah AS, domain publik"
+  },
+  "kucing": {
+   "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+   "sha256": "d2026a4d26ad3a812e2f4e9990d693031b39b6a820d5d9bff8ad6d62ca7275d4",
+   "kredit": "Cuplikan: Mixkit",
+   "lisensi": "Mixkit Stock Video Free License"
+  },
+  "kucing2": {
+   "url": "https://assets.mixkit.co/videos/1546/1546-1080.mp4",
+   "sha256": "f27eefdb6feaf3949f020abd30f4f2a03a0a5f61d303c675b233daa866cc9c55",
+   "kredit": "Cuplikan: Mixkit",
+   "lisensi": "Mixkit Stock Video Free License",
+   "potong": "crop=1080:607:0:480"
+  },
+  "kucingkotak": {
+   "url": "https://assets.mixkit.co/videos/1541/1541-1080.mp4",
+   "sha256": "452e6fc1189bba14b90d4318bda82d3c2852f25f09b182b687f17ff1bf089258",
+   "kredit": "Cuplikan: Mixkit",
+   "lisensi": "Mixkit Stock Video Free License",
+   "potong": "crop=1080:607:0:600"
+  },
+  "kucingkasur": {
+   "url": "https://assets.mixkit.co/videos/1537/1537-1080.mp4",
+   "sha256": "881ad81b2b3841d25cf5c24cd8c1d146c0fb1a676cd88767946ec5e3306a5e55",
+   "kredit": "Cuplikan: Mixkit",
+   "lisensi": "Mixkit Stock Video Free License"
+  },
+  "kucingtidur": {
+   "url": "https://assets.mixkit.co/videos/4102/4102-1080.mp4",
+   "sha256": "f7461b0d90c142d836640cb6735e8b212cfedbabd66d070714909fe9ce15daa3",
+   "kredit": "Cuplikan: Mixkit",
+   "lisensi": "Mixkit Stock Video Free License"
+  },
+  "einstein": {
+   "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b46000/3b46000/3b46036u.tif",
+   "sha256": "b3608507235ef88eadb7458f26839142d683d582d06635235769326449f950df",
+   "kredit": "Foto: Orren Jack Turner, 1947. Library of Congress",
+   "lisensi": "Domain publik",
+   "potong": "format=rgb24,crop=4480:3700:60:200,scale=-2:1296,pad=2304:1296:(ow-iw)/2:0:color=0x04141a"
+  }
+ },
+ "segments": [
+  {
+   "speaker": "n",
+   "say": "Titik kecil di layar ini adalah satu atom. Perhatikan baik-baik. Ia menyala, lalu padam, lalu menyala lagi.",
+   "bab": "Pembuka",
+   "adegan": [
+    {
+     "klip": "lompat",
+     "dari": 33.9,
+     "sampai": 46.6,
+     "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
+     "teks": "Rekaman asli satu atom",
+     "lingkar": {
+      "x": 0.498,
+      "y": 0.457,
+      "rx": 0.05,
+      "ry": 0.088,
+      "di": "satu atom"
+     }
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Rekaman ini dibuat di laboratorium Amerika pada tahun delapan puluhan. Perangkapnya lebih kecil daripada uang logam. Dan ini baru keanehan yang paling ringan.",
+   "adegan": [
+    {
+     "klip": "lompat",
+     "dari": 6,
+     "sampai": 13.6,
+     "potong": "crop=312:175:4:34",
+     "teks": "Rekaman asli perangkapnya"
+    },
+    {
+     "klip": "lompat",
+     "dari": 0.1,
+     "sampai": 5.6,
+     "potong": "crop=320:180:0:36",
+     "di": "Perangkapnya",
+     "teks": "Perangkap atom di atas uang logam"
+    },
+    {
+     "klip": "f4",
+     "dari": 33.6,
+     "sampai": 40.8,
+     "di": "Dan ini"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Di dunia atom, satu benda bisa berada di dua tempat. Partikel bisa menembus dinding. Dan dua partikel bisa tetap terhubung dari jarak seribu dua ratus kilometer.",
+   "adegan": [
+    {
+     "klip": "mr",
+     "dari": 26.1,
+     "sampai": 29.3
+    },
+    {
+     "klip": "parker",
+     "dari": 91.2,
+     "sampai": 97.5,
+     "di": "Partikel bisa"
+    },
+    {
+     "klip": "ikat",
+     "dari": 0.2,
+     "sampai": 9,
+     "di": "Dan dua",
+     "kredit": ""
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ini bukan cerita hantu. Ini fisika kuantum, dan semuanya sudah diuji di laboratorium. Kita bedah lima keanehannya satu per satu.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 10.2,
+     "sampai": 18.2
+    },
+    {
+     "klip": "f4",
+     "dari": 41.1,
+     "sampai": 48,
+     "di": "dan semuanya"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Kita mulai dari atom yang berkedip tadi. Bayangkan mobil di tanjakan. Ia naik pelan-pelan, melewati setiap ketinggian. Energi atom tidak begitu. Energinya bertingkat, seperti anak tangga.",
+   "bab": "1. Atom yang melompat",
+   "adegan": [
+    {
+     "klip": "lompat",
+     "dari": 34,
+     "sampai": 46.6,
+     "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
+     "teks": "Rekaman asli satu atom"
+    },
+    {
+     "grafis": "tangga",
+     "di": "Bayangkan mobil",
+     "tanda": [
+      "Energi atom"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Saat disinari laser, atom ini menyala. Begitu elektronnya melompat ke tingkat lain, cahayanya padam. Saat melompat balik, ia menyala lagi.",
+   "adegan": [
+    {
+     "grafis": "loncat",
+     "tanda": [
+      "melompat ke",
+      "melompat balik"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kapan tepatnya ia melompat? Tidak ada yang bisa memastikan. Ilmuwan hanya bisa menghitung peluangnya. Inilah yang disebut lompatan kuantum.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 75.7,
+     "sampai": 80.7
+    },
+    {
+     "klip": "f4",
+     "dari": 164.1,
+     "sampai": 173
+    },
+    {
+     "klip": "lompat",
+     "dari": 24,
+     "sampai": 34,
+     "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
+     "teks": "Rekaman asli satu atom",
+     "di": "Inilah"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Sekarang bayangkan dinding dengan dua celah. Elektron ditembakkan satu per satu ke arahnya. Setiap elektron mendarat sebagai satu titik.",
+   "bab": "2. Melewati dua celah sekaligus",
+   "adegan": [
+    {
+     "grafis": "celah",
+     "mode": "titik"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Awalnya titik-titik itu terlihat acak. Tetapi setelah puluhan ribu elektron, muncul pola garis. Pola ini hanya muncul kalau ada gelombang yang melewati dua celah.",
+   "adegan": [
+    {
+     "grafis": "celah",
+     "mode": "pola"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Padahal elektronnya datang sendirian. Lalu gelombang itu bertemu dengan siapa? Seolah-olah, dengan dirinya sendiri. Tim Hitachi di Jepang merekam ini pada tahun seribu sembilan ratus delapan puluh sembilan.",
+   "adegan": [
+    {
+     "klip": "mr",
+     "dari": 26.1,
+     "sampai": 29.3
+    },
+    {
+     "klip": "f4",
+     "dari": 189.2,
+     "sampai": 200.7,
+     "di": "Lalu gelombang"
+    },
+    {
+     "klip": "f4",
+     "dari": 55.9,
+     "sampai": 62,
+     "di": "Tim Hitachi"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Sekarang bagian yang paling mengganggu. Pasang alat untuk mencatat elektron lewat celah mana. Pola garisnya memudar, lalu hilang.",
+   "adegan": [
+    {
+     "grafis": "celah",
+     "mode": "rekam",
+     "tanda": [
+      "Pasang alat",
+      "Pola garisnya"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Banyak yang menyimpulkan, elektron tahu kalau sedang ditonton. Itu keliru. Yang merusak pola bukan mata manusia.",
+   "adegan": [
+    {
+     "klip": "kucing2",
+     "dari": 0.2,
+     "sampai": 8.5
+    },
+    {
+     "klip": "f4",
+     "dari": 139.5,
+     "sampai": 147.2,
+     "di": "Itu keliru"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun dua ribu empat, tim di Wina memanaskan molekul sampai memancarkan cahaya sendiri. Polanya ikut memudar, tanpa seorang pun mengintip. Cukup ada jejak yang tertinggal.",
+   "adegan": [
+    {
+     "klip": "parker",
+     "dari": 36,
+     "sampai": 46
+    },
+    {
+     "klip": "pudar",
+     "dari": 9.6,
+     "sampai": 14.3,
+     "di": "Polanya ikut",
+     "teks": "Animasi: pola gelombang yang terganggu"
+    },
+    {
+     "klip": "f4",
+     "dari": 215.6,
+     "sampai": 223.2,
+     "di": "Cukup ada"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun seribu sembilan ratus sembilan puluh enam, peneliti di Colorado menjebak satu atom berilium. Atom itu didinginkan sampai hampir diam. Lalu laser menempatkannya di dua posisi sekaligus.",
+   "bab": "3. Satu atom di dua tempat",
+   "adegan": [
+    {
+     "klip": "angkut",
+     "dari": 12.5,
+     "sampai": 24,
+     "teks": "Satu atom di dalam perangkap"
+    },
+    {
+     "klip": "mr",
+     "dari": 29.8,
+     "sampai": 36.2,
+     "potong": "crop=1440:810:240:270",
+     "di": "Atom itu didinginkan",
+     "teks": "Animasi"
+    },
+    {
+     "grafis": "duaTempat",
+     "di": "Lalu laser",
+     "tanda": [
+      "dua posisi"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Jaraknya delapan puluh nanometer. Bagi kita, itu sangat kecil. Bagi atom itu, jaraknya sekitar sebelas kali ukurannya semula.",
+   "adegan": [
+    {
+     "grafis": "duaTempat",
+     "mode": "lanjut",
+     "tanda": [
+      "Jaraknya",
+      "sebelas kali"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Para peneliti menjulukinya kucing Schrödinger. Nama itu diambil dari khayalan fisikawan Erwin Schrödinger, tahun seribu sembilan ratus tiga puluh lima.",
+   "adegan": [
+    {
+     "klip": "kucing",
+     "dari": 0.1,
+     "sampai": 7.2
+    },
+    {
+     "klip": "kucingkasur",
+     "dari": 0.2,
+     "sampai": 9,
+     "di": "Nama itu"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Bayangkan kucing di dalam kotak tertutup. Menurut hitungan kuantum, kucing itu hidup dan mati sekaligus, sampai kotaknya dibuka.",
+   "adegan": [
+    {
+     "klip": "kucingkotak",
+     "dari": 0.2,
+     "sampai": 9
+    },
+    {
+     "grafis": "duaNama",
+     "mode": "Hidup|Mati|Dua-duanya, selama kotak belum dibuka",
+     "di": "kucing itu hidup",
+     "tanda": [
+      "hidup dan",
+      "mati",
+      "sampai"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tenang, tidak ada kucing yang disakiti. Itu hanya percobaan dalam pikiran. Schrödinger justru menyindir, karena kesimpulannya terasa konyol.",
+   "adegan": [
+    {
+     "klip": "kucingtidur",
+     "dari": 0.5,
+     "sampai": 13
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu kenapa kucing sungguhan tidak pernah begitu? Udara, cahaya, dan panas terus menyentuhnya. Keadaan ganda yang rapuh itu langsung rusak. Namanya dekoherensi.",
+   "adegan": [
+    {
+     "klip": "kucingkasur",
+     "dari": 9,
+     "sampai": 20
+    },
+    {
+     "klip": "pudar",
+     "dari": 9.6,
+     "sampai": 14.3,
+     "di": "Keadaan ganda",
+     "teks": "Animasi: pola gelombang yang terganggu"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Lempar bola ke tembok, bolanya memantul. Di dunia kuantum, partikel kadang muncul di sisi seberang. Temboknya tidak berlubang. Namanya efek terowongan.",
+   "bab": "4. Menembus dinding",
+   "adegan": [
+    {
+     "grafis": "terowongan",
+     "tanda": [
+      "Di dunia kuantum",
+      "muncul di sisi"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kedengarannya tidak ada hubungannya denganmu. Padahal Matahari menyala karena ini. Suhu intinya sekitar lima belas juta derajat Celsius. Itu masih terlalu dingin untuk menyatukan inti hidrogen dengan cara biasa.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 200.9,
+     "sampai": 208.6
+    },
+    {
+     "klip": "sdo1",
+     "dari": 0.3,
+     "sampai": 13.5,
+     "di": "Padahal Matahari"
+    },
+    {
+     "klip": "sdo2",
+     "dari": 0.3,
+     "sampai": 14,
+     "di": "Itu masih"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Inti-inti itu saling menolak, seperti terhalang tembok. Sesekali, ada yang menembusnya lalu bergabung. Dari sanalah cahaya Matahari berasal.",
+   "adegan": [
+    {
+     "grafis": "inti",
+     "tanda": [
+      "Sesekali"
+     ]
+    },
+    {
+     "klip": "sdo2",
+     "dari": 13,
+     "sampai": 27,
+     "di": "Dari sanalah"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Nobel Fisika dua ribu dua puluh lima juga soal terowongan ini. Bedanya, yang menembus bukan satu partikel, melainkan rangkaian listrik yang bisa digenggam.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 268.7,
+     "sampai": 275.7
+    },
+    {
+     "klip": "f4",
+     "dari": 276.1,
+     "sampai": 282,
+     "di": "Bedanya"
+    },
+    {
+     "klip": "f4",
+     "dari": 255.2,
+     "sampai": 262.7,
+     "di": "melainkan"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Dua partikel bisa dibuat saling terikat. Begitu yang satu diukur, hasil pasangannya langsung bisa ditebak. Sejauh apa pun jaraknya.",
+   "bab": "5. Terhubung dari jauh",
+   "adegan": [
+    {
+     "klip": "ikat",
+     "dari": 7,
+     "sampai": 16.4,
+     "teks": "Animasi"
+    },
+    {
+     "grafis": "terikat",
+     "mode": "ukur",
+     "di": "Begitu yang satu",
+     "tanda": [
+      "diukur"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Albert Einstein tidak suka gagasan ini. Dalam surat tahun seribu sembilan ratus empat puluh tujuh, ia menyindirnya. Aksi jarak jauh yang seram, katanya.",
+   "adegan": [
+    {
+     "foto": "einstein",
+     "gerak": 0.08
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ternyata alam memilih yang seram. Percobaan demi percobaan membuktikannya. Para perintisnya menerima Nobel Fisika dua ribu dua puluh dua.",
+   "adegan": [
+    {
+     "klip": "ikat",
+     "dari": 0.2,
+     "sampai": 9,
+     "teks": "Animasi"
+    },
+    {
+     "klip": "f4",
+     "dari": 223.6,
+     "sampai": 232.2,
+     "di": "Percobaan demi"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Tahun dua ribu tujuh belas, satelit Tiongkok mengirim pasangan cahaya ke dua stasiun Bumi. Jaraknya seribu dua ratus kilometer. Ikatannya tetap bertahan.",
+   "adegan": [
+    {
+     "grafis": "terikat",
+     "mode": "satelit",
+     "tanda": [
+      "mengirim",
+      "Jaraknya"
+     ]
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Apakah ini bisa mengirim pesan lebih cepat dari cahaya? Tidak. Hasil ukurnya selalu acak, jadi tidak ada pesan yang bisa dititipkan.",
+   "adegan": [
+    {
+     "klip": "malam",
+     "dari": 12.1,
+     "sampai": 17.7
+    },
+    {
+     "grafis": "terikat",
+     "mode": "acak",
+     "di": "Hasil ukurnya",
+     "tanda": [
+      "jadi tidak"
+     ]
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Semua ini terasa jauh. Padahal ada di sakumu. Cip di ponselmu bekerja dengan hukum kuantum. Peta di ponselmu bergantung pada jam atom di satelit.",
+   "bab": "Kuantum di sakumu",
+   "adegan": [
+    {
+     "klip": "malam",
+     "dari": 24.3,
+     "sampai": 29.8,
+     "potong": "crop=1088:612:96:108"
+    },
+    {
+     "klip": "nanofab",
+     "dari": 49.5,
+     "sampai": 57.3,
+     "di": "Cip di"
+    },
+    {
+     "klip": "jamluar",
+     "dari": 46,
+     "sampai": 48.6,
+     "di": "Peta di",
+     "teks": "Animasi"
+    },
+    {
+     "klip": "satelit",
+     "dari": 37,
+     "sampai": 47,
+     "di": "jam atom",
+     "teks": "Animasi"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Ini salah satu jam atom paling akurat di dunia. Seandainya ia menyala seratus juta tahun lalu, sampai sekarang melesetnya kurang dari satu detik.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 33.6,
+     "sampai": 40.8,
+     "teks": "Jam atom NIST-F4"
+    },
+    {
+     "klip": "f4",
+     "dari": 48.3,
+     "sampai": 55.7
+    },
+    {
+     "klip": "f4",
+     "dari": 69.9,
+     "sampai": 75.4
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Karena aneh, kata kuantum sering dipakai untuk berjualan. Penyembuhan kuantum. Menarik rezeki dengan getaran pikiran. Percobaan-percobaan tadi tidak membuktikan itu.",
+   "bab": "Yang sering disalahpahami",
+   "adegan": [
+    {
+     "klip": "parker",
+     "dari": 62,
+     "sampai": 72
+    },
+    {
+     "klip": "f4",
+     "dari": 124.9,
+     "sampai": 132.8,
+     "di": "Percobaan-percobaan"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dalam fisika, mengamati artinya partikel meninggalkan jejak pada alat. Bukan niat, dan bukan kekuatan pikiran.",
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 154.9,
+     "sampai": 163.7
+    },
+    {
+     "klip": "f4",
+     "dari": 240.5,
+     "sampai": 249.8,
+     "di": "Bukan niat"
+    }
+   ],
+   "jeda": 1.9
+  },
+  {
+   "speaker": "n",
+   "say": "Lalu apa yang sebenarnya terjadi di balik semua ini? Tahun dua ribu dua puluh lima, jurnal Nature menanyai lebih dari seribu seratus peneliti.",
+   "bab": "Yang belum terjawab",
+   "adegan": [
+    {
+     "klip": "angkut",
+     "dari": 24,
+     "sampai": 37
+    },
+    {
+     "klip": "f4",
+     "dari": 282.4,
+     "sampai": 293.4,
+     "di": "Tahun dua ribu"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Penjelasan yang paling populer pun hanya dipilih tiga puluh enam persen. Sejauh ini, rumusnya selalu cocok dengan percobaan. Tetapi artinya masih diperdebatkan.",
+   "adegan": [
+    {
+     "grafis": "angka",
+     "mode": "36%|memilih tafsir Kopenhagen, jawaban terbanyak|Survei jurnal Nature, Juli 2025, lebih dari 1.100 peneliti"
+    },
+    {
+     "klip": "f4",
+     "dari": 183.2,
+     "sampai": 188.8,
+     "di": "Sejauh ini"
+    },
+    {
+     "klip": "f4",
+     "dari": 208.9,
+     "sampai": 215.2,
+     "di": "Tetapi artinya"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Kita bisa menghitung peluang atom ini berkedip. Kita hanya belum sepakat, kenyataan macam apa yang sedang kita lihat.",
+   "adegan": [
+    {
+     "klip": "lompat",
+     "dari": 27,
+     "sampai": 46.6,
+     "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
+     "teks": "Rekaman asli satu atom"
+    }
+   ]
+  },
+  {
+   "speaker": "n",
+   "say": "Dari lima keanehan tadi, mana yang paling sulit kamu percaya? Tulis nomornya di komentar. Kalau kamu suka misteri yang dibedah sampai tuntas, Follow!",
+   "endcard": true,
+   "adegan": [
+    {
+     "klip": "f4",
+     "dari": 18.4,
+     "sampai": 26.6
+    },
+    {
+     "klip": "kucingkotak",
+     "dari": 5.5,
+     "sampai": 10.9,
+     "di": "Kalau kamu",
+     "gelap": 0.15
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "title": "Kokoh Klepon",
+  "sub": "Misteri yang dibedah sampai tuntas"
+ }
+}
