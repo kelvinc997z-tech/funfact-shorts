@@ -52,12 +52,12 @@ const hot = x => /\d|[?!]|^[A-Z]{6,}$/.test(x);
   const longHtml = `<html><body style="margin:0;width:1280px;height:720px;overflow:hidden;font-family:Inter,'Noto Naskh Arabic',sans-serif;background:#000;color:#fff">
   <div style="position:absolute;inset:0;background:${bg} center/cover;filter:contrast(1.05) brightness(.95)"></div>
   <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.08) 100%)"></div>
-  <div style="position:absolute;top:52px;left:60px;font-size:34px;font-weight:700;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.8)">${esc(top)}</div>
+  <div style="position:absolute;top:52px;left:60px;font-size:${th.topUkuran || 34}px;font-weight:700;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.8)">${esc(top)}</div>
   <div id="judul" style="position:absolute;top:120px;left:56px;right:56px;height:470px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
     font-size:${Math.floor(Math.min(190, 1080 / (longest * 0.62), 450 / n))}px;line-height:1.04;font-weight:900;letter-spacing:-2px;text-shadow:0 4px 22px rgba(0,0,0,.75)">${L.map(l => `<div><span>${esc(l.join(' '))}</span></div>`).join('')}</div>
-  <div style="position:absolute;left:60px;bottom:44px;display:flex;align-items:center;gap:18px">${LOGO}<div style="font-size:34px;font-weight:800;letter-spacing:1px">Drack Bercerita</div></div>
+  <div style="position:absolute;left:60px;bottom:44px;display:flex;align-items:center;gap:18px">${drack ? LOGO : ''}<div style="font-size:34px;font-weight:800;letter-spacing:1px">${drack ? 'Drack Bercerita' : 'Kokoh Klepon'}</div></div>
   </body></html>`;
-  const html = drack && long ? longHtml : drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
+  const html = long ? longHtml : drack ? drackHtml : `<html><body style="margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji',sans-serif;background:#000">
   <div style="position:absolute;inset:0;background:${bg} center/cover;filter:${calm ? 'saturate(1.05) contrast(1.08) brightness(.92)' : 'saturate(1) contrast(1.15) brightness(1.0)'}"></div>
   ${hasImg ? '' : `<div style="position:absolute;top:520px;left:0;right:0;text-align:center;font-size:460px;filter:drop-shadow(0 0 60px ${T.hl}) drop-shadow(0 30px 30px #000)">${esc(th.emoji || (c.segments && c.segments[0].emoji) || '')}</div>`}
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 50%,rgba(0,0,0,.78) 100%)"></div>

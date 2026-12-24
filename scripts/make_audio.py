@@ -330,6 +330,39 @@ def calm_mix(c, voice, dur, timings, segs):
     mix = vox + (bed + fx) * (1 - 0.5 * np.clip(env * 3, 0, 1))
     return master(mix), []
 
+# ---------------- DOKUMENTER (video regular 16:9 Kokoh) ----------------
+def music_dokumenter(dur, seed):
+    """Latar gelap yang tidak berebut perhatian: pad minor pelan, bas rendah, denting jarang, dan deburan laut jauh."""
+    n = int(dur * SR); t = np.arange(n) / SR; pad = np.zeros(n); nada = np.zeros(n)
+    akor = [(146.8, 174.6, 220.0), (116.5, 174.6, 233.1), (98.0, 146.8, 233.1), (110.0, 164.8, 220.0)]; L = 9.0
+    for i in range(int(dur / L) + 1):
+        ch = akor[i % 4]; s0 = int(i * L * SR); m = min(n - s0, int((L + 4) * SR))
+        if m <= 0: break
+        u = np.arange(m) / SR; e = np.minimum(1, u / 3.5) * np.clip((L + 4 - u) / 4.0, 0, 1)
+        pad[s0:s0 + m] += e * sum(_saw(f * 1.002, u, 4) + _saw(f * 0.998, u, 4) for f in ch) / 6
+        if i % 2 == 0:
+            f = ch[(i // 2) % 3] * 4; k = min(n - s0, int(3.5 * SR)); v = np.arange(k) / SR
+            nada[s0:s0 + k] += (np.sin(2*np.pi*f*v) + 0.3*np.sin(2*np.pi*2.01*f*v)) * np.exp(-v * 1.6) * np.minimum(1, v / 0.006)
+    pad = _lp(pad, 620)
+    laut = _band(_noise(n, seed), 90, 900); laut /= np.abs(laut).max() + 1e-9
+    laut *= 0.35 + 0.65 * (0.5 + 0.5 * np.sin(2*np.pi*t / 8.7 + 1)) ** 2
+    out = 0.085 * pad + 0.08 * np.sin(2*np.pi*36.7*t) + 0.05 * np.sin(2*np.pi*73.4*t) + 0.018 * nada + 0.07 * laut
+    out = _reverb(out, 3.0, 0.4, seed)
+    return out * np.minimum(1, np.minimum(t / 0.6, (dur - t) / 2.5))
+
+def doc_mix(c, voice, dur, timings, segs):
+    n = len(voice); bed = music_dokumenter(dur, sum(map(ord, c["id"])))[:n]; bed = np.pad(bed, (0, n - len(bed)))
+    from scipy.ndimage import uniform_filter1d
+    env = uniform_filter1d((np.abs(voice) > 0.02).astype(float), SR // 2); fx = np.zeros(n)
+    def put(y, at, g=1.0):
+        s0 = max(0, int(at * SR)); e = min(n, s0 + len(y)); fx[s0:e] += g * y[: e - s0]
+    put(soft_hit(0), 0.0, 0.7)
+    for i, (sg, tm) in enumerate(zip(segs, timings)):
+        if sg.get("bab") and i:                                     # pergantian bab: desis menanjak lalu satu pukulan lembut
+            put(swell(1.4, i), tm["start"] - 2.5, 0.55); put(soft_hit(i), tm["start"] - 1.1, 0.75)
+    vox = _reverb(voice, 0.7, 0.04, 3)
+    return master(vox + (bed + _reverb(fx, 2.4, 0.35, 5)) * (1 - 0.45 * np.clip(env * 2, 0, 1))), []
+
 AYAH_DIR = os.path.join("assets", "ayah", "cfs")
 def ayah_clip(ref, trim=None):
     """Bacaan Arab per ayat dari rekaman CC0 Copyright Free Sadaqah (hanya surah 1 dan 93-114).
@@ -355,7 +388,8 @@ def ayah_clip(ref, trim=None):
 def main(path):
     c = json.load(open(path)); out_dir = os.path.join("public", c["id"]); os.makedirs(out_dir, exist_ok=True)
     use_eleven = os.environ.get("TTS", "eleven") == "eleven"
-    if not use_eleven: m, tk = tts_model()
+    kosong = os.environ.get("TTS") == "kosong"  # uji tata letak tanpa suara dan tanpa kredit: waktu kata diperkirakan dari jumlah huruf
+    if not use_eleven and not kosong: m, tk = tts_model()
     parts = [np.zeros(int(LEAD * SR))]; cur = LEAD; timings = []; segs = c["segments"]
     for i, s in enumerate(segs):
         if use_eleven:
@@ -363,6 +397,10 @@ def main(path):
             same = lambda j: c.get("cast") is None or segs[j].get("speaker") == s.get("speaker")
             y, words = eleven(s["say"], segs[i-1]["say"] if i and same(i-1) else "",
                               segs[i+1]["say"] if i + 1 < len(segs) and same(i+1) else "", voice)
+        elif kosong:
+            words, u = [], 0.05
+            for w in s["say"].split(): words.append({"w": w, "s": u, "e": u + len(w) / 12.5}); u += (len(w) + 1) / 12.5 + (0.35 if w[-1] in ".?!" else 0.12 if w[-1] in ",:" else 0)
+            y = np.zeros(int(u * SR), dtype=np.float32)
         else:
             y, words = synth(m, tk, s["say"], s.get("seed", 7 + i)), []
         if s.get("ayah"):  # bacaan Arab asli, jeda, lalu terjemahan (TTS)
@@ -372,18 +410,21 @@ def main(path):
             y = np.concatenate([lead, y]); words = [{"w": x["w"], "s": x["s"] + off, "e": x["e"] + off} for x in words]
         timings.append({"start": round(cur, 3), "end": round(cur + len(y) / SR, 3),
                         "words": [{"w": x["w"], "s": round(cur + x["s"], 3), "e": round(cur + x["e"], 3)} for x in words]})
-        gap = GAP + (1.3 if "silence" in s.get("sfx", "").lower() else 0)
+        gap = GAP + (1.3 if "silence" in s.get("sfx", "").lower() else 0) + s.get("jeda", 0)
         parts += [y, np.zeros(int(gap * SR))]; cur += len(y) / SR + gap
     voice = np.concatenate(parts); dur = len(voice) / SR + 0.8
     voice = np.pad(voice, (0, int(dur * SR) - len(voice)))
     horror = c.get("style") in ("horror", "film")
-    bed = (music_horror if horror else music)(dur, sum(map(ord, c["id"])))
+    dok = c.get("mood") == "dokumenter"             # punya campuran sendiri (doc_mix), lewati latar bawaan yang lambat untuk audio panjang
+    bed = 0 if dok else (music_horror if horror else music)(dur, sum(map(ord, c["id"])))
     # ducking: musik lebih pelan saat ada suara
-    env = np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
+    env = 0 if dok else np.convolve(np.abs(voice) > 0.02, np.ones(SR // 5) / (SR // 5), "same")
     mix = voice + bed * (1 - 0.55 * np.clip(env * 3, 0, 1))
     events = []
     if c.get("style") == "film" and c.get("mood") == "calm":
         mix, events = calm_mix(c, voice, dur, timings, segs); horror = True
+    elif dok:
+        mix, events = doc_mix(c, voice, dur, timings, segs); horror = True
     elif c.get("style") == "film":
         mix, events = film_mix(c, voice, dur, timings, segs); horror = True
     elif horror:

@@ -1,10 +1,10 @@
-name: Drack video regular (16:9)
+name: Video regular (16:9)
 # Dua tahap, selalu manual: "render" membuat video tanpa mengunggah, "jadwalkan" mengunggah hasil render yang sudah diperiksa.
 on:
   workflow_dispatch:
     inputs:
       id:
-        description: ID konten di content-long (tanpa .json)
+        description: ID konten di content-long atau content-kokoh-long (tanpa .json)
         type: string
         required: true
       mode:
@@ -40,7 +40,8 @@ jobs:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           [[ "$ID" =~ ^[a-z0-9-]+$ ]] || { echo "::error::ID tidak valid"; exit 1; }
-          C="content-long/$ID.json"
+          C="content-long/$ID.json"; [[ "$ID" == kokoh-long-* ]] && C="content-kokoh-long/$ID.json"
+          echo "C=$C" >> "$GITHUB_ENV"
           jq -e '.approved == true and .format == "long"' "$C" >/dev/null || { echo "::error::Naskah belum disetujui atau bukan video regular"; exit 1; }
           NEED=$(jq '[.segments[].say | length] | add' "$C")
           LEFT=$(curl -s https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $ELEVEN_API_KEY" | jq '.character_limit - .character_count')
@@ -72,7 +73,8 @@ jobs:
       - name: Buat gambar, suara, video, dan sampul
         env:
           ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: scripts/produce_long.sh "content-long/$ID.json"
+        run: |
+          if [ "$(jq -r '.komposisi // "Panjang"' "$C")" = Dokumenter ]; then scripts/produce_dokumenter.sh "$C"; else scripts/produce_long.sh "$C"; fi
       - name: Simpan suara
         if: always()
         uses: actions/cache/save@v4

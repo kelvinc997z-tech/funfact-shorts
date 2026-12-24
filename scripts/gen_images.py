@@ -16,6 +16,8 @@ IMG_STYLES = {
               "stylized 3d animated feature film, moody, vertical composition, "),
     "malam": ("deep night, soft blue moonlight, starry dark sky, cinematic film still, "
               "stylized 3d animated feature film, calm serene atmosphere, vertical composition, "),
+    "dokumenter": ("cinematic documentary film still, photorealistic, moody low light, muted teal and amber color grade, "
+                   "deep shadows, thin sea mist, fine film grain, vertical composition, "),
 }
 CALM_EMPTY = "empty scene without people, "  # kecuali prompt sengaja meminta siluet
 NEG_WORDS = ("blood", "gore", "corpse", "dead body", "skeleton", "wound")
@@ -62,7 +64,7 @@ def main(path):
     wide = c.get("format") == "long"
     khusus = IMG_STYLES[c["img_style"]] if c.get("img_style") else None
     if khusus and wide: khusus = khusus.replace("vertical", "wide horizontal")
-    full = {i: ((khusus or (CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE)) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else FILM_STYLE if film else STYLE) + pr for i, pr in todo}
+    full = {i: ((khusus or (CALM_STYLE.replace("vertical", "wide horizontal") if wide else CALM_STYLE)) + ("" if "silhouette" in pr.lower() else CALM_EMPTY) if calm else (khusus or FILM_STYLE) if film else STYLE) + pr for i, pr in todo}
     embeds = None
     if not native:
         # RAM runner hanya 16 GB: hitung semua prompt dulu lalu buang text encoder. Bobot UNet tetap disimpan bf16
