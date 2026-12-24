@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 14.35 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.05 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -205,12 +205,12 @@ Tiga kisah nabi disisipkan 24 Des atas permintaan pengguna ("Selipkan 3 kisah na
 Setelah itu: 005, 007 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
 
-Video panjang (`content-long/`, regular 16:9, bukan Short) di luar slot 17.40 dan diunggah manual (`scripts/upload_long.py`).
+Video panjang (`content-long/`, regular 16:9, bukan Short) di luar slot 17.40 dan dibuat lewat workflow manual `drack-long.yml`: mode `render` (tanpa unggah), periksa hasilnya, lalu mode `jadwalkan` dengan `run_id` render itu dan `publish_at` WIB. Baris kedua catatannya diawali `tayang`, supaya tidak dihitung sebagai slot Short 17.40.
 Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (menggantikan rencana 5 menit dua kali seminggu). Slot yang dipakai: Selasa 06.00 WIB, lebih dari 11 jam sebelum Short 17.40. Naskah dikirim ke pengguna dulu, dan hasil videonya ditunjukkan sebelum dijadwalkan di YouTube.
 
 | Tanggal | Video regular | Status |
 |---|---|---|
-| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | naskah disetujui, video 128,5 detik sudah jadi dan dikirim ke pengguna 24 Des, disetujui pengguna 24 Des, belum diunggah: token YouTube hanya ada di GitHub Secrets dan sesi ini tidak bisa menitipkan MP4 lewat release, jadi jalur unggahnya menunggu pilihan pengguna. Gaya gambar `"img_style": "malam"`, sampul 16:9 dari `scripts/thumbnail.js` |
+| 5 Jan 06.00 (libur Isra Mikraj) | drack-long-003-isra-mikraj, 1.518 karakter | naskah disetujui, video 128,5 detik sudah jadi dan dikirim ke pengguna 24 Des, disetujui pengguna 24 Des, dirender ulang di GitHub atas pilihan pengguna (`drack-long.yml` mode render), lalu dijadwalkan dari hasil render itu (mode jadwalkan). Gaya gambar `"img_style": "malam"`, sampul 16:9 dari `scripts/thumbnail.js` |
 | 12 Jan 06.00 | drack-long-004-adam-dan-iblis, 1.516 karakter | menunggu persetujuan |
 
 ## 5. Naskah menunggu persetujuan (Drack, `"approved"` bukan `true`, belum terunggah)

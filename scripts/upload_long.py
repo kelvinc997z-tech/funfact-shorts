@@ -32,7 +32,7 @@ if a.thumbnail:
     try: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(a.thumbnail)).execute(); print("Thumbnail: OK")
     except Exception as e: print("Thumbnail gagal:", e)
 class A: pass
-x = A(); x.props = a.props; x.playlist = ""
+x = A(); x.props = a.props; x.playlist = ""; x.publish_at = a.publish_at
 extras(yt, vid, x, c)
 pl_name = c.get("playlist")
 if pl_name:  # playlist dengan deskripsi sesuai niche Drack Bercerita
