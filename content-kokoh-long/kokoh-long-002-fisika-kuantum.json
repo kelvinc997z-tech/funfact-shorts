@@ -217,10 +217,11 @@
    "adegan": [
     {
      "klip": "lompat",
-     "dari": 33.9,
-     "sampai": 46.6,
+     "dari": 27.45,
+     "sampai": 34.6,
+     "laju": 0.65,
      "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
-     "teks": "Rekaman asli satu atom",
+     "teks": "Rekaman asli satu atom, diperlambat",
      "lingkar": {
       "x": 0.498,
       "y": 0.457,
@@ -684,10 +685,9 @@
    "say": "Ternyata alam memilih yang seram. Percobaan demi percobaan membuktikannya. Para perintisnya menerima Nobel Fisika dua ribu dua puluh dua.",
    "adegan": [
     {
-     "klip": "ikat",
-     "dari": 0.2,
-     "sampai": 9,
-     "teks": "Animasi"
+     "klip": "f4",
+     "dari": 232.6,
+     "sampai": 240.1
     },
     {
      "klip": "f4",
@@ -869,7 +869,7 @@
    "adegan": [
     {
      "klip": "lompat",
-     "dari": 27,
+     "dari": 33.9,
      "sampai": 46.6,
      "potong": "crop=64:36:122:100,scale=1920:1080:flags=lanczos,gblur=sigma=11,eq=brightness=0.08:contrast=2.6:gamma=1.25",
      "teks": "Rekaman asli satu atom"
