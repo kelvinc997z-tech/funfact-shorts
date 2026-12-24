@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 08.11 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 08.13 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Sesi sebelumnya: akun B, 19 Des 2026 sekitar 18.30 WIB (kunci upload, kunci ElevenLabs cadangan, `STATUS.md`, `CLAUDE.md`).
@@ -37,7 +37,7 @@ Catatan:
 - **Status: secret `ELEVENLABS_API_KEY_2` belum dipasang.** Sampai dipasang, perilaku workflow sama seperti sebelumnya.
 - Suara yang dipakai: `eESTQeTcGUli0jYysKtx` (Senandika). Kalau itu suara dari Voice Library, suara itu harus ditambahkan dulu ke "My Voices" di akun ElevenLabs cadangan, kalau tidak pembuatan narasi gagal. Uji dulu dengan run manual `upload=false`.
 - Kartu kuota di dasbor hanya membaca kunci utama.
-- **Dasbor (24 Des, menunggu persetujuan pengguna untuk masuk `main`):** detail naskah menampilkan sampul, playlist, dan komentar pertama (`thumb`, `playlist`, `comment` di `scripts.json`); sampul diambil otomatis dari `site/covers/` lalu `site/thumbs/`; tanggal bawaan tombol posting memakai `planned_at` atau slot kosong pertama (sebelumnya selalu slot terdekat, walau sudah terisi); kalender tidak lagi mengulang naskah Kokoh setelah tanggal terakhir; halaman Usulan diperbarui.
+- **Dasbor (disetujui pengguna, masuk `main` 24 Des):** detail naskah menampilkan sampul, playlist, dan komentar pertama (`thumb`, `playlist`, `comment` di `scripts.json`); sampul diambil otomatis dari `site/covers/` lalu `site/thumbs/`; tanggal bawaan tombol posting memakai `planned_at` atau slot kosong pertama (sebelumnya selalu slot terdekat, walau sudah terisi); kalender tidak lagi mengulang naskah Kokoh setelah tanggal terakhir; halaman Usulan diperbarui.
 
 ## 2c. Render di muka (23 Des)
 
