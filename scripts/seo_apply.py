@@ -28,12 +28,13 @@ def show(name, old, new):
 def update_video(yt, channel, cid, channel_id, apply):
     c = json.loads((ROOT / seo.PROFILES[channel]["content_dir"] / f"{cid}.json").read_text())
     vid = video_url_id(channel, cid)
-    items = yt.videos().list(part="snippet,localizations", id=vid).execute().get("items", [])
+    items = yt.videos().list(part="snippet,localizations,status", id=vid).execute().get("items", [])
     if not items or items[0]["snippet"]["channelId"] != channel_id:
         raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
     sn, loc = items[0]["snippet"], items[0].get("localizations", {})
     desc, tags = seo.enrich(c, yt)
-    print(f"== {cid} {vid}")
+    st = items[0]["status"]
+    print(f"== {cid} {vid} ({st['privacyStatus']}{', tayang ' + st['publishAt'] if st.get('publishAt') else ''})")
     show("judul", sn["title"], c["title"])
     show("deskripsi", f"{len(sn.get('description', ''))} karakter", f"{len(desc)} karakter")
     show("tag", sorted(sn.get("tags", [])), sorted(tags))
