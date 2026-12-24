@@ -8,9 +8,9 @@ on:
         type: string
         required: true
       mode:
-        description: render (tanpa unggah) atau jadwalkan (unggah hasil render)
+        description: render (tanpa unggah), jadwalkan (unggah hasil render), atau suara (cari suara ElevenLabs, hanya membaca)
         type: choice
-        options: [render, jadwalkan]
+        options: [render, jadwalkan, suara]
         default: render
       run_id:
         description: "jadwalkan: ID run render yang hasilnya sudah disetujui"
@@ -27,6 +27,18 @@ concurrency:
 env:
   ID: ${{ inputs.id }}
 jobs:
+  # Cari suara menurut nama (diisi di input id), di akun sendiri dan di Voice Library. Hanya membaca, tidak memakai kredit.
+  suara:
+    if: inputs.mode == 'suara'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 scripts/cari_suara.py "$ID"
   render:
     if: inputs.mode == 'render'
     runs-on: ubuntu-latest
