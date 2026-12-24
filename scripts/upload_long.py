@@ -11,6 +11,7 @@ p.add_argument("video"); p.add_argument("--content", required=True); p.add_argum
 p.add_argument("--thumbnail"); p.add_argument("--token", default="token.json")
 p.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
 p.add_argument("--category", default="27")
+p.add_argument("--channel", choices=list(seo.PROFILES), help="tolak unggah kalau token bukan milik channel ini")
 p.add_argument("--publish-at", help="jadwal tayang ISO 8601, mis. 2026-12-17T00:00:00+07:00 (video diunggah privat lalu tayang otomatis)")
 a = p.parse_args()
 c = json.load(open(a.content)); info = probe(a.video)
@@ -26,8 +27,11 @@ body = {"snippet": {"title": c["title"], "description": desc, "tags": c["tags"],
 if a.publish_at:
     import datetime
     body["status"]["publishAt"] = datetime.datetime.fromisoformat(a.publish_at).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+if c.get("ai_label"): body["status"]["containsSyntheticMedia"] = True  # label "konten sintetis" YouTube: ada ilustrasi AI yang mirip foto
 if c.get("en"): body["localizations"] = {"en": {"title": c["en"]["title"][:100], "description": c["en"].get("description", "")}}
 yt = build("youtube", "v3", credentials=load_credentials(a.token))
+if a.channel and [x["id"] for x in yt.channels().list(part="id", mine=True).execute().get("items", [])] != [seo.PROFILES[a.channel]["channel_id"]]:
+    sys.exit(f"Token ini bukan milik channel {a.channel}. Tidak ada yang diunggah.")
 r = upload(yt, a.video, body, part="snippet,status,localizations" if "localizations" in body else "snippet,status"); vid = r["id"]; print("Video ID:", vid, "https://youtu.be/" + vid)
 if a.thumbnail:
     from googleapiclient.http import MediaFileUpload

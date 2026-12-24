@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 19.50 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Kamis 24 Desember 2026 sekitar 23.45 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -26,7 +26,7 @@ Data di bawah dicek per 23 Des 2026 sekitar 19.15 WIB.
 ---
 
 
-**Video regular Kokoh (percobaan, 24 Des):** "Pantai Selatan" memakai komposisi baru `Dokumenter` (cuplikan NOAA, peta, grafik). Naskah di `content-kokoh-long/`, dirender dengan `drack-long.yml` `mode=render` id `kokoh-long-001-pantai-selatan` dari branch `claude/drack-klip-stok`. Belum disetujui tayang dan belum ada jalur unggah ke Kokoh. Di dasbor tampil sebagai "Percobaan" (`"percobaan": true` di naskah): tidak dihitung antrean dan tidak mengisi slot. Hapus tanda itu kalau videonya disetujui tayang. Permintaan pemilik untuk gaya ini: tulisan putih polos di latar rata (tanpa gradasi, bayangan, atau kata berwarna) dan ikon mata Kokoh yang bergerak (`src/Mata.tsx`) di pojok, kartu bab, penutup, dan sampul.
+**Video regular Kokoh pertama:** "Pantai Selatan" memakai komposisi baru `Dokumenter` (cuplikan NOAA, peta, grafik). Naskah di `content-kokoh-long/`, dirender dengan `drack-long.yml` `mode=render` id `kokoh-long-001-pantai-selatan`. **Disetujui pengguna 24 Des untuk tayang Sabtu 26 Des 10.00 WIB** di Kokoh, di luar slot Short 21.00 (Suanggi tetap tayang). Diunggah dari hasil render run 51619776892 (413,3 detik, sudah diperiksa) dengan `mode=jadwalkan`; catatannya di `uploaded/kokoh-long-001-pantai-selatan.txt`. Jalur `jadwalkan` sekarang menerima id `kokoh-long-*` (token Kokoh, `upload_long.py --channel` menolak token channel lain) dan menandai konten sintetis di YouTube kalau naskahnya `"ai_label": true`. Naskah yang masih uji coba diberi `"percobaan": true`: tampil di dasbor sebagai "Percobaan", tidak dihitung antrean, dan tidak bisa dijadwalkan. Permintaan pemilik untuk gaya ini: tulisan putih polos di latar rata (tanpa gradasi, bayangan, atau kata berwarna) dan ikon mata Kokoh yang bergerak (`src/Mata.tsx`) di pojok, kartu bab, penutup, dan sampul.
 
 ## 1. Aturan slot
 

@@ -1,6 +1,7 @@
 {
  "id": "kokoh-long-001-pantai-selatan",
- "percobaan": true,
+ "planned_at": "2026-12-26T10:00:00+07:00",
+ "ai_label": true,
  "format": "long",
  "komposisi": "Dokumenter",
  "channel": "kokoh",

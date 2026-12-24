@@ -21,7 +21,7 @@ def candidates(channel, days, today):
     pr, out = seo.PROFILES[channel], []
     for rec in sorted((ROOT / pr["uploaded_dir"]).glob("*.txt")):
         row = [x for x in rec.read_text().split() if x != "tayang"]  # catatan video regular: "tayang 2027-01-05 06:00 WIB ..."
-        content = next((f for d in (pr["content_dir"], "content-long") if (f := ROOT / d / f"{rec.stem}.json").is_file()), Path())
+        content = next((f for d in (pr["content_dir"], "content-long", "content-kokoh-long") if (f := ROOT / d / f"{rec.stem}.json").is_file()), Path())
         if len(row) < 2 or not row[0].startswith("http") or not content.is_file():
             continue
         try:

@@ -102,10 +102,12 @@ jobs:
           [[ "$PUBLISH_AT" =~ ^20[0-9]{2}-[0-9]{2}-[0-9]{2}\ [0-9]{2}:[0-9]{2}$ ]] || { echo "::error::Format waktu tayang harus YYYY-MM-DD HH:MM"; exit 1; }
           ISO="${PUBLISH_AT/ /T}:00+07:00"
           [ "$(date -d "$ISO" +%s)" -gt "$(date -d '+30 minutes' +%s)" ] || { echo "::error::Waktu tayang harus lebih dari 30 menit lagi"; exit 1; }
-          C="content-long/$ID.json"
-          jq -e '.approved == true' "$C" >/dev/null || { echo "::error::Naskah belum disetujui"; exit 1; }
-          [ ! -e "uploaded-drack/$ID.txt" ] || { echo "::error::$ID sudah pernah diunggah"; cat "uploaded-drack/$ID.txt"; exit 1; }
-          if grep -l "^tayang ${PUBLISH_AT% *} " uploaded-drack/*.txt; then echo "::error::Sudah ada video regular di tanggal itu"; exit 1; fi
+          C="content-long/$ID.json"; REC=uploaded-drack; CH=drack
+          if [[ "$ID" == kokoh-long-* ]]; then C="content-kokoh-long/$ID.json"; REC=uploaded; CH=kokoh; fi
+          printf 'C=%s\nREC=%s\nCH=%s\n' "$C" "$REC" "$CH" >> "$GITHUB_ENV"
+          jq -e '.approved == true and .percobaan != true' "$C" >/dev/null || { echo "::error::Naskah belum disetujui tayang"; exit 1; }
+          [ ! -e "$REC/$ID.txt" ] || { echo "::error::$ID sudah pernah diunggah"; cat "$REC/$ID.txt"; exit 1; }
+          if grep -l "^tayang ${PUBLISH_AT% *} " "$REC"/*.txt; then echo "::error::Sudah ada video regular di tanggal itu"; exit 1; fi
           [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq .path)" = ".github/workflows/drack-long.yml" ] || { echo "::error::run_id bukan render video regular"; exit 1; }
           mkdir -p out && gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n "$ID" -D out
           [ "$(cat "out/$ID.render-key")" = "$(python3 scripts/render_key.py "$C")" ] || { echo "::error::Naskah berubah sejak dirender"; exit 1; }
@@ -120,11 +122,17 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
+          # upload_long.py menolak kalau token ini bukan milik channel $CH
+          YT_REFRESH_TOKEN: ${{ startsWith(inputs.id, 'kokoh-long-') && secrets.YT_REFRESH_TOKEN || secrets.YT_REFRESH_TOKEN_DRACK }}
           ISO: ${{ steps.cek.outputs.iso }}
         run: |
           set -o pipefail
-          python -u scripts/upload_long.py "out/$ID.mp4" --content "content-long/$ID.json" --props "out/$ID.props.json" \
+          PAKET="$C"
+          if [ "$(jq -r '.komposisi // "Panjang"' "$C")" = Dokumenter ]; then  # deskripsi diisi daftar bab dari waktu suara
+            mkdir -p "public/$ID" && cp "out/$ID.props.json" "public/$ID/props.json"
+            python scripts/siapkan_dokumenter.py bab "$C"; PAKET="out/$ID.unggah.json"
+          fi
+          python -u scripts/upload_long.py "out/$ID.mp4" --channel "$CH" --content "$PAKET" --props "out/$ID.props.json" \
             --thumbnail "out/$ID.jpg" --publish-at "$ISO" 2>&1 | tee "out/$ID.upload.log"
       - name: Catat unggahan
         if: always() && steps.cek.outcome == 'success'
@@ -133,9 +141,9 @@ jobs:
         run: |
           URL=$(grep -o 'https://youtu.be/[A-Za-z0-9_-]*' "out/$ID.upload.log" 2>/dev/null | tail -1 || true)
           [ -n "$URL" ] || { echo "Tidak ada video yang terunggah."; exit 0; }
-          # Baris kedua diawali "tayang", jadi tidak dihitung sebagai pengisi slot Short 17.40.
-          printf '%s\ntayang %s WIB (video panjang, di luar slot 17:40)\n' "$URL" "$PUBLISH_AT" > "uploaded-drack/$ID.txt"
+          # Baris kedua diawali "tayang", jadi tidak dihitung sebagai pengisi slot Short harian.
+          printf '%s\ntayang %s WIB (video regular, di luar slot Short)\n' "$URL" "$PUBLISH_AT" > "$REC/$ID.txt"
           git config user.name "funfact-bot"; git config user.email "actions@users.noreply.github.com"
-          git add "uploaded-drack/$ID.txt" && git commit -m "Uploaded $ID"
+          git add "$REC/$ID.txt" && git commit -m "Uploaded $ID"
           for n in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((n * 10)); done
           echo "::error::$URL sudah terunggah tetapi catatannya gagal di-push. Catat manual."; exit 1

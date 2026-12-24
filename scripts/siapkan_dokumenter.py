@@ -126,7 +126,7 @@ def bab(c):
     if pendek: raise SystemExit(f"::error::bab kurang dari 10 detik: {pendek}")
     desk = c["description"].replace("{{BAB}}", "\n".join(f"{d // 60}:{d % 60:02d} {b}" for d, b in L))
     if "{{" in desk or len(desk) > 4900: raise SystemExit(f"::error::deskripsi {len(desk)} karakter atau masih ada tanda kosong")
-    json.dump({"title": c["title"], "description": desk, "tags": c["tags"], "comment": c["comment"], "en": c.get("en")}, open(f"out/{c['id']}.unggah.json", "w"), ensure_ascii=False, indent=1)
+    json.dump({"title": c["title"], "description": desk, "tags": c["tags"], "comment": c["comment"], "en": c.get("en"), "ai_label": bool(c.get("ai_label"))}, open(f"out/{c['id']}.unggah.json", "w"), ensure_ascii=False, indent=1)
     open(f"out/{c['id']}.judul-deskripsi.txt", "w").write(f"JUDUL\n{c['title']}\n\nDESKRIPSI\n{desk}\n\nTAG\n{', '.join(c['tags'])}\n\nKOMENTAR SEMATAN\n{c['comment']}\n")
     print(f"Paket unggah: judul {len(c['title'])}, deskripsi {len(desk)}, {len(L)} bab")
 
