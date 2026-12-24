@@ -53,7 +53,17 @@
       "day": "2026-12-23",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 22.219,
+          "at": "2026-12-24T12:13:35.853680+00:00",
+          "metrics": {
+            "views": 62,
+            "likes": 1,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/8z9bJn9gxTk",
       "published": "2026-12-23T14:00:28+00:00",
       "on_time": true
@@ -68,7 +78,10 @@
       "day": "2026-12-24",
       "channel": "drack",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/8o-vm5i2AGA",
+      "published": "2026-12-24T10:40:15+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-24",
