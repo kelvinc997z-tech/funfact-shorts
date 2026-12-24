@@ -181,5 +181,15 @@
   },
   "approved": true,
   "part": 3,
-  "ayat_penutup": true
+  "ayat_penutup": true,
+  "tanya": [
+    [
+      "Apa larangan Allah kepada Nabi Adam di surga?",
+      "Jangan mendekati satu pohon. Kalau dilanggar, mereka termasuk orang-orang zalim (QS. Al-Baqarah 2:35)."
+    ],
+    [
+      "Bagaimana Iblis menggoda Nabi Adam dan Hawa?",
+      "Iblis berbisik bahwa pohon itu dilarang agar mereka tidak menjadi malaikat atau hidup kekal, lalu bersumpah bahwa ia penasihat yang tulus (QS. Al-A'raf 7:20–21)."
+    ]
+  ]
 }

@@ -80,6 +80,7 @@ def _words(s):
 def content_text(c):
     parts = [c.get("title", ""), c.get("description", ""), " ".join(c.get("tags", []))]
     parts += [s.get("say", "") + " " + s.get("show", "") for s in c.get("segments", [])]
+    parts += [x for qa in c.get("tanya", []) for x in qa]
     return " ".join(parts).lower()
 
 
@@ -144,8 +145,19 @@ def recent_videos(c, n=3):
     return [(t, u) for *_, t, u in sorted(out, reverse=True)[:n]]
 
 
-def build_description(c, playlist_id=None):
+def with_answers(c):
+    """Deskripsi dengan tanya jawab singkat (field "tanya": [[pertanyaan, jawaban], ...]) setelah paragraf pertama.
+    Untuk mesin pencari dan mesin jawaban AI: pertanyaan seperti yang diketik orang, jawaban langsung dengan dalilnya."""
     d = c.get("description", "").rstrip()
+    if not c.get("tanya") or "Tanya jawab singkat:" in d:
+        return d
+    first, _, rest = d.partition("\n\n")
+    qa = "Tanya jawab singkat:\n" + "\n\n".join(f"{q}\n{a}" for q, a in c["tanya"])
+    return "\n\n".join(x for x in (first, qa, rest) if x)
+
+
+def build_description(c, playlist_id=None):
+    d = with_answers(c)
     lines = d.split("\n")
     # pastikan baris hashtag ada #shorts
     for i in range(len(lines) - 1, -1, -1):

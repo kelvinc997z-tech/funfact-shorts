@@ -214,5 +214,15 @@
  },
  "approved": true,
  "lengthened": false,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "tanya": [
+  [
+   "Apa wahyu pertama yang diterima Nabi Muhammad ﷺ?",
+   "Perintah Iqra, bacalah, yaitu QS. Al-'Alaq 96:1–5."
+  ],
+  [
+   "Di mana wahyu pertama turun?",
+   "Di Gua Hira, tempat beliau biasa menyendiri (HR. Bukhari no. 3)."
+  ]
+ ]
 }

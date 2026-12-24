@@ -77,7 +77,7 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
         raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
     sn, loc = items[0]["snippet"], items[0].get("localizations", {})
     # video panjang memakai deskripsi dan tag apa adanya, sama seperti upload_long.py (tanpa #shorts)
-    desc, tags = (c["description"], c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
+    desc, tags = (seo.with_answers(c), c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
     st = items[0]["status"]
     print(f"== {cid} {vid} ({st['privacyStatus']}{', tayang ' + st['publishAt'] if st.get('publishAt') else ''})")
     show("judul", sn["title"], c["title"])

@@ -246,5 +246,19 @@
     "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
   },
   "approved": true,
-  "replaces": "drack-002-nabi-nuh"
+  "replaces": "drack-002-nabi-nuh",
+  "tanya": [
+    [
+      "Berapa lama Nabi Nuh berdakwah?",
+      "Nabi Nuh tinggal di antara kaumnya selama 950 tahun (QS. Al-'Ankabut 29:14)."
+    ],
+    [
+      "Kenapa anak Nabi Nuh tenggelam?",
+      "Ia menolak naik kapal dan memilih berlindung ke gunung (QS. Hud 11:42–43)."
+    ],
+    [
+      "Di mana kapal Nabi Nuh berlabuh?",
+      "Di Bukit Judi (QS. Hud 11:44)."
+    ]
+  ]
 }

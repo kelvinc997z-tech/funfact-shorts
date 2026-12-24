@@ -3,6 +3,7 @@ Pakai: python upload_long.py ../out/<id>.mp4 --content ../content-long/<id>.json
        --thumbnail ../out/<id>.jpg --token ../token_drack.json [--privacy public|private]"""
 import argparse, json, sys, time
 from googleapiclient.discovery import build
+import seo
 from upload_short import load_credentials, probe, upload, extras
 
 p = argparse.ArgumentParser()
@@ -15,9 +16,10 @@ a = p.parse_args()
 c = json.load(open(a.content)); info = probe(a.video)
 if not info or info[0] <= info[1]: sys.exit("Video harus lanskap.")
 print(f"Video: {info[0]}x{info[1]}, {info[2]:.1f} detik")
-desc = c["description"]
+desc = seo.with_answers(c)
 if "{{BAB}}" in desc: sys.exit("Deskripsi masih berisi {{BAB}}; isi daftar bab dulu.")
 if len(c["title"]) > 100: sys.exit("Judul > 100 karakter.")
+if len(desc) > 4900: sys.exit("Deskripsi > 4900 karakter.")
 body = {"snippet": {"title": c["title"], "description": desc, "tags": c["tags"], "categoryId": a.category,
                     "defaultLanguage": "id", "defaultAudioLanguage": "id"},
         "status": {"privacyStatus": "private" if a.publish_at else a.privacy, "selfDeclaredMadeForKids": False}}

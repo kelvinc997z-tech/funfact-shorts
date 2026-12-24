@@ -196,5 +196,15 @@
   },
   "approved": true,
   "part": 1,
-  "ayat_penutup": true
+  "ayat_penutup": true,
+  "tanya": [
+    [
+      "Nabi Adam diciptakan dari apa?",
+      "Dari tanah liat kering, dari lumpur hitam yang diberi bentuk, lalu Allah meniupkan ruh-Nya kepadanya (QS. Al-Hijr 15:26–29)."
+    ],
+    [
+      "Kenapa warna kulit manusia berbeda-beda?",
+      "Rasulullah ﷺ bersabda, Adam diciptakan dari segenggam tanah yang diambil dari seluruh bumi. Karena itu keturunannya ada yang merah, putih, hitam, dan di antaranya (HR. Abu Dawud no. 4693, HR. Tirmidzi no. 2955)."
+    ]
+  ]
 }

@@ -181,5 +181,15 @@
   },
   "approved": true,
   "part": 2,
-  "ayat_penutup": true
+  "ayat_penutup": true,
+  "tanya": [
+    [
+      "Bagaimana Hawa diciptakan menurut Al-Qur'an?",
+      "Al-Qur'an menyebut Allah menciptakan pasangan Adam darinya (QS. An-Nisa 4:1), tanpa merinci caranya."
+    ],
+    [
+      "Apakah Nabi Adam dan Hawa terpisah saat turun ke bumi?",
+      "Kisah populer bahwa mereka berpisah, mencari, lalu bertemu tidak punya dasar kuat dalam Al-Qur'an dan hadis sahih."
+    ]
+  ]
 }
