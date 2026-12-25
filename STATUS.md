@@ -4,7 +4,10 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Jumat 25 Desember 2026 sekitar 08.45 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Duet (channel fakta-seram), Jumat 25 Desember 2026 sekitar 23.00 WIB, branch `claude/perbaiki-naskah-drack-januari-z0xe3m`.
+Isi sesi itu: perbaikan 6 naskah Drack Januari (004g, 005, 007, 009, 011, 013) dan render ulangnya, lihat catatan "Perbaikan 6 naskah" di bagian 4. **Sudah dikerjakan di sini, jangan dikerjakan lagi** walau ada pesan lama yang memintanya.
+
+Sesi sebelumnya: akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Jumat 25 Desember 2026 sekitar 08.45 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -197,21 +200,24 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | sudah dirender 25 Des dan diperiksa (run 51692878438) |
 | 7 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
 | 8 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | sudah dirender 25 Des dan diperiksa (run 51692882301) |
-| 9 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
+| 9 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | **dirender ulang 25 Des malam (run 51807187602, 48,5 detik, tadinya 44,4)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | sudah dirender 25 Des dan diperiksa (run 51692885721) |
 | 11 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
 | 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | sudah dirender 25 Des dan diperiksa (run 51699261644) |
+| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | **dirender ulang 25 Des malam (run 51807189785, 52,3 detik, tadinya 77,8)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | sudah dirender 25 Des dan diperiksa (run 51693643232) |
-| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | sudah dirender 25 Des dan diperiksa (run 51699191255) |
+| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | **dirender ulang 25 Des malam (run 51807191760, 55,3 detik, tadinya 75,7)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | sudah dirender 25 Des dan diperiksa (run 51695345946) |
-| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | sudah dirender 25 Des dan diperiksa (run 51699194585) |
+| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | **dirender ulang 25 Des malam (run 51807193593, 57,2 detik, tadinya 79,7)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | sudah dirender 25 Des dan diperiksa (run 51694364532) |
-| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | sudah dirender 25 Des dan diperiksa (run 51694368002) |
+| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | **dirender ulang 25 Des malam (run 51807195580, 56,6 detik, tadinya 78,6)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | sudah dirender 25 Des dan diperiksa (run 51699782080) |
-| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **sedang dirender ulang** 25 Des (run 51700049604 jangan dipakai: ada orang kecil di dua adegan), belum diperiksa |
+| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **dirender ulang 25 Des malam (run 51807197902, 52,6 detik, tadinya 73,4)**, gambar belum diperiksa, lihat catatan di bawah tabel |
 | 22 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
 | 23 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
+
+**Perbaikan 6 naskah (25 Des malam, diminta pengguna: "Perbaiki 2 sampai 4", "Kerjakan di sini"):** doa Nabi Yunus di 004g dilengkapi (QS. Al-Anbiya 87); 009 sekarang menyebut saudara-saudara Yusuf datang ke Mesir (QS. Yusuf 58, 90); segmen ayat penutup di 005, 007, 009, 011, 013 dihapus beserta `ayat_penutup` dan sumbernya di deskripsi. Tanggal, urutan, judul, dan kalimat penutup tidak berubah. Prompt gambar tidak berubah, tetapi gambar layar penutup di 005, 007, 009, 011, 013 dibuat baru karena nomor segmennya bergeser. 004g dan 009 memakai suara baru (sekitar 1.170 kredit); 005, 007, 011, 013 memotong suara lama tanpa kredit (`scripts/reuse_audio.py` sekarang bisa memotong satu bagian yang hanya dihapus). Hasil render lama enam naskah ini tidak cocok lagi begitu branch masuk `main`.
+**Kredit ElevenLabs:** sisa 11.810 sebelum render ini (25 Des 22.30 WIB), jadi sekitar 10.640 sesudahnya, sampai reset 19 Jan. Kokoh 31 Des sampai 18 Jan yang belum dirender butuh 11.563, jadi kurang sekitar 924: naskah 17 dan 18 Jan terancam dilewati.
 
 **Mulai 6 Jan kisah nabi dan tips harian berselang-seling**, atas permintaan pengguna 25 Des ("Selang-seling Drack"): kisah nabi memberi sekitar 5,3 subscriber per 1.000 tayangan, tips keluarga 1,9. Antrean sampai 5 Jan tidak disentuh karena uji pembuka masih berjalan. Kalimat penutup 064, 065, 066, 068, 069, 070, 071 yang tadinya menyebut tips berikutnya ("besok kita bahas ...") sekarang menyebut kisah esok harinya, jadi **jangan menukar urutan tanpa mengganti kalimat itu**. Kalau urutan `antre` diubah, ubah juga `planned_at` di naskahnya: bot unggah memakai `antre`, tetapi kalender dasbor memakai `planned_at`. 072 dan 073 tetap berurutan. 013 (Ashabul Kahfi) kisah Al-Qur'an, bukan kisah nabi. Kunci render 004f, 004g, 006, 067, 072, 073 tidak berubah. Siluet orang di 005, 007 dan kota modern di 013 sudah diganti di naskah. Hasil render 072 dan 073 kedaluwarsa sekitar 22 Jan. Belum dibersihkan: 010 masih memakai siluet rombongan, dan naskah lama tanpa `antre` masih menampilkan "06.30 & 17.40 WIB" di layar penutup.
 
