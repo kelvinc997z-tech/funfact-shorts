@@ -6,6 +6,7 @@ import peta from './data/peta.json';
 import {Mata} from './Mata';
 import {AIR, AKSEN, AWAS, DARAT, DASAR, FONT, G, J, KOTAK, label, naik, TINTA, TINTA2} from './gayaDokumenter';
 import {GRAFIS_KUANTUM} from './GrafikKuantum';
+import {GRAFIS_LAUT} from './GrafikLaut';
 
 type Word = {w: string; s: number; e: number};
 export type Adegan = {a: number; b: number; jenis: 'klip' | 'gambar' | 'grafis'; src?: string; grafis?: string; mode?: string; kredit?: string; teks?: string; gelap?: number; gerak?: number; tanda?: number[]; lingkar?: {x: number; y: number; rx: number; ry: number; di: number}};
@@ -249,7 +250,7 @@ const DuaNama: React.FC<G> = ({t, mode = '', tanda = [0.4, 1.2, 2.4]}) => {
   );
 };
 
-const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama, ...GRAFIS_KUANTUM};
+const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama, ...GRAFIS_KUANTUM, ...GRAFIS_LAUT};
 
 /* ---------- lapisan gambar ---------- */
 const Lapis: React.FC<{s: Adegan; i: number; t: number}> = ({s, i, t}) => {
