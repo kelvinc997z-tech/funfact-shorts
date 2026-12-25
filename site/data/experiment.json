@@ -112,13 +112,19 @@
       "day": "2026-12-25",
       "channel": "drack",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/7D1gd1tZll4",
+      "published": "2026-12-25T10:40:26+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-25",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/vKV51hrkudk",
+      "published": "2026-12-25T14:00:19+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-26",
