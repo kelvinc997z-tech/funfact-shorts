@@ -691,13 +691,15 @@ function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const fmt=n=>Number(n).toLocaleString("id-ID");
 const clean=t=>String(t).replace(/#\w+/g,"").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,"").replace(/\s+/g," ").trim();
 const list=ch=>Object.values(docs).filter(d=>d.channel===ch).sort((a,b)=>a.order-b.order);
-const antreKokoh=()=>list("kokoh").filter(d=>!d.uploaded&&!d.trial);
+const antreKokoh=()=>list("kokoh").filter(d=>!d.uploaded&&!d.trial&&d.approved);
+const belumJadwal=d=>d.channel==="kokoh"&&!d.uploaded&&!d.trial&&!d.approved&&!d.rejected;  // video regular Kokoh yang belum disetujui tayang: tidak mengisi slot harian
 function state(d){
   if(d.trial&&!d.uploaded)return["Percobaan","p-warn"];
   if(d.uploaded&&d.channel!=="ig"&&!isLive(d)&&vidOf(d))return ["Terjadwal","p-warn"];
   if(d.uploaded)return["Sudah tayang","p-ok"];
   if(d.rejected)return["Ditolak","p-bad"];
   if(d.approved)return["Antre tayang","p-blue"];
+  if(belumJadwal(d))return["Belum dijadwalkan","p-warn"];
   return["Menunggu keputusan","p-warn"];
 }
 function pill(d){const s=state(d);return el("span","pill "+s[1],s[0])}
@@ -867,7 +869,7 @@ function Donut(){
 }
 function Rows(){
   const [armedId,setArmed]=useState("");
-  const rows=list("kokoh").filter(d=>d.trial&&!d.uploaded).concat(list("drack").filter(d=>!d.uploaded&&!d.approved),list("drack").filter(d=>!d.uploaded&&d.approved).slice(0,3),antreKokoh().slice(0,2));
+  const rows=list("kokoh").filter(d=>d.trial&&!d.uploaded||belumJadwal(d)).concat(list("drack").filter(d=>!d.uploaded&&!d.approved),list("drack").filter(d=>!d.uploaded&&d.approved).slice(0,3),antreKokoh().slice(0,2));
   return RE("section",{className:"card c8 rise",style:{"--i":3}},RE(Hd,{t:"Naskah terbaru",s:"Drack yang belum tayang dan Kokoh dalam antrean"}),
     !rows.length?RE("div",{className:"empty"},"Tidak ada naskah dalam antrean."):
     RE("div",{className:"wrapx"},RE("table",{className:"tbl"},RE("thead",null,RE("tr",null,["Judul","Channel","Karakter","Status","Aksi"].map(x=>RE("th",{key:x},x)))),
@@ -1152,7 +1154,7 @@ async function setMark(d,done,url){
 }
 function postBox(d){
   const bx=el("div","rbox");
-  if(d.channel==="drack"&&!d.approved||d.trial&&!d.uploaded)return document.createDocumentFragment();
+  if(d.channel==="drack"&&!d.approved||d.trial&&!d.uploaded||belumJadwal(d))return document.createDocumentFragment();
   const m=MARKS[d.id],lk=postLink(d),live=isLive(d),bu=!!busy["mk"+d.id];
   const ln=el("div","rst");ln.textContent=m?"Ditandai sudah tayang"+(m.at?", "+whenTxt(m.at):"")+".":live?"Sudah tayang.":"Belum tayang.";bx.append(ln);
   if(lk&&live){const p=el("div","rlast"),a=el("a",null,"Buka postingan");a.href=lk;a.target="_blank";a.rel="noopener";p.append(a);bx.append(p)}
@@ -1229,7 +1231,7 @@ function renderBox(d){
   const bx=el("div","rbox"),ln=el("div","rst");
   if((d.flags||[]).some(f=>/16:9/.test(f))){
     const x=vidOf(d);if(d.uploaded&&!x)return bx;
-    ln.textContent=isLive(d)?"Video regular ini sudah tayang.":d.uploaded?"Sudah di YouTube, tayang otomatis "+whenTxt(x.at)+".":d.approved&&d.plannedAt?"Disetujui untuk "+whenTxt(d.plannedAt)+". Belum diunggah ke YouTube.":d.trial?"Video percobaan. Tidak masuk antrean dan tidak akan tayang sebelum kamu setujui.":"Belum disetujui.";
+    ln.textContent=isLive(d)?"Video regular ini sudah tayang.":d.uploaded?"Sudah di YouTube, tayang otomatis "+whenTxt(x.at)+".":d.approved&&d.plannedAt?"Disetujui untuk "+whenTxt(d.plannedAt)+". Belum diunggah ke YouTube.":d.trial?"Video percobaan. Tidak masuk antrean dan tidak akan tayang sebelum kamu setujui.":belumJadwal(d)?"Belum ada tanggal tayang. Tidak akan diunggah sebelum kamu setujui.":"Belum disetujui.";
     bx.append(ln,el("p","hint","Video regular 16:9 dirender dan dijadwalkan lewat jalur sendiri, di luar slot Short harian."));return bx;
   }
   if(d.channel==="ig"){
