@@ -1,7 +1,7 @@
 # Kawio Barat: gunung api bawah laut Sulawesi setinggi Semeru
 
 Video regular 16:9 Kokoh Klepon, tanggal tayang belum ditentukan. Suara narator: Vik (ElevenLabs).
-Judul YouTube: Gunung Api Bawah Laut Sulawesi Setinggi Semeru: Kawio Barat
+Judul YouTube: Gunung Api Bawah Laut Kawio di Sulawesi, Setinggi Semeru
 
 Gambar: cuplikan asli NOAA (ekspedisi INDEX-SATAL 2010 dan Submarine Ring of Fire 2006, domain publik) dan grafik buatan sendiri. Tidak ada gambar AI.
 
