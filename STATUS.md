@@ -172,7 +172,7 @@ Kolom "Render" = hasil render sudah tersimpan sebagai artifact dan akan dipakai 
 
 Cara pilih Kokoh: naskah hari ini dulu; kalau sudah terunggah, naskah terlama yang belum terunggah.
 
-### Drack Bercerita, 17.40 WIB, 24 Des sampai 18 Jan
+### Drack Bercerita, 17.40 WIB, 24 Des sampai 23 Jan
 
 Pengguna minta 23 Des: Natal untuk 24 Des, petir dan banjir, serta 14 naskah baru. Menyisipkan dua video menggeser 051 sampai 057 tepat dua hari, jadi giliran uji A/B-nya sama dan hasil render lama tetap cocok (sudah dicek dengan `render_key.py`). Artifact render itu kedaluwarsa 6 Jan 2027.
 Naskah 058 sampai 073 disetujui pengguna lewat chat 23 Des ("kalau bisa kamu sudah render semua dan sudah jadwalkan"). Artifact render Drack yang baru disimpan 30 hari.
@@ -194,23 +194,28 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 3 Jan | drack-061-dua-nikmat-tertipu | B | Lima menit saja. Ternyata sudah tengah malam. | siap |
 | 4 Jan | drack-062-bacaan-sebelum-tidur | A | Apa yang dibaca Nabi ﷺ sebelum tidur? | siap |
 | 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Kamu tunda lagi. | siap (gambar baru, lihat catatan) |
-| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | siap (gambar baru, lihat catatan) |
-| 7 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | siap (gambar baru, lihat catatan) |
-| 8 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | siap |
-| 9 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 10 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
-| 11 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
-| 12 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
-| 13 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | siap |
-| 14 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | siap |
-| 15 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | siap |
-| 16 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | siap |
-| 17 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
-| 18 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
+| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | **belum dirender** (kalimat penutup diganti) |
+| 7 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
+| 8 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | **belum dirender** (kalimat penutup diganti) |
+| 9 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
+| 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | **belum dirender** (kalimat penutup diganti) |
+| 11 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
+| 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
+| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
+| 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | **belum dirender** (kalimat penutup diganti) |
+| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
+| 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | **belum dirender** (kalimat penutup diganti) |
+| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | **belum dirender** (teks jam lama di penutup sudah diganti) |
+| 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | **belum dirender** (kalimat penutup diganti) |
+| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | **belum dirender** (teks jam lama di penutup sudah diganti) |
+| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | **belum dirender** (kalimat penutup diganti) |
+| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
+| 22 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
+| 23 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
 
-Tiga kisah nabi disisipkan 24 Des atas permintaan pengguna ("Selipkan 3 kisah nabi"). Tempatnya sesudah 067 karena video sebelum itu saling menyambung lewat kalimat "besok kita bahas"; 068 sampai 073 mundur tiga hari, kunci rendernya tidak berubah.
+**Mulai 6 Jan kisah nabi dan tips harian berselang-seling**, atas permintaan pengguna 25 Des ("Selang-seling Drack"): kisah nabi memberi sekitar 5,3 subscriber per 1.000 tayangan, tips keluarga 1,9. Antrean sampai 5 Jan tidak disentuh karena uji pembuka masih berjalan. Kalimat penutup 064, 065, 066, 068, 069, 070, 071 yang tadinya menyebut tips berikutnya ("besok kita bahas ...") sekarang menyebut kisah esok harinya, jadi **jangan menukar urutan tanpa mengganti kalimat itu**. 072 dan 073 tetap berurutan. 013 (Ashabul Kahfi) kisah Al-Qur'an, bukan kisah nabi. Kunci render 004f, 004g, 006, 067, 072, 073 tidak berubah. Siluet orang di 005, 007 dan kota modern di 013 sudah diganti di naskah. Hasil render 072 dan 073 kedaluwarsa sekitar 22 Jan. Belum dibersihkan: 010 masih memakai siluet rombongan, dan naskah lama tanpa `antre` masih menampilkan "06.30 & 17.40 WIB" di layar penutup.
 
-Setelah itu: 005, 007 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
+Setelah itu: 008, 010, 012, 014 sampai 024, 026 sampai 035, 038 (tanpa kolom `antre`, urut nama file). drack-004e-adam-part-5 diberi `antre` 10000 supaya paling akhir (views seri Adam turun dari 1.225 ke 313).
 Naskah 053 sampai 057 disetujui pengguna lewat chat pada 23 Des (dalil sudah dicek: HR. Muslim 1469; HR. Bukhari 707, 709, 5971; QS. Ar-Rum: 21; QS. Al-Isra: 23, 24).
 
 Video panjang (`content-long/`, regular 16:9, bukan Short) di luar slot 17.40 dan dibuat lewat workflow manual `drack-long.yml`: mode `render` (tanpa unggah), periksa hasilnya, lalu mode `jadwalkan` dengan `run_id` render itu dan `publish_at` WIB. Baris kedua catatannya diawali `tayang`, supaya tidak dihitung sebagai slot Short 17.40.

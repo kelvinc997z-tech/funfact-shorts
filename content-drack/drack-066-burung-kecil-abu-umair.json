@@ -99,12 +99,12 @@
     },
     {
       "speaker": "n",
-      "say": "Subscribe, besok kita bahas satu kurma untuk dua anak perempuan.",
-      "show": "Subscribe, besok kita bahas satu kurma untuk dua anak perempuan.",
+      "say": "Subscribe, besok kita bahas Nabi Daud dan besi yang dilunakkan.",
+      "show": "Subscribe, besok kita bahas Nabi Daud dan besi yang dilunakkan.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "a single date on a small clay plate, soft light, cinematic original illustration, empty scene without people"
+        "glowing hot iron on an ancient stone anvil, sparks, warm forge light, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -146,7 +146,7 @@
     "big": "HAL KECIL BAGI ANAK"
   },
   "approved": true,
-  "antre": 21,
+  "antre": 23,
   "planned_at": "2027-01-08T17:40:00+07:00",
   "comment": "Mainan kesayanganmu waktu kecil apa? 🐦",
   "en": {

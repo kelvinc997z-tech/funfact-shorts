@@ -98,12 +98,12 @@
     },
     {
       "speaker": "n",
-      "say": "Subscribe, besok kita bahas pesan yang sebaiknya tidak jadi dikirim.",
-      "show": "Subscribe, besok kita bahas pesan yang sebaiknya tidak jadi dikirim.",
+      "say": "Subscribe, besok kita bahas Nabi Yusuf yang dibuang ke sumur.",
+      "show": "Subscribe, besok kita bahas Nabi Yusuf yang dibuang ke sumur.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "a smartphone lying on a wooden desk at night, cinematic original illustration, empty scene without people"
+        "an ancient stone well in an empty desert at dusk, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -146,7 +146,7 @@
     "big": "SUDAH BERAPA HARI DIAM?"
   },
   "approved": true,
-  "antre": 27,
+  "antre": 29,
   "planned_at": "2027-01-14T17:40:00+07:00",
   "comment": "Lebih sulit mana: minta maaf, atau menyapa duluan?",
   "en": {

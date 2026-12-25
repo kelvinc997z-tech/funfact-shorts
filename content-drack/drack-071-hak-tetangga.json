@@ -98,12 +98,12 @@
     },
     {
       "speaker": "n",
-      "say": "Subscribe, besok kita bahas doa saat pikiran penuh tagihan.",
-      "show": "Subscribe, besok kita bahas doa saat pikiran penuh tagihan.",
+      "say": "Subscribe, besok kita bahas para pemuda yang tertidur di dalam gua.",
+      "show": "Subscribe, besok kita bahas para pemuda yang tertidur di dalam gua.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "a stack of paper bills and a calculator on a table, lamp light, cinematic original illustration, empty scene without people"
+        "a dark mountain cave entrance with a single beam of golden light, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -146,7 +146,7 @@
     "big": "KENAL TETANGGAMU?"
   },
   "approved": true,
-  "antre": 29,
+  "antre": 33,
   "planned_at": "2027-01-16T17:40:00+07:00",
   "comment": "Kebaikan tetangga yang tidak kamu lupakan apa? 🤍",
   "en": {

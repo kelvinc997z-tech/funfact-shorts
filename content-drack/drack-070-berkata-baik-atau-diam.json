@@ -96,12 +96,12 @@
     },
     {
       "speaker": "n",
-      "say": "Subscribe, besok kita bahas orang yang tinggal paling dekat denganmu.",
-      "show": "Subscribe, besok kita bahas orang yang tinggal paling dekat denganmu.",
+      "say": "Subscribe, besok kita bahas sabarnya Nabi Ayyub saat sakit.",
+      "show": "Subscribe, besok kita bahas sabarnya Nabi Ayyub saat sakit.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "neighboring houses with warm porch lights at dusk, cinematic original illustration, empty scene without people"
+        "a clear spring bubbling out of dry earth at sunrise, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -142,7 +142,7 @@
     "big": "JANGAN DIKIRIM DULU"
   },
   "approved": true,
-  "antre": 28,
+  "antre": 31,
   "planned_at": "2027-01-15T17:40:00+07:00",
   "comment": "Pernah menyesal setelah menekan kirim?",
   "en": {

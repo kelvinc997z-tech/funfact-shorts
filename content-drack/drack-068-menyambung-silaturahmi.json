@@ -99,12 +99,12 @@
     },
     {
       "speaker": "n",
-      "say": "Kirim pesan itu sekarang. Subscribe, besok kita bahas batas waktu saling diam.",
-      "show": "Kirim pesan itu sekarang. Subscribe, besok kita bahas batas waktu saling diam.",
+      "say": "Kirim pesan itu sekarang. Subscribe, besok kita bahas Nabi Sulaiman dan seekor semut.",
+      "show": "Kirim pesan itu sekarang. Subscribe, besok kita bahas Nabi Sulaiman dan seekor semut.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "an open front door with warm light and sandals outside, cinematic original illustration, empty scene without people"
+        "a tiny ant on a green leaf in macro, golden morning light, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -148,7 +148,7 @@
     "big": "SUDAH LAMA TAK BERKABAR?"
   },
   "approved": true,
-  "antre": 26,
+  "antre": 27,
   "planned_at": "2027-01-13T17:40:00+07:00",
   "comment": "Siapa yang mau kamu kabari hari ini? 🤍",
   "en": {

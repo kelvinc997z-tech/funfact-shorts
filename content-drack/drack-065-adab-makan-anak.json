@@ -109,12 +109,12 @@
     },
     {
       "speaker": "n",
-      "say": "Subscribe, besok kita bahas burung kecil milik seorang anak.",
-      "show": "Subscribe, besok kita bahas burung kecil milik seorang anak.",
+      "say": "Subscribe, besok kita bahas Nabi Yunus di dalam perut ikan.",
+      "show": "Subscribe, besok kita bahas Nabi Yunus di dalam perut ikan.",
       "label": "",
       "sfx": "boom",
       "shots": [
-        "a small bird perched on a window sill at morning, cinematic original illustration, empty scene without people"
+        "a huge dark whale shape deep under a stormy night sea, moonlight on the waves, cinematic original illustration, empty scene without people"
       ],
       "endcard": true
     }
@@ -156,7 +156,7 @@
     "big": "ANAK MAKAN BERANTAKAN?"
   },
   "approved": true,
-  "antre": 20,
+  "antre": 21,
   "planned_at": "2027-01-07T17:40:00+07:00",
   "comment": "Pesan orang tua di meja makan yang masih kamu ingat apa?",
   "en": {

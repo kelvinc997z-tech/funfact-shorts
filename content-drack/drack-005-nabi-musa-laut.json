@@ -40,7 +40,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "a long caravan trail of tiny silhouettes far away crossing a moonlit desert, stars",
+    "an empty moonlit desert road with fresh wheel tracks leading toward the horizon, stars, no people",
     "a vast moonlit desert with an ancient pyramid far behind, night"
    ],
    "caption": "QS. ASY-SYU'ARA : 52"
@@ -120,7 +120,7 @@
    "sfx": "",
    "shots": [
     "calm sea at sunrise with floating wooden debris after a storm, quiet golden light",
-    "far shore with tiny silhouettes standing in the sunrise"
+    "an empty sandy far shore at sunrise with calm water, no people"
    ],
    "caption": "QS. ASY-SYU'ARA : 65–66"
   },
@@ -153,7 +153,7 @@
  ],
  "endcard": {
   "title": "DRACK BERCERITA",
-  "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
+  "sub": "Kisah Para Nabi · 17.40 WIB"
  },
  "sources": [
   "https://quran.com/26/52-67",
@@ -197,5 +197,6 @@
  },
  "approved": true,
  "lengthened": true,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "antre": 26
 }

@@ -144,7 +144,7 @@
  ],
  "endcard": {
   "title": "DRACK BERCERITA",
-  "sub": "Kisah nabi berikutnya · setiap hari 06.30 & 17.40 WIB"
+  "sub": "Kisah Para Nabi · 17.40 WIB"
  },
  "sources": [
   "https://quran.com/12/4-6",
@@ -191,5 +191,6 @@
  },
  "approved": true,
  "lengthened": true,
- "ayat_penutup": true
+ "ayat_penutup": true,
+ "antre": 30
 }
