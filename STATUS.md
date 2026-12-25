@@ -194,22 +194,22 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 3 Jan | drack-061-dua-nikmat-tertipu | B | Lima menit saja. Ternyata sudah tengah malam. | siap |
 | 4 Jan | drack-062-bacaan-sebelum-tidur | A | Apa yang dibaca Nabi ﷺ sebelum tidur? | siap |
 | 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Kamu tunda lagi. | siap (gambar baru, lihat catatan) |
-| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | **belum dirender** (kalimat penutup diganti) |
+| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | sudah dirender 25 Des dan diperiksa (run 51692878438) |
 | 7 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
-| 8 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | **belum dirender** (kalimat penutup diganti) |
+| 8 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | sudah dirender 25 Des dan diperiksa (run 51692882301) |
 | 9 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
-| 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | **belum dirender** (kalimat penutup diganti) |
+| 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | sudah dirender 25 Des dan diperiksa (run 51692885721) |
 | 11 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
 | 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
-| 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | **belum dirender** (kalimat penutup diganti) |
-| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
-| 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | **belum dirender** (kalimat penutup diganti) |
-| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | **belum dirender** (teks jam lama di penutup sudah diganti) |
-| 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | **belum dirender** (kalimat penutup diganti) |
-| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | **belum dirender** (teks jam lama di penutup sudah diganti) |
-| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | **belum dirender** (kalimat penutup diganti) |
-| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **belum dirender** (gambar siluet dan teks jam lama sudah diganti di naskah) |
+| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | sudah dirender 25 Des dan diperiksa (run 51693643232) |
+| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | sudah dirender 25 Des dan diperiksa (run 51695345946) |
+| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | sudah dirender 25 Des dan diperiksa (run 51694364532) |
+| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | sudah dirender 25 Des dan diperiksa (run 51694368002) |
+| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **sedang dirender** 25 Des, belum diperiksa |
 | 22 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
 | 23 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
 
