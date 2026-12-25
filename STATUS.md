@@ -4,7 +4,7 @@
 > Sumber kebenaran tetap repo: `content/`, `content-drack/`, `uploaded/`, `uploaded-drack/`, dan riwayat GitHub Actions.
 > Kalau isi file ini berbeda dari repo, ikuti repo lalu perbaiki file ini.
 
-**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Jumat 25 Desember 2026 sekitar 08.20 WIB, branch `claude/drack-klip-stok`.
+**Terakhir dikerjakan oleh:** akun A atau B belum dikonfirmasi pengguna, sesi Claude Code, Jumat 25 Desember 2026 sekitar 08.45 WIB, branch `claude/drack-klip-stok`.
 Isi sesi itu: render di muka 24 sampai 30 Des, 5 naskah keluarga Drack baru (053 sampai 057), Adam Part 5 ke akhir antrean, perbaikan naskah Kokoh, jadwal run Kokoh dimajukan, dan `src/Film.tsx` bisa menampilkan klip `.mp4`. **Digabung ke `main` 23 Des sekitar 19.15 WIB atas persetujuan pengguna.**
 Setelah itu: 16 naskah Drack baru (058 sampai 073), disetujui, dijadwalkan, dan dirender di muka; artifact Drack disimpan 30 hari. Pengguna minta fokus ke Drack dulu.
 Setelah itu (24 Des pagi, digabung ke `main` atas persetujuan pengguna): SEO 16 video Drack lama dirapikan (judul, tag, deskripsi, sumber hadis 036, 037, 043, 046) dan `seo-apply.yml` bisa memasukkan video ke playlist serinya (`playlist=true`) serta memproses video panjang.
@@ -201,15 +201,15 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | sudah dirender 25 Des dan diperiksa (run 51692885721) |
 | 11 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
 | 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | sudah dirender 25 Des dan diperiksa (run 51699261644) |
 | 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | sudah dirender 25 Des dan diperiksa (run 51693643232) |
-| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | sudah dirender 25 Des dan diperiksa (run 51699191255) |
 | 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | sudah dirender 25 Des dan diperiksa (run 51695345946) |
-| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
+| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | sudah dirender 25 Des dan diperiksa (run 51699194585) |
 | 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | sudah dirender 25 Des dan diperiksa (run 51694364532) |
 | 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | sudah dirender 25 Des dan diperiksa (run 51694368002) |
-| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | **sedang dirender** 25 Des, gambar diperbaiki, belum diperiksa |
-| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **sedang dirender** 25 Des, belum diperiksa |
+| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | sudah dirender 25 Des dan diperiksa (run 51699782080) |
+| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **sedang dirender ulang** 25 Des (run 51700049604 jangan dipakai: ada orang kecil di dua adegan), belum diperiksa |
 | 22 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
 | 23 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
 
