@@ -17,7 +17,7 @@
  "channel": "drack",
  "id": "drack-013-ashabul-kahfi",
  "kind": "kisah",
- "series": "Kisah Para Nabi",
+ "series": "Kisah Al-Qur'an",
  "playlist": "Kisah Para Nabi",
  "subject": "ashabul kahfi",
  "title": "Kisah Ashabul Kahfi: Tidur 309 Tahun di Dalam Gua #shorts",
@@ -30,7 +30,7 @@
    "label": "",
    "sfx": "boom",
    "shots": [
-    "a dark mountain cave entrance with a single beam of golden light shining inside, mist"
+    "close view of rough bare rock walls inside an empty cave, a golden sunbeam falling on the stone, drifting dust, still life, no people"
    ],
    "caption": "QS. AL-KAHF : 25"
   },
@@ -87,7 +87,7 @@
    "label": "",
    "sfx": "",
    "shots": [
-    "sun rays entering a cave at an angle and passing to the side of the cave, golden",
+    "slanted golden sunlight falling across a rough cave wall, close view of the stone texture, still life, no people",
     "a sunrise leaning over a mountain with light slanting away from a cave"
    ],
    "caption": "QS. AL-KAHF : 17"
@@ -184,7 +184,7 @@
  },
  "atmos": "dust",
  "thumbnail": {
-  "top": "KISAH PARA NABI",
+  "top": "KISAH AL-QUR'AN",
   "big": "ASHABUL KAHFI"
  },
  "comment": "Menurutmu, apa yang mereka rasakan saat bangun? 🕊️",
