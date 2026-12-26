@@ -11,5 +11,11 @@
     "reason": "Status tayang slot 17.40 WIB belum dapat diverifikasi. Snapshot YouTube menampilkan status privat lama dan penyegaran ditolak oleh OAuth YouTube.",
     "action": "Coba pulihkan video hPVB9yJyI_o melalui workflow resmi 51938571551. Akses YouTube perlu dipulihkan sebelum memeriksa atau menerbitkan ID yang sama.",
     "updated_at": "2026-12-26T11:05:09.764707+00:00"
+  },
+  "2026-12-26:kokoh": {
+    "status": "blocked",
+    "reason": "Video Suanggi (4FwvCvYM2Pk) tercatat di jurnal unggah untuk slot 21.00 WIB. Status publik belum dapat diverifikasi karena YouTube menolak token OAuth saat pembaruan data.",
+    "action": "Cek ulang ID yang sama setelah akses YouTube pulih. Bukti penyegaran: Actions 51965170913.",
+    "updated_at": "2026-12-26T15:03:35Z"
   }
 }
