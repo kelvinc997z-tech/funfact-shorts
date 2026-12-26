@@ -5,5 +5,11 @@
     "action": "Publikasi sudah terverifikasi. Catat waktu aktual dan keluarkan dari perbandingan A/B.",
     "updated_at": "2026-12-26T01:03:02+00:00",
     "published_at": "2026-12-24T06:47:08.761796+00:00"
+  },
+  "2026-12-26:drack": {
+    "status": "blocked",
+    "reason": "Status tayang slot 17.40 WIB belum dapat diverifikasi. Snapshot YouTube menampilkan status privat lama dan penyegaran ditolak oleh OAuth YouTube.",
+    "action": "Coba pulihkan video hPVB9yJyI_o melalui workflow resmi 51938571551. Akses YouTube perlu dipulihkan sebelum memeriksa atau menerbitkan ID yang sama.",
+    "updated_at": "2026-12-26T11:05:09.764707+00:00"
   }
 }
