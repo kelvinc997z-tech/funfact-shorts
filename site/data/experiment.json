@@ -25,7 +25,21 @@
       "day": "2026-12-23",
       "channel": "ig",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "72": {
+          "age": 72.0,
+          "at": "2026-12-26T00:45:11.856903+00:00",
+          "metrics": {
+            "views": 20,
+            "reach": 17,
+            "saved": 0,
+            "shares": 0,
+            "ig_reels_avg_watch_time": 1922,
+            "saved_rate": 0.0,
+            "shares_rate": 0.0
+          }
+        }
+      },
       "media_id": "18135384469878693",
       "published": "2026-12-23T00:45:10.446403+00:00",
       "on_time": true
