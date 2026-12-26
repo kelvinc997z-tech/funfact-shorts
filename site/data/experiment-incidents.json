@@ -1,1 +1,9 @@
-{}
+{
+  "2026-12-24:ig": {
+    "status": "late",
+    "reason": "Workflow untuk slot 07.45 WIB baru mulai pukul 13.43 WIB, setelah jendela publikasi pagi tutup. Jurnal mencatat Reel Circle–Variational tayang pukul 13.47.08 WIB sebagai unggahan tambahan.",
+    "action": "Publikasi sudah terverifikasi. Catat waktu aktual dan keluarkan dari perbandingan A/B.",
+    "updated_at": "2026-12-26T01:03:02+00:00",
+    "published_at": "2026-12-24T06:47:08.761796+00:00"
+  }
+}
