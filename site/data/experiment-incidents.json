@@ -13,9 +13,10 @@
     "updated_at": "2026-12-26T11:05:09.764707+00:00"
   },
   "2026-12-26:kokoh": {
-    "status": "blocked",
-    "reason": "Video Suanggi (4FwvCvYM2Pk) tercatat di jurnal unggah untuk slot 21.00 WIB. Status publik belum dapat diverifikasi karena YouTube menolak token OAuth saat pembaruan data.",
-    "action": "Cek ulang ID yang sama setelah akses YouTube pulih. Bukti penyegaran: Actions 51965170913.",
-    "updated_at": "2026-12-26T15:03:35Z"
+    "status": "recovered",
+    "reason": "Status publik YouTube sudah terverifikasi. Short Suanggi tayang pukul 21.00.30 WIB, dalam toleransi jadwal.",
+    "action": "Verifikasi dipulihkan melalui penyegaran data YouTube. Video sudah tayang dengan ID asli 4FwvCvYM2Pk dan tetap memenuhi syarat waktu uji.",
+    "updated_at": "2026-12-27T08:26:11Z",
+    "published_at": "2026-12-26T14:00:30+00:00"
   }
 }
