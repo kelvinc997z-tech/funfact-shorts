@@ -259,4 +259,4 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 Sekitar 1.600 unit per upload (upload video 1.600 unit). Kuota harian default 10.000 unit per project, jadi hindari upload ulang dan tes `upload=true` yang tidak perlu. Tes render pakai `upload=false`.
 
 ## Kokoh 004 • Mesin Waktu Einstein
-Produksi di branch production/kokoh-mesin-waktu-004, permintaan pemilik 27 Desember 2026. Vik, audio run 52046643534. Penerbitan setelah QA diminta pemilik. Pemeriksaan channel 52047189751 ditolak Google (invalid_grant). Belum ada unggahan. Jadwal Kawio Barat dan Shorts tidak diubah.
+Produksi di branch production/kokoh-mesin-waktu-004, permintaan pemilik 27 Desember 2026. Vik, audio run 52046643534. Penerbitan setelah QA diminta pemilik. Pemeriksaan ulang 52047189751 berhasil setelah otorisasi diperbarui. Jadwal Kawio Barat dan Shorts tidak diubah.
