@@ -156,13 +156,19 @@
       "day": "2026-12-26",
       "channel": "kokoh",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/4FwvCvYM2Pk",
+      "published": "2026-12-26T14:00:30+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-27",
       "channel": "ig",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "media_id": "18483396952188217",
+      "published": "2026-12-27T00:45:11.684399+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-27",
