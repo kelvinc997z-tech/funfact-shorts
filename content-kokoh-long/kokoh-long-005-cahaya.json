@@ -227,7 +227,7 @@
   "series": "Misteri Sains",
   "kind": "fakta",
   "hook": "KAPAN BUMI GELAP?",
-  "description": "Eksperimen pikiran tentang kecepatan cahaya. Dari bayangan di halaman rumah sampai pesan ke Mars dan foto galaksi Andromeda.",
+  "description": "Eksperimen pikiran tentang kecepatan cahaya. Dari bayangan di halaman rumah sampai pesan ke Mars dan foto galaksi Andromeda. Bayangkan sumber cahayanya padam, sementara massa Matahari tetap ada. Diagram tidak berskala. Jarak Bumi ke Mars dalam contoh adalah ilustrasi.\n\n00:00 Delapan menit terakhir\n00:50 Balapan dengan cahaya\n01:57 Cermin di Bulan\n03:34 Jam dua belas lewat delapan\n04:55 Telepon dari Mars\n07:10 Foto dari masa lalu\n08:26 Tebak waktu tiba\n\nTonton juga episode mesin waktu Einstein https://youtu.be/R0KWjd80q-g\n\nBacaan lanjutan\nNASA • Matahari https://science.nasa.gov/sun/facts/\nNASA • Bulan https://science.nasa.gov/moon/facts/\nUC San Diego • Pengukuran laser https://tmurphy.physics.ucsd.edu/apollo/apollo.html\nNASA • Tahun cahaya https://science.nasa.gov/exoplanets/what-is-a-light-year/\nNASA • Mars https://science.nasa.gov/mars/facts/\n\nIlustrasi Kokoh Klepon. Narasi sintetis Vik.\n#KecepatanCahaya #Astronomi #KokohKlepon",
   "tags": [
     "kecepatan cahaya",
     "Matahari",
@@ -239,5 +239,6 @@
     "top": "MATAHARI PADAM",
     "big": "KAPAN BUMI GELAP?"
   },
-  "sumber_klip": {}
+  "sumber_klip": {},
+  "planned_at": "2026-12-28T10:00:00+07:00"
 }
