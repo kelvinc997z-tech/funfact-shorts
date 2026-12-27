@@ -184,34 +184,34 @@ Render ulang yang hanya mengubah gambar otomatis memakai suara lama (`scripts/re
 | 24 Des | drack-058-natal-menurut-islam | B | Malam ini, umat Kristiani menyambut Natal. | terunggah, terjadwal 17.40 |
 | 25 Des | drack-059-petir-dan-banjir | A | Apa yang dibaca saat mendengar guntur? | siap (gambar baru, lihat catatan) |
 | 26 Des | drack-051-redakan-marah-di-rumah | B | Suara meninggi di meja makan. | siap |
-| 27 Des | drack-052-adil-memberi-hadiah-anak | A | Pernah bingung membagi hadiah anak? | siap |
-| 28 Des | drack-053-satu-sifat-pasangan | B | Handuk basah tergeletak lagi di kasur. | siap |
-| 29 Des | drack-054-tangis-bayi-saat-salat | A | Pernah merasa bersalah saat anakmu menangis di masjid? | siap |
-| 30 Des | drack-055-ibu-tiga-kali | B | Telepon dari ibu kembali diabaikan. | siap |
-| 31 Des | drack-056-pasangan-tempat-tenang | A | Siapa yang membuat rumahmu terasa tenang? | siap |
-| 1 Jan | drack-057-jangan-berkata-ah | B | Ibu menanyakan hal yang sama lagi. | siap |
-| 2 Jan | drack-060-amalan-kecil-rutin | A | Kenapa target awal tahun sering gagal? | siap |
-| 3 Jan | drack-061-dua-nikmat-tertipu | B | Lima menit saja. Ternyata sudah tengah malam. | siap |
-| 4 Jan | drack-062-bacaan-sebelum-tidur | A | Apa yang dibaca Nabi ﷺ sebelum tidur? | siap |
-| 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Kamu tunda lagi. | siap (gambar baru, lihat catatan) |
-| 6 Jan | drack-064-tidak-mencela-makanan | - | Masakan di rumah hari ini keasinan? | sudah dirender 25 Des dan diperiksa (run 51692878438) |
-| 7 Jan | drack-004f-nabi-ibrahim | - | Ia dilempar ke api yang menyala, tapi tak terbakar. | siap (run 51523530957, kalimat ke-7 diganti atas persetujuan pengguna 24 Des, sudah diperiksa tanpa sosok orang) |
-| 8 Jan | drack-065-adab-makan-anak | - | Anakmu makan berantakan ke mana-mana? | sudah dirender 25 Des dan diperiksa (run 51692882301) |
-| 9 Jan | drack-004g-nabi-yunus | - | Ia ditelan ikan besar, di tengah kegelapan. | siap (run 51522587660, suara lama, gambar siluet sudah diganti, sudah diperiksa tanpa sosok orang) |
-| 10 Jan | drack-066-burung-kecil-abu-umair | - | Hari ini, sudah bertanya soal mainan anakmu? | sudah dirender 25 Des dan diperiksa (run 51692885721) |
-| 11 Jan | drack-006-nabi-daud-besi | - | Besi dilunakkan... di tangan seorang nabi. | siap (run 51522591203, suara lama, sudah diperiksa tanpa sosok orang) |
-| 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu butir kurma, untuk dua anak perempuan. | siap |
-| 13 Jan | drack-005-nabi-musa-laut | - | Laut terbelah... dan jalan kering terbentang. | sudah dirender 25 Des dan diperiksa (run 51699261644) |
-| 14 Jan | drack-068-menyambung-silaturahmi | - | Siapa keluarga yang sudah lama tidak kamu kabari? | sudah dirender 25 Des dan diperiksa (run 51693643232) |
-| 15 Jan | drack-007-nabi-sulaiman | - | Seorang raja... memahami ucapan seekor semut. | sudah dirender 25 Des dan diperiksa (run 51699191255) |
-| 16 Jan | drack-069-batas-saling-diam | - | Sudah berapa hari kalian saling diam? | sudah dirender 25 Des dan diperiksa (run 51695345946) |
-| 17 Jan | drack-009-nabi-yusuf | - | Ia dibuang ke sumur... lalu menjadi pembesar Mesir. | sudah dirender 25 Des dan diperiksa (run 51699194585) |
-| 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah itu sudah diketik. Tinggal dikirim. | sudah dirender 25 Des dan diperiksa (run 51694364532) |
-| 19 Jan | drack-011-nabi-ayyub | - | Ia diuji dengan sakit... tapi tak pernah mengeluh. | sudah dirender 25 Des dan diperiksa (run 51694368002) |
-| 20 Jan | drack-071-hak-tetangga | - | Kamu tahu nama tetangga sebelah rumahmu? | sudah dirender 25 Des dan diperiksa (run 51699782080) |
-| 21 Jan | drack-013-ashabul-kahfi | - | Mereka tertidur di dalam gua... selama 309 tahun. | **sedang dirender ulang** 25 Des (run 51700049604 jangan dipakai: ada orang kecil di dua adegan), belum diperiksa |
-| 22 Jan | drack-072-doa-cemas-dan-utang | - | Malam ini pikiranmu penuh tagihan? | siap (gambar baru, lihat catatan) |
-| 23 Jan | drack-073-meringankan-kesusahan | - | Ada orang di sekitarmu yang sedang susah? | siap |
+| 27 Des | drack-052-adil-memberi-hadiah-anak | A | Bolehkah cuma satu anak diberi hadiah? | terjadwal -qoLkl6UDFw |
+| 28 Des | drack-053-satu-sifat-pasangan | B | Handuk basah di kasur. Lagi. | siap (run 52091056463) |
+| 29 Des | drack-054-tangis-bayi-saat-salat | A | Kenapa Nabi memperpendek salat saat bayi menangis? | siap (run 52091056463) |
+| 30 Des | drack-055-ibu-tiga-kali | B | Ibu menelepon. Lagi-lagi, kita abaikan. | siap (run 52091056463) |
+| 31 Des | drack-056-pasangan-tempat-tenang | A | Apa yang membuatmu tenang saat pulang? | siap (run 52091056463) |
+| 1 Jan | drack-057-jangan-berkata-ah | B | Ibu bertanya lagi. Kita menjawab, ah. | siap (run 52091056463) |
+| 2 Jan | drack-060-amalan-kecil-rutin | A | Kenapa baru mulai sudah ingin menyerah? | siap (run 52091056463) |
+| 3 Jan | drack-061-dua-nikmat-tertipu | B | Niatnya lima menit. Ternyata sudah tengah malam. | siap (run 52091056463) |
+| 4 Jan | drack-062-bacaan-sebelum-tidur | A | Surah apa yang Nabi baca sebelum tidur? | siap (run 52091056463) |
+| 5 Jan | drack-063-bangun-pagi-tiga-ikatan | B | Alarm berbunyi. Jari menekan tunda lagi. | siap (run 52091056463) |
+| 6 Jan | drack-064-tidak-mencela-makanan | - | Keasinan. Apa perlu langsung dikomentari? | siap (run 52091056463) |
+| 7 Jan | drack-004f-nabi-ibrahim | - | Ibrahim dilempar ke api, tapi tak terbakar. | siap (run 52091056463) |
+| 8 Jan | drack-065-adab-makan-anak | - | Anak meraih makanan di sana sini. Tegur bagaimana? | siap (run 52091056463) |
+| 9 Jan | drack-004g-nabi-yunus | - | Apa doa Yunus di perut ikan? | siap (run 52091447727) |
+| 10 Jan | drack-066-burung-kecil-abu-umair | - | Nabi bertanya pada anak kecil tentang burungnya. | siap (run 52091056463) |
+| 11 Jan | drack-006-nabi-daud-besi | - | Bagaimana Daud membuat baju zirah? | siap (run 52091056463) |
+| 12 Jan | drack-067-satu-kurma-dua-putri | - | Satu kurma. Dua anak. Ibunya makan apa? | siap (run 52091056463) |
+| 13 Jan | drack-005-nabi-musa-laut | - | Di depan, laut. Di belakang, pasukan Firaun. | siap (run 52091447727) |
+| 14 Jan | drack-068-menyambung-silaturahmi | - | Kapan terakhir kali kamu menelepon saudaramu? | siap (run 52091056463) |
+| 15 Jan | drack-007-nabi-sulaiman | - | Seekor semut bicara. Sulaiman tersenyum. | siap (run 52091447727) |
+| 16 Jan | drack-069-batas-saling-diam | - | Sudah tiga malam diam. Siapa mulai salam? | siap (run 52091056463) |
+| 17 Jan | drack-009-nabi-yusuf | - | Dibuang ke sumur, Yusuf kelak mengurus pangan Mesir. | siap (run 52091447727) |
+| 18 Jan | drack-070-berkata-baik-atau-diam | - | Pesan marah sudah diketik. Kirim atau hapus? | siap (run 52091056463) |
+| 19 Jan | drack-011-nabi-ayyub | - | Apa doa Ayyub saat sakit? | siap (run 52091447727) |
+| 20 Jan | drack-071-hak-tetangga | - | Mengapa Nabi mengira tetangga akan mendapat warisan? | siap (run 52091056463) |
+| 21 Jan | drack-013-ashabul-kahfi | - | Mereka bangun setelah tiga ratus sembilan tahun. | siap (run 52091447727) |
+| 22 Jan | drack-072-doa-cemas-dan-utang | - | Utang bikin susah tidur? Ingat doa ini. | siap (run 52091056463) |
+| 23 Jan | drack-073-meringankan-kesusahan | - | Siapa yang menolongmu saat kamu menolong orang lain? | siap (run 52091056463) |
 
 **Mulai 6 Jan kisah nabi dan tips harian berselang-seling**, atas permintaan pengguna 25 Des ("Selang-seling Drack"): kisah nabi memberi sekitar 5,3 subscriber per 1.000 tayangan, tips keluarga 1,9. Antrean sampai 5 Jan tidak disentuh karena uji pembuka masih berjalan. Kalimat penutup 064, 065, 066, 068, 069, 070, 071 yang tadinya menyebut tips berikutnya ("besok kita bahas ...") sekarang menyebut kisah esok harinya, jadi **jangan menukar urutan tanpa mengganti kalimat itu**. Kalau urutan `antre` diubah, ubah juga `planned_at` di naskahnya: bot unggah memakai `antre`, tetapi kalender dasbor memakai `planned_at`. 072 dan 073 tetap berurutan. 013 (Ashabul Kahfi) kisah Al-Qur'an, bukan kisah nabi. Kunci render 004f, 004g, 006, 067, 072, 073 tidak berubah. Siluet orang di 005, 007 dan kota modern di 013 sudah diganti di naskah. Hasil render 072 dan 073 kedaluwarsa sekitar 22 Jan. Belum dibersihkan: 010 masih memakai siluet rombongan, dan naskah lama tanpa `antre` masih menampilkan "06.30 & 17.40 WIB" di layar penutup.
 
@@ -266,3 +266,9 @@ https://youtu.be/CB3Z4sj21LI • Video reguler 10 menit dengan Vik. YouTube meng
 
 ## SEO Kokoh reguler 001–005 • 27 Desember 2026
 Judul, deskripsi, tautan terkait, tag, sampul dan playlist Misteri Alam / Misteri Sains diperbarui. Bab lama dipertahankan. Verifikasi API run 52088064656, empat publik dan 005 tetap terjadwal 28 Desember pukul 10.00 WIB.
+
+### Pembuka Drack Bercerita · 27 Des 2026
+
+Daftar narasi dan teks layar ada di [rundown pembuka](docs/naskah/hook-drack-27-des.md). Dari 54 episode, 26 belum bertanggal dan menunggu render rutin. Sebanyak 27 memiliki hasil render untuk antrean mendatang. Episode 052 pengganti https://youtube.com/shorts/-qoLkl6UDFw terjadwal 27 Des pukul 17.40 WIB, unggahan sebelumnya privat tanpa jadwal (verifikasi 52091400476). Jangan unggah ulang. Alur unggah rutin di main tetap sama.
+
+Varian A/B dan jam tayang tetap. Sejak 052, teks pembuka tampil sejak bingkai pertama dan musik masuk setelah pembuka pada hasil suntingan ini. Pisahkan periode sebelum dan sesudah perubahan saat membaca rasio ditonton vs dilewati serta retensi.
