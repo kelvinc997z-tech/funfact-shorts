@@ -260,3 +260,6 @@ Sekitar 1.600 unit per upload (upload video 1.600 unit). Kuota harian default 10
 
 ## Kokoh 004 • Mesin Waktu Einstein
 Tayang publik 27 Desember 2026 pukul 10.20 WIB atas permintaan pemilik. https://youtu.be/R0KWjd80q-g • 5 menit, Vik, sampul dan subtitle Indonesia berhasil. Run 52049835205 mengonfirmasi public processed succeeded. Jadwal reguler dan Shorts tetap. Sumber di production/kokoh-mesin-waktu-004 dan hasil akhir di release/kokoh-waktu-004.
+
+## Kokoh 005 • Matahari padam
+https://youtu.be/CB3Z4sj21LI • Video reguler 10 menit dengan Vik. YouTube mengonfirmasi jadwal 28 Desember 2026 pukul 10.00 WIB, privat sampai jam tayang. Run 52051164112 selesai, audio 52050556259. Slot Shorts tetap.
