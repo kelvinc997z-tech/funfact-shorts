@@ -1,32 +1,19 @@
-name: Kokoh 004 audio preview
+name: Kokoh 004 verification
 on: workflow_dispatch
 permissions:
   contents: read
 jobs:
-  preview:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
-          python -m pip install numpy scipy
-      - name: Vik
-        env:
-          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: |
-          set -eo pipefail
-          C=content-kokoh-long/kokoh-long-004-mesin-waktu.json
-          LEFT=$(curl -fsS https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $ELEVEN_API_KEY"|jq '.character_limit - .character_count')
-          NEED=$(jq '[.segments[].say|length]|add' "$C")
-          echo "Remaining $LEFT need $NEED"
-          test "$LEFT" -gt $((NEED+50))
-          python scripts/make_audio.py "$C"
-          cd public/kokoh-long-004-mesin-waktu
-          ffmpeg -loglevel error -i audio.wav audio.flac
-      - uses: actions/upload-artifact@v4
         with:
-          name: vik
-          path: |
-            public/kokoh-long-004-mesin-waktu/audio.flac
-            public/kokoh-long-004-mesin-waktu/props.json
+          persist-credentials: false
+      - run: python -m pip install -q google-api-python-client google-auth-oauthlib
+      - name: Verify channel
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/check004.py
