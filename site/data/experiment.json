@@ -122,8 +122,8 @@
       "variant": "B",
       "samples": {
         "72": {
-          "age": 70.758,
-          "at": "2026-12-27T12:45:48.517461+00:00",
+          "age": 73.041,
+          "at": "2026-12-27T15:02:46.198181+00:00",
           "metrics": {
             "views": 33,
             "likes": 1,
@@ -190,10 +190,10 @@
       "variant": "B",
       "samples": {
         "24": {
-          "age": 22.755,
-          "at": "2026-12-27T12:45:48.517461+00:00",
+          "age": 25.038,
+          "at": "2026-12-27T15:02:46.198181+00:00",
           "metrics": {
-            "views": 32,
+            "views": 35,
             "likes": 0,
             "comments": 0
           }
@@ -225,7 +225,10 @@
       "day": "2026-12-27",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/swedYjqPdnY",
+      "published": "2026-12-27T14:00:04+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-28",
