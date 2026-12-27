@@ -21,12 +21,12 @@
   "playlist": "Sunnah Harian",
   "subject": "Berkata Baik atau Diam: Pesan Sebelum Menekan Kirim",
   "title": "Berkata Baik atau Diam: Baca Sebelum Menekan Kirim #shorts",
-  "hook": "JANGAN DIKIRIM DULU",
+  "hook": "KIRIM ATAU HAPUS?",
   "segments": [
     {
       "speaker": "n",
-      "say": "Pesan marah itu sudah diketik. Tinggal dikirim.",
-      "show": "Pesan marah itu sudah diketik. Tinggal dikirim.",
+      "say": "Pesan marah sudah diketik. Kirim atau hapus?",
+      "show": "Pesan marah sudah diketik. Kirim atau hapus?",
       "label": "",
       "sfx": "boom",
       "shots": [
