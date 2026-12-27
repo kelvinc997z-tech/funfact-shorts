@@ -21,34 +21,35 @@ def check(i,when):
  return v
 def schedule(i,when):
  status={'privacyStatus':'private'}
- if when:status['publishAt']=when
+ status['publishAt']=when
  y.videos().update(part='status',body={'id':i,'status':status}).execute()
 def guard():
  assert dt.datetime.now(dt.timezone.utc)<dt.datetime.fromisoformat(slot)-dt.timedelta(minutes=10)
 guard()
-v=check(old,slot)
-assert v['snippet']['title']==c['title']
-body={'snippet':{a:v['snippet'][a] for a in ('title','description','tags','categoryId','defaultLanguage','defaultAudioLanguage') if a in v['snippet']},'status':{'privacyStatus':'private','selfDeclaredMadeForKids':False}}
-if v.get('localizations'):body['localizations']=v['localizations']
-new=upload(y,'gift/'+k+'.mp4',body,','.join(body))['id']
-print('NEW',new,flush=True)
-for _ in range(60):
- s=check(new,None)['status']['uploadStatus']
- if s=='processed':break
- assert s=='uploaded'
- time.sleep(10)
-else:raise SystemExit('processing')
-y.thumbnails().set(videoId=new,media_body=MediaFileUpload('site/thumbs/'+k+'.jpg')).execute()
-extras(y,new,SimpleNamespace(props='gift/'+k+'.props.json',playlist=c['playlist'],publish_at=slot),c)
-guard();check(old,slot);check(new,None)
-schedule(old,None)
-check(old,None)
-try:
- schedule(new,slot)
- check(new,slot)
-except Exception:
- if not read(new)['status'].get('publishAt'):
-  schedule(old,slot)
-  check(old,slot)
- raise
+
+new='-qoLkl6UDFw'
+def wait_for(i,when):
+ for _ in range(15):
+  if read(i)['status'].get('publishAt')==when:
+   return check(i,when)
+  time.sleep(3)
+ raise SystemExit('Unconfirmed '+i)
+o=read(old)
+n=read(new)
+assert n['snippet']['title']==o['snippet']['title']==c['title']
+assert n['status']['uploadStatus']=='processed'
+for i in (o,n):assert i['status'].get('publishAt') in (None,slot)
+print('Before',o['status'].get('publishAt'),n['status'].get('publishAt'))
+if o['status'].get('publishAt'):schedule(old,None)
+wait_for(old,None)
+if not n['status'].get('publishAt'):
+ try:
+  schedule(new,slot)
+  wait_for(new,slot)
+ except Exception:
+  if not read(new)['status'].get('publishAt'):
+   schedule(old,slot)
+   wait_for(old,slot)
+  raise
+time.sleep(5)
 check(old,None);check(new,slot)
