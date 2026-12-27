@@ -2,6 +2,7 @@
 Pakai: python scripts/seo_apply.py --channel drack [--ids drack-049-...,drack-050-...] [--teks-channel] [--playlist] [--apply]
 Judul, deskripsi, tag, dan terjemahan diambil dari content JSON; teks channel dari branding/<nama>/channel.json."""
 import argparse
+import re
 import json
 import time
 from pathlib import Path
@@ -25,7 +26,7 @@ def video_url_id(channel, cid):
 
 def load(channel, cid):
     """Naskah Short, atau video panjang dari content-long/."""
-    for d in (seo.PROFILES[channel]["content_dir"], "content-long"):
+    for d in (seo.PROFILES[channel]["content_dir"], "content-kokoh-long" if channel=="kokoh" else "content-long"):
         f = ROOT / d / f"{cid}.json"
         if f.is_file():
             return json.loads(f.read_text())
@@ -80,6 +81,12 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
     desc, tags = (seo.with_answers(c), c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
     st = items[0]["status"]
     print(f"== {cid} {vid} ({st['privacyStatus']}{', tayang ' + st['publishAt'] if st.get('publishAt') else ''})")
+    regular = channel == "kokoh" and cid.startswith("kokoh-long-")
+    if regular:
+        chapters = re.findall(r"^\d+:\d+.*", sn["description"], re.M)
+        if "{{BAB}}" in desc or any(line not in desc for line in chapters):
+            raise SystemExit("Periksa bab video sebelum menerapkan metadata.")
+        print("Bab dipertahankan", len(chapters))
     show("judul", sn["title"], c["title"])
     show("deskripsi", f"{len(sn.get('description', ''))} karakter", f"{len(desc)} karakter")
     show("tag", sorted(sn.get("tags", [])), sorted(tags))

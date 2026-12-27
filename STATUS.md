@@ -263,3 +263,6 @@ Tayang publik 27 Desember 2026 pukul 10.20 WIB atas permintaan pemilik. https://
 
 ## Kokoh 005 • Matahari padam
 https://youtu.be/CB3Z4sj21LI • Video reguler 10 menit dengan Vik. YouTube mengonfirmasi jadwal 28 Desember 2026 pukul 10.00 WIB, privat sampai jam tayang. Run 52051164112 selesai, audio 52050556259. Slot Shorts tetap.
+
+## SEO Kokoh reguler 001–005 • 27 Desember 2026
+Judul, deskripsi, tautan terkait, tag, sampul dan playlist Misteri Alam / Misteri Sains diperbarui. Bab lama dipertahankan. Verifikasi API run 52088064656, empat publik dan 005 tetap terjadwal 28 Desember pukul 10.00 WIB.

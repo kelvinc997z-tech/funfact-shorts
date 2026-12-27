@@ -29,7 +29,7 @@
   "channel": "kokoh",
   "komposisi": "Dokumenter",
   "id": "kokoh-long-004-mesin-waktu",
-  "title": "Mesin Waktu Einstein: Kenapa Kembar Bisa Beda Umur 4 Tahun?",
+  "title": "Mesin Waktu Einstein: Bisakah Kita Pergi ke Masa Depan?",
   "approved": true,
   "segments": [
     {
@@ -159,7 +159,7 @@
   "series": "Misteri Sains",
   "kind": "fakta",
   "hook": "BEDA UMUR EMPAT TAHUN",
-  "description": "Kalau kamu bepergian selama 6 tahun, bagaimana mungkin saudara kembarmu mengalami 10 tahun? Ikuti dua jam dari dalam pesawat sampai ke orbit Bumi untuk memahami teori relativitas Einstein dan batas perjalanan waktu.\n\n00:00 Dua ulang tahun\n00:34 Jam dari cahaya\n01:38 Empat tahun yang hilang\n02:47 Jam di tangga\n03:22 Jam di langit\n04:05 Tiket pulang\n\nSimulasi perjalanan kembar mengabaikan waktu percepatan dan putar balik. Selisih detak pada ilustrasi jam diperbesar agar terlihat.\n\nBacaan\nNASA https://spaceplace.nasa.gov/time-travel/en/\nNIST https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\nOhio State University https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\n\nVisual NASA, NASA/JPL-Caltech, dan ilustrasi Kokoh Klepon. Foto sampul Orren Jack Turner, 1947, Library of Congress. Narasi sintetis Vik.\n\n#MesinWaktu #Relativitas #KokohKlepon",
+  "description": "Menurut teori relativitas Einstein, dua saudara kembar bisa mengalami waktu yang berbeda. Mengapa perjalanan 6 tahun bagi satu orang bisa berarti 10 tahun bagi saudaranya di Bumi? Kita uji gagasan mesin waktu lewat jam cahaya, gravitasi, dan GPS.\n\n00:00 Dua ulang tahun\n00:34 Jam dari cahaya\n01:38 Empat tahun yang hilang\n02:47 Jam di tangga\n03:22 Jam di langit\n04:05 Tiket pulang\n\nSimulasi perjalanan kembar mengabaikan waktu percepatan dan putar balik. Selisih detak pada ilustrasi jam diperbesar agar terlihat.\n\nBacaan\nNASA https://spaceplace.nasa.gov/time-travel/en/\nNIST https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\nOhio State University https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\n\nVisual NASA, NASA/JPL-Caltech, dan ilustrasi Kokoh Klepon. Foto sampul Orren Jack Turner, 1947, Library of Congress. Narasi sintetis Vik.\n\nTonton juga • Lima fakta fisika kuantum\nhttps://youtu.be/q1yiYyNtGj8\n\n#MesinWaktu #Relativitas #KokohKlepon",
   "tags": [
     "mesin waktu",
     "Albert Einstein",
@@ -172,8 +172,8 @@
   ],
   "thumbnail": {
     "top": "EINSTEIN",
-    "big": "MESIN WAKTU ITU NYATA?",
-    "topUkuran": 50,
+    "big": "LOMPAT 4 TAHUN?",
+    "topUkuran": 43,
     "image": "../Waktu/portrait.jpg"
   },
   "sumber_klip": {
@@ -202,5 +202,6 @@
       "lisensi": "Domain publik",
       "potong": "format=rgb24,crop=4480:3700:60:200,scale=-2:1296,pad=2304:1296:(ow-iw)/2:0:color=0x04141a"
     }
-  }
+  },
+  "playlist": "Misteri Sains"
 }

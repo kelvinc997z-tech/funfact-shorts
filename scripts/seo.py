@@ -192,6 +192,11 @@ PLAYLISTS = {
 
 
 def playlist_description(c, name):
+    if c.get("channel") == "kokoh" and c.get("format") == "long":
+        if name == "Misteri Sains":
+            return "Dari fisika kuantum hingga perjalanan waktu, Kokoh Klepon menjelaskan sains lewat eksperimen dan ilustrasi sederhana."
+        if name == "Misteri Alam":
+            return "Telusuri fenomena alam Indonesia bersama Kokoh Klepon, dari arus balik Pantai Selatan hingga gunung api di dasar Laut Sulawesi."
     if c.get("channel") == "drack":
         return PLAYLISTS.get(name, "Kisah dan ilmu Islam singkat dengan rujukan Al-Qur'an dan hadis.") + " Video baru setiap hari pukul 17.40 WIB."
     return "Kumpulan fakta seram dan misteri nyata. Video baru setiap hari jam 21.00 WIB."
