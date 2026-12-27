@@ -7,10 +7,11 @@
     "published_at": "2026-12-24T06:47:08.761796+00:00"
   },
   "2026-12-26:drack": {
-    "status": "blocked",
-    "reason": "Status tayang slot 17.40 WIB belum dapat diverifikasi. Snapshot YouTube menampilkan status privat lama dan penyegaran ditolak oleh OAuth YouTube.",
-    "action": "Coba pulihkan video hPVB9yJyI_o melalui workflow resmi 51938571551. Akses YouTube perlu dipulihkan sebelum memeriksa atau menerbitkan ID yang sama.",
-    "updated_at": "2026-12-26T11:05:09.764707+00:00"
+    "status": "recovered",
+    "reason": "YouTube mengonfirmasi Menahan Amarah dalam Islam sudah publik sejak 26 Desember 2026 pukul 17.40.22 WIB, dalam toleransi jadwal.",
+    "action": "Akses OAuth pulih dan status diverifikasi lewat dash-data 52084440994. Video asli hPVB9yJyI_o tetap tercatat dalam uji.",
+    "published_at": "2026-12-26T10:40:22Z",
+    "updated_at": "2026-12-27T08:56:49Z"
   },
   "2026-12-26:kokoh": {
     "status": "recovered",
