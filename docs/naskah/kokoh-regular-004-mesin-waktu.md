@@ -40,3 +40,10 @@ Mungkin kamu pernah dengar soal lubang cacing. Bayangkan dua titik berjauhan pad
 Itu cara sederhana untuk membayangkan jalan pintas. Sampai sekarang, belum ada bukti bahwa terowongan seperti itu bisa dilalui manusia, apalagi dipakai untuk kembali ke masa lalu.
 Empat tahun itu tidak hilang. Saudaramu menjalani sepuluh tahun. Kamu menjalani enam.
 Kalau tiket ke masa depan itu ada, tapi kamu tak bisa kembali ke hari ini, kamu mau berangkat? Tulis jawabanmu di komentar. Sampai ketemu lagi di Kokoh Klepon.
+
+## Sumber
+- NASA Space Place, Is Time Travel Possible? https://spaceplace.nasa.gov/time-travel/en/
+- NIST, perbedaan waktu pada ketinggian 33 cm, 2010. https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale
+- Richard Pogge, Ohio State University, GPS and Relativity. https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html
+- Perjalanan ideal 0,8 c. Tiap 5 tahun di kerangka Bumi menghasilkan 5 × √(1 − 0,8²) = 3 tahun di pesawat. Waktu berbalik diabaikan.
+- Ilustrasi orbit Sentinel-6 dan jam atom NASA/JPL-Caltech. Bumi malam hari NASA. Foto sampul Orren Jack Turner, Library of Congress, 1947. Detail berkas dan lisensi di JSON.

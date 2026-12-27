@@ -1,3 +1,4 @@
+import {Waktu} from './Waktu';
 // Video regular 16:9 gaya dokumenter (Kokoh Klepon): cuplikan asli, peta, dan grafik penjelas buatan sendiri yang dibahas narator.
 // Waktu tiap adegan sudah dihitung scripts/siapkan_dokumenter.py dari waktu kata di audio, komponen ini tinggal menggambar.
 import React from 'react';
@@ -250,7 +251,7 @@ const DuaNama: React.FC<G> = ({t, mode = '', tanda = [0.4, 1.2, 2.4]}) => {
   );
 };
 
-const GRAFIS: Record<string, React.FC<G>> = {petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama, ...GRAFIS_KUANTUM, ...GRAFIS_LAUT};
+const GRAFIS: Record<string, React.FC<G>> = {Waktu, petaJawa: PetaJawa, petaSamudra: PetaSamudra, arus: DiagramArus, angka: Angka, batang: Batang, warna: Warna, liniMasa: LiniMasa, lapisan: Lapisan, duaNama: DuaNama, ...GRAFIS_KUANTUM, ...GRAFIS_LAUT};
 
 /* ---------- lapisan gambar ---------- */
 const Lapis: React.FC<{s: Adegan; i: number; t: number}> = ({s, i, t}) => {
