@@ -276,3 +276,7 @@ Varian A/B dan jam tayang tetap. Sejak 052, teks pembuka tampil sejak bingkai pe
 ### Sampul hook Drack · 27 Des 2026
 
 54 JPG 1080×1920 memakai judul yang sama dengan hook layar. Untuk 28 video hasil render sebelumnya, scripts/drack_cover_keys.json mencatat pasangan kunci baru dan lama yang hanya berbeda pada thumbnail.big. Untuk 26 naskah lain, hanya kunci baru yang diterima. Sampul 052 ditujukan ke -qoLkl6UDFw tanpa mengubah jadwal.
+
+### Standar thumbnail reguler Kokoh Klepon · 27 Desember 2026
+
+Gunakan [panduan thumbnail reguler](CONTENT_GUIDE.md#thumbnail-video-reguler-kokoh-klepon) untuk episode berikutnya. Kelima sampul acuan 001–005 sudah diterima YouTube pada run 52105818321.

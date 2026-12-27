@@ -92,3 +92,19 @@ scripts/produce.sh content/<id>.json            # buat + upload
 scripts/produce.sh content/<id>.json --no-upload # buat saja
 ```
 Setelah render, cek 3–4 frame (`npx remotion still ... --frame=N`) bahwa teks tidak terpotong.
+
+## Thumbnail video reguler Kokoh Klepon
+
+Standar pilihan pemilik sejak 27 Desember 2026 untuk `content-kokoh-long/`. Shorts dan Drack tetap memakai gaya masing-masing.
+
+- Gunakan satu gambar dokumenter sinematik memenuhi bidang 16:9. Tempatkan satu subjek besar di kanan dan sisakan ruang gelap alami di kiri. Hindari panel solid, label kategori, logo tambahan dan teks kecil.
+- Tulis 2–5 kata dalam `thumbnail.big`. Pakai huruf kapital tebal dan padat, rata kiri, baris pertama putih dan baris kedua kuning terang. Pilih pertanyaan atau fakta yang dijawab video. Jaga sudut kanan bawah untuk label durasi.
+- Siapkan JPG final 1280 × 720 di `site/thumbs/<id>.jpg`. Tinjau pada lebar 190 piksel. Pastikan subjek mudah dikenali, teks utuh dan ilustrasi akurat. Untuk revisi, ganti JPG final juga.
+- `scripts/thumbnail.js` mengutamakan JPG final. Jika belum ada, template memakai gambar tanpa tulisan dari `thumbnail.image` atau gambar adegan pertama. Periksa komposisi sebelum unggah.
+
+Contoh yang disetujui pemilik
+- [Misteri Pantai Selatan: Nyi Roro Kidul dan Bahaya Arus Balik](site/thumbs/kokoh-long-001-pantai-selatan.jpg)
+- [5 Fakta Fisika Kuantum yang Sulit Dipercaya tapi Nyata](site/thumbs/kokoh-long-002-fisika-kuantum.jpg)
+- [Kawio Barat, Gunung Api Bawah Laut di Sulawesi Setinggi Semeru?](site/thumbs/kokoh-long-003-gunung-api-kawio-barat.jpg)
+- [Mesin Waktu Einstein: Bisakah Kita Pergi ke Masa Depan?](site/thumbs/kokoh-long-004-mesin-waktu.jpg)
+- [Jika Matahari Padam, Berapa Lama Sampai Bumi Gelap?](site/thumbs/kokoh-long-005-cahaya.jpg)
