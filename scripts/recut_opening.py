@@ -50,8 +50,8 @@ def build(k):
 [scene][1:v]overlay=0:0:eof_action=repeat[front];
 [0:v]trim=start_frame={round(cut*30)},setpts=PTS-STARTPTS,setsar=1[tail];
 [front][tail]concat=n=2:v=1:a=0[v];
-[2:a]loudnorm=I=-16:TP=-2:LRA=9,aresample=48000,aformat=channel_layouts=stereo,adelay=65:all=1,apad,atrim=duration={end},afade=t=out:st={end-.1}:d=.1[intro];
-[0:a]atrim=start={cut},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=.04[body];
+[2:a]loudnorm=I=-16:TP=-2:LRA=9,aresample=48000,aformat=channel_layouts=stereo,adelay=65:all=1,apad,atrim=duration={end},afade=t=out:st={end-.1}:d=0.1[intro];
+[0:a]atrim=start={cut},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04[body];
 [intro][body]concat=n=2:v=0:a=1[a]"""
     base=root/k
     movie=base.with_suffix('.mp4')
