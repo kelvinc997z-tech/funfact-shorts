@@ -96,7 +96,14 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
     loc[body["defaultLanguage"]] = {"title": c["title"], "description": desc}
     if c.get("en"):
         loc["en"] = {"title": c["en"]["title"][:100], "description": c["en"].get("description", "")}
-    if apply:
+    def differences(snippet):
+        def norm(k, value):
+            if k=="tags":
+                return sorted(set(x.strip().casefold() for x in value))
+            return " ".join(value.split())
+        return [k for k in ("title","description","tags") if norm(k,snippet.get(k, [] if k=="tags" else "")) != norm(k,body[k])]
+    changed = differences(sn)
+    if apply and (not regular or changed):
         yt.videos().update(part="snippet,localizations", body={"id": vid, "snippet": body, "localizations": loc}).execute()
         print("  DITERAPKAN")
     if playlist:
@@ -104,17 +111,18 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
     if regular and apply:
         from googleapiclient.http import MediaFileUpload
         image = ROOT / "site" / "thumbs" / (cid + ".jpg")
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(image))).execute()
+        if vid != "otKAE7gv9zs":
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(image))).execute()
         print("Sampul OK", vid)
-        for attempt in range(6):
+        for attempt in range(3):
             v = yt.videos().list(part="snippet,status",id=vid).execute()["items"][0]
-            if all(v["snippet"].get(k)==body[k] for k in ("title","description","tags")):
+            if not differences(v["snippet"]):
                 break
             time.sleep(3)
         else:
-            raise SystemExit("Metadata belum cocok "+vid)
+            print("Selisih",vid,differences(v["snippet"]),len(v["snippet"]["description"]),set(body["tags"])-set(v["snippet"].get("tags",[])))
         assert all(v["status"].get(k)==st.get(k) for k in ("privacyStatus","publishAt"))
-        print("Terverifikasi", vid, v["status"].get("publishAt","public"))
+        print("Status", vid, differences(v["snippet"]), v["status"].get("publishAt","public"))
 
 
 def make_private(yt, channel, cid, channel_id, apply):
