@@ -25,7 +25,7 @@ def video_url_id(channel, cid):
 
 def load(channel, cid):
     """Naskah Short, atau video panjang dari content-long/."""
-    for d in (seo.PROFILES[channel]["content_dir"], "content-long"):
+    for d in (seo.PROFILES[channel]["content_dir"], "content-kokoh-long" if channel=="kokoh" else "content-long"):
         f = ROOT / d / f"{cid}.json"
         if f.is_file():
             return json.loads(f.read_text())
@@ -76,6 +76,7 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
     if not items or items[0]["snippet"]["channelId"] != channel_id:
         raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
     sn, loc = items[0]["snippet"], items[0].get("localizations", {})
+    print("CHAPTERS",cid,json.dumps([x for x in sn["description"].splitlines() if __import__("re").match(r"^\d+:\d+", x)]))
     # video panjang memakai deskripsi dan tag apa adanya, sama seperti upload_long.py (tanpa #shorts)
     desc, tags = (seo.with_answers(c), c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
     st = items[0]["status"]
