@@ -2,6 +2,7 @@
 Pakai: python scripts/seo_apply.py --channel drack [--ids drack-049-...,drack-050-...] [--teks-channel] [--playlist] [--apply]
 Judul, deskripsi, tag, dan terjemahan diambil dari content JSON; teks channel dari branding/<nama>/channel.json."""
 import argparse
+import re
 import json
 import time
 from pathlib import Path
@@ -76,11 +77,16 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
     if not items or items[0]["snippet"]["channelId"] != channel_id:
         raise SystemExit(f"{cid} ({vid}) tidak ditemukan di channel ini.")
     sn, loc = items[0]["snippet"], items[0].get("localizations", {})
-    print("CHAPTERS",cid,json.dumps([x for x in sn["description"].splitlines() if __import__("re").match(r"^\d+:\d+", x)]))
     # video panjang memakai deskripsi dan tag apa adanya, sama seperti upload_long.py (tanpa #shorts)
     desc, tags = (seo.with_answers(c), c["tags"]) if c.get("format") == "long" else seo.enrich(c, yt)
     st = items[0]["status"]
     print(f"== {cid} {vid} ({st['privacyStatus']}{', tayang ' + st['publishAt'] if st.get('publishAt') else ''})")
+    regular = channel == "kokoh" and cid.startswith("kokoh-long-")
+    if regular:
+        chapters = re.findall(r"^\d+:\d+.*", sn["description"], re.M)
+        if "{{BAB}}" in desc or any(line not in desc for line in chapters):
+            raise SystemExit("Periksa bab video sebelum menerapkan metadata.")
+        print("Bab dipertahankan", len(chapters))
     show("judul", sn["title"], c["title"])
     show("deskripsi", f"{len(sn.get('description', ''))} karakter", f"{len(desc)} karakter")
     show("tag", sorted(sn.get("tags", [])), sorted(tags))
@@ -95,6 +101,20 @@ def update_video(yt, channel, cid, channel_id, apply, playlist=False):
         print("  DITERAPKAN")
     if playlist:
         add_to_playlist(yt, c, vid, apply)
+    if regular and apply:
+        from googleapiclient.http import MediaFileUpload
+        image = ROOT / "site" / "thumbs" / (cid + ".jpg")
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(image))).execute()
+        print("Sampul OK", vid)
+        for attempt in range(6):
+            v = yt.videos().list(part="snippet,status",id=vid).execute()["items"][0]
+            if all(v["snippet"].get(k)==body[k] for k in ("title","description","tags")):
+                break
+            time.sleep(3)
+        else:
+            raise SystemExit("Metadata belum cocok "+vid)
+        assert all(v["status"].get(k)==st.get(k) for k in ("privacyStatus","publishAt"))
+        print("Terverifikasi", vid, v["status"].get("publishAt","public"))
 
 
 def make_private(yt, channel, cid, channel_id, apply):
