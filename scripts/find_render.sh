@@ -16,10 +16,12 @@ KEY=$(python3 scripts/render_key.py "$WANT") || { echo 0; exit 0; }
 # hanya artifact dari repo ini sendiri (bukan dari fork), yang terbaru dulu
 URLS=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$ID&per_page=20" \
   --jq '[.artifacts[]|select(.expired==false and .workflow_run.head_repository_id==.workflow_run.repository_id)][0:3][].archive_download_url' 2>/dev/null) || { echo 0; exit 0; }
+# Hanya terima render lama jika perubahan persis revisi sampul yang tercatat.
+LEGACY=$(jq -r --arg id "$ID" --arg key "$KEY" '.[$id] | select(.[0] == $key) | .[1] // empty' scripts/drack_cover_keys.json)
 for U in $URLS; do
   rm -rf "$TMP/a"; mkdir "$TMP/a"
   gh api "$U" > "$TMP/a.zip" 2>/dev/null && unzip -qo "$TMP/a.zip" -d "$TMP/a" || continue
-  if [[ -s "$TMP/a/$ID.mp4" && -s "$TMP/a/$ID.jpg" && "$(cat "$TMP/a/$ID.render-key" 2>/dev/null)" == "$KEY" ]] \
+  if [[ -s "$TMP/a/$ID.mp4" && -s "$TMP/a/$ID.jpg" && -s "$TMP/a/$ID.render-key" && ( "$(cat "$TMP/a/$ID.render-key")" == "$KEY" || ( -n "$LEGACY" && "$(cat "$TMP/a/$ID.render-key")" == "$LEGACY" ) ) ]] \
     && jq -e 'all(.segments[]; ((.shots//[])|length) == ((.shotFiles//[])|length))' "$TMP/a/$ID.props.json" >/dev/null 2>&1; then  # semua gambar lengkap
     cp "$TMP/a/$ID".* out/ && { echo "Hasil render siap pakai ditemukan untuk $ID." >&2; echo 1; exit 0; }
   fi

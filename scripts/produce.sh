@@ -55,6 +55,12 @@ if [[ "${2:-}" != "--no-upload" ]]; then
     && [[ "$(jq -r --arg i "$ID" '.[$i] // empty' site/thumbs/kunci.json 2>/dev/null)" == "$(cat "out/$ID.render-key")" ]]; then
     cp "site/thumbs/$ID.jpg" "out/$ID.jpg"; echo "Thumbnail dari site/thumbs dipakai."
   fi
+  # Gunakan JPG hook pada render baru maupun arsip sebelum revisi sampul.
+  if [[ -s "out/$ID.render-key" ]] && jq -e --arg id "$ID" --arg key "$(cat "out/$ID.render-key")" '.[$id] // [] | index($key) != null' scripts/drack_cover_keys.json >/dev/null; then
+    for cover in "site/covers/$ID.jpg" "site/thumbs/$ID.jpg"; do
+      if [[ -s "$cover" ]]; then cp "$cover" "out/$ID.jpg"; break; fi
+    done
+  fi
   ARGS=(--title "$(jq -r .title "$C")" --description "$(jq -r .description "$C")" --tags "$(jq -r '.tags|join(",")' "$C")" --category 24 --privacy public --thumbnail "../out/$ID.jpg" --content "../$C" --playlist "$(jq -r '.playlist // "Fakta Seram"' "$C")")
   if [[ -f "public/$ID/props.json" ]]; then ARGS+=(--props "../public/$ID/props.json")
   elif [[ -f "out/$ID.props.json" ]]; then ARGS+=(--props "../out/$ID.props.json"); fi

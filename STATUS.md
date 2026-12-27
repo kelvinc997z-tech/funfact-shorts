@@ -272,3 +272,7 @@ Judul, deskripsi, tautan terkait, tag, sampul dan playlist Misteri Alam / Mister
 Daftar narasi dan teks layar ada di [rundown pembuka](docs/naskah/hook-drack-27-des.md). Dari 54 episode, 26 belum bertanggal dan menunggu render rutin. Sebanyak 27 memiliki hasil render untuk antrean mendatang. Episode 052 pengganti https://youtube.com/shorts/-qoLkl6UDFw terjadwal 27 Des pukul 17.40 WIB, unggahan sebelumnya privat tanpa jadwal (verifikasi 52091400476). Jangan unggah ulang. Alur unggah rutin di main tetap sama.
 
 Varian A/B dan jam tayang tetap. Sejak 052, teks pembuka tampil sejak bingkai pertama dan musik masuk setelah pembuka pada hasil suntingan ini. Pisahkan periode sebelum dan sesudah perubahan saat membaca rasio ditonton vs dilewati serta retensi.
+
+### Sampul hook Drack · 27 Des 2026
+
+54 JPG 1080×1920 memakai judul yang sama dengan hook layar. Untuk 28 video hasil render sebelumnya, scripts/drack_cover_keys.json mencatat pasangan kunci baru dan lama yang hanya berbeda pada thumbnail.big. Untuk 26 naskah lain, hanya kunci baru yang diterima. Sampul 052 ditujukan ke -qoLkl6UDFw tanpa mengubah jadwal.
