@@ -1,0 +1,206 @@
+{
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffcf7a",
+      "voice": {
+        "id": "DxHSoSfqjcPfPbzWJ8Va",
+        "nama": "Vik",
+        "speed": 0.98,
+        "stability": 0.5,
+        "style": 0.3
+      }
+    }
+  },
+  "brand": "KOKOH KLEPON",
+  "style": "film",
+  "theme": {
+    "bg1": "#04141a",
+    "bg2": "#0b3a47",
+    "accent": "#36d6b0",
+    "hl": "#8ff0d8"
+  },
+  "mood": "dokumenter",
+  "format": "long",
+  "endcard": {
+    "title": "Kokoh Klepon",
+    "sub": "Misteri yang dibedah sampai tuntas"
+  },
+  "channel": "kokoh",
+  "komposisi": "Dokumenter",
+  "id": "kokoh-long-004-mesin-waktu",
+  "title": "Mesin Waktu Einstein: Kenapa Kembar Bisa Beda Umur 4 Tahun?",
+  "approved": true,
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Kamu dan saudara kembarmu lahir beda lima menit. Setelah satu perjalanan, kalian bisa beda umur empat tahun. Kok bisa?",
+      "bab": "Dua ulang tahun"
+    },
+    {
+      "speaker": "n",
+      "say": "Hari ini kalian genap dua puluh tahun. Tiup lilin, potong kue, lalu foto berdua."
+    },
+    {
+      "speaker": "n",
+      "say": "Habis itu, kamu naik pesawat antariksa. Saudaramu tetap di Bumi. Kalian sepakat, setiap ulang tahun, masing-masing akan mengambil satu foto."
+    },
+    {
+      "speaker": "n",
+      "say": "Saat pulang, kamu punya enam foto baru. Saudaramu punya sepuluh. Ke mana hilangnya empat tahun itu?"
+    },
+    {
+      "speaker": "n",
+      "say": "Jawabannya ada di teori relativitas khusus Einstein. Kita mulai dari sebuah jam sederhana.",
+      "bab": "Jam dari cahaya"
+    },
+    {
+      "speaker": "n",
+      "say": "Pasang dua cermin di pesawat. Satu di lantai, satu di langit-langit. Pantulkan cahaya di antara keduanya."
+    },
+    {
+      "speaker": "n",
+      "say": "Setiap kali cahaya kembali ke cermin bawah, jam kita berdetak satu kali. Dari kursimu di pesawat, cahaya itu cuma naik, lalu turun."
+    },
+    {
+      "speaker": "n",
+      "say": "Dari Bumi, saudaramu melihat pesawat melaju ke kanan. Selama cahaya naik, cermin atas ikut bergeser."
+    },
+    {
+      "speaker": "n",
+      "say": "Akibatnya, jalur cahaya jadi miring. Coba bandingkan. Mana yang lebih panjang?"
+    },
+    {
+      "speaker": "n",
+      "say": "Anehnya, kalian berdua mengukur laju cahaya yang sama di ruang hampa. Sekitar tiga ratus ribu kilometer per detik."
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau jalurnya lebih panjang dan lajunya sama, perjalanannya perlu waktu lebih lama. Jadi menurut saudaramu, satu detak jam di pesawat makan waktu lebih lama."
+    },
+    {
+      "speaker": "n",
+      "say": "Apa kamu merasa jadi lambat? Coba kedipkan mata. Biasa saja, kan? Begitu juga detak jantungmu.",
+      "bab": "Empat tahun yang hilang"
+    },
+    {
+      "speaker": "n",
+      "say": "Efek ini namanya dilatasi waktu. Sekarang, kita kasih angka. Anggap pesawatmu bisa melaju delapan puluh persen dari kecepatan cahaya. Kita abaikan waktu untuk mempercepat dan berbalik."
+    },
+    {
+      "speaker": "n",
+      "say": "Menurut jam di Bumi, perjalanan pergi memakan waktu lima tahun. Perjalanan pulang juga lima tahun. Tapi jam di pesawat mencatat tiga tahun untuk setiap arah."
+    },
+    {
+      "speaker": "n",
+      "say": "Tunggu dulu. Dari pesawat, bukannya Bumi juga kelihatan bergerak menjauh? Kalau begitu, kenapa kamu yang lebih muda?"
+    },
+    {
+      "speaker": "n",
+      "say": "Bedanya ada di putaran balik. Untuk pulang, kamu harus berganti arah. Akibatnya, cara kamu menentukan jam berapa sekarang di Bumi yang jauh itu ikut berubah."
+    },
+    {
+      "speaker": "n",
+      "say": "Saudaramu tidak ikut berbalik. Begitu kalian berdiri berdampingan lagi, hasilnya jelas. Kamu berumur dua puluh enam. Saudaramu sudah tiga puluh."
+    },
+    {
+      "speaker": "n",
+      "say": "Pesawat secepat itu belum ada. Tapi ada percobaan lain. Cukup naik satu anak tangga, dengan dua jam yang luar biasa teliti.",
+      "bab": "Jam di tangga"
+    },
+    {
+      "speaker": "n",
+      "say": "Dalam relativitas umum Einstein, gravitasi juga berpengaruh. Di dekat permukaan Bumi, jam yang posisinya lebih tinggi berdetak sedikit lebih cepat dibanding jam di bawahnya."
+    },
+    {
+      "speaker": "n",
+      "say": "Tahun dua ribu sepuluh, peneliti di Amerika membandingkan dua jam atom. Salah satunya dinaikkan sekitar tiga puluh tiga sentimeter. Selisih detaknya bisa diukur."
+    },
+    {
+      "speaker": "n",
+      "say": "Sekarang kita naik ribuan kilometer, ke tempat satelit navigasi mengorbit.",
+      "bab": "Jam di langit"
+    },
+    {
+      "speaker": "n",
+      "say": "Jam satelit navigasi Amerika mengalami dua efek sekaligus. Geraknya yang cepat membuat jam itu tertinggal sekitar tujuh mikrodetik per hari dibanding jam di Bumi."
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi karena letaknya jauh lebih tinggi, efek gravitasi membuatnya maju sekitar empat puluh lima mikrodetik. Hasil akhirnya, jam itu akan maju sekitar tiga puluh delapan mikrodetik setiap hari tanpa koreksi."
+    },
+    {
+      "speaker": "n",
+      "say": "Satu mikrodetik itu sepersejuta detik. Dalam waktu sesingkat itu, sinyal radio bisa menempuh tiga ratus meter. Bayangkan kalau jam navigasimu meleset."
+    },
+    {
+      "speaker": "n",
+      "say": "Sekarang, kamu sudah sampai di masa depan saudaramu. Tapi bisakah kamu kembali ke pesta ulang tahun yang terlewat?",
+      "bab": "Tiket pulang"
+    },
+    {
+      "speaker": "n",
+      "say": "Mungkin kamu pernah dengar soal lubang cacing. Bayangkan dua titik berjauhan pada selembar kertas. Lipat kertasnya, dan kedua titik itu bisa berdekatan."
+    },
+    {
+      "speaker": "n",
+      "say": "Itu cara sederhana untuk membayangkan jalan pintas. Sampai sekarang, belum ada bukti bahwa terowongan seperti itu bisa dilalui manusia, apalagi dipakai untuk kembali ke masa lalu."
+    },
+    {
+      "speaker": "n",
+      "say": "Empat tahun itu tidak hilang. Saudaramu menjalani sepuluh tahun. Kamu menjalani enam."
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau tiket ke masa depan itu ada, tapi kamu tak bisa kembali ke hari ini, kamu mau berangkat? Tulis jawabanmu di komentar. Sampai ketemu lagi di Kokoh Klepon.",
+      "endcard": true
+    }
+  ],
+  "series": "Misteri Sains",
+  "kind": "fakta",
+  "hook": "BEDA UMUR EMPAT TAHUN",
+  "description": "Kalau kamu bepergian selama 6 tahun, bagaimana mungkin saudara kembarmu mengalami 10 tahun? Ikuti dua jam dari dalam pesawat sampai ke orbit Bumi untuk memahami teori relativitas Einstein dan batas perjalanan waktu.\n\n00:00 Dua ulang tahun\n00:34 Jam dari cahaya\n01:38 Empat tahun yang hilang\n02:47 Jam di tangga\n03:22 Jam di langit\n04:05 Tiket pulang\n\nSimulasi perjalanan kembar mengabaikan waktu percepatan dan putar balik. Selisih detak pada ilustrasi jam diperbesar agar terlihat.\n\nBacaan\nNASA https://spaceplace.nasa.gov/time-travel/en/\nNIST https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\nOhio State University https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\n\nVisual NASA, NASA/JPL-Caltech, dan ilustrasi Kokoh Klepon. Foto sampul Orren Jack Turner, 1947, Library of Congress. Narasi sintetis Vik.\n\n#MesinWaktu #Relativitas #KokohKlepon",
+  "tags": [
+    "mesin waktu",
+    "Albert Einstein",
+    "relativitas khusus",
+    "paradoks kembar",
+    "dilatasi waktu",
+    "perjalanan waktu",
+    "sains Indonesia",
+    "Kokoh Klepon"
+  ],
+  "thumbnail": {
+    "top": "EINSTEIN",
+    "big": "MESIN WAKTU ITU NYATA?",
+    "topUkuran": 50,
+    "image": "../Waktu/portrait.jpg"
+  },
+  "sumber_klip": {
+    "malam": {
+      "url": "https://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~medium.mp4",
+      "sha256": "7e7836a0c748902c82a9e7ec3e14a5ad852d2c93feb002e1c93779f396239ea8",
+      "kredit": "NASA",
+      "lisensi": "Karya pemerintah AS, domain publik"
+    },
+    "jamluar": {
+      "url": "https://images-assets.nasa.gov/video/JPL-20190610-TECHf-0001-Time%20Flies%20Deep%20Space%20Atomic%20Clock/JPL-20190610-TECHf-0001-Time%20Flies%20Deep%20Space%20Atomic%20Clock~large.mp4",
+      "sha256": "664f6a60c8448ad24c3b5d14c43b87884597452691cb969b0fd4ca3003e87140",
+      "kredit": "NASA/JPL-Caltech",
+      "lisensi": "Karya pemerintah AS, domain publik"
+    },
+    "satelit": {
+      "url": "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel%206%20Animation%20Reel%20UHD%20YT/JPL-20200929-SENT6f-0001-Sentinel%206%20Animation%20Reel%20UHD%20YT~medium.mp4",
+      "sha256": "ff0e603045c859a5f08ee07df2b15a4cb30a32b8996b8d0d143ea73be74261ea",
+      "kredit": "NASA/JPL-Caltech",
+      "lisensi": "Karya pemerintah AS, domain publik"
+    },
+    "einstein": {
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b46000/3b46000/3b46036u.tif",
+      "sha256": "b3608507235ef88eadb7458f26839142d683d582d06635235769326449f950df",
+      "kredit": "Foto: Orren Jack Turner, 1947. Library of Congress",
+      "lisensi": "Domain publik",
+      "potong": "format=rgb24,crop=4480:3700:60:200,scale=-2:1296,pad=2304:1296:(ow-iw)/2:0:color=0x04141a"
+    }
+  }
+}

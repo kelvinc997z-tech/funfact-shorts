@@ -257,3 +257,6 @@ Pengguna minta 24 Des: satu video regular 2 menit per minggu, khusus Drack (meng
 ## 7. Kuota YouTube API
 
 Sekitar 1.600 unit per upload (upload video 1.600 unit). Kuota harian default 10.000 unit per project, jadi hindari upload ulang dan tes `upload=true` yang tidak perlu. Tes render pakai `upload=false`.
+
+## Kokoh 004 • Mesin Waktu Einstein
+Tayang publik 27 Desember 2026 pukul 10.20 WIB atas permintaan pemilik. https://youtu.be/R0KWjd80q-g • 5 menit, Vik, sampul dan subtitle Indonesia berhasil. Run 52049835205 mengonfirmasi public processed succeeded. Jadwal reguler dan Shorts tetap. Sumber di production/kokoh-mesin-waktu-004 dan hasil akhir di release/kokoh-waktu-004.
