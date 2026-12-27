@@ -60,4 +60,4 @@ jobs:
           [ "$TEKS" = true ] && ARGS+=(--teks-channel)
           [ "$PLAYLIST" = true ] && ARGS+=(--playlist)
           [ "$APPLY" = true ] && ARGS+=(--apply)
-          python scripts/seo_apply.py "${ARGS[@]}"
+          python scripts/apply_k5.py
