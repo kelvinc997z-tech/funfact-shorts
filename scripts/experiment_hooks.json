@@ -159,7 +159,7 @@
   ],
   "drack-052-adil-memberi-hadiah-anak": [
     [
-      "Pernah bingung membagi hadiah anak?",
+      "Bolehkah cuma satu anak diberi hadiah?",
       "a single wrapped gift box on a wooden bench beside a sunny window, no people"
     ],
     [
@@ -173,13 +173,13 @@
       "two cups of tea on opposite sides of a small table, no visible faces"
     ],
     [
-      "Handuk basah tergeletak lagi di kasur.",
+      "Handuk basah di kasur. Lagi.",
       "a damp towel left on a neatly made bed, morning light, no visible faces"
     ]
   ],
   "drack-054-tangis-bayi-saat-salat": [
     [
-      "Pernah merasa bersalah saat anakmu menangis di masjid?",
+      "Kenapa Nabi memperpendek salat saat bayi menangis?",
       "empty mosque prayer hall, tiny shoes near the entrance, no visible faces"
     ],
     [
@@ -193,13 +193,13 @@
       "an old family house with one lit window at dusk, no visible faces"
     ],
     [
-      "Telepon dari ibu kembali diabaikan.",
+      "Ibu menelepon. Lagi-lagi, kita abaikan.",
       "a phone glowing unanswered on a dark bedside table, blank screen, no visible faces"
     ]
   ],
   "drack-056-pasangan-tempat-tenang": [
     [
-      "Siapa yang membuat rumahmu terasa tenang?",
+      "Apa yang membuatmu tenang saat pulang?",
       "a small house with warm lit windows in evening rain, no visible faces"
     ],
     [
@@ -213,7 +213,7 @@
       "an old armchair by a window with a knitted blanket, no visible faces"
     ],
     [
-      "Ibu menanyakan hal yang sama lagi.",
+      "Ibu bertanya lagi. Kita menjawab, ah.",
       "an old teapot and two cups on a kitchen table, one chair pulled out, no visible faces"
     ]
   ],
@@ -226,20 +226,20 @@
     ["Langit menyala. Sebentar lagi guntur.", "giant bright lightning bolt splitting the black sky above a kampung with clay tile roofs, no people"]
   ],
   "drack-060-amalan-kecil-rutin": [
-    ["Kenapa target awal tahun sering gagal?", "an open blank notebook and a pen on a wooden desk, morning light, no people"],
+    ["Kenapa baru mulai sudah ingin menyerah?", "an open blank notebook and a pen on a wooden desk, morning light, no people"],
     ["Baru tanggal tiga, targetmu sudah bolong.", "a paper wall calendar beside a dusty closed notebook, no people"]
   ],
   "drack-061-dua-nikmat-tertipu": [
     ["Berapa jam kamu habiskan di layar hari ini?", "a glowing smartphone lying on a dark bedside table at night, no people"],
-    ["Lima menit saja. Ternyata sudah tengah malam.", "a glowing smartphone beside an alarm clock on a dark bedside table, no people"]
+    ["Niatnya lima menit. Ternyata sudah tengah malam.", "a glowing smartphone beside an alarm clock on a dark bedside table, no people"]
   ],
   "drack-062-bacaan-sebelum-tidur": [
-    ["Apa yang dibaca Nabi ﷺ sebelum tidur?", "a neat simple bed in a dim room with moonlight through the window, no people"],
+    ["Surah apa yang Nabi baca sebelum tidur?", "a neat simple bed in a dim room with moonlight through the window, no people"],
     ["Lampu sudah mati, pikiranmu masih ramai.", "a dark bedroom with thin moonlight across an empty bed, no people"]
   ],
   "drack-063-bangun-pagi-tiga-ikatan": [
     ["Kenapa bangun pagi terasa begitu berat?", "an old alarm clock on a bedside table before dawn, no people"],
-    ["Alarm berbunyi. Kamu tunda lagi.", "a ringing alarm clock beside a rumpled empty bed before dawn, no people"]
+    ["Alarm berbunyi. Jari menekan tunda lagi.", "a ringing alarm clock beside a rumpled empty bed before dawn, no people"]
   ],
   "drack-064-tidak-mencela-makanan": [
     ["Masakan di rumah hari ini keasinan?", "a steaming pot of soup on a wooden kitchen table, no people"],
