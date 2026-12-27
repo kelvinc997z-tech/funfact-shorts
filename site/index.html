@@ -942,7 +942,7 @@ function Activity(){
   const rows=Object.entries(VID).filter(([i,x])=>x.p==="public"&&docs[x.sid]).sort((a,b)=>new Date(b[1].at)-new Date(a[1].at)).slice(0,6);
   return RE("section",{className:"card c4 rise act",style:{"--i":4}},RE(Hd,{t:"Aktivitas terbaru",s:"Video yang baru tayang"}),
     !rows.length?RE("div",{className:"empty"},"Belum ada video tayang."):
-    RE("div",{className:"feed"},rows.map(([id,x])=>{const d=docs[x.sid];return RE("a",{key:id,className:"fi",href:"https://youtube.com/shorts/"+id,target:"_blank",rel:"noopener"},
+    RE("div",{className:"feed"},rows.map(([id,x])=>{const d=docs[x.sid];return RE("a",{key:id,className:"fi",href:youtubeLink(d,id),target:"_blank",rel:"noopener"},
       RE("img",{src:YTI(id),alt:"",loading:"lazy"}),
       RE("div",{className:"ft"},RE("b",null,clean(d.title)),RE("span",null,NAME[d.channel]+" · "+fmt(x.v)+" tayangan")),
       RE("em",null,agoTxt(x.at)))})));
@@ -951,7 +951,7 @@ function TopPosts(){
   const rows=Object.entries(VID).filter(([i,x])=>x.p==="public"&&docs[x.sid]).sort((a,b)=>b[1].v-a[1].v).slice(0,6);
   return RE("section",{className:"card c8 rise",style:{"--i":5}},RE(Hd,{t:"Video berkinerja terbaik",s:"Diurutkan dari tayangan terbanyak"}),
     !rows.length?RE("div",{className:"empty"},"Belum ada data."):
-    RE("div",{className:"tp"},rows.map(([id,x])=>{const d=docs[x.sid],w=wibStr(x.at);return RE("a",{key:id,className:"tpi",href:"https://youtube.com/shorts/"+id,target:"_blank",rel:"noopener",title:clean(d.title)},
+    RE("div",{className:"tp"},rows.map(([id,x])=>{const d=docs[x.sid],w=wibStr(x.at);return RE("a",{key:id,className:"tpi",href:youtubeLink(d,id),target:"_blank",rel:"noopener",title:clean(d.title)},
       RE("div",{className:"tpimg"},RE("img",{src:YTI(id),alt:"",loading:"lazy"}),RE("span",{className:"tpv"},fmt(x.v)+" tayangan")),
       RE("div",{className:"tpm"},RE("div",null,RE("b",null,clean(d.title)),RE("span",null,w.getUTCDate()+" "+MON[w.getUTCMonth()]+" · "+x.l+" suka")),RE("i",{className:"arw"},"↗")))})));
 }
@@ -1131,10 +1131,15 @@ function renderKeputusan(v){
 /* ---- naskah ---- */
 function vidOf(d){const e=Object.entries(VID).find(([k,x])=>x.sid===d.id);return e?Object.assign({id:e[0]},e[1]):null}
 function igMedia(d){if(!IGL||!IGL.media||!d.caption)return null;const k=d.caption.split("\n")[0].slice(0,90);return IGL.media.find(m=>m.cap===k)||null}
+function youtubeLink(d,id){
+  const regular=d&&(d.flags||[]).some(f=>f.includes("16:9"));
+  return "https://www.youtube.com/"+(regular?"watch?v=":"shorts/")+id;
+}
+function scheduledVideo(x){return !!(x&&x.p==="private"&&Date.parse(x.at)>Date.now())}
 function postLink(d){
   const m=MARKS[d.id];if(m&&m.url)return m.url;
   if(d.channel==="ig"){const g=igMedia(d);return g?g.url:d.permalink||null}
-  const x=vidOf(d);return x?"https://www.youtube.com/shorts/"+x.id:null;
+  const x=vidOf(d);return x?youtubeLink(d,x.id):null;
 }
 function isLive(d){
   if(!d)return false;if(MARKS[d.id])return true;
@@ -1174,7 +1179,7 @@ function metrics(d){
   const x=vidOf(d),box=el("div","tiles");
   if(d.channel==="ig")return box;
   if(!x){box.append(el("p","hint","Statistik video belum tersedia (diperbarui tiap jam)."));return box}
-  const sched=x.p==="private"&&x.at&&new Date(x.at)>new Date();
+  const sched=scheduledVideo(x);
   [[fmt(x.v),"Tayangan"],[fmt(x.l),"Suka"],[fmt(x.c),"Komentar"],[dur(x.dur)||"-","Durasi"]].forEach(([n,l])=>{const t=el("div","tile");t.append(el("b",null,n),el("span",null,l));box.append(t)});
   const st=sched?"Terjadwal, tayang "+whenTxt(x.at):x.p==="public"?"Publik, sejak "+whenTxt(x.at):x.p==="private"?"Privat":"Tidak publik";
   const t=el("div","tile wide");t.append(el("b",null,st),el("span",null,"Status di YouTube"));box.append(t);
@@ -1365,7 +1370,7 @@ function renderTayang(v,live){
       const tr=el("tr"),a=el("td","t",d.title);tr.append(a);
       const cc=el("td"),dt=el("span","dot");dt.style.setProperty("--c","var(--"+d.channel+")");cc.append(dt,document.createTextNode(NAME[d.channel]));tr.append(cc);
       tr.append(el("td",null,x.at&&new Date(x.at)>new Date()?whenTxt(x.at):"Belum dijadwalkan"));
-      const st=el("td"),p=el("span","pill "+(x.p==="private"?"p-warn":"p-mute"),x.p==="private"?"Privat":"Tidak publik");st.append(p);tr.append(st);
+      const st=el("td"),p=el("span","pill "+(x.p==="private"?"p-warn":"p-mute"),scheduledVideo(x)?"Terjadwal":x.p==="private"?"Privat":"Tidak publik");st.append(p);tr.append(st);
       const ac=el("td"),op=el("button","btn","Lihat detail");op.onclick=()=>{sel=d.id;render();window.scrollTo({top:0,behavior:"smooth"})};ac.append(op);tr.append(ac);tb.append(tr);
     });
     igShown.forEach(x=>{
