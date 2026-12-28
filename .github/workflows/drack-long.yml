@@ -94,8 +94,11 @@ jobs:
           if [[ "$ID" == kokoh-long-* ]]; then C="content-kokoh-long/$ID.json"; REC=uploaded; CH=kokoh; fi
           printf 'C=%s\nREC=%s\nCH=%s\n' "$C" "$REC" "$CH" >> "$GITHUB_ENV"
           jq -e '.approved == true and .percobaan != true' "$C" >/dev/null || { echo "::error::Naskah belum disetujui tayang"; exit 1; }
-          [ ! -e "$REC/$ID.txt" ] || { echo "::error::$ID sudah pernah diunggah"; cat "$REC/$ID.txt"; exit 1; }
-          if grep -l "^tayang ${PUBLISH_AT% *} " "$REC"/*.txt; then echo "::error::Sudah ada video regular di tanggal itu"; exit 1; fi
+          [ "$ID" = kokoh-long-006-batas-ai ] || exit 1
+          [ "$(head -1 "$REC/$ID.txt")" = "https://youtu.be/pXWklQtVruA" ] || { echo "::error::Tautan versi lama berubah"; exit 1; }
+          if grep -l "^tayang ${PUBLISH_AT% *} " "$REC"/*.txt | grep -Fxv "$REC/$ID.txt"; then
+            echo "::error::Slot sudah diisi video lain"; exit 1
+          fi
           [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq .path)" = ".github/workflows/drack-long.yml" ] || { echo "::error::run_id bukan render video regular"; exit 1; }
           mkdir -p out && gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n "$ID" -D out
           [ "$(cat "out/$ID.render-key")" = "$(python3 scripts/render_key.py "$C")" ] || { echo "::error::Naskah berubah sejak dirender"; exit 1; }
@@ -120,6 +123,15 @@ jobs:
             mkdir -p "public/$ID" && cp "out/$ID.props.json" "public/$ID/props.json"
             python scripts/siapkan_dokumenter.py bab "$C"; PAKET="out/$ID.unggah.json"
           fi
+          python - "$C" "out/$ID.props.json" "out/$ID.eleven.json" <<'PYCH'
+          import json, sys
+          c, timing = (json.load(open(path)) for path in sys.argv[1:3])
+          lines = [f"{int(t)//60:02d}:{int(t)%60:02d} {part['label']}" for t,part in zip(timing["chapters"],c["segments"])]
+          before, _, after = c["description"].partition("00:00")
+          c["description"] = before + "\n".join(lines) + "\n\nSumber:" + after.split("Sumber:",1)[1]
+          json.dump(c,open(sys.argv[3],"w"),ensure_ascii=False)
+          PYCH
+          PAKET="out/$ID.eleven.json"
           python -u scripts/upload_long.py "out/$ID.mp4" --channel "$CH" --content "$PAKET" --props "out/$ID.props.json" \
             --thumbnail "out/$ID.jpg" --publish-at "$ISO" 2>&1 | tee "out/$ID.upload.log"
       - name: Catat unggahan
