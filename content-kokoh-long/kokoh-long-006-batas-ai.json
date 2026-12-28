@@ -1,0 +1,75 @@
+{
+  "id": "kokoh-long-006-batas-ai",
+  "channel": "kokoh",
+  "brand": "KOKOH KLEPON",
+  "format": "long",
+  "kind": "sains",
+  "series": "Misteri Sains",
+  "approved": true,
+  "planned_at": "2026-12-29T10:00:00+07:00",
+  "title": "Ada Batas yang Tidak Bisa Ditembus AI",
+  "hook": "Satu pertanyaan yang tak selalu bisa dijawab",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Bayangkan kamu punya mesin yang bisa membaca program apa pun. Kamu bertanya, kalau program ini dijalankan, apakah ia akan berhenti? Kedengarannya seperti tugas yang cocok untuk komputer. Tapi justru di sinilah kita menemukan batas yang berlaku bahkan untuk mesin yang jauh lebih pintar dari komputer hari ini.",
+      "label": "Batas mesin dan AI"
+    },
+    {
+      "speaker": "n",
+      "say": "Ambil dua contoh. Program pertama menghitung dari satu sampai lima, lalu selesai. Program kedua terus menambah satu dan tidak punya perintah untuk berhenti. Yang pertama berhenti. Yang kedua terus berjalan. Untuk contoh sesederhana ini, jawabannya bisa kita lihat dari langkah-langkahnya.",
+      "label": "Berhenti atau terus?"
+    },
+    {
+      "speaker": "n",
+      "say": "Sekarang bayangkan program yang masih bekerja setelah satu jam. Apakah ia akan selesai satu detik lagi, atau berjalan selamanya? Melihatnya berjalan lebih lama hanya memberi tahu kita bahwa ia belum berhenti. Untuk program tertentu ada cara membuktikannya, tetapi menunggu saja bukan bukti.",
+      "label": "Menunggu bukan bukti"
+    },
+    {
+      "speaker": "n",
+      "say": "Alan Turing menunjukkan batas ini pada tahun seribu sembilan ratus tiga puluh enam. Dalam bentuk yang sekarang dikenal sebagai masalah penghentian, pertanyaannya begini. Bisakah kita membuat satu pemeriksa yang selalu selesai, dan selalu memberi jawaban benar untuk setiap program dan setiap masukan?",
+      "label": "Masalah penghentian"
+    },
+    {
+      "speaker": "n",
+      "say": "Untuk melihat kenapa jawabannya tidak, kita andaikan dulu pemeriksa sempurna itu ada. Kita berikan satu program beserta masukannya. Si pemeriksa berjanji selalu menjawab satu dari dua kemungkinan. Program itu akan berhenti, atau program itu akan berjalan tanpa henti.",
+      "label": "Bayangkan ada pemeriksa"
+    },
+    {
+      "speaker": "n",
+      "say": "Dengan pemeriksa itu, kita buat program baru yang sengaja melakukan kebalikan dari prediksinya. Ia menerima sebuah program, lalu meminta pemeriksa menilai apa yang terjadi jika program itu diberi kode dirinya sendiri. Kalau pemeriksa menjawab akan berhenti, program baru ini justru mengulang terus. Kalau jawabannya tidak akan berhenti, program baru ini langsung selesai.",
+      "label": "Buat program pembalik"
+    },
+    {
+      "speaker": "n",
+      "say": "Sekarang masukkan kode si pembalik ke dalam si pembalik sendiri. Kalau pemeriksa bilang pembalik akan berhenti, pembalik sengaja berjalan selamanya. Kalau pemeriksa bilang pembalik berjalan selamanya, ia justru berhenti. Kedua jawaban membuat prediksi pemeriksa salah. Artinya, pemeriksa yang selalu benar untuk semua kasus itu tidak mungkin ada.",
+      "label": "Uji dengan kodenya sendiri"
+    },
+    {
+      "speaker": "n",
+      "say": "AI tetap bisa membantu membaca kode, menemukan pola berulang, atau menyusun bukti bahwa program tertentu akan berhenti. Itu berguna. Yang melampaui batas tadi adalah janji untuk selalu memberi keputusan benar pada semua program, tanpa pengecualian. Komputer yang lebih cepat pun tetap menghadapi kontradiksi yang sama.",
+      "label": "Apa artinya buat AI?"
+    },
+    {
+      "speaker": "n",
+      "say": "Misalnya AI berkata, sepertinya proses ini akan selesai. Kamu bisa meminta alasan. Apakah ia hanya mengenali pola? Sudah menguji beberapa masukan? Atau bisa menunjukkan bahwa sebuah penghitung pasti mengecil sampai nol? Tiga jawaban itu punya kekuatan yang berbeda. Pengujian membantu, tapi beberapa contoh belum membuktikan semua kasus.",
+      "label": "Saat jawaban belum pasti"
+    },
+    {
+      "speaker": "n",
+      "say": "Batas ini juga berlaku untuk manusia yang mencoba menyusun metode langkah demi langkah yang selalu berhasil. Pelajarannya, ketika memakai AI, tanyakan apa yang bisa dibuktikan dan kapan jawabannya masih berupa dugaan. Sebab pertanyaan yang baik bukan cuma apakah mesin bisa menjawab, tapi juga apa dasar jawabannya. Sampai jumpa di Kokoh Klepon.",
+      "label": "Mesin punya batas"
+    }
+  ],
+  "tags": [
+    "batas AI",
+    "halting problem",
+    "Alan Turing",
+    "komputasi",
+    "Kokoh Klepon"
+  ],
+  "sources": [
+    "https://plato.stanford.edu/entries/turing-machine/#HalProEnt"
+  ],
+  "description": "Bisakah AI selalu tahu apakah sebuah program akan berhenti? Kokoh Klepon membahas masalah penghentian lewat contoh sederhana dan percobaan pikiran tentang program yang sengaja membalik prediksi.\n\n00:00 Batas mesin dan AI\n00:26 Berhenti atau terus?\n00:49 Menunggu bukan bukti\n01:12 Masalah penghentian\n01:35 Pemeriksa sempurna\n01:57 Program pembalik\n02:26 Uji dengan kodenya sendiri\n02:51 Apa artinya buat AI?\n03:14 Dugaan, pengujian, dan bukti\n03:40 Kesimpulan\n\nSumber: https://plato.stanford.edu/entries/turing-machine/"
+}
