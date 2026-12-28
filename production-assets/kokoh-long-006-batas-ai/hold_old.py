@@ -11,6 +11,7 @@ s=yt.videos().list(part="status,snippet",id=vid).execute()["items"][0]
 assert s["snippet"]["channelId"]==PROFILES["kokoh"]["channel_id"] and s["status"]["privacyStatus"]=="private"
 keep={k:v for k,v in s["status"].items() if k in ("privacyStatus","embeddable","license","publicStatsViewable","selfDeclaredMadeForKids","containsSyntheticMedia")}
 if s["status"].get("publishAt"):
+    yt.videos().update(part="status",body={"id":vid,"status":{**keep,"privacyStatus":"unlisted"}}).execute()
     yt.videos().update(part="status",body={"id":vid,"status":keep}).execute()
 s=yt.videos().list(part="status",id=vid).execute()["items"][0]["status"]
 assert s["privacyStatus"]=="private" and not s.get("publishAt")
