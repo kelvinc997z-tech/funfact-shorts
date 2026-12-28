@@ -46,13 +46,26 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-      - name: Kemas aset dokumenter yang sudah disetujui
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Siapkan dependensi
+        run: python -m pip install -q -r requirements.txt numpy scipy
+      - name: Tahan versi lama di YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python "production-assets/$ID/hold_old.py"
+      - name: Render dengan narator ElevenLabs Vik
+        env:
+          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           set -euo pipefail
-          mkdir -p out
-          cp "production-assets/$ID/"* out/
-          python3 scripts/render_key.py "content-kokoh-long/$ID.json" > "out/$ID.render-key"
-          sha256sum "out/$ID.mp4" "out/$ID.jpg"
+          python -u "production-assets/$ID/eleven_render.py"
+          cp "production-assets/$ID/$ID.jpg" "out/$ID.jpg"
+          python scripts/render_key.py "content-kokoh-long/$ID.json" > "out/$ID.render-key"
+          ffprobe -v error -show_entries stream=codec_name,width,height:format=duration -of compact "out/$ID.mp4"
       - uses: actions/upload-artifact@v4
         with:
           name: "${{ inputs.id }}"
