@@ -164,7 +164,17 @@
       "day": "2026-12-25",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "72": {
+          "age": 73.038,
+          "at": "2026-12-28T15:02:34.484077+00:00",
+          "metrics": {
+            "views": 48,
+            "likes": 0,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/vKV51hrkudk",
       "published": "2026-12-25T14:00:19+00:00",
       "on_time": true
@@ -259,7 +269,17 @@
       "day": "2026-12-27",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 25.042,
+          "at": "2026-12-28T15:02:34.484077+00:00",
+          "metrics": {
+            "views": 43,
+            "likes": 3,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/swedYjqPdnY",
       "published": "2026-12-27T14:00:04+00:00",
       "on_time": true
@@ -286,7 +306,10 @@
       "day": "2026-12-28",
       "channel": "kokoh",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/WaZZw_NtOE4",
+      "published": "2026-12-28T14:00:15+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-29",
