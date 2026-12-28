@@ -108,3 +108,7 @@ Contoh yang disetujui pemilik
 - [Kawio Barat, Gunung Api Bawah Laut di Sulawesi Setinggi Semeru?](site/thumbs/kokoh-long-003-gunung-api-kawio-barat.jpg)
 - [Mesin Waktu Einstein: Bisakah Kita Pergi ke Masa Depan?](site/thumbs/kokoh-long-004-mesin-waktu.jpg)
 - [Jika Matahari Padam, Berapa Lama Sampai Bumi Gelap?](site/thumbs/kokoh-long-005-cahaya.jpg)
+
+## Narator video reguler Kokoh Klepon
+
+Gunakan Vik dari ElevenLabs (`DxHSoSfqjcPfPbzWJ8Va`) untuk semua video reguler 16:9 Kokoh Klepon. Jika render suara gagal, laporkan kendalanya sebelum penjadwalan atau publikasi.
