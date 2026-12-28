@@ -50,7 +50,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Siapkan dependensi
-        run: python -m pip install -q -r requirements.txt numpy scipy
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q -r requirements.txt numpy scipy
       - name: Tahan versi lama di YouTube
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
