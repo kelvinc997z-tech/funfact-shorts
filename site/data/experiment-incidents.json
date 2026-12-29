@@ -21,9 +21,10 @@
     "published_at": "2026-12-26T14:00:30+00:00"
   },
   "2026-12-29:ig": {
-    "status": "blocked",
-    "reason": "Slot 07.45 WIB kosong. Bitcoin Recap 2026 dipindahkan atas permintaan ke 28 Desember dan terbit pukul 15.30 WIB sebagai Reel tambahan. Manifest 29 Desember sudah dibatalkan dan jurnal belum mencatat pengganti.",
-    "action": "Pertahankan publikasi 28 Desember. Slot uji 29 Desember tidak memiliki sampel A yang sah.",
-    "updated_at": "2026-12-29T01:02:22Z"
+    "status": "recovered",
+    "reason": "Slot semula kosong setelah Bitcoin Recap dimajukan ke 28 Desember. Reel pengganti Selat Hormuz dipublikasikan pukul 09.11.37 WIB, melewati toleransi 15 menit dari jadwal 07.45 WIB.",
+    "action": "Publikasi susulan melalui DRACK Master Agent 52430950439. Reel dikeluarkan dari perbandingan A/B.",
+    "published_at": "2026-12-29T02:11:37.097292Z",
+    "updated_at": "2026-12-29T02:12:28Z"
   }
 }
