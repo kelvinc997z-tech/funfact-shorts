@@ -1,4 +1,5 @@
 let experimentIncidents = {};
+let relatedVideoTracking;
 const experimentIncidentStatus = {
   failed: "Gagal tayang",
   late: "Tayang terlambat",
@@ -137,15 +138,37 @@ function renderExperiment(view) {
   scroll.append(table);
   card.append(scroll);
   view.append(card);
+  if (experimentChannel === "kokoh" && relatedVideoTracking) renderRelatedVideoTracking(view, relatedVideoTracking);
+}
+
+function renderRelatedVideoTracking(view, data) {
+  const card = el("section","card");
+  card.append(el("h2",null,"Short Batas AI → video reguler"),el("p","sub",data.note));
+  const table = el("table");
+  const header = el("tr");
+  for (const label of ["Video","Usia Short","Impresi","CTR","Retensi 30 detik"]) header.append(el("th",null,label));
+  table.append(header);
+  for (const video of data.videos) for (const hours of [24,72]) {
+    const sample = video.samples[String(hours)];
+    const row = el("tr");
+    for (const value of [video.label,hours+" jam",sample?.impressions ?? "—",sample?.ctr == null ? "—" : experimentNumber.format(sample.ctr)+"%",sample?.retention_30 == null ? "—" : experimentNumber.format(sample.retention_30)+"%"]) row.append(el("td",null,String(value)));
+    table.append(row);
+  }
+  const wrap = el("div","table-wrap");
+  wrap.append(table);
+  card.append(wrap);
+  view.append(card);
 }
 
 async function fetchExperiment() {
   if (experimentLoading) return;
   experimentLoading = true;
-  const [data, incidents] = await Promise.all([
+  const [data, incidents, tracking] = await Promise.all([
     dataJson("data/experiment.json"),
     dataJson("data/experiment-incidents.json"),
+    dataJson("data/kokoh-related-tracking.json"),
   ]);
+  if (tracking?.videos) relatedVideoTracking = tracking;
   if (incidents && typeof incidents === "object") experimentIncidents = incidents;
   experimentLoading = false;
   if (data?.channels && Array.isArray(data.rows)) experimentData = data;
