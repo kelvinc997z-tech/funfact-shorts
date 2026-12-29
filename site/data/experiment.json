@@ -198,6 +198,15 @@
             "likes": 32,
             "comments": 0
           }
+        },
+        "72": {
+          "age": 73.379,
+          "at": "2026-12-29T12:03:05.457905+00:00",
+          "metrics": {
+            "views": 998,
+            "likes": 36,
+            "comments": 1
+          }
         }
       },
       "url": "https://youtube.com/shorts/hPVB9yJyI_o",
@@ -216,6 +225,15 @@
             "views": 35,
             "likes": 0,
             "comments": 0
+          }
+        },
+        "72": {
+          "age": 70.043,
+          "at": "2026-12-29T12:03:05.457905+00:00",
+          "metrics": {
+            "views": 53,
+            "likes": 0,
+            "comments": 1
           }
         }
       },
@@ -311,7 +329,17 @@
       "day": "2026-12-28",
       "channel": "drack",
       "variant": "B",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 25.375,
+          "at": "2026-12-29T12:03:05.457905+00:00",
+          "metrics": {
+            "views": 1082,
+            "likes": 19,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/Ta5KfAsdfpI",
       "published": "2026-12-28T10:40:34+00:00",
       "on_time": true
@@ -320,7 +348,17 @@
       "day": "2026-12-28",
       "channel": "kokoh",
       "variant": "B",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 22.047,
+          "at": "2026-12-29T12:03:05.457905+00:00",
+          "metrics": {
+            "views": 31,
+            "likes": 1,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/WaZZw_NtOE4",
       "published": "2026-12-28T14:00:15+00:00",
       "on_time": true
@@ -335,7 +373,10 @@
       "day": "2026-12-29",
       "channel": "drack",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/CftCg7hFhHs",
+      "published": "2026-12-29T10:40:35+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-29",
