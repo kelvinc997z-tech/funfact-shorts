@@ -1,0 +1,15 @@
+Dua Celah, Kok Muncul Banyak Garis? 🤯 #Shorts
+
+Elektron ditembak satu per satu melewati dua celah. Tiap elektron meninggalkan satu titik di layar. Kok lama-lama terbentuk banyak garis? Kokoh Klepon memperlihatkan cara kerja interferensi kuantum lewat simulasi sederhana.
+
+Kalau satu celah ditutup, menurutmu polanya bakal seperti apa?
+
+Visual merupakan simulasi ilustratif. Angka di layar menunjukkan jumlah titik dalam simulasi.
+
+Bacaan
+The Feynman Lectures on Physics, Vol. III, Bab 1, Quantum Behavior
+https://www.feynmanlectures.caltech.edu/III_01.html
+Bach dkk., Controlled double-slit electron diffraction, New Journal of Physics (2013)
+https://doi.org/10.1088/1367-2630/15/3/033018
+
+#FisikaKuantum #EksperimenDuaCelah #KokohKlepon
