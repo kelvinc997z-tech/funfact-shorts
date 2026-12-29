@@ -288,7 +288,21 @@
       "day": "2026-12-28",
       "channel": "ig",
       "variant": "B",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 25.441,
+          "at": "2026-12-29T02:11:38.678779+00:00",
+          "metrics": {
+            "views": 18,
+            "reach": 13,
+            "saved": 0,
+            "shares": 0,
+            "ig_reels_avg_watch_time": 7021,
+            "saved_rate": 0.0,
+            "shares_rate": 0.0
+          }
+        }
+      },
       "media_id": "18115188089337537",
       "published": "2026-12-28T00:45:10.885723+00:00",
       "on_time": true
