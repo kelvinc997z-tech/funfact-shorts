@@ -19,5 +19,11 @@
     "action": "Verifikasi dipulihkan melalui penyegaran data YouTube. Video sudah tayang dengan ID asli 4FwvCvYM2Pk dan tetap memenuhi syarat waktu uji.",
     "updated_at": "2026-12-27T08:26:11Z",
     "published_at": "2026-12-26T14:00:30+00:00"
+  },
+  "2026-12-29:ig": {
+    "status": "blocked",
+    "reason": "Slot 07.45 WIB kosong. Bitcoin Recap 2026 dipindahkan atas permintaan ke 28 Desember dan terbit pukul 15.30 WIB sebagai Reel tambahan. Manifest 29 Desember sudah dibatalkan dan jurnal belum mencatat pengganti.",
+    "action": "Pertahankan publikasi 28 Desember. Slot uji 29 Desember tidak memiliki sampel A yang sah.",
+    "updated_at": "2026-12-29T01:02:22Z"
   }
 }
