@@ -1,45 +1,31 @@
-name: dash-data
-on:
-  schedule:
-    - cron: "5 */3 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["content/**", "content-drack/**", "content-long/**", "content-kokoh-long/**", "uploaded/**", "uploaded-drack/**"]
+name: Verify Kokoh visibility only
+on: workflow_dispatch
 permissions:
-  contents: write
-concurrency: dash-data
+  contents: read
 jobs:
-  build:
+  visibility:
+    if: github.ref == 'refs/heads/verify/kokoh-batas-ai-status'
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.11" }
-      - name: Bangun data dasbor
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Read Short visibility using dashboard client
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
-          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python scripts/build_dash_data.py
-      - name: Sinkronkan performa Reel
-        run: python scripts/build_reel_performance.py
-      - name: Perbarui YouTube Analytics rinci
-        continue-on-error: true
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_REFRESH_TOKEN_DRACK: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
         run: |
-          pip install -q google-api-python-client google-auth
-          python scripts/build_analytics.py
-      - name: Commit bila berubah
-        run: |
-          git config user.name "dash-bot"; git config user.email "dash-bot@users.noreply.github.com"
-          git add site/data site/audio
-          git diff --cached --quiet && exit 0
-          git commit -m "dasbor: perbarui data"
-          git pull --rebase -q && git push -q
+          PYTHONPATH=scripts python - <<'PY'
+          import os,json,pathlib,build_dash_data as d
+          ids=['KxRRrnv_DLw','7QhyBDWOiAk']
+          path=pathlib.Path('site/data')
+          path.mkdir(parents=True,exist_ok=True)
+          (path/'scripts.json').write_text(json.dumps([dict(id=k,channel='kokoh',url='https://youtu.be/'+k) for k in ids]))
+          d.yt(os.environ['YT_CLIENT_ID'],os.environ['YT_CLIENT_SECRET'],os.environ['YT_REFRESH_TOKEN'],'kokoh')
+          for k in ids:
+              item=d.VIDS[k]
+              print('Visibility',k,item['p'],item['at'] if item['p']=='public' else '')
+          PY
