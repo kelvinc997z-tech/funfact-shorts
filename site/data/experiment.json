@@ -290,6 +290,15 @@
             "likes": 18,
             "comments": 1
           }
+        },
+        "72": {
+          "age": 73.599,
+          "at": "2026-12-30T12:16:23.644993+00:00",
+          "metrics": {
+            "views": 989,
+            "likes": 18,
+            "comments": 1
+          }
         }
       },
       "url": "https://youtube.com/shorts/-qoLkl6UDFw",
@@ -306,6 +315,15 @@
           "at": "2026-12-28T15:02:34.484077+00:00",
           "metrics": {
             "views": 43,
+            "likes": 3,
+            "comments": 1
+          }
+        },
+        "72": {
+          "age": 70.272,
+          "at": "2026-12-30T12:16:23.644993+00:00",
+          "metrics": {
+            "views": 48,
             "likes": 3,
             "comments": 1
           }
@@ -386,7 +404,17 @@
       "day": "2026-12-29",
       "channel": "drack",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 25.597,
+          "at": "2026-12-30T12:16:23.644993+00:00",
+          "metrics": {
+            "views": 1301,
+            "likes": 45,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/CftCg7hFhHs",
       "published": "2026-12-29T10:40:35+00:00",
       "on_time": true
@@ -395,7 +423,17 @@
       "day": "2026-12-29",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 22.271,
+          "at": "2026-12-30T12:16:23.644993+00:00",
+          "metrics": {
+            "views": 81,
+            "likes": 1,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/kZdxC9UyMVg",
       "published": "2026-12-29T14:00:09+00:00",
       "on_time": true
@@ -414,7 +452,10 @@
       "day": "2026-12-30",
       "channel": "drack",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/pxsytH--p6w",
+      "published": "2026-12-30T10:40:00+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-30",
