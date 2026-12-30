@@ -27,7 +27,7 @@
       "variant": "A",
       "samples": {
         "72": {
-          "age": 72.0,
+          "age": 72,
           "at": "2026-12-26T00:45:11.856903+00:00",
           "metrics": {
             "views": 20,
@@ -35,8 +35,8 @@
             "saved": 0,
             "shares": 0,
             "ig_reels_avg_watch_time": 1922,
-            "saved_rate": 0.0,
-            "shares_rate": 0.0
+            "saved_rate": 0,
+            "shares_rate": 0
           }
         }
       },
@@ -247,7 +247,7 @@
       "variant": "A",
       "samples": {
         "24": {
-          "age": 24.0,
+          "age": 24,
           "at": "2026-12-28T00:45:12.328836+00:00",
           "metrics": {
             "views": 34,
@@ -255,7 +255,7 @@
             "saved": 0,
             "shares": 1,
             "ig_reels_avg_watch_time": 3580,
-            "saved_rate": 0.0,
+            "saved_rate": 0,
             "shares_rate": 3.4482758620689653
           }
         },
@@ -268,7 +268,7 @@
             "saved": 0,
             "shares": 1,
             "ig_reels_avg_watch_time": 3580,
-            "saved_rate": 0.0,
+            "saved_rate": 0,
             "shares_rate": 3.4482758620689653
           }
         }
@@ -329,8 +329,8 @@
             "saved": 0,
             "shares": 0,
             "ig_reels_avg_watch_time": 7021,
-            "saved_rate": 0.0,
-            "shares_rate": 0.0
+            "saved_rate": 0,
+            "shares_rate": 0
           }
         }
       },
@@ -407,7 +407,8 @@
       "samples": {},
       "media_id": "18030062780870132",
       "published": "2026-12-30T02:23:10.507242+00:00",
-      "on_time": false
+      "on_time": false,
+      "url": "https://www.instagram.com/reel/DhjkaVGhmJp/"
     },
     {
       "day": "2026-12-30",
