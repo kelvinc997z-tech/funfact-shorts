@@ -1,200 +1,158 @@
 {
- "kind": "kisah",
- "style": "film",
- "series": "Kisah Nyata",
- "cast": {
-  "n": {
-   "name": "Narator",
-   "color": "#ffcf7a",
-   "voice": {
-    "pitch": 0.9,
-    "speed": 0.92,
-    "stability": 0.6,
-    "style": 0.4
-   }
+  "kind": "kisah",
+  "style": "film",
+  "series": "Kisah Nyata",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffcf7a",
+      "voice": {
+        "pitch": 0.9,
+        "speed": 0.92,
+        "stability": 0.6,
+        "style": 0.4
+      }
+    }
+  },
+  "id": "2027-01-01-mercusuar-flannan",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Ke mana tiga penjaga mercusuar Flannan?",
+      "show": "Ke mana tiga penjaga mercusuar Flannan?",
+      "shots": [
+        "remote stone lighthouse on a cliff in rough Hebridean seas, no people"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Dua puluh enam Desember, tahun seribu sembilan ratus. Di lepas pantai Skotlandia, kapal pengganti tiba.",
+      "show": "Dua puluh enam Desember, tahun seribu sembilan ratus. Di lepas pantai Skotlandia, kapal pengganti tiba.",
+      "shots": [
+        "steamship approaching island"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Tak ada satu pun penjaga yang menyambut mereka.",
+      "show": "Tak ada satu pun penjaga yang menyambut mereka.",
+      "shots": [
+        "empty landing"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Roket suar ditembakkan. Tak ada balasan.",
+      "show": "Roket suar ditembakkan. Tak ada balasan.",
+      "shots": [
+        "red signal rocket"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Di dalam menara, lensa lampu sudah dibersihkan. Minyaknya pun terisi.",
+      "show": "Di dalam menara, lensa lampu sudah dibersihkan. Minyaknya pun terisi.",
+      "shots": [
+        "clean brass lantern and oil reservoir"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Catatan terakhir di papan tulis bertanggal lima belas Desember.",
+      "show": "Catatan terakhir di papan tulis bertanggal lima belas Desember.",
+      "shots": [
+        "slate showing 15 December"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Dua penjaga diduga keluar memakai jas hujan. Mantel penjaga ketiga masih tertinggal.",
+      "show": "Dua penjaga diduga keluar memakai jas hujan. Mantel penjaga ketiga masih tertinggal.",
+      "shots": [
+        "one coat left on three hooks"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Di tempat pendaratan sebelah barat, pagar besi terpelintir.",
+      "show": "Di tempat pendaratan sebelah barat, pagar besi terpelintir.",
+      "shots": [
+        "twisted iron railing"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bahkan sebongkah batu besar bergeser dari tempatnya.",
+      "show": "Bahkan sebongkah batu besar bergeser dari tempatnya.",
+      "shots": [
+        "displaced boulder"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Penyelidik menduga gelombang besar menyeret ketiganya ke laut.",
+      "show": "Penyelidik menduga gelombang besar menyeret ketiganya ke laut.",
+      "shots": [
+        "large wave reconstruction"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi tak ada saksi yang melihatnya.",
+      "show": "Tapi tak ada saksi yang melihatnya.",
+      "shots": [
+        "empty horizon"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau kamu yang menyelidiki, petunjuk mana yang kamu periksa dulu?",
+      "show": "Kalau kamu yang menyelidiki, petunjuk mana yang kamu periksa dulu?",
+      "shots": [
+        "raincoat and landing"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.nlb.org.uk/history/flannan-isles/",
+    "https://www.nlb.org.uk/lighthouses/flannan-islands/"
+  ],
+  "title": "Mercusuar Flannan: Ke Mana Tiga Penjaganya? 🌊 #shorts",
+  "hook": "Ke mana tiga penjaga mercusuar Flannan?",
+  "description": "Pada 26 Desember 1900, kapal pengganti tiba di Kepulauan Flannan, Skotlandia. Tiga penjaga hilang. Apa arti mantel yang tertinggal dan pagar besi yang terpelintir? Laporan penyelidikan menyebut gelombang besar sebagai dugaan terkuat. Animasi 3D ini merupakan ilustrasi.\n\nSumber\nhttps://www.nlb.org.uk/history/flannan-isles/\nhttps://www.nlb.org.uk/lighthouses/flannan-islands/\n\n#Flannan #Misteri #KokohKlepon #Shorts",
+  "tags": [
+    "mercusuar flannan",
+    "flannan isles",
+    "misteri mercusuar",
+    "tiga penjaga mercusuar",
+    "kisah nyata",
+    "misteri dunia",
+    "kisah horor",
+    "hilang tanpa jejak",
+    "skotlandia",
+    "fakta seram",
+    "misteri sejarah",
+    "kisah misteri",
+    "1900"
+  ],
+  "teaser": {
+    "text": "Satu mantel tertinggal",
+    "segment": 6
+  },
+  "theme": {
+    "bg1": "#050a10",
+    "bg2": "#243b50",
+    "accent": "#9fc3dd",
+    "hl": "#cfe8ff"
+  },
+  "atmos": "rain",
+  "thumbnail": {
+    "top": "FLANNAN · 1900",
+    "big": "TIGA PENJAGA HILANG"
+  },
+  "comment": "Petunjuk mana yang kamu periksa dulu, mantel atau pagar besi?",
+  "en": {
+    "title": "Flannan Isles Lighthouse: Where Did the Three Keepers Go? #Shorts",
+    "description": "A 3D reconstruction based on the Northern Lighthouse Board inquiry."
   }
- },
- "id": "2027-01-01-mercusuar-flannan",
- "segments": [
-  {
-   "speaker": "n",
-   "say": "Tiga penjaga mercusuar... lenyap tanpa jejak.",
-   "show": "Tiga penjaga mercusuar... lenyap tanpa jejak.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "a lone stone lighthouse on a remote rocky island under a violent stormy dusk sky, huge waves"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Pulau Flannan, Skotlandia. 26 Desember 1900.",
-   "show": "Pulau Flannan, Skotlandia. 26 Desember 1900.",
-   "label": "",
-   "sfx": "whisper",
-   "shots": [
-    "a small old steamship approaching a remote Scottish island in grey rough sea",
-    "aerial view of a tiny rocky island with a white lighthouse on top, grey sea, mist"
-   ],
-   "caption": "PULAU FLANNAN · 1900"
-  },
-  {
-   "speaker": "n",
-   "say": "Mercusuar itu baru berdiri setahun, di pulau karang terpencil.",
-   "show": "Mercusuar itu baru berdiri setahun, di pulau karang terpencil.",
-   "label": "",
-   "sfx": "whisper",
-   "shots": [
-    "a newly built white lighthouse on a barren rocky island, grey sea, overcast sky"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Penjaganya tiga orang: James Ducat, Thomas Marshall, dan Donald MacArthur.",
-   "show": "Penjaganya tiga orang: James Ducat, Thomas Marshall, dan Donald MacArthur.",
-   "label": "",
-   "sfx": "silence",
-   "shots": [
-    "an old wooden table with three tin mugs and a kerosene lamp inside a stone lighthouse room, empty chairs"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Beberapa hari sebelumnya, kapal yang lewat melihat lampunya tak menyala.",
-   "show": "Beberapa hari sebelumnya, kapal yang lewat melihat lampunya tak menyala.",
-   "label": "",
-   "sfx": "rising",
-   "shots": [
-    "a dark lighthouse tower on a headland at night with no light, a distant steamship on a black sea"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Kapal pengganti tiba. Tak ada yang menyambut.",
-   "show": "Kapal pengganti tiba. Tak ada yang menyambut.",
-   "label": "",
-   "sfx": "rising",
-   "shots": [
-    "empty stone landing steps and iron railings at the base of a sea cliff, crashing waves",
-    "a lighthouse door slightly open at dusk, nobody in sight, fog"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Pintu tertutup. Lampu padam. Dua dari tiga mantel hujan hilang.",
-   "show": "Pintu tertutup. Lampu padam. Dua dari tiga mantel hujan hilang.",
-   "label": "",
-   "sfx": "heartbeat",
-   "shots": [
-    "an old lighthouse kitchen with a wooden table and one oilskin coat hanging on a hook, dim lamp, empty room",
-    "a cold dark lighthouse lamp room with a huge glass lens, no light, dust"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Catatan terakhir hanya soal cuaca buruk.",
-   "show": "Catatan terakhir hanya soal cuaca buruk.",
-   "label": "",
-   "sfx": "creak",
-   "shots": [
-    "an old handwritten logbook lying open on a wooden desk in a dim lighthouse room, storm outside the window"
-   ],
-   "caption": "LOG HARIAN · DESEMBER 1900"
-  },
-  {
-   "speaker": "n",
-   "say": "Tak ada yang tahu... ke mana mereka pergi.",
-   "show": "Tak ada yang tahu... ke mana mereka pergi.",
-   "label": "",
-   "sfx": "silence",
-   "shots": [
-    "a foggy rocky coast at night with a thin beam of lighthouse light disappearing into the dark sea"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Di dermaga barat, pagar besi bengkok dan peralatan rusak. Tanda ombak besar.",
-   "show": "Di dermaga barat, pagar besi bengkok dan peralatan rusak. Tanda ombak besar.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "twisted iron railings and a smashed wooden crate on a rocky landing platform after a storm, wet rocks"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
-   "show": "Dugaan terkuat: ombak raksasa menyapu mereka dari dermaga.",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "gigantic wave crashing over a stone jetty on a rocky island in a storm, spray, dramatic",
-    "stormy sea seen from the top of a cliff, white foam, dark clouds"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Ada pula legenda kapal hantu dan makhluk laut. Tak ada buktinya.",
-   "show": "Ada pula legenda kapal hantu dan makhluk laut. Tak ada buktinya.",
-   "label": "",
-   "sfx": "whisper",
-   "shots": [
-    "a ghostly old sailing ship silhouette on a misty sea at night, pale moon"
-   ]
-  },
-  {
-   "speaker": "n",
-   "say": "Tapi tiga nama itu... masih lenyap sampai kini. Follow!",
-   "show": "Tapi tiga nama itu... masih lenyap sampai kini. Follow!",
-   "label": "",
-   "sfx": "boom",
-   "shots": [
-    "the lighthouse silhouette against a calm grey sunrise, empty island, mist"
-   ],
-   "caption": "FLANNAN ISLES · HARI INI"
-  }
- ],
- "sources": [
-  "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
-  "https://en.wikipedia.org/wiki/Flannan_Isles"
- ],
- "title": "Mercusuar Flannan: 3 Penjaga Lenyap, 2 Mantel Hujan Hilang 😨 #shorts",
- "hook": "3 LENYAP, 2 MANTEL HILANG",
- "description": "Tiga penjaga Mercusuar Pulau Flannan, Skotlandia, lenyap tanpa jejak pada Desember 1900. Kisah nyata, misteri sejarah, kisah horor, mercusuar berhantu.\n\nKapal pengganti tiba pada 26 Desember 1900 dan menemukan mercusuar kosong: pintu tertutup, lampu padam, dua dari tiga mantel hujan hilang. Tak ada penjaga yang ditemukan. Dugaan paling kuat adalah ombak besar menyapu mereka dari dermaga saat badai.\n\nKamu berani? Tulis di komentar! Follow untuk video horor baru setiap hari jam 21.00 WIB.\n\nSumber:\n- https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse\n- https://en.wikipedia.org/wiki/Flannan_Isles\n\n#kisahnyata #misteri #mercusuar #flannan #shorts",
- "tags": [
-  "mercusuar flannan",
-  "flannan isles",
-  "misteri mercusuar",
-  "tiga penjaga mercusuar",
-  "kisah nyata",
-  "misteri dunia",
-  "kisah horor",
-  "hilang tanpa jejak",
-  "skotlandia",
-  "fakta seram",
-  "misteri sejarah",
-  "kisah misteri",
-  "1900"
- ],
- "teaser": {
-  "text": "Mengapa hanya dua mantel yang hilang? 😨",
-  "segment": 6
- },
- "theme": {
-  "bg1": "#050a10",
-  "bg2": "#243b50",
-  "accent": "#9fc3dd",
-  "hl": "#cfe8ff"
- },
- "atmos": "rain",
- "thumbnail": {
-  "top": "KISAH NYATA · SKOTLANDIA 1900",
-  "big": "3 LENYAP, 2 MANTEL?!",
-  "emoji": "🗼"
- },
- "comment": "Menurutmu ke mana ketiga penjaga itu pergi? 🗼 Jawab di bawah 👇",
- "en": {
-  "title": "Flannan Isles Lighthouse: 3 Keepers Vanished, 2 Raincoats Gone 😨 #shorts",
-  "description": "In December 1900 three lighthouse keepers vanished from Scotland's Flannan Isles. The relief ship found an empty lighthouse; the likeliest explanation is a giant wave."
- }
 }
