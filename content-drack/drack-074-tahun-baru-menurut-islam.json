@@ -1,0 +1,179 @@
+{
+  "style": "film",
+  "mood": "calm",
+  "brand": "DRACK BERCERITA",
+  "cast": {
+    "n": {
+      "name": "Narator",
+      "color": "#ffd98a",
+      "voice": {
+        "pitch": 1,
+        "speed": 0.9,
+        "stability": 0.7,
+        "style": 0.25
+      }
+    }
+  },
+  "channel": "drack",
+  "id": "drack-074-tahun-baru-menurut-islam",
+  "kind": "gayahidup",
+  "series": "Keluarga Sakinah",
+  "playlist": "Keluarga Sakinah",
+  "subject": "Tahun baru menurut Islam dan janji untuk Ibu",
+  "title": "Tahun Baru Menurut Islam, Kenapa Telepon Ibu? #shorts",
+  "hook": "TAHUN BARU MENURUT ISLAM",
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Malam tahun baru, kenapa malah telepon Ibu?",
+      "show": "Malam tahun baru, kenapa malah telepon Ibu?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "Fireworks over a quiet Indonesian town, a lit phone by a window"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Setahun lalu, kamu bilang, Bu, tahun depan aku bakal lebih sering pulang.",
+      "show": "Setahun lalu, kamu bilang, Bu, tahun depan aku bakal lebih sering pulang.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "Warm lamp, two cups of tea and an empty chair in the family home"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Sekarang, tahun sudah mau berganti. Janji itu gimana?",
+      "show": "Sekarang, tahun sudah mau berganti. Janji itu gimana?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "Close up of a ticking clock and a window at night"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Satu Januari itu awal tahun Masehi. Tahun baru Hijriah dimulai tanggal satu Muharam.",
+      "show": "Satu Januari itu awal tahun Masehi. Tahun baru Hijriah dimulai tanggal satu Muharam.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "A page turns from January on a solar calendar to Muharram on a lunar calendar"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi untuk mengoreksi diri, kita bisa mulai kapan saja.",
+      "show": "Tapi untuk mengoreksi diri, kita bisa mulai kapan saja.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "A deep blue night sky over a peaceful mosque with lit windows"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Dalam surah Al Hasyr ayat delapan belas, Allah mengingatkan kita untuk melihat apa yang sudah kita siapkan untuk akhirat.",
+      "show": "Dalam surah Al Hasyr ayat delapan belas, Allah mengingatkan kita untuk melihat apa yang sudah kita siapkan untuk akhirat.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "Light spilling through an arched window onto a still prayer mat"
+      ],
+      "caption": "QS. AL-HASYR 59:18"
+    },
+    {
+      "speaker": "n",
+      "say": "Lalu, siapa yang paling berhak kita perlakukan dengan baik?",
+      "show": "Lalu, siapa yang paling berhak kita perlakukan dengan baik?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "A soft golden light in the window of a distant family home"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Rasulullah menjawab, ibumu. Sampai tiga kali. Baru kemudian, ayahmu.",
+      "show": "Rasulullah menjawab, ibumu. Sampai tiga kali. Baru kemudian, ayahmu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "A phone on a wooden table with three pulses of light"
+      ],
+      "caption": "HR. BUKHARI 5971"
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau malam ini belum bisa pulang, coba telepon Ibu. Kali ini, biarkan beliau cerita dulu.",
+      "show": "Kalau malam ini belum bisa pulang, coba telepon Ibu. Kali ini, biarkan beliau cerita dulu.",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "A phone call connects two warm homes across a river at night"
+      ]
+    },
+    {
+      "speaker": "n",
+      "say": "Bu, hari ini Ibu capek nggak?",
+      "show": "Bu, hari ini Ibu capek nggak?",
+      "label": "",
+      "sfx": "",
+      "shots": [
+        "Two cups of tea steaming in a quiet room facing the night sky"
+      ],
+      "endcard": true
+    }
+  ],
+  "endcard": {
+    "title": "DRACK BERCERITA",
+    "sub": "Spesial Akhir Tahun"
+  },
+  "sources": [
+    "https://quran.com/59/18",
+    "https://sunnah.com/bukhari:5971",
+    "https://www.timeanddate.com/holidays/indonesia/muharram-new-year"
+  ],
+  "description": "Tahun baru menurut Islam dimulai pada 1 Muharam dalam kalender Hijriah. Menjelang pergantian tahun Masehi, coba ingat satu janji yang pernah kita ucapkan di rumah.\n\nDalam QS Al-Hasyr ayat 18, kita diingatkan untuk memperhatikan bekal yang kita siapkan untuk akhirat. Menelepon Ibu malam ini adalah contoh sederhana berbakti kepada orang tua. Kita bisa melakukannya kapan saja. Jika orang tua sudah tiada, kita bisa mendoakan mereka.\n\nRujukan\nQS Al-Hasyr 59:18 · https://quran.com/59/18\nSahih al-Bukhari 5971 · https://sunnah.com/bukhari:5971\nKalender Hijriah · https://www.timeanddate.com/holidays/indonesia/muharram-new-year\n\n#TahunBaru #Muhasabah #DrackBercerita #Shorts",
+  "tags": [
+    "tahun baru menurut islam",
+    "tahun baru hijriah",
+    "1 muharam",
+    "muhasabah akhir tahun",
+    "al hasyr ayat 18",
+    "berbakti kepada orang tua",
+    "hadis tentang ibu",
+    "drack bercerita",
+    "keluarga sakinah"
+  ],
+  "teaser": {
+    "text": "Janji itu gimana?",
+    "segment": 2
+  },
+  "theme": {
+    "bg1": "#140a12",
+    "bg2": "#4a2340",
+    "accent": "#e9a8c9",
+    "hl": "#f3c969"
+  },
+  "atmos": "glow",
+  "thumbnail": {
+    "top": "SPESIAL AKHIR TAHUN",
+    "big": "TAHUN BARU MENURUT ISLAM"
+  },
+  "approved": true,
+  "comment": "Apa satu janji pada keluarga yang ingin kamu tepati?",
+  "en": {
+    "title": "New Year in Islam and a Promise to Mom #shorts",
+    "description": "A reflection on a promise to call home, drawing on Qur’an 59:18 and Sahih al-Bukhari 5971."
+  },
+  "tanya": [
+    [
+      "Kapan awal tahun Hijriah?",
+      "Tanggal 1 Muharam."
+    ]
+  ],
+  "planned_at": "2026-12-31T19:30:00+07:00"
+}
