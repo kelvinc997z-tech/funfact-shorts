@@ -350,6 +350,19 @@
             "saved_rate": 0,
             "shares_rate": 0
           }
+        },
+        "72": {
+          "age": 72.0,
+          "at": "2026-12-31T00:45:11.244375+00:00",
+          "metrics": {
+            "views": 18,
+            "reach": 13,
+            "saved": 0,
+            "shares": 0,
+            "ig_reels_avg_watch_time": 7021,
+            "saved_rate": 0.0,
+            "shares_rate": 0.0
+          }
         }
       },
       "media_id": "18115188089337537",
@@ -470,7 +483,10 @@
       "day": "2026-12-31",
       "channel": "ig",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "media_id": "18179895175399495",
+      "published": "2026-12-31T00:45:09.830940+00:00",
+      "on_time": true
     },
     {
       "day": "2026-12-31",
