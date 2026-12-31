@@ -1,5 +1,22 @@
 # Panduan Produksi Harian: Fakta Seram Shorts (Kokoh Klepon)
 
+## Standar animasi 3D untuk Drack Bercerita dan Kokoh Klepon
+
+Mulai 31 Desember 2026, gunakan animasi 3D untuk produksi baru kedua kanal, termasuk Shorts dan video reguler. Pertahankan video yang telah terjadwal atau lolos pemeriksaan. Drack News memiliki alur Studio sendiri.
+
+Acuan visual Drack Bercerita adalah episode *Tahun Baru Menurut Islam, Kenapa Telepon Ibu?* (`drack-074-tahun-baru-menurut-islam`). Lihat [model, kamera, komposisi, dan audio episode](https://github.com/kelvinc997z-tech/funfact-shorts/tree/a07736a6234eb60967dca2b4af9231f85829a294/scripts/tahun_baru). Animasi 3D episode ini memakai `world.py` dan `compose.py`. Untuk Kokoh Klepon, lihat pula [Multiverse](https://youtube.com/shorts/4EGtyH8wjKI).
+
+### Cara menyusun adegan
+
+1. Petakan setiap bagian narasi ke objek, gerakan, sudut kamera, dan perubahan cahaya yang menjelaskan isi kalimat. Pilih lokasi dan objek khusus topik. Pada episode tahun baru, kamera mendekati jam saat narator menagih janji, halaman kalender berbalik saat sistem penanggalan berganti, dan layar ponsel menyala saat panggilan tersambung.
+2. Bangun objek bervolume, latar depan, tengah, dan belakang. Gunakan perspektif, material, bayangan kontak, pantulan dan pencahayaan sesuai ruang. Gerakkan kamera melintasi ruang, kombinasikan pandangan luas dengan detail dekat dan gerak objek yang memiliki sebab. Zoom pada gambar diam saja belum memenuhi standar ini.
+3. Mulai dengan gerakan yang menarik perhatian. Selaraskan lintasan kamera, jeda, animasi objek, efek suara dan takarir dengan waktu kata narator. Beri penonton waktu untuk membaca kutipan, sumber, dan angka. Gunakan 1080 × 1920 untuk Shorts dan 1920 × 1080 untuk reguler, 30 fps. Buat sampul khusus dari adegan yang mewakili topik.
+4. **Drack Bercerita** memakai nuansa sinematik hangat dan gerak kamera yang lembut. Pertahankan narator kanal, takarir Indonesia, rujukan yang diperiksa dan judul sampul satu warna. Ikuti aturan visual di `branding/drack-bercerita/CHANNEL.md`. Jangan gambarkan nabi atau malaikat, termasuk siluet. Gunakan benda, ruang dan cahaya untuk bercerita.
+5. **Kokoh Klepon** mengikuti suasana cerita. Untuk sains, gerakkan kamera di antara model dan tunjukkan perubahan skala. Untuk misteri, manfaatkan kedalaman lorong, perubahan cahaya, kabut dan bayangan. Bedakan ilustrasi dari bukti, serta teori dari fakta. Pertahankan identitas Kokoh dan suara Vik dari ElevenLabs pada video reguler.
+6. Periksa hasil MP4 pada awal, pergantian adegan dan akhir. Pastikan narasi, pembuka uji bila berlaku, pergerakan kamera, audio, keterbacaan teks, dan sampul sesuai episode. Catat ID render yang lolos pemeriksaan. Gunakan hanya master tersebut untuk unggah. Jika render 3D gagal, perbaiki atau laporkan kendalanya sebelum publikasi.
+
+Alur harian lama masih dapat memproses antrean yang ada. Untuk produksi baru, siapkan master 3D terlebih dahulu. Pengaturan `style: film` dan gambar dengan efek kedalaman saja tidak menghasilkan animasi 3D penuh. Ikuti slot, persetujuan tayang, dan aturan uji pembuka yang berlaku.
+
 Target: **1 Short per hari**, format **FAKTA SERAM / MISTERI NYATA** (horor berbasis fakta), Bahasa Indonesia, 35–75 detik (batas atas 1 menit 15 detik; kisah bernama boleh panjang, fakta ringan tetap 35–50 detik).
 Tayang otomatis **21.00 WIB** (GitHub Actions `.github/workflows/daily-upload.yml`, ambil konten hari ini atau antrean terlama yang belum diupload).
 Wajib `"style": "film"` + field `thumbnail` {top, big, emoji}. Contoh lengkap: `content/2026-12-11-kuntilanak-film.json`.
