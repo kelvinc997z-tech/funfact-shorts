@@ -1,0 +1,58 @@
+{
+  "id": "kokoh-merkurius",
+  "channel": "kokoh",
+  "title": "Tahun Baru Dua Kali dalam Sehari di Merkurius? 🪐 #Shorts",
+  "description": "Bayangkan kamu mulai menghitung waktu tepat tengah hari di Merkurius. Ketika planet ini selesai satu kali mengelilingi Matahari, di tempatmu justru tengah malam. Perlu satu putaran orbit lagi untuk kembali ke tengah hari.\n\nSatu tahun di Merkurius sekitar 88 hari Bumi. Planet ini berputar tiga kali pada porosnya selama dua kali mengelilingi Matahari. Hasilnya, satu hari Matahari di sana berlangsung sekitar 176 hari Bumi.\n\nKalau tinggal di sana, kamu pilih hitung umur pakai kalender Bumi atau Merkurius? 👇\n\n#KokohKlepon #Merkurius #FaktaSains #TataSurya #Shorts\n\nSumber\nNASA Science, Mercury Facts\nhttps://science.nasa.gov/mercury/facts/\nThe Planetary Society, Mercury\nhttps://www.planetary.org/worlds/mercury\n\nVisual\nAnimasi 3D Kokoh Klepon. Orbit disederhanakan. Ukuran dan jarak tidak sesuai skala. Angka hari dibulatkan.\nTekstur permukaan Merkurius diolah dari model 3D NASA\nhttps://science.nasa.gov/resource/mercury-3d-model/\nTekstur Bumi dari three.js, earth_atmos_2048\nhttps://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_atmos_2048.jpg",
+  "series": "Misteri Sains",
+  "kind": "fakta",
+  "style": "film",
+  "approved": true,
+  "sources": [
+    "https://science.nasa.gov/mercury/facts/",
+    "https://www.planetary.org/worlds/mercury",
+    "https://science.nasa.gov/resource/mercury-3d-model/",
+    "https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_atmos_2048.jpg"
+  ],
+  "segments": [
+    {
+      "speaker": "n",
+      "say": "Di Merkurius, kamu bisa merayakan tahun baru dua kali dalam satu hari!",
+      "show": "Di Merkurius, kamu bisa merayakan tahun baru dua kali dalam satu hari!"
+    },
+    {
+      "speaker": "n",
+      "say": "Bayangkan kamu berdiri di titik ini. Sekarang tepat tengah hari.",
+      "show": "Bayangkan kamu berdiri di titik ini. Sekarang tepat tengah hari."
+    },
+    {
+      "speaker": "n",
+      "say": "Untuk sekali mengelilingi Matahari, Merkurius cuma butuh delapan puluh delapan hari Bumi.",
+      "show": "Untuk sekali mengelilingi Matahari, Merkurius cuma butuh delapan puluh delapan hari Bumi."
+    },
+    {
+      "speaker": "n",
+      "say": "Tapi coba lihat putarannya. Sekali berputar pada porosnya saja perlu hampir lima puluh sembilan hari Bumi.",
+      "show": "Tapi coba lihat putarannya. Sekali berputar pada porosnya saja perlu hampir lima puluh sembilan hari Bumi."
+    },
+    {
+      "speaker": "n",
+      "say": "Nah, satu tahun sudah lewat. Di tempat kamu berdiri, sekarang justru tengah malam!",
+      "show": "Nah, satu tahun sudah lewat. Di tempat kamu berdiri, sekarang justru tengah malam!"
+    },
+    {
+      "speaker": "n",
+      "say": "Selama dua kali mengelilingi Matahari, Merkurius berputar tiga kali pada porosnya.",
+      "show": "Selama dua kali mengelilingi Matahari, Merkurius berputar tiga kali pada porosnya."
+    },
+    {
+      "speaker": "n",
+      "say": "Baru sekarang siang lagi! Dari tengah hari ke tengah hari berikutnya, butuh seratus tujuh puluh enam hari Bumi.",
+      "show": "Baru sekarang siang lagi! Dari tengah hari ke tengah hari berikutnya, butuh seratus tujuh puluh enam hari Bumi."
+    },
+    {
+      "speaker": "n",
+      "say": "Kalau kamu tinggal di sini, mau hitung umur pakai kalender Bumi atau Merkurius?",
+      "show": "Kalau kamu tinggal di sini, mau hitung umur pakai kalender Bumi atau Merkurius?"
+    }
+  ]
+}
