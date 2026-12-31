@@ -7,11 +7,12 @@ def api(route,body=None):
     except urllib.error.HTTPError as e: raise SystemExit("ElevenLabs HTTP "+str(e.code))
 texts=json.loads(Path(__file__).with_name('narasi.json').read_text())
 q=api("user/subscription")
-if q['character_limit']-q['character_count'] < 2*sum(map(len,texts)) or q.get('can_extend_character_limit')!=False:
-    raise SystemExit('Insufficient included allowance or overage enabled')
+
+text='\n\n'.join(texts)
+if q.get('can_extend_character_limit')!=False:raise SystemExit('Automatic overage not disabled')
+if q['character_limit']-q['character_count'] < len(text)*.5+25:raise SystemExit('Not enough included credits for Flash')
 out=Path("vik");out.mkdir()
-for i,t in enumerate(texts):
-    r=api("text-to-speech/DxHSoSfqjcPfPbzWJ8Va/with-timestamps?output_format=mp3_44100_128",{"text":t,"model_id":"eleven_multilingual_v2","language_code":"id","previous_text":texts[i-1] if i else "","next_text":texts[i+1] if i+1<len(texts) else "","voice_settings":{"stability":.50,"similarity_boost":.8,"style":.30,"speed":.99,"use_speaker_boost":True}})
-    (out/f'{i}.mp3').write_bytes(base64.b64decode(r['audio_base64']))
-    (out/f'{i}.json').write_text(json.dumps(r['alignment']))
-    print(f'Vik {i+1}/{len(texts)}',flush=True)
+r=api("text-to-speech/DxHSoSfqjcPfPbzWJ8Va/with-timestamps?output_format=mp3_44100_128",{"text":text,"model_id":"eleven_flash_v2_5","language_code":"id","voice_settings":{"stability":.52,"similarity_boost":.80,"speed":.93,"use_speaker_boost":True}})
+(out/'vik.mp3').write_bytes(base64.b64decode(r['audio_base64']))
+(out/'vik.json').write_text(json.dumps(r['alignment']))
+print('Vik Indonesia ready')
