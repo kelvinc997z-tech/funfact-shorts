@@ -1,4 +1,4 @@
-name: Drack Bercerita — render spesial akhir tahun
+name: Drack Bercerita — render 3D spesial akhir tahun
 on:
   workflow_dispatch:
     inputs:
@@ -14,6 +14,9 @@ permissions:
 jobs:
   render:
     if: github.ref == 'refs/heads/production/drack-tahun-baru-20261231' && !inputs.upload && inputs.id == 'drack-074-tahun-baru-menurut-islam'
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -29,22 +32,59 @@ jobs:
           path: scripts/tahun_baru/audio
           run-id: 52871774286
           github-token: ${{ github.token }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 24
-      - name: Animasi dan takarir
+          python-version: '3.12'
+      - name: Kamera 3D, pencahayaan dan animasi
         working-directory: scripts/tahun_baru
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          OPENBLAS_NUM_THREADS: "1"
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-open-sans fonts-noto-core python3-scipy
-          npm ci --ignore-scripts --no-audit --no-fund
-          PATH="/usr/bin:$PATH" /usr/bin/python3 -c 'import numpy,scipy'
-          sed -i 's|^python3 mix.py|/usr/bin/python3 mix.py|' render.sh
-          bash render.sh
-          python3 ../render_key.py ../../content-drack/drack-074-tahun-baru-menurut-islam.json > deliver/drack-074-tahun-baru-menurut-islam.render-key
+          sudo apt-get install -y -qq ffmpeg fonts-open-sans fonts-noto-core libegl1 libgl1-mesa-dri libegl-mesa0
+          python3 -m pip install -q moderngl==5.12.0 glcontext==3.0.0 numpy==2.3.5 scipy==1.16.3 pillow==11.3.0
+          bash render.sh ${{ matrix.part }}
+          mkdir pieces
+          cp part*.mp4 pieces/
+          if [ "${{ matrix.part }}" = 0 ]; then cp Sampul.jpg timeline.json Tahun-Baru.srt mix.wav pieces/; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-3d-${{ matrix.part }}
+          path: scripts/tahun_baru/pieces/
+          retention-days: 1
+          if-no-files-found: error
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            content-drack
+            scripts
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-3d-*
+          merge-multiple: true
+          path: tmp3d
+      - name: Gabungkan video dan narasi
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          cd tmp3d
+          id=drack-074-tahun-baru-menurut-islam
+          mkdir deliver
+          for i in 0 1 2 3; do echo "file 'part$i.mp4'"; done >list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i mix.wav -af 'apad,alimiter=limit=0.93' -shortest -c:v copy -movflags +faststart -c:a aac -b:a 192k "deliver/$id.mp4"
+          cp Sampul.jpg "deliver/$id.jpg"
+          cp Tahun-Baru.srt "deliver/$id.srt"
+          cp timeline.json "deliver/$id.props.json"
+          python3 ../scripts/render_key.py "../content-drack/$id.json" > "deliver/$id.render-key"
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "deliver/$id.mp4")" = 1627
       - uses: actions/upload-artifact@v4
         with:
           name: drack-074-tahun-baru-menurut-islam
-          path: scripts/tahun_baru/deliver/
+          path: tmp3d/deliver/
           retention-days: 14
           if-no-files-found: error
