@@ -62,7 +62,7 @@ def digest(sn):
  return hashlib.sha256(json.dumps([sn.get(k) for k in ('title','description','tags')],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
 def matches(v,n):
  s=v['snippet']
- return all(s[k]==n[k] for k in n) and all(v['localizations']['id'][k]==n[k] for k in ['title','description'])
+ return all(s.get(k)==n[k] for k in n) and all(v['localizations']['id'][k]==n[k] for k in ['title','description'])
 changes={}
 for vid,v in before.items():
  n=new[vid]
