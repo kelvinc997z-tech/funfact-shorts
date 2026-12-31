@@ -1,4 +1,4 @@
-name: Flannan Short narration only
+name: Kokoh Klepon Flannan 3D master
 on:
   workflow_dispatch:
     inputs:
@@ -10,34 +10,84 @@ on:
         default: false
 permissions:
   contents: read
+  actions: read
 jobs:
-  narrate:
-    if: github.ref == 'refs/heads/production/jan01-3d-yt' && inputs.id == '2027-01-01-mercusuar-flannan' && !inputs.upload
+  render:
+    if: github.ref == 'refs/heads/production/jan01-3d-yt' && !inputs.upload && inputs.id == '2027-01-01-mercusuar-flannan'
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            content
-            scripts
           persist-credentials: false
-      - run: pip install -q google-api-python-client google-auth
-      - name: Check both upload playlists before production
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          DRACK_RT: ${{ secrets.YT_REFRESH_TOKEN_DRACK }}
-          KOKOH_RT: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python scripts/flannan/check.py
-      - name: Narasi Vik dan waktu kata
-        env:
-          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python3 scripts/flannan/vik.py
-      - uses: actions/upload-artifact@v4
-        if: always()
+          sparse-checkout: |
+            scripts
+            content
+            site/data
+      - uses: actions/download-artifact@v4
         with:
           name: vik-flannan
-          path: vik/
-          retention-days: 5
+          path: scripts/flannan/audio
+          run-id: 52929624718
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kamera 3D, pencahayaan dan animasi
+        working-directory: scripts/flannan
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          OPENBLAS_NUM_THREADS: "1"
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-open-sans fonts-noto-core libegl1 libgl1-mesa-dri libegl-mesa0
+          python3 -m pip install -q moderngl==5.12.0 glcontext==3.0.0 numpy==2.3.5 scipy==1.16.3 pillow==11.3.0
+          bash render.sh ${{ matrix.part }}
+          mkdir pieces
+          cp part*.mp4 pieces/
+          if [ "${{ matrix.part }}" = 0 ]; then cp Sampul.jpg timeline.json Flannan.srt mix.wav pieces/; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-3d-${{ matrix.part }}
+          path: scripts/flannan/pieces/
+          retention-days: 1
+          if-no-files-found: error
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            content
+            site/data
+            scripts
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-3d-*
+          merge-multiple: true
+          path: tmp3d
+      - name: Gabungkan video dan narasi
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          cd tmp3d
+          id=2027-01-01-mercusuar-flannan
+          mkdir deliver
+          for i in 0 1 2 3; do echo "file 'part$i.mp4'"; done >list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i mix.wav -af 'apad,alimiter=limit=0.93' -shortest -c:v copy -movflags +faststart -c:a aac -b:a 192k "deliver/$id.mp4"
+          cp Sampul.jpg "deliver/$id.jpg"
+          cp Flannan.srt "deliver/$id.srt"
+          python3 ../scripts/prepare_experiment.py kokoh 2027-01-01 "../content/$id.json" "deliver/$id.experiment.json" > "deliver/$id.experiment-tag"
+          python3 ../scripts/flannan/pack.py
+          python3 ../scripts/render_key.py "deliver/$id.experiment.json" > "deliver/$id.render-key"
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "deliver/$id.mp4")" = 1799
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 2027-01-01-mercusuar-flannan
+          path: tmp3d/deliver/
+          retention-days: 14
           if-no-files-found: error
