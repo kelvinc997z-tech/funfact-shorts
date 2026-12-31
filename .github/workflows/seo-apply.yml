@@ -35,14 +35,18 @@ concurrency:
   cancel-in-progress: false
 jobs:
   seo:
+    if: github.ref == 'refs/heads/seo/garis-di-pintu' && inputs.channel == 'drack'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -q -r requirements.txt
+      - run: python -m pip install -q google-api-python-client google-auth
       - name: Bandingkan lalu terapkan
         env:
           CHANNEL: ${{ inputs.channel }}
@@ -55,9 +59,4 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ inputs.channel == 'drack' && secrets.YT_REFRESH_TOKEN_DRACK || secrets.YT_REFRESH_TOKEN }}
-        run: |
-          ARGS=(--channel "$CHANNEL" --ids "$IDS" --privat "$PRIVAT" --tayang "$TAYANG")
-          [ "$TEKS" = true ] && ARGS+=(--teks-channel)
-          [ "$PLAYLIST" = true ] && ARGS+=(--playlist)
-          [ "$APPLY" = true ] && ARGS+=(--apply)
-          python scripts/seo_apply.py "${ARGS[@]}"
+        run: python scripts/garis.py
