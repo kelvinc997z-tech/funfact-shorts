@@ -1,4 +1,4 @@
-name: Drack Bercerita — narasi spesial akhir tahun
+name: Drack Bercerita — render spesial akhir tahun
 on:
   workflow_dispatch:
     inputs:
@@ -10,26 +10,41 @@ on:
         default: false
 permissions:
   contents: read
+  actions: read
 jobs:
-  voice:
+  render:
     if: github.ref == 'refs/heads/production/drack-tahun-baru-20261231' && !inputs.upload && inputs.id == 'drack-074-tahun-baru-menurut-islam'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
           sparse-checkout: |
-            scripts/tahun_baru
+            scripts
             content-drack
-      - name: Narasi Senandika dengan waktu kata
-        env:
-          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python3 scripts/tahun_baru/narasi.py
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - uses: actions/download-artifact@v4
         with:
           name: narasi-akhir-tahun
-          path: narasi/
-          retention-days: 5
+          path: scripts/tahun_baru/audio
+          run-id: 52871774286
+          github-token: ${{ github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Animasi dan takarir
+        working-directory: scripts/tahun_baru
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-open-sans fonts-noto-core python3-scipy
+          npm ci --ignore-scripts --no-audit --no-fund
+          PATH="/usr/bin:$PATH" /usr/bin/python3 -c 'import numpy,scipy'
+          sed -i 's|^python3 mix.py|/usr/bin/python3 mix.py|' render.sh
+          bash render.sh
+          python3 ../render_key.py ../../content-drack/drack-074-tahun-baru-menurut-islam.json > deliver/drack-074-tahun-baru-menurut-islam.render-key
+      - uses: actions/upload-artifact@v4
+        with:
+          name: drack-074-tahun-baru-menurut-islam
+          path: scripts/tahun_baru/deliver/
+          retention-days: 14
           if-no-files-found: error
