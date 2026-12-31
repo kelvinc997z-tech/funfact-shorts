@@ -41,7 +41,6 @@ KREDIT
 Judul: Garis di Pintu
 Artis: Klepon
 Genre: Pop Ballad
-Musik dan vokal dibuat dengan bantuan AI.
 
 #GarisDiPintu #Klepon #LaguTentangAyah""",
  tags=common+['lirik Garis di Pintu','Garis di Pintu official music video','lagu Klepon','pop ballad Indonesia','lagu Indonesia tentang ayah','video musik Indonesia','lagu pop Indonesia','lagu untuk orang tua']),
@@ -51,45 +50,29 @@ Musik dan vokal dibuat dengan bantuan AI.
 Dengarkan lagu lengkapnya di Drack Bercerita. Cari “Garis di Pintu - Klepon” di tab Video.
 https://youtu.be/yyX_AAY_EGw
 
-Musik dan vokal dibuat dengan bantuan AI.
-
 #GarisDiPintu #AyahDanAnak #Shorts""",
  tags=common+['Garis di Pintu Shorts','cuplikan lagu Garis di Pintu','lagu ayah','kenangan bersama ayah','lagu pendek tentang ayah','cerita ayah dan anak','Shorts Indonesia','musik Indonesia'])
 }
-import hashlib
-expected={short:'9702acaa5065856e806ff083450dc3a065dcb16f3f9e160d698b08cce23f5497',music:'39913eb789ea3ed196788b70843ec9fe9e891b7fabadebbc4062f0b6fc5ec725'}
-def digest(sn):
- return hashlib.sha256(json.dumps([sn.get(k) for k in ('title','description','tags')],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
-def matches(v,n):
- s=v['snippet']
- return all(s.get(k)==n[k] for k in n) and all(v['localizations']['id'][k]==n[k] for k in ['title','description'])
-changes={}
+def clean(desc):
+ return desc.replace('Musik dan vokal dibuat dengan bantuan AI.\n','').replace('\n\n\n','\n\n')
+def verify(v):
+ sn=v['snippet'];n=new[v['id']]
+ assert sn['title']==n['title'] and set(sn['tags'])==set(n['tags'])
+ assert clean(sn['description'])==n['description']
+ assert clean(v['localizations']['id']['description'])==n['description']
+ return sn['description']==n['description']==v['localizations']['id']['description']
 for vid,v in before.items():
- print("CHECK",vid,v["snippet"]["title"],len(v["snippet"].get("tags",[])),len(v["snippet"]["description"]),v.get("localizations",{}).get("id",{}).get("title"),digest(v["snippet"]))
- for k in new[vid]:
-  if v["snippet"].get(k)!=new[vid][k]: print("DIFF",k,repr(v["snippet"].get(k))[:2500])
- if os.getenv("APPLY")!="true":continue
- n=new[vid]
+ if verify(v) or os.getenv('APPLY')!='true':continue
  s=v['snippet']
- assert len(n['title'])<=100 and len(n['description'].encode())<5000 and sum(len(t)+3 for t in n['tags'])<500
- assert s['defaultLanguage']=='id'
- print('SEO',vid,n['title'],len(n['description']),len(n['tags']))
- if matches(v,n):continue
- assert digest(s)==expected[vid], 'Metadata changed. Review first.'
- body={k:s[k] for k in ('categoryId','defaultLanguage','defaultAudioLanguage') if k in s}
- loc=dict(v.get('localizations',{}))
- loc['id']={k:n[k] for k in ('title','description')}
- changes[vid]=dict(id=vid,snippet={**body,**n},localizations=loc)
-if os.getenv('APPLY')=='true':
- for vid,body in changes.items():
-  assert digest(read()[vid]['snippet'])==expected[vid]
-  yt.videos().update(part='snippet,localizations',body=body).execute()
- import time
- for _ in range(5):
-  after=read()
-  if all(matches(v,new[vid]) for vid,v in after.items()):break
-  time.sleep(4)
- for vid,v in after.items():
-  assert matches(v,new[vid])
-  assert all(before[vid]['snippet'].get(k)==v['snippet'].get(k) for k in ['publishedAt','categoryId','defaultLanguage','defaultAudioLanguage'])
-  print('VERIFIED',vid,v['status']['privacyStatus'],v['snippet']['title'],len(v['snippet']['tags']))
+ body={k:s[k] for k in ('title','categoryId','tags','defaultLanguage','defaultAudioLanguage') if k in s}
+ body['description']=clean(s['description'])
+ loc={**v['localizations'],'id':dict(title=s['title'],description=body['description'])}
+ yt.videos().update(part='snippet,localizations',body=dict(id=vid,snippet=body,localizations=loc)).execute()
+import time
+for _ in range(10):
+ after=read()
+ if all(verify(v) for v in after.values()):break
+ time.sleep(5)
+for vid,v in after.items():
+ assert verify(v)
+ print('VERIFIED',vid,v['status']['privacyStatus'],v['snippet']['title'],len(v['snippet']['tags']),v['snippet']['description'].count('LIRIK'))
