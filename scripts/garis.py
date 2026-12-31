@@ -65,6 +65,10 @@ def matches(v,n):
  return all(s.get(k)==n[k] for k in n) and all(v['localizations']['id'][k]==n[k] for k in ['title','description'])
 changes={}
 for vid,v in before.items():
+ print("CHECK",vid,v["snippet"]["title"],len(v["snippet"].get("tags",[])),len(v["snippet"]["description"]),v.get("localizations",{}).get("id",{}).get("title"),digest(v["snippet"]))
+ for k in new[vid]:
+  if v["snippet"].get(k)!=new[vid][k]: print("DIFF",k,repr(v["snippet"].get(k))[:2500])
+ if os.getenv("APPLY")!="true":continue
  n=new[vid]
  s=v['snippet']
  assert len(n['title'])<=100 and len(n['description'].encode())<5000 and sum(len(t)+3 for t in n['tags'])<500
