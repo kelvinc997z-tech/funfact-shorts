@@ -56,3 +56,14 @@ jobs:
            d=json.load(open(f))
            print('CHECK master', d['segments'][0]['say'],len(d['segments']),d.get('experiment_variant'))
           PY
+      - name: Narasi Vik dengan kuota dalam paket
+        env:
+          ELEVEN_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 scripts/jan02/vik.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vik-jan02
+          path: vik/
+          retention-days: 5
+          if-no-files-found: error
