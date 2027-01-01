@@ -521,7 +521,21 @@
       "day": "2026-12-31",
       "channel": "ig",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 24.001,
+          "at": "2027-01-01T00:45:14.046905+00:00",
+          "metrics": {
+            "views": 21,
+            "reach": 17,
+            "saved": 0,
+            "shares": 1,
+            "ig_reels_avg_watch_time": 2145,
+            "saved_rate": 0.0,
+            "shares_rate": 5.882352941176471
+          }
+        }
+      },
       "media_id": "18179895175399495",
       "published": "2026-12-31T00:45:09.830940+00:00",
       "on_time": true
@@ -548,7 +562,10 @@
       "day": "2027-01-01",
       "channel": "ig",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "media_id": "18023213762968495",
+      "published": "2027-01-01T00:45:12.109723+00:00",
+      "on_time": true
     },
     {
       "day": "2027-01-01",
