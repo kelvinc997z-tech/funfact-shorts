@@ -1,4 +1,4 @@
-name: Kokoh Klepon Karachay 3D master
+name: Verify Jan 2 hook masters
 on:
   workflow_dispatch:
     inputs:
@@ -12,82 +12,37 @@ permissions:
   contents: read
   actions: read
 jobs:
-  render:
-    if: github.ref == 'refs/heads/production/jan02-3d-yt' && !inputs.upload && inputs.id == '2027-01-02-danau-karachay'
-    strategy:
-      matrix:
-        part: [0, 1, 2, 3]
+
+  verify:
+    if: github.ref == 'refs/heads/production/jan02-3d-yt' && inputs.id == 'jan02' && !inputs.upload
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
           sparse-checkout: |
-            scripts
             content
+            content-drack
             site/data
-      - uses: actions/download-artifact@v4
-        with:
-          name: vik-jan02
-          path: scripts/jan02/audio
-          run-id: 53116106058
-          github-token: ${{ github.token }}
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Kamera 3D, pencahayaan dan animasi
-        working-directory: scripts/jan02
+            scripts
+            uploaded
+            uploaded-drack
+      - name: Verify approved MP4 hashes with the scheduled selector
         env:
-          LIBGL_ALWAYS_SOFTWARE: "1"
-          OPENBLAS_NUM_THREADS: "1"
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH_DATE: '2027-01-02'
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-open-sans fonts-noto-core libegl1 libgl1-mesa-dri libegl-mesa0
-          python3 -m pip install -q moderngl==5.12.0 glcontext==3.0.0 numpy==2.3.5 scipy==1.16.3 pillow==11.3.0
-          bash render.sh ${{ matrix.part }}
-          mkdir pieces
-          cp part*.mp4 pieces/
-          if [ "${{ matrix.part }}" = 0 ]; then cp Sampul.jpg timeline.json Karachay.srt mix.wav pieces/; fi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: frames-3d-${{ matrix.part }}
-          path: scripts/jan02/pieces/
-          retention-days: 1
-          if-no-files-found: error
-  finish:
-    needs: render
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-          sparse-checkout: |
-            content
-            site/data
-            scripts
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: frames-3d-*
-          merge-multiple: true
-          path: tmp3d
-      - name: Gabungkan video dan narasi
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          cd tmp3d
-          id=2027-01-02-danau-karachay
-          mkdir deliver
-          for i in 0 1 2 3; do echo "file 'part$i.mp4'"; done >list.txt
-          ffmpeg -v error -f concat -safe 0 -i list.txt -i mix.wav -af 'apad,alimiter=limit=0.93' -shortest -c:v copy -movflags +faststart -c:a aac -b:a 192k "deliver/$id.mp4"
-          cp Sampul.jpg "deliver/$id.jpg"
-          cp Karachay.srt "deliver/$id.srt"
-          python3 ../scripts/prepare_experiment.py kokoh 2027-01-02 "../content/$id.json" "deliver/$id.experiment.json" > "deliver/$id.experiment-tag"
-          python3 ../scripts/jan02/pack.py
-          python3 ../scripts/render_key.py "deliver/$id.experiment.json" > "deliver/$id.render-key"
-          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "deliver/$id.mp4")" = 1273
-      - uses: actions/upload-artifact@v4
-        with:
-          name: 2027-01-02-danau-karachay
-          path: tmp3d/deliver/
-          retention-days: 14
-          if-no-files-found: error
+          set -euo pipefail
+          export HOOK_EXPERIMENT_CHANNEL=kokoh
+          test ! -f uploaded/2027-01-02-danau-karachay.txt
+          test "$(scripts/find_render.sh content/2027-01-02-danau-karachay.json | tail -1)" = 1
+          test "$(cat out/2027-01-02-danau-karachay.experiment-tag)" = 'drack-hook-14d:A'
+          echo 'e8c96020d126b04b6d702fcad45922b074add1542bd00fd1fec39a7280dac815  out/2027-01-02-danau-karachay.mp4' | sha256sum -c -
+          echo 'CHECK 2027-01-02-danau-karachay A'
+          export HOOK_EXPERIMENT_CHANNEL=drack
+          test ! -f uploaded-drack/drack-060-amalan-kecil-rutin.txt
+          test "$(scripts/find_render.sh content-drack/drack-060-amalan-kecil-rutin.json | tail -1)" = 1
+          test "$(cat out/drack-060-amalan-kecil-rutin.experiment-tag)" = 'drack-hook-14d:A'
+          echo '8ddbb50859fa2081c64160ea3b058c67d4838a14a09e9969c0173fc6ab922a6b  out/drack-060-amalan-kecil-rutin.mp4' | sha256sum -c -
+          echo 'CHECK drack-060-amalan-kecil-rutin A'
