@@ -4,6 +4,17 @@ from scipy.signal import butter,sosfilt
 sr=48000;S=[];start=0;parts=[];caps=[];timings=[]
 for i in range(12):
  data=json.load(open(f'audio/{i}.json'));tx=''.join(data['characters']);a=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',f'audio/{i}.mp3','-ar','48000','-ac','1','-f','f32le','-']),dtype='<f4')
+ # Retain years on screen. Start after the pause before the spoken clause.
+ if i in (2,3):
+  cut={2:3.405,3:2.61}[i]
+  idx=tx.index(', ')+2
+  tx=tx[idx].upper()+tx[idx+1:]
+  for key in ['character_start_times_seconds','character_end_times_seconds']:
+   data[key]=[v-cut for v in data[key][idx:]]
+  a=a[round(cut*sr):]
+ last=np.where(abs(a)>0.011)[0][-1]+int(.19*sr)
+ a=a[:last]
+ data['character_end_times_seconds']=[min(e,len(a)/sr) for e in data['character_end_times_seconds']]
  a=sosfilt(butter(2,75,fs=sr,btype='highpass',output='sos'),a)
  a=np.tanh(a*.128/np.std(a))*.9
  S.append(start);offset=start+.105;parts.append((offset,a))
@@ -15,7 +26,7 @@ for i in range(12):
   g.append(word)
  if g:caps.append(g)
  timings.append(dict(words=words))
- start=round((offset+len(a)/sr+.27)*30)/30
+ start=round((offset+len(a)/sr+.14)*30)/30
 total=round(start+.44,3);S.append(total)
 print(S);json.dump(dict(S=S,caps=caps,timings=timings),open("timeline.json","w"),ensure_ascii=False)
 def fmt(t):

@@ -84,7 +84,7 @@ jobs:
           python3 ../scripts/prepare_experiment.py kokoh 2027-01-02 "../content/$id.json" "deliver/$id.experiment.json" > "deliver/$id.experiment-tag"
           python3 ../scripts/jan02/pack.py
           python3 ../scripts/render_key.py "deliver/$id.experiment.json" > "deliver/$id.render-key"
-          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "deliver/$id.mp4")" = 1660
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "deliver/$id.mp4")" = 1273
       - uses: actions/upload-artifact@v4
         with:
           name: 2027-01-02-danau-karachay

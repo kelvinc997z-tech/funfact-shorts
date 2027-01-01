@@ -37,8 +37,8 @@
    ]
   },
   {
-   "say": "Sejak tahun 1951, limbah radioaktif dari Mayak dialirkan ke sini.",
-   "show": "Sejak tahun 1951, limbah radioaktif dari Mayak dialirkan ke sini.",
+   "say": "Limbah radioaktif dari Mayak dialirkan ke sini.",
+   "show": "Limbah radioaktif dari Mayak dialirkan ke sini.",
    "speaker": "n",
    "label": "",
    "sfx": "rising",
@@ -47,8 +47,8 @@
    ]
   },
   {
-   "say": "Tahun 1967, air danau surut.",
-   "show": "Tahun 1967, air danau surut.",
+   "say": "Air danau surut.",
+   "show": "Air danau surut.",
    "speaker": "n",
    "label": "",
    "sfx": "whisper",

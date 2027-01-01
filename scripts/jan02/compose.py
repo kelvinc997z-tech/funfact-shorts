@@ -12,7 +12,7 @@ def gradients():
  d.text((140,175),'Kokoh Klepon',font=font(32),anchor='lm',fill='#fff6ec',stroke_width=1,stroke_fill='#171530')
  return m
 matte=gradients()
-titles=['DANAU DITIMBUN','KARACHAY','MAYAK  •  1951','MUSIM KERING  •  1967','DASAR DANAU','DEBU RADIOAKTIF','MENCEGAH DEBU','BETON BERONGGA','LAPISAN BATU','SELESAI  •  2015','SUMUR PANTAU','AIR TANAH']
+titles=['DANAU DITIMBUN','KARACHAY','MAYAK  •  SEJAK 1951','MUSIM KERING  •  1967','DASAR DANAU','DEBU RADIOAKTIF','MENCEGAH DEBU','BETON BERONGGA','LAPISAN BATU','SELESAI  •  2015','SUMUR PANTAU','AIR TANAH']
 @lru_cache(maxsize=16)
 def header(i):
  im=Image.new('RGBA',(1080,650));d=ImageDraw.Draw(im)
