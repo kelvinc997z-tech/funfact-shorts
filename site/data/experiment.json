@@ -472,6 +472,15 @@
             "likes": 1,
             "comments": 1
           }
+        },
+        "72": {
+          "age": 73.042,
+          "at": "2027-01-01T15:02:41.789358+00:00",
+          "metrics": {
+            "views": 91,
+            "likes": 1,
+            "comments": 1
+          }
         }
       },
       "url": "https://youtube.com/shorts/kZdxC9UyMVg",
@@ -572,7 +581,17 @@
       "day": "2026-12-31",
       "channel": "kokoh",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 25.041,
+          "at": "2027-01-01T15:02:41.789358+00:00",
+          "metrics": {
+            "views": 40,
+            "likes": 2,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/_Kd2R38ZaJo",
       "published": "2026-12-31T14:00:15+00:00",
       "on_time": true
@@ -599,7 +618,10 @@
       "day": "2027-01-01",
       "channel": "kokoh",
       "variant": "B",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/3SWlJ3x1vW8",
+      "published": "2027-01-01T14:00:17+00:00",
+      "on_time": true
     },
     {
       "day": "2027-01-02",
