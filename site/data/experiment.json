@@ -444,6 +444,15 @@
             "likes": 45,
             "comments": 1
           }
+        },
+        "72": {
+          "age": 70.384,
+          "at": "2027-01-01T09:03:35.971124+00:00",
+          "metrics": {
+            "views": 1321,
+            "likes": 46,
+            "comments": 1
+          }
         }
       },
       "url": "https://youtube.com/shorts/CftCg7hFhHs",
@@ -544,7 +553,17 @@
       "day": "2026-12-31",
       "channel": "drack",
       "variant": "A",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 22.393,
+          "at": "2027-01-01T09:03:35.971124+00:00",
+          "metrics": {
+            "views": 988,
+            "likes": 27,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/EjtJXmC0JAA",
       "published": "2026-12-31T10:40:00+00:00",
       "on_time": true
