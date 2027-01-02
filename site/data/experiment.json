@@ -512,8 +512,8 @@
           }
         },
         "72": {
-          "age": 71.291,
-          "at": "2027-01-02T09:57:29.228719+00:00",
+          "age": 72.38,
+          "at": "2027-01-02T11:02:49.161004+00:00",
           "metrics": {
             "views": 1013,
             "likes": 38,
@@ -536,6 +536,15 @@
           "metrics": {
             "views": 197,
             "likes": 2,
+            "comments": 1
+          }
+        },
+        "72": {
+          "age": 69.043,
+          "at": "2027-01-02T11:02:49.161004+00:00",
+          "metrics": {
+            "views": 231,
+            "likes": 3,
             "comments": 1
           }
         }
@@ -620,10 +629,10 @@
       "variant": "B",
       "samples": {
         "24": {
-          "age": 23.284,
-          "at": "2027-01-02T09:57:29.228719+00:00",
+          "age": 24.373,
+          "at": "2027-01-02T11:02:49.161004+00:00",
           "metrics": {
-            "views": 815,
+            "views": 852,
             "likes": 37,
             "comments": 1
           }
@@ -637,7 +646,17 @@
       "day": "2027-01-01",
       "channel": "kokoh",
       "variant": "B",
-      "samples": {},
+      "samples": {
+        "24": {
+          "age": 21.042,
+          "at": "2027-01-02T11:02:49.161004+00:00",
+          "metrics": {
+            "views": 971,
+            "likes": 16,
+            "comments": 1
+          }
+        }
+      },
       "url": "https://youtube.com/shorts/3SWlJ3x1vW8",
       "published": "2027-01-01T14:00:17+00:00",
       "on_time": true
@@ -652,7 +671,10 @@
       "day": "2027-01-02",
       "channel": "drack",
       "variant": "A",
-      "samples": {}
+      "samples": {},
+      "url": "https://youtube.com/shorts/uq8R_P5vip0",
+      "published": "2027-01-02T10:40:21+00:00",
+      "on_time": true
     },
     {
       "day": "2027-01-02",
