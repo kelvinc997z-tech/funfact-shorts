@@ -39,10 +39,10 @@
     "recovery_evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/52662095352"
   },
   "2027-01-02:ig": {
-    "status": "failed",
+    "status": "blocked",
     "reason": "Bitcoin year-end close, slot 07.45 WIB. GitHub Actions baru menjalankan publisher pukul 14.08 WIB dan pemulihan pukul 14.41 WIB, setelah batas 12.00 WIB. Pemeriksaan Instagram pukul 18.03 WIB tidak menemukan Reel hari ini.",
-    "action": "Kedua proses selesai tanpa menerbitkan Reel. Tidak ada ID media atau klaim tertunda di jurnal. Periksa kelayakan pemulihan versi A yang sama. Keluarkan dari perbandingan A/B.",
-    "updated_at": "2027-01-02T11:04:23.000Z",
+    "action": "Pemeriksaan Instagram dan jurnal tidak menemukan tayangan atau klaim tertunda. Jalur resmi menutup pemulihan pukul 12.00 WIB dan verifikasi berita sudah melewati 24 jam. Tidak mencoba unggah ulang atau memindahkan slot. Reel tidak masuk perbandingan A/B.",
+    "updated_at": "2027-01-02T11:05:10.000Z",
     "evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53264283041",
     "recovery_evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53267523896",
     "platform_check": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53288334401"
