@@ -37,5 +37,14 @@
     "media_id": "18030062780870132",
     "permalink": "https://www.instagram.com/reel/DhjkaVGhmJp/",
     "recovery_evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/52662095352"
+  },
+  "2027-01-02:ig": {
+    "status": "failed",
+    "reason": "Bitcoin year-end close, slot 07.45 WIB. GitHub Actions baru menjalankan publisher pukul 14.08 WIB dan pemulihan pukul 14.41 WIB, setelah batas 12.00 WIB. Pemeriksaan Instagram pukul 18.03 WIB tidak menemukan Reel hari ini.",
+    "action": "Kedua proses selesai tanpa menerbitkan Reel. Tidak ada ID media atau klaim tertunda di jurnal. Periksa kelayakan pemulihan versi A yang sama. Keluarkan dari perbandingan A/B.",
+    "updated_at": "2027-01-02T11:04:23.000Z",
+    "evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53264283041",
+    "recovery_evidence": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53267523896",
+    "platform_check": "https://github.com/kelvinc997z-tech/Drack-News/actions/runs/53288334401"
   }
 }
